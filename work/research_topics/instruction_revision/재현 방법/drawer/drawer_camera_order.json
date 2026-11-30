@@ -1,0 +1,20 @@
+{
+  "question": "Can one two-camera observation or two single-camera observations 0.25 s apart reproduce the first contact caused by showing a narrower bottom drawer in both views for two consecutive queries?",
+  "parent": "results/2026-11-26-drawer-camera-window/study.zip",
+  "parent_sha256": "6e15be9f15b58be2e11fbb06988a5674ed479a01ff2c31f2e19139fa55ee25cc",
+  "parent_verification_sha256": "5cfd1c77b2a9fe6b58a4d78a540b4656b1f39a0a7a3f31e6a7cd2d7cdccdd6c8",
+  "rng_sha256": "bb4ce793ca07d6d2a0c05ef7469627535cd3bb6b2c26b2d24c216d7be1b57344",
+  "camera_width_m": 0.076,
+  "queries": [2, 3],
+  "routes": {
+    "self": ["self", "self"],
+    "both": ["both", "both"],
+    "early": ["both", "self"],
+    "late": ["self", "both"],
+    "external_wrist": ["external", "wrist"],
+    "wrist_external": ["wrist", "external"]
+  },
+  "protocol": "One pi05_libero checkpoint, fixed upper-drawer instruction and approximately 160 mm physical bottom drawer. Restore the eight archived full-width starts and eight 76 mm render references. At zero-based queries 2 and 3, route the specified live or 76 mm camera(s) from each trajectory's own physical state. Stop swapping after any gripper contact with a drawer or the bowl. Save each camera source, changed pixels, policy proprioception, RNG and executed actions, plus tool pose immediately before both decisions. Run every route for four return postures, original and reciprocally moved gripper starts, eight seeds and two model loads with distinct empty compilation caches and reversed assignment order. Each recorded trajectory includes 160 preparation steps, 60 arm-return steps and 540 closed-loop policy steps at 20 Hz. Read occupancy at 15 and 30 s including arm return.",
+  "primary": "Within each sextet where the self and both controls differ in first target, count each of the four two-frame schedules matching the exact both control, separately for an actual contact and for no contact. Report per layout and gripper position, individual posture and model load, overlap between schedules, self matches and third targets. Compare the two synchronous timings and the two staggered orders within the same sextets. Keep control-agreement sextets visible.",
+  "secondary": "Report first contact and 15/30 s occupancy for all routes, current versus historical controls and reload agreement. Count actual per-camera doses and early stops. Compare input, physics and ten actions before the first swap, its five subsequent actions, and world gripper pose, fingers and native images at the second query, including comparisons with identical first-query routes. Repeat the primary calculation on matched prefixes. Validate outcomes independently from primitive contacts and drawer regions, and physically replay the saved commands twice."
+}

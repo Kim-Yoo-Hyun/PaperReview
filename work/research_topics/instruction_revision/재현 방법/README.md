@@ -1,5 +1,90 @@
 # LIBERO 서랍 실험 재현
 
+<a id="drawer-camera-order"></a>
+
+## 좁은 서랍을 두 시야에 동시에 보여주는 조건과 순서대로 보여주는 조건
+
+로컬 Docker(`unix:///var/run/docker.sock`, linux/amd64)에서 RTX 5090, CUDA 12.6, JAX 0.5.3과 MuJoCo 3.2.3을 사용했다. `pi05_libero` 체크포인트 파일 17개와 실행 이미지 ID를 직전 보관본과 대조했다. LIBERO-Goal 배치 2와 3의 복귀 자세 네 개에서 그리퍼의 원래 위치와 상대 배치의 위치를 사용했다. 기존 완전 개방 상태 8개와 76 mm 참조 상태 8개를 복원하고, 실제 폭·외부 단독·손목 단독·두 카메라 교환의 영상 해시를 확인했다. [사전 설계](./drawer/drawer_camera_order.json) · [직전 카메라 실험](#drawer-camera-window)
+
+교환 시점은 정책 시작 후 0.50초와 0.75초다. 한 번 받은 영상으로 다섯 개의 20 Hz 제어를 실행한다. 두 시점 중 한 번만 두 카메라를 바꾸거나, 두 시점에 외부 → 손목 또는 손목 → 외부 순서로 하나씩 바꿨다. 실제 폭을 계속 보여주는 조건과 두 시점 모두 두 카메라를 바꾸는 조건을 대조로 삼았다. 각 시점에서 현재 경로의 물리 상태를 복제해 아래 서랍만 76 mm 폭으로 렌더링했다. 선택한 영상과 미교환 영상, 그리퍼 위치·방향·손가락 상태를 기록했다. 그리퍼가 세 서랍이나 그릇에 닿으면 이후 교환을 중단했다. [영상 선택과 물리 상태 기록](./drawer_camera_order.py)
+
+같은 자세·위치·시드·모델 실행의 여섯 경로를 한 묶음으로 비교한다. 각 자세의 여덟 시드를 별도 정책 프로세스와 빈 컴파일 캐시로 두 번 실행하고 두 번째 배정 순서를 뒤집었다. 시뮬레이터 여섯 개를 병렬로 사용해 384경로씩 수집하는 데 각각 60.5분과 60.2분이 걸렸다. 첫 접촉은 그리퍼의 접촉 지오메트리로, 15초·30초 점유는 각 칸의 영역과 그릇 중심으로 판단한다. 시계에는 정책 시작 전 팔 복귀 3초가 포함된다. [조건별 채점](./drawer_camera_order_score.py) · [접촉·위치·전달 영상의 독립 검사](./drawer_camera_order_audit.py)
+
+별도 Docker 실행에서 8개 출발 상태의 물리를 고정하고 여섯 조건의 두 시점을 각각 적용했다. 96회 모두 실제로 전달할 영상이 해당 폭의 참조와 일치했다. 이어서 직전 보관본의 시드 0 명령을 각 출발 상태의 첫 실제 접촉까지 재생했다. 그 시점에 교환을 지정해 본 64회 모두 두 카메라에 원래 영상을 전달했다. 이 검사는 접촉 뒤 교환을 막는 코드의 동작을 확인한 것이며, 아래의 경로별 실제 교환 횟수는 새 정책 실행에서 측정했다. [영상 선택과 접촉 중단 검사](./drawer_camera_order_audit.py)
+
+```sh
+recipe='work/research_topics/instruction_revision/재현 방법'
+archive="$recipe/results/2026-11-30-drawer-camera-order"
+(cd "$archive" && sha256sum -c SHA256SUMS)
+sh "$recipe/drawer_camera_order.sh" verify "$archive"
+run_dir=$(mktemp -d)
+sh "$recipe/drawer_camera_order.sh" replay "$archive" "$run_dir/replay.json"
+# 같은 체크포인트에서 정책을 새로 실행할 때
+sh "$recipe/drawer_camera_order.sh" collect "$run_dir/new-study"
+```
+
+<details>
+<summary>새 수집에서 복원 검사·그림·두 번의 물리 재생까지 포함한 보관본 만들기</summary>
+
+```sh
+packet=$(cd "$recipe" && pwd)
+docker run --rm --pull never --network none --gpus device=0 --shm-size 2g \
+  -e MUJOCO_EGL_DEVICE_ID=0 -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 \
+  -v "$packet:/packet:ro" -v "$run_dir:/runs" --entrypoint /bin/sh paper-revision-p0:7329c159 -ec '
+    py=/opt/resteer/.venv/bin/python
+    "$py" /packet/drawer_camera_order_audit.py /runs/new-study --starts
+    "$py" /packet/drawer_camera_order_audit.py /runs/new-study
+  '
+sh "$recipe/drawer_camera_order.sh" score "$run_dir/new-study"
+docker run --rm --pull never --network none -v "$packet:/packet:ro" -v "$run_dir:/runs" \
+  --entrypoint /usr/bin/python3 paper-feedback-p0:6013881b0df1d40e /packet/plot_drawer_camera_order.py \
+  /runs/new-study/verification.json /runs/new-study/drawer_camera_order.png
+sh "$recipe/drawer_camera_order.sh" pack "$run_dir/new-study" "$run_dir/result"
+```
+
+</details>
+
+첫 번째 모델 실행의 시드 0에서 모든 자세·그리퍼 위치·영상 순서를 포함한 48경로를 별도로 복원했다. 저장 명령으로 각 경로의 처음 15개 제어를 재생하면서 0.50초와 0.75초의 실제 폭 영상과 76 mm 영상을 다시 그렸다. 96/96질의에서 실제 폭 영상의 해시가 수집본과 같았고, 독립적으로 선택한 두 영상도 서버 수신값과 일치했다. 교환이 배정된 질의에서는 76 mm 영상의 해시도 수집본과 같았다. [각 질의의 복원 코드](./drawer_camera_order_audit.py)
+
+저장소의 `verify`는 같은 결과 폴더에 있는 두 압축 파일을 함께 풀어 다시 채점하고, 직전 실험의 보관본에서 대조 경로와 독립 지오메트리 채점기를 읽는다. 첫 파일에는 공통 시작 상태·난수·실행 환경·소스·감사 기록과 첫 번째 모델 실행이, 두 번째 파일에는 역순으로 배정한 두 번째 모델 실행의 명령·물리 경로·서버 수신 기록이 들어 있다. 같은 내용의 시뮬레이터 로그는 한 번씩만 보관하고 원래 경로를 `audit/log-index.json`에 남겼다. [첫 번째 실행과 공통 자료](./results/2026-11-30-drawer-camera-order/model-1.tar.xz) · [두 번째 실행](./results/2026-11-30-drawer-camera-order/model-2.tar.xz)
+
+82,944개 서버 수신 기록에서 배정한 1,024질의의 영상 1,536장이 실제 교환됐다. 접촉으로 일찍 중단된 교환은 없었다. 실제 폭은 159.840–159.916 mm였고 외부 영상에서 달라진 픽셀은 3,244–3,250개였다. 손목 영상은 0.50초에 9,034–10,419개, 0.75초에 9,119–13,075개였다. 실제 폭 재렌더 과정에서 픽셀 차이를 기록한 시도는 27회였으며 한 카메라에서 최대 3픽셀이었다. 교환 전 두 입력과 처음 열 제어는 128/128묶음에서 같았다. 0.50초에 재렌더한 76 mm 영상까지 같았던 126묶음으로 제한해도, 네 장 대조에서 달라진 접촉을 두 장 조건이 재현한 횟수는 네 방식 각각 0/57이었다. [경로별 입력과 교환 횟수](./results/2026-11-30-drawer-camera-order/verification.json)
+
+두 모델 실행을 짝지으면 첫 입력과 난수는 384/384쌍에서 같았고 첫 응답의 명령 해시는 모두 달랐다. 첫 제어의 성분별 최대 차이는 0.00329였다. 첫 접촉은 379/384쌍, 15초와 30초 점유는 각각 377/384쌍과 374/384쌍에서 같았다. 직전 카메라 실험과 공유하는 실제 폭·네 장 대조 256경로에서는 첫 접촉이 245회, 15초 점유가 253회, 30초 점유가 241회 일치했다. 첫 접촉 변화 여부는 직전 실험과 124/128묶음에서 일치했다. [독립 채점과 대조군 재실행](./results/2026-11-30-drawer-camera-order/verification.json)
+
+768경로의 저장 명령을 수집 원본과 압축 해제한 보관본에서 각각 물리 재생했다. 재생마다 준비 제어 122,880개, 팔 복귀 제어 46,080개, 정책 제어 414,720개를 실행했다. 768경로 모두에서 각 정책 제어 후의 접촉·수납 상태와 마지막 물리 상태 해시가 수집본과 일치했다. 재렌더한 영상의 해시 또는 달라진 픽셀 수에 차이가 있었던 질의는 전체 82,944개 중 각각 31개와 30개였고, 그중 0.50초·0.75초 질의는 각각 3개와 6개였다. [두 물리 재생의 경로별 기록](./results/2026-11-30-drawer-camera-order/physical_replay.json) · [보관 파일 해시](./results/2026-11-30-drawer-camera-order/SHA256SUMS)
+
+위 칸에 수납한 경로 `drawer-1-2-k1-native-bottom.both-b2-s3`를 본 실험이 끝난 후 골랐다. 같은 자세·위치·시드의 여섯 영상 조건을 빈 컴파일 캐시와 새 정책 프로세스에서 두 번 더 수집했다. 새 경로 12개의 최초 입력·난수는 대응하는 본 실험 기록과 일치했다. 두 추가 실행 모두 네 장 대조는 정책 제어 28번째에 위 서랍에 처음 닿고 179번째에 그릇이 위 칸에 들어갔다. 15초·30초 시점은 저장된 `rows`의 240번째·540번째 행이다. 본 실험과 추가 실행의 위 칸 경로 세 개 모두 이 두 행에서 `bowl_in`이 참이고, `bowl_top_pairs`에 접촉 쌍이 다섯 개이며, `gripper_pairs`는 비어 있다. 추가 12경로도 저장 명령으로 재생해 매 단계의 상태를 대조했고, 이 재생에서는 영상 차이가 기록된 질의가 없었다. [추가 실행 보관본](./results/2026-11-30-drawer-camera-order/upper_repeat.tar.xz) · [선택 조건·독립 재채점·재생 코드](./repeat_drawer_camera_order.py)
+
+```sh
+packet=$(cd "$recipe" && pwd)
+docker run --rm --pull never --network none -v "$packet:/packet:ro" \
+  --entrypoint /opt/resteer/.venv/bin/python paper-revision-p0:7329c159 \
+  /packet/repeat_drawer_camera_order.py verify /packet/results/2026-11-30-drawer-camera-order \
+  /packet/results/2026-11-30-drawer-camera-order/upper_repeat.tar.xz
+```
+
+<details>
+<summary>같은 자세·시드에서 추가 12경로를 정책부터 다시 수집하기</summary>
+
+```sh
+image=paper-revision-p0:7329c159
+repeat_dir=$(mktemp -d)
+primary=/packet/results/2026-11-30-drawer-camera-order
+docker run --rm --pull never --network none --hostname localhost --gpus device=0 --shm-size 2g \
+  -e MUJOCO_EGL_DEVICE_ID=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1 \
+  -e REVISION_IMAGE_ID="$(docker image inspect --format '{{.Id}}' "$image")" \
+  -v paper-revision-p0-data:/data:ro -v "$packet:/packet:ro" -v "$repeat_dir:/runs" \
+  --entrypoint /opt/resteer/third_party/openpi/.venv/bin/python "$image" \
+  /packet/repeat_drawer_camera_order.py collect "$primary" /runs/repeat
+docker run --rm --pull never --network none --gpus device=0 --shm-size 2g \
+  -e MUJOCO_EGL_DEVICE_ID=0 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1 \
+  -v "$packet:/packet:ro" -v "$repeat_dir:/runs" --entrypoint /opt/resteer/.venv/bin/python "$image" \
+  /packet/repeat_drawer_camera_order.py seal "$primary" /runs/repeat /runs/repeat.tar.xz
+```
+
+</details>
+
 <a id="drawer-camera-window"></a>
 
 ## 뒤 0.5초의 외부·손목 카메라 개별 교환

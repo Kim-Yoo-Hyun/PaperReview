@@ -4,11 +4,11 @@
 
 ## 최근 실험
 
-약 160 mm 열린 아래 서랍을 정책 시작 후 0.5–1초에 76 mm로 보여줬다. 두 카메라를 함께 바꿨을 때 첫 접촉이 그릇에서 아래 서랍으로 옮겨간 **34묶음 중 한 카메라만 바꿔 같은 접촉을 재현한 경우는 0묶음**이었다. 두 영상을 함께 바꿔 무접촉이 된 24묶음에서는 외부 카메라 단독으로 5묶음, 손목 단독으로 0묶음에서 무접촉이 재현됐다. [접촉·수납과 해석 범위](./work/research_topics/instruction_revision/내용/README.md#drawer-camera-window) · [카메라·출발 위치별 비교 그림](./work/research_topics/instruction_revision/재현%20방법/results/2026-11-26-drawer-camera-window/drawer_camera_window.png)
+약 160 mm 열린 아래 서랍을 76 mm로 보여줬다. 외부·손목 영상을 한 장씩 동시에 또는 0.25초 간격으로 바꾼 **512경로 모두 그릇에 먼저 닿았다**. 두 카메라를 0.50초와 0.75초에 모두 바꾸면 첫 접촉 결과가 58/128묶음에서 달라졌고, 30초에 지시한 위 칸에 그릇이 있던 경로는 1/128이었다. [첫 접촉·수납과 반복 결과](./work/research_topics/instruction_revision/내용/README.md#drawer-camera-order) · [영상 순서와 그리퍼 위치 그림](./work/research_topics/instruction_revision/재현%20방법/results/2026-11-30-drawer-camera-order/drawer_camera_order.png)
 
 | 하려는 일 | 시작점 |
 |---|---|
-| 측정값을 검산하거나 같은 실험 실행 | [로컬 Docker 재현](./work/research_topics/instruction_revision/재현%20방법/README.md#drawer-camera-window) |
+| 측정값을 검산하거나 같은 실험 실행 | [로컬 Docker 재현](./work/research_topics/instruction_revision/재현%20방법/README.md#drawer-camera-order) |
 | 후속 실험의 대조 조건 확인 | [다음 작업](./TODO.md) |
 | 1,260편의 논문 검색 | [분야별 목록](./PAPER.md) · [태그·별칭 색인](./research/REGISTRY_INDEX.csv) |
 | 정독 순서·기록·분야별 비교 | [논문 읽기](./research/README.md) · [7개 분야의 합성](./synthesis/README.md) |
