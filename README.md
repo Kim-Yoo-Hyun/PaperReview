@@ -4,11 +4,11 @@
 
 ## 최근 실험
 
-첫 0.5초에 두 카메라가 좁은 아래 서랍을 본 뒤, 뒤 0.5초의 교환 영상을 네 장에서 두 장으로 줄였다. 30초 위 칸 점유는 **네 장 73/128, 손목 → 외부 순서의 두 장 22/128**이었다. 그릇의 지지와 그리퍼 해제까지 확인한 값은 각각 59/128·19/128이었다. 두 장 조건의 위 칸 점유는 원래 그리퍼 위치에서만 나왔다. [조건별 결과와 한계](./work/research_topics/instruction_revision/내용/README.md#drawer-camera-placement) · [점유와 대응쌍 그림](./work/research_topics/instruction_revision/재현%20방법/results/2026-11-30-drawer-camera-placement/drawer_camera_placement.png)
+첫 0.5초에 두 카메라가 좁은 아래 서랍을 본 뒤, 뒤 두 질의에서 같은 카메라를 반복할 때와 두 카메라를 번갈아 바꿀 때를 비교했다. 30초 위 칸 점유는 **외부 두 번 33/128, 손목 → 외부 24/128, 두 시야 두 번 75/128**이었다. 지지·해제까지 확인한 값은 각각 26/128·21/128·59/128이었다. 외부 반복은 그리퍼를 옮긴 위치에서도 수납을 만들었지만, 순차 교환의 모든 수납 경로를 재현하지는 못했다. [조건별 결과와 한계](./work/research_topics/instruction_revision/내용/README.md#drawer-camera-repeat) · [반복·교대 비교 그림](./work/research_topics/instruction_revision/재현%20방법/results/2026-11-30-drawer-camera-repeat/drawer_camera_repeat.png)
 
 | 하려는 일 | 시작점 |
 |---|---|
-| 측정값을 검산하거나 같은 실험 실행 | [로컬 Docker 재현](./work/research_topics/instruction_revision/재현%20방법/README.md#drawer-camera-placement) |
+| 측정값을 검산하거나 같은 실험 실행 | [로컬 Docker 재현](./work/research_topics/instruction_revision/재현%20방법/README.md#drawer-camera-repeat) |
 | 후속 실험의 대조 조건 확인 | [다음 작업](./TODO.md) |
 | 1,260편의 논문 검색 | [분야별 목록](./PAPER.md) · [태그·별칭 색인](./research/REGISTRY_INDEX.csv) |
 | 정독 순서·기록·분야별 비교 | [논문 읽기](./research/README.md) · [7개 분야의 합성](./synthesis/README.md) |
