@@ -1,5 +1,55 @@
 # LIBERO 서랍 실험 재현
 
+<a id="drawer-camera-placement"></a>
+
+## 첫 0.5초의 관측을 맞춘 뒤 영상 수를 줄였을 때의 위 칸 수납
+
+모든 경로가 정책 시작 후 0.00초와 0.25초에 두 카메라로 76 mm 폭을 본다. 실제 아래 서랍은 약 160 mm 열린 채다. 0.50초·0.75초의 여섯 조건은 실제 폭으로 복귀, 두 시야를 두 번 교환, 앞 시점에만 동시 교환, 뒤 시점에만 동시 교환, 외부 → 손목, 손목 → 외부다. 네 후보는 뒤 구간에 카메라 영상 두 장을 교환한다. 그리퍼가 그릇이나 세 서랍에 닿으면 교환을 중단한다. [설계](./drawer/drawer_camera_placement.json) · [공통 앞 구간과 영상 선택](./drawer_camera_placement.py)
+
+로컬 Docker(`unix:///var/run/docker.sock`, linux/amd64)의 RTX 5090, CUDA 12.6, JAX 0.5.3, MuJoCo 3.2.3에서 같은 `pi05_libero` 체크포인트를 사용했다. 이미지 ID와 체크포인트 파일 17개, 수집 소스 80개의 해시를 대조했다. 시작 상태와 영상 복원은 직전 카메라 실험의 검증 코드를 재사용한다. 두 배치의 복귀 자세 네 개, 그리퍼 위치 두 개, 여덟 시드에서 여섯 조건을 짝짓고 두 모델 실행에서 반복했다. 각 실행은 빈 컴파일 캐시와 새 정책 프로세스를 사용하며 두 번째 배정 순서는 뒤집었다. 시뮬레이터 여섯 개로 384경로씩 수집하는 데 60.6분·61.1분이 걸렸다. [시작 상태·환경 확인](#drawer-camera-order)
+
+주 지표는 팔 복귀 3초를 포함한 30초 위 칸 점유다. 네 장 대조와 각각 짝지어 점유 유지·상실·추가·양쪽 실패를 센다. 지지·해제 지표는 종료 시점의 그릇–위 서랍 접촉과 마지막 20개 제어(1초) 동안 그릇이 위 칸에 있고 그리퍼와 접촉하지 않았을 것을 함께 요구한다. 원시 접촉 쌍과 칸별 좌표로 결과를 다시 계산하고, 서버 수신 영상·난수·명령으로 실제 교환과 공통 앞 구간을 대조한다. [채점과 독립 검산](./drawer_camera_placement_score.py)
+
+768경로·82,944건의 정책 수신 기록을 독립 검산했다. 128묶음 모두 첫 두 질의의 수신 영상·고유감각·난수·명령과 첫 열 개 제어가 같았고, 0.50초 직전 물리 상태·두 시야·그리퍼 자세도 같았다. 모든 경로가 예정된 교환을 마쳤다. 실제 교환은 총 2,560질의·4,608장으로, 공통 앞 구간 3,072장과 뒤 구간 1,536장이었다. 첫 네 질의에서 실제 아래 서랍 폭은 159.840–159.916 mm였다. [묶음별 동일성·카메라별 교환 수](./results/2026-11-30-drawer-camera-placement/verification.json)
+
+시드 0·첫 모델 실행의 48경로를 명령부터 복원해 0.50초·0.75초의 96질의를 다시 렌더링했다. 96/96회 두 영상 해시와 변경 픽셀 수가 수집본과 같았고, 수신 기록의 영상도 일치했다. 전체 수집의 참조 영상 복원 과정에서 기록된 차이 11건은 모두 1픽셀이었다. 최종 수신 영상은 경로별 채점에서 다시 검사했다. [영상 복원 검사와 보관 코드](./drawer_camera_placement_report.py)
+
+두 모델 실행의 같은 시작 조합 384쌍에서 첫 입력과 난수는 전부 같았지만 첫 응답 전체의 해시는 모두 달랐다. 첫 제어의 최대 절댓값 차이는 0.00293이었다. 첫 접촉은 334/384쌍, 15초·30초의 칸 점유는 368/384쌍·343/384쌍에서 같았다. 이전 그리퍼 위치 실험의 전체 1초 교환 128경로도 원시 기하와 수신 기록으로 다시 셌다. 이전과 이번의 첫 접촉은 113/128쌍, 15초·30초 점유는 118/128쌍·102/128쌍에서 일치했다. 같은 모델의 재실행과 저장 명령의 물리 재생은 별도로 판정한다. [모델 재실행·이전 대조와의 대응](./results/2026-11-30-drawer-camera-placement/verification.json)
+
+원본과 압축 해제한 보관본의 768경로를 각각 물리 재생했다. 매 재생에서 준비 제어 122,880개, 팔 복귀 제어 46,080개, 정책 제어 414,720개를 실행했고, 모든 정책 제어 뒤의 접촉·수납 상태와 마지막 물리 상태 해시가 수집본과 일치했다. 재렌더한 영상 해시 또는 변경 픽셀 수에 차이가 있었던 질의는 82,944개 중 원본 재생 39개·보관본 재생 38개였으며, 첫 네 질의에서는 모두 0개였다. 두 재생 기록은 경로 이름으로 정렬한 뒤 비교한다. [두 재생의 검증 기록](./results/2026-11-30-drawer-camera-placement/physical_replay.json) · [보관 파일 해시](./results/2026-11-30-drawer-camera-placement/SHA256SUMS)
+
+```sh
+recipe='work/research_topics/instruction_revision/재현 방법'
+archive="$recipe/results/2026-11-30-drawer-camera-placement"
+(cd "$archive" && sha256sum -c SHA256SUMS)
+sh "$recipe/drawer_camera_placement.sh" verify "$archive"
+run_dir=$(mktemp -d)
+sh "$recipe/drawer_camera_placement.sh" replay "$archive" "$run_dir/replay.json"
+# 정책을 새로 불러와 768경로를 수집할 때
+sh "$recipe/drawer_camera_placement.sh" collect "$run_dir/new-study"
+```
+
+<details>
+<summary>새 수집의 영상 복원 검사·채점·물리 재생·보관</summary>
+
+```sh
+packet=$(cd "$recipe" && pwd)
+docker run --rm --pull never --network none --gpus device=0 --shm-size 2g \
+  -e MUJOCO_EGL_DEVICE_ID=0 -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 \
+  -v "$packet:/packet:ro" -v "$run_dir:/runs" --entrypoint /opt/resteer/.venv/bin/python \
+  paper-revision-p0:7329c159 /packet/drawer_camera_placement_report.py /runs/new-study --pixels
+sh "$recipe/drawer_camera_placement.sh" score "$run_dir/new-study"
+sh "$recipe/drawer_camera_placement.sh" pack "$run_dir/new-study" "$run_dir/result"
+docker run --rm --pull never --network none -v "$packet:/packet:ro" -v "$run_dir:/runs" \
+  --entrypoint /bin/sh paper-feedback-p0:6013881b0df1d40e -c \
+  'python3 /packet/plot_drawer_camera_placement.py /runs/result/verification.json /runs/result/drawer_camera_placement.png &&
+   cd /runs/result && sha256sum drawer_camera_placement.png >> SHA256SUMS &&
+   LC_ALL=C sort -k2,2 -o SHA256SUMS SHA256SUMS'
+sh "$recipe/drawer_camera_placement.sh" verify "$run_dir/result"
+```
+
+</details>
+
 <a id="drawer-camera-order"></a>
 
 ## 좁은 서랍을 두 시야에 동시에 보여주는 조건과 순서대로 보여주는 조건
