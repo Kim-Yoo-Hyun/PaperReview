@@ -1,5 +1,65 @@
 # LIBERO 서랍 실험 재현
 
+<a id="drawer-camera-prefix"></a>
+
+## 뒤 외부 카메라 교환을 고정한 앞 0.5초의 시야 비교
+
+실제 아래 서랍은 약 160 mm 열린 채로 유지한다. 네 후보는 정책 시작 후 0.50초·0.75초에 외부 카메라만 76 mm로 바꾸고, 앞 0.00초·0.25초를 교환 없음·외부만·손목만·두 시야 교환으로 나눈다. 첫 1초 전체 실제 폭과 전체 두 시야 교환도 대조로 실행한다. 매번 현재 경로의 물리 상태에서 아래 서랍만 76 mm로 다시 그린다. 모든 질의에는 두 카메라 입력을 전달하며, 그리퍼가 그릇이나 세 서랍에 닿으면 이후 교환을 중단한다. [설계](./drawer/drawer_camera_prefix.json) · [영상 선택과 실행](./drawer_camera_prefix.py)
+
+두 배치의 복귀 자세 네 개 × 그리퍼 출발 위치 두 개 × 여덟 시드, 총 64개 조합을 새 모델 프로세스와 별도 빈 컴파일 캐시에서 두 번 실행했다. 같은 시작 조합·모델 실행의 여섯 경로를 짝짓고 두 번째 배정 순서는 뒤집었다. 경로마다 준비 160개·팔 복귀 60개·정책 540개의 20 Hz 제어를 실행했다. 로컬 Docker(`unix:///var/run/docker.sock`, linux/amd64)의 RTX 5090, CUDA 12.6, JAX 0.5.3, MuJoCo 3.2.3과 기존 `pi05_libero` 체크포인트를 사용했다. 이미지 ID, 체크포인트 파일 17개와 수집 소스 81개의 해시를 대조하고 분석·보관·그림 소스 8개의 해시를 별도로 고정했다.
+
+주 지표는 팔 복귀 3초를 포함한 30초의 위 칸 점유와 지지·해제다. 후자는 종료 시점의 그릇–위 서랍 접촉과 직전 20개 제어 동안의 위 칸 점유·그리퍼 비접촉을 함께 요구한다. 성공으로 조기 종료하지 않는다. 앞 구간 두 시야 대조에서 유지·상실·추가된 결과를 세며, 외부만과 손목만은 교환 수와 시점을 맞춰 비교한다. 앞 관측의 영향으로 달라진 0.50초·0.75초의 그리퍼 위치·방향·손가락 상태, 원래 영상·전달 영상·앞선 제어를 기록한다. 15초 이후 영역 이탈과 해제 후 재접촉도 원시 접촉 쌍에서 검산한다. [채점과 독립 기하·수신 기록 검사](./drawer_camera_prefix_score.py)
+
+수집 전 여덟 출발 상태에서 여섯 방식의 네 질의, 총 192개 영상 선택을 확인했다. 이전 저장 명령을 첫 실제 접촉까지 재생한 뒤 교환을 지정한 112건도 모두 중단됐다. 첫 질의의 참조 영상은 실제 출발 상태에서만 검사하므로 접촉 뒤 검사는 질의 1–3의 교환 예정 조건을 대상으로 한다. [출발 상태·접촉 중단·영상 복원](./drawer_camera_prefix_audit.py) · [검산과 보관](./drawer_camera_prefix_report.py)
+
+시뮬레이터 여섯 개로 모델마다 384경로를 수집하는 데 62.9분·61.6분이 걸렸다. 768경로·82,944건의 정책 수신 기록을 독립 검산했다. 모든 경로가 예정된 교환을 마쳤고 실제 교환은 2,304질의·3,072장이었다. 앞 구간과 뒤 구간이 각각 1,536장이다. 첫 네 질의의 실제 아래 서랍 폭은 159.840–159.916 mm였다. 실제 폭 참조를 복원할 때 기록된 차이 9건은 모두 한 카메라의 1픽셀이었다. [실제 교환·픽셀·경로별 판정](./results/2026-12-01-drawer-camera-prefix/verification.json)
+
+시드 0·첫 모델 실행의 48경로에서는 첫 네 질의를 물리 상태부터 다시 구성했다. 192/192회 원래 영상과 서버 수신 영상의 해시가 같았고, 교환을 지정한 질의에서는 76 mm 영상의 해시도 수집본과 일치했다. 수집 당시의 영상 선택 검사와 별도의 물리 복원 검사를 구분해 남겼다.
+
+128/128묶음에서 여섯 경로의 최초 물리 상태·고유감각·교환 전 영상·난수가 같았다. 처음 전달한 영상은 배정한 앞 구간 조건에 따라 달랐다. 앞 두 시야가 공통인 전체 두 시야와 앞 두 시야 조건끼리는 첫 두 수신 기록·첫 열 개 제어, 0.50초 직전 물리 상태·고유감각·원래 영상·그리퍼 자세가 128쌍 모두 같았다. 같은 시점의 76 mm 재렌더 영상까지 같았던 쌍은 127개였다. 예외는 배치 2·원래 위치·`drawer-1-2-k0`·두 번째 모델·시드 2로, 0.50초의 좁은 폭 외부 영상 해시가 달랐고 손목 영상은 같았다. 그 묶음의 여섯 경로는 모두 30초 위 칸 점유가 없었다. 주 결과는 전체 128묶음이며, 뒤 손목 추가의 조건부 비교에는 127쌍을 쓴다.
+
+앞 외부만과 앞 손목만의 0.50초 그리퍼 위치 차이는 중앙값 16.53 mm·방향 차이는 0.89°였고, 0.75초 위치 차이는 16.77 mm였다. 앞 외부만과 앞 두 시야는 각각 0.50초에 0.84 mm·0.15°, 0.75초에 0.90 mm였다. 각 쌍의 위치·방향·손가락·영상·제어 차이를 함께 보관한다. 앞 관측으로 달라진 물리 상태를 정책 내부 기억과 분리한 검사는 아니다.
+
+두 모델 실행의 같은 시작 조합 384쌍에서 최초 입력·난수는 모두 같았지만 첫 응답 명령의 해시는 모두 달랐다. 첫 제어의 최대 절댓값 차이는 0.00329였다. 첫 접촉은 333/384쌍, 15초·30초의 칸 점유는 368/384쌍·335/384쌍에서 같았다. 두 번째 정책 프로세스 시작 시 연결 재시도 로그가 5건 있었으며, 완료된 모든 경로는 108개 질의·수신 기록과 예정된 난수 순서를 충족했다.
+
+직전 실험과 공유하는 전체 두 시야와 앞 두 시야 조건의 256경로도 원시 기하·수신 기록에서 다시 셌다. 이전과 이번의 첫 접촉은 216/256쌍, 15초·30초 점유는 239/256쌍·207/256쌍에서 같았다. 새 정책 실행의 변동과 저장 명령의 물리 재생 일치도는 별도로 판단한다. [두 모델 실행·이전 대조와의 대응](./results/2026-12-01-drawer-camera-prefix/verification.json)
+
+```sh
+recipe='work/research_topics/instruction_revision/재현 방법'
+archive="$recipe/results/2026-12-01-drawer-camera-prefix"
+(cd "$archive" && sha256sum -c SHA256SUMS)
+sh "$recipe/drawer_camera_prefix.sh" verify "$archive"
+run_dir=$(mktemp -d)
+sh "$recipe/drawer_camera_prefix.sh" replay "$archive" "$run_dir/replay.json"
+# 같은 설계로 정책부터 새로 수집할 때
+sh "$recipe/drawer_camera_prefix.sh" collect "$run_dir/new-study"
+```
+
+<details>
+<summary>새 수집의 영상 복원·채점·물리 재생·보관</summary>
+
+```sh
+packet=$(cd "$recipe" && pwd)
+docker run --rm --pull never --network none --gpus device=0 --shm-size 2g \
+  -e MUJOCO_EGL_DEVICE_ID=0 -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 \
+  -v "$packet:/packet:ro" -v "$run_dir:/runs" --entrypoint /opt/resteer/.venv/bin/python \
+  paper-revision-p0:7329c159 /packet/drawer_camera_prefix_audit.py /runs/new-study
+sh "$recipe/drawer_camera_prefix.sh" score "$run_dir/new-study"
+sh "$recipe/drawer_camera_prefix.sh" pack "$run_dir/new-study" "$run_dir/result"
+docker run --rm --pull never --network none -v "$packet:/packet:ro" -v "$run_dir:/runs" \
+  --entrypoint /bin/sh paper-feedback-p0:6013881b0df1d40e -c \
+  'python3 /packet/plot_drawer_camera_prefix.py /runs/result/verification.json /runs/result/drawer_camera_prefix.png &&
+   cd /runs/result && sha256sum drawer_camera_prefix.png >> SHA256SUMS &&
+   LC_ALL=C sort -k2,2 -o SHA256SUMS SHA256SUMS'
+sh "$recipe/drawer_camera_prefix.sh" verify "$run_dir/result"
+```
+
+</details>
+
+원본과 압축 해제한 보관본의 768경로를 각각 물리 재생했다. 매 재생에서 준비 제어 122,880개, 팔 복귀 제어 46,080개, 정책 제어 414,720개를 실행했다. 모든 정책 제어 뒤의 접촉·수납 상태와 마지막 물리 상태 해시가 수집본과 같았다. 재렌더한 영상 해시 또는 변경 픽셀 수에 차이가 기록된 질의는 82,944개 중 원본 42개·보관본 43개였으며, 첫 네 질의에서는 각각 6개·6개였다. 저장 명령의 물리 재현과 영상 렌더의 동일성을 구분한다. [두 재생의 경로별 기록](./results/2026-12-01-drawer-camera-prefix/physical_replay.json) · [보관 파일 해시](./results/2026-12-01-drawer-camera-prefix/SHA256SUMS)
+
+공통 출발 상태·난수·환경·수집 및 분석 소스·감사 기록은 [첫 모델 보관본](./results/2026-12-01-drawer-camera-prefix/model-1.tar.xz)에, 역순 실행의 경로·명령·서버 수신 기록은 [두 번째 모델 보관본](./results/2026-12-01-drawer-camera-prefix/model-2.tar.xz)에 담았다. 중복 로그는 한 번씩 보관하고 원래 경로를 `audit/log-index.json`에 남겼다. `verify`와 `replay`는 두 파일이 함께 있는 결과 폴더를 입력으로 받는다.
+
 <a id="drawer-camera-repeat"></a>
 
 ## 같은 카메라의 두 번 교환과 두 카메라의 순차 교환
