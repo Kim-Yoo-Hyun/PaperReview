@@ -4,11 +4,11 @@
 
 ## 최근 실험
 
-첫 1초의 외부 시야 교환을 유지하고 손목 단서를 뒤 0.5초에만 주면 30초 위 칸 점유는 **72/128**, 지지·해제는 **61/128**이었다. 전체 두 시야 대조는 72/128·60/128이었다. 뒤 손목만은 대조의 점유 64회를 유지하고 8회를 잃었으며 다른 8회를 추가했다. 합계는 같지만 모든 기존 성공을 보존하지는 못했다. 두 카메라 입력은 항상 유지했다. [조건별 결과와 한계](./work/research_topics/instruction_revision/내용/README.md#drawer-wrist-timing) · [손목 단서 시점 비교 그림](./work/research_topics/instruction_revision/재현%20방법/results/2026-12-01-drawer-wrist-timing/drawer_wrist_timing.png)
+일정 선택에 쓰지 않은 공식 배치 4·5에서 다섯 조건 **640경로**를 검증했다. 첫 1초의 외부 시야 교환과 뒤 0.5초의 손목 교환을 유지하면 30초 위 칸 점유는 **37/128**, 지지·해제는 **32/128**이었다. 실제 폭 영상은 모두 0/128이고 전체 두 시야 교환은 39/128·35/128이었다. 뒤 손목만의 실제 폭 대비 개선은 두 배치·두 모델 실행에서 모두 나왔지만, 전체 두 시야의 점유 4회와 지지·해제 7회를 잃었다. 물체 위치를 충돌 없이 보정한 장면의 진단이며 두 카메라는 계속 입력했다. [조건별 결과와 한계](./work/research_topics/instruction_revision/내용/README.md#drawer-heldout-timing) · [새 배치 검증 그림](./work/research_topics/instruction_revision/재현%20방법/results/2026-12-01-drawer-heldout-timing/drawer_heldout_timing.png)
 
 | 하려는 일 | 시작점 |
 |---|---|
-| 측정값을 검산하거나 같은 실험 실행 | [로컬 Docker 재현](./work/research_topics/instruction_revision/재현%20방법/README.md#drawer-wrist-timing) |
+| 측정값을 검산하거나 같은 실험 실행 | [로컬 Docker 재현](./work/research_topics/instruction_revision/재현%20방법/README.md#drawer-heldout-timing) |
 | 후속 실험의 대조 조건 확인 | [다음 작업](./TODO.md) |
 | 1,260편의 논문 검색 | [분야별 목록](./PAPER.md) · [태그·별칭 색인](./research/REGISTRY_INDEX.csv) |
 | 정독 순서·기록·분야별 비교 | [논문 읽기](./research/README.md) · [7개 분야의 합성](./synthesis/README.md) |

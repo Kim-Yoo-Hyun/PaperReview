@@ -1,0 +1,382 @@
+{
+  "raw": {
+    "donor/drawer-heldout-4-k0": {
+      "session": "drawer-heldout-4-k0",
+      "controls": 160,
+      "queries": 32,
+      "changed_rgb_ticks": [
+        60
+      ],
+      "final_physics": "a5e03f68a89cbfd1e93d43407dc6fe646cf9e00f3b76547d3b02da7729b5c837"
+    },
+    "donor/drawer-heldout-4-k1": {
+      "session": "drawer-heldout-4-k1",
+      "controls": 160,
+      "queries": 32,
+      "changed_rgb_ticks": [],
+      "final_physics": "76779bb712db689f5b28565b536f3bd58622dbb402e63d3b013f8316ba561580"
+    },
+    "donor/drawer-heldout-5-k0": {
+      "session": "drawer-heldout-5-k0",
+      "controls": 160,
+      "queries": 32,
+      "changed_rgb_ticks": [],
+      "final_physics": "d57fb1facff1eaa10daeb4563530b0367d2c6b505a7bd166a5779dedb12c63aa"
+    },
+    "donor/drawer-heldout-5-k1": {
+      "session": "drawer-heldout-5-k1",
+      "controls": 160,
+      "queries": 32,
+      "changed_rgb_ticks": [],
+      "final_physics": "f411d5d99a4f91e723c7d141259ae678f1566eba555c9e1a336abfd150d2f0de"
+    },
+    "return/drawer-heldout-4-k0": {
+      "session": "drawer-heldout-4-k0",
+      "controls": 60,
+      "stationary_controls": 20,
+      "changed_first_rgb": false,
+      "final_physics": "20d88f4c19fd49f2415fb7cb0e7ab27d31662a8e8e4f8f77712cecf4ad4885e1"
+    },
+    "return/drawer-heldout-4-k1": {
+      "session": "drawer-heldout-4-k1",
+      "controls": 60,
+      "stationary_controls": 20,
+      "changed_first_rgb": false,
+      "final_physics": "af3d3de82da515f3c73604068e73929fa46466e932279e1508cc320dc363b946"
+    },
+    "return/drawer-heldout-5-k0": {
+      "session": "drawer-heldout-5-k0",
+      "controls": 60,
+      "stationary_controls": 20,
+      "changed_first_rgb": false,
+      "final_physics": "1c1e86c3bdd3522edc48652f09fd31d5b7393a65d4a19febe09157e15cae774e"
+    },
+    "return/drawer-heldout-5-k1": {
+      "session": "drawer-heldout-5-k1",
+      "controls": 60,
+      "stationary_controls": 20,
+      "changed_first_rgb": false,
+      "final_physics": "d79c96827d10fbe8e4186f7f8c01bf6ea3bf3241bc249f3e076453eb68e6db36"
+    },
+    "scene/drawer-heldout-4-k0/native-bottom": {
+      "session": "drawer-heldout-4-k0/native-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "224ba94154e43919a55d4dface298a861516ed9fb8243dc57da802afdd3a8c9e",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k0/crossed-bottom": {
+      "session": "drawer-heldout-4-k0/crossed-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "6797b5470ed6ff9abb9c89e16edd286841ef017fe51b7f355543142cbefa27c7",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k0/native76-bottom": {
+      "session": "drawer-heldout-4-k0/native76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "b19e9df1e28b221216f78143bd93ca7e819513966bcee1e105eb710c75996ec1",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k0/crossed76-bottom": {
+      "session": "drawer-heldout-4-k0/crossed76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "2cc680b327b01ba19f3e2fd88da858296e43875a8d27f9daedd45e89f6173fdd",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k1/native-bottom": {
+      "session": "drawer-heldout-4-k1/native-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "c831ca2b962ed76b4986c5d8d9bfec84ab3b8971ae907e2b346cd15aa930a66e",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k1/crossed-bottom": {
+      "session": "drawer-heldout-4-k1/crossed-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "9086222cdd6fdae47a59c9e88c36755868ce4de9f40236427b970d770eadb777",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k1/native76-bottom": {
+      "session": "drawer-heldout-4-k1/native76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "52768b568855227d18e735f4d4340b26d03a3aa621b6089b362b1b8ac9ba11b2",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k1/crossed76-bottom": {
+      "session": "drawer-heldout-4-k1/crossed76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "006e3468a9995874440050ca1bccc9837cddb77579535c4cedc8379d0deb6726",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k0/native-bottom": {
+      "session": "drawer-heldout-5-k0/native-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "d0f673bd00934b1a4458154b597f0f66913f8a4626d158ace13d49f19522e8f3",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k0/crossed-bottom": {
+      "session": "drawer-heldout-5-k0/crossed-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "190bc9afd00a35e684a2704aa1913d41b7b9ae9c6697e4b36359a06744c502a2",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k0/native76-bottom": {
+      "session": "drawer-heldout-5-k0/native76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "6fb0148c1bd7adff0c904a01d3e8b1c90993473523c9a204e7b0b341958999e8",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k0/crossed76-bottom": {
+      "session": "drawer-heldout-5-k0/crossed76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "90e50207ee61da4d75d4aed93498f98285797462e73c3a388e767562dd128182",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k1/native-bottom": {
+      "session": "drawer-heldout-5-k1/native-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "1186e8d8f975e53b8142ba5b1fb86c61eacf171d3f61298b87263746d1565a0a",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k1/crossed-bottom": {
+      "session": "drawer-heldout-5-k1/crossed-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "bfef084ca9c62a1d7d6c7626582507e0c3d17d2ce6df58c28ebdcd77ad19efc5",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k1/native76-bottom": {
+      "session": "drawer-heldout-5-k1/native76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "13e65ee4186bb44845c7c1b6267de0629dad2ef488bf657f60295199a332ab73",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k1/crossed76-bottom": {
+      "session": "drawer-heldout-5-k1/crossed76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "a6aead475fce1f6a247b3e334fe86e2fb87e04f9b28f5a3f7b09e7c16fc5adc4",
+      "changed_first_rgb": false
+    }
+  },
+  "archived": {
+    "donor/drawer-heldout-4-k0": {
+      "session": "drawer-heldout-4-k0",
+      "controls": 160,
+      "queries": 32,
+      "changed_rgb_ticks": [],
+      "final_physics": "a5e03f68a89cbfd1e93d43407dc6fe646cf9e00f3b76547d3b02da7729b5c837"
+    },
+    "donor/drawer-heldout-4-k1": {
+      "session": "drawer-heldout-4-k1",
+      "controls": 160,
+      "queries": 32,
+      "changed_rgb_ticks": [],
+      "final_physics": "76779bb712db689f5b28565b536f3bd58622dbb402e63d3b013f8316ba561580"
+    },
+    "donor/drawer-heldout-5-k0": {
+      "session": "drawer-heldout-5-k0",
+      "controls": 160,
+      "queries": 32,
+      "changed_rgb_ticks": [
+        60
+      ],
+      "final_physics": "d57fb1facff1eaa10daeb4563530b0367d2c6b505a7bd166a5779dedb12c63aa"
+    },
+    "donor/drawer-heldout-5-k1": {
+      "session": "drawer-heldout-5-k1",
+      "controls": 160,
+      "queries": 32,
+      "changed_rgb_ticks": [],
+      "final_physics": "f411d5d99a4f91e723c7d141259ae678f1566eba555c9e1a336abfd150d2f0de"
+    },
+    "return/drawer-heldout-4-k0": {
+      "session": "drawer-heldout-4-k0",
+      "controls": 60,
+      "stationary_controls": 20,
+      "changed_first_rgb": false,
+      "final_physics": "20d88f4c19fd49f2415fb7cb0e7ab27d31662a8e8e4f8f77712cecf4ad4885e1"
+    },
+    "return/drawer-heldout-4-k1": {
+      "session": "drawer-heldout-4-k1",
+      "controls": 60,
+      "stationary_controls": 20,
+      "changed_first_rgb": false,
+      "final_physics": "af3d3de82da515f3c73604068e73929fa46466e932279e1508cc320dc363b946"
+    },
+    "return/drawer-heldout-5-k0": {
+      "session": "drawer-heldout-5-k0",
+      "controls": 60,
+      "stationary_controls": 20,
+      "changed_first_rgb": false,
+      "final_physics": "1c1e86c3bdd3522edc48652f09fd31d5b7393a65d4a19febe09157e15cae774e"
+    },
+    "return/drawer-heldout-5-k1": {
+      "session": "drawer-heldout-5-k1",
+      "controls": 60,
+      "stationary_controls": 20,
+      "changed_first_rgb": false,
+      "final_physics": "d79c96827d10fbe8e4186f7f8c01bf6ea3bf3241bc249f3e076453eb68e6db36"
+    },
+    "scene/drawer-heldout-4-k0/native-bottom": {
+      "session": "drawer-heldout-4-k0/native-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "224ba94154e43919a55d4dface298a861516ed9fb8243dc57da802afdd3a8c9e",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k0/crossed-bottom": {
+      "session": "drawer-heldout-4-k0/crossed-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "6797b5470ed6ff9abb9c89e16edd286841ef017fe51b7f355543142cbefa27c7",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k0/native76-bottom": {
+      "session": "drawer-heldout-4-k0/native76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "b19e9df1e28b221216f78143bd93ca7e819513966bcee1e105eb710c75996ec1",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k0/crossed76-bottom": {
+      "session": "drawer-heldout-4-k0/crossed76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "2cc680b327b01ba19f3e2fd88da858296e43875a8d27f9daedd45e89f6173fdd",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k1/native-bottom": {
+      "session": "drawer-heldout-4-k1/native-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "c831ca2b962ed76b4986c5d8d9bfec84ab3b8971ae907e2b346cd15aa930a66e",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k1/crossed-bottom": {
+      "session": "drawer-heldout-4-k1/crossed-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "9086222cdd6fdae47a59c9e88c36755868ce4de9f40236427b970d770eadb777",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k1/native76-bottom": {
+      "session": "drawer-heldout-4-k1/native76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "52768b568855227d18e735f4d4340b26d03a3aa621b6089b362b1b8ac9ba11b2",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-4-k1/crossed76-bottom": {
+      "session": "drawer-heldout-4-k1/crossed76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "006e3468a9995874440050ca1bccc9837cddb77579535c4cedc8379d0deb6726",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k0/native-bottom": {
+      "session": "drawer-heldout-5-k0/native-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "d0f673bd00934b1a4458154b597f0f66913f8a4626d158ace13d49f19522e8f3",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k0/crossed-bottom": {
+      "session": "drawer-heldout-5-k0/crossed-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "190bc9afd00a35e684a2704aa1913d41b7b9ae9c6697e4b36359a06744c502a2",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k0/native76-bottom": {
+      "session": "drawer-heldout-5-k0/native76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "6fb0148c1bd7adff0c904a01d3e8b1c90993473523c9a204e7b0b341958999e8",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k0/crossed76-bottom": {
+      "session": "drawer-heldout-5-k0/crossed76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "90e50207ee61da4d75d4aed93498f98285797462e73c3a388e767562dd128182",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k1/native-bottom": {
+      "session": "drawer-heldout-5-k1/native-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "1186e8d8f975e53b8142ba5b1fb86c61eacf171d3f61298b87263746d1565a0a",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k1/crossed-bottom": {
+      "session": "drawer-heldout-5-k1/crossed-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "bfef084ca9c62a1d7d6c7626582507e0c3d17d2ce6df58c28ebdcd77ad19efc5",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k1/native76-bottom": {
+      "session": "drawer-heldout-5-k1/native76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "13e65ee4186bb44845c7c1b6267de0629dad2ef488bf657f60295199a332ab73",
+      "changed_first_rgb": false
+    },
+    "scene/drawer-heldout-5-k1/crossed76-bottom": {
+      "session": "drawer-heldout-5-k1/crossed76-bottom",
+      "prefix_controls": 160,
+      "return_controls": 60,
+      "stationary_controls": 20,
+      "final_physics": "a6aead475fce1f6a247b3e334fe86e2fb87e04f9b28f5a3f7b09e7c16fc5adc4",
+      "changed_first_rgb": false
+    }
+  },
+  "block_sha256": {
+    "model-1.tar.xz": "2a229b7d68a8bbacf2e56222cca8401ce68bce099701e511c966372ffd2f7e6a",
+    "model-2.tar.xz": "9ce9c31764cc821455080fe07fe07c8940aa41a418894e6d5ca360ccf7cfd091"
+  }
+}

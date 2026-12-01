@@ -1,0 +1,23 @@
+{
+  "question": "Can the frozen late-wrist comparison be physically prepared on the next two unused official initial states?",
+  "parent": "results/2026-12-01-drawer-wrist-timing/model-1.tar.xz",
+  "parent_sha256": "4e9ffee28ac94f36a1245ea8b675bbd0de13c623c54b9951bc523269cc3395ae",
+  "rng_sha256": "bb4ce793ca07d6d2a0c05ef7469627535cd3bb6b2c26b2d24c216d7be1b57344",
+  "starts_file": "drawer/heldout_4_5_starts.json",
+  "starts_sha256": "ce504728f6675669b39e9c055ebdd310eb9dbd07c64bcb309f62511294fe0b5d",
+  "source_file": "drawer/heldout_4_5_source.json",
+  "layouts": [4, 5],
+  "donor_seeds": [0, 1],
+  "donor_controls": 160,
+  "return_controls": 60,
+  "period": 5,
+  "full_width_m": 0.160,
+  "full_width_tolerance_m": 0.003,
+  "camera_width_m": 0.076,
+  "selection": "Before any upper-placement inference, select zero-based original rows 4 and 5 after excluding all previously used rows 0 through 3. Fetch the exact official file by commit and verify its pinned SHA256 and exact equality of its first four rows to prior assets. Do not resample or replace these layouts or the two donor seeds after seeing outcomes.",
+  "donors": "One fresh released policy process, distinct native seed 0 and 1 streams in each layout. Use the native upper-bowl BDDL and goal with the official middle-drawer instruction for exactly 160 controls, five executed controls per reply, with both native cameras. Require a real gripper/moving-middle-drawer contact and native middle-open at the endpoint. These are preparation paths, not upper-placement trials.",
+  "return": "Replay every assigned donor and apply the unchanged 8-control clearance followed by 52-control joint return from drawer/stove_pose.json. Target the warmed reset joints. Record all controls and measurements, including unsuccessful donors. Require the original pose, object, drawer, speed and clear-tail limits, native OSC restoration, and measured middle travel within 3 mm of 160 mm. Gate failures remain in the denominator; no longer opening horizon, return retuning or donor replacement.",
+  "conditional_preparation": "Only after every donor and original return passes, prepare native and counterpart-layout tool positions, pairing equal donor seeds and preserving own orientation with the existing detached IK. Keep the physically measured full opening, move it to the bottom slide, and prepare a matched 76 mm reference. If necessary select supported noncolliding bowl/plate translations on the existing 5 mm / eight-direction grid with 2 mm backward margin, by physics only, never upper-placement success. Record every candidate and require no robot/slide/object obstruction, both objects supported, stationary 20-control qualification and deterministic restoration for all eight hosts and eight references. Keep actual mechanics identical across five camera schedules.",
+  "conditional_comparison": "If all physical starts pass, freeze drawer/drawer_wrist_timing.json routes, queries 0/0.25/0.50/0.75 s, 76 mm counterfactual rendering and contact cutoff. Execute two fresh upper-task model processes, second in reverse order, four donor postures, two positions, eight seeds, five schedules: 128 quintets / 640 paths. No early success stopping; clocks include the 60-control return and end at 600. Score native top occupancy and endpoint support with preceding 20-control release at 15/30 s. Report retention/loss/gain versus both views and late-only versus actual by layout/position/model, common early/pre-query-two qualification, late recontacts, and raw/archived physical replay. Failed preparation precludes that comparison and is not a zero-success upper-task result.",
+  "decision": "A failed fixed preparation limits this protocol's applicability; it does not refute or establish the wrist timing effect on the unused layout. Preserve source provenance, every assigned donor, return tape, independent receipt/geometry recount and repeated command replay before stopping. Do not silently continue on qualified-only layouts. A subsequent preparation redesign needs a new explicit protocol before any new upper-placement outcomes."
+}

@@ -1,5 +1,79 @@
 # LIBERO 서랍 실험 재현
 
+<a id="drawer-heldout-timing"></a>
+
+## 선택에 쓰지 않은 공식 초기 배치 4·5에서 고정 일정을 검증
+
+기존 연구에 사용한 공식 초기 상태 0–3을 제외하고 다음 두 행인 **4·5를 수납 정책 결과 전에 고정**했다. 이 표현은 이번 일정 선택에 쓰지 않았다는 뜻이며 모델 학습 자료에서 제외됐음을 뜻하지 않는다. LIBERO 커밋 `8f1084e3132a39270c3a13ebe37270a43ece2a01`의 [공식 초기 상태](https://raw.githubusercontent.com/Lifelong-Robot-Learning/LIBERO/8f1084e3132a39270c3a13ebe37270a43ece2a01/libero/libero/init_files/libero_goal/open_the_middle_drawer_of_the_cabinet.pruned_init)는 37,615바이트·50×79 값이며 SHA256은 `977efe1216bee72bb4e9fa9ec4be1bcfe37fb00ece815eac117feba019b34b9f`다. 원본의 0–3행이 기존 자산과, 4·5행이 [새 시작 상태](./drawer/heldout_4_5_starts.json)와 정확히 일치하고 여섯 행이 서로 다름을 Docker에서 확인했다. [출처](./drawer/heldout_4_5_source.json) · [원본 검산](./drawer_heldout_source.py)
+
+새 모델의 시드 0·1로 배치마다 두 준비 경로를 정했다. 상단 수납 BDDL에 공식 서랍 초기 상태를 복원한 뒤 중간 서랍 열기 지시로 160회 제어하고, 기존 8회 이격·52회 관절 복귀를 적용했다. 중간 서랍 접촉·개방과 기존 복귀·정지 한계를 네 경로 모두 통과했다. 복귀 후 개방 폭은 159.931–159.963 mm였다. 준비 경로는 위 칸 수납 성능 표본에 포함하지 않는다. [준비와 조건부 수집 설계](./drawer/drawer_heldout_gate.json) · [수집](./drawer_heldout_gate.py) · [원시 기하·수신 기록 검산](./drawer_heldout_gate_verify.py)
+
+실제 개방을 아래 서랍으로 옮기면 두 배치 모두 원래 그릇·접시와 충돌했다. 수납 결과를 쓰지 않는 5 mm·여덟 방향 격자에서 2 mm 뒤쪽 여유까지 검사했다. 공통 이동 후보 240개씩은 모두 실패했고, 각 물체의 독립 후보 241개씩을 검사한 뒤 첫 결합 후보가 통과했다. 배치 4는 그릇을 세계 x 방향 −45 mm, 접시를 y 방향 +95 mm 옮겼다. 배치 5는 그릇을 x 방향 −40 mm, 접시를 x·y 방향 각각 +98.995 mm(거리 140 mm) 옮겼다. 원래와 상대 배치의 그리퍼 좌표를 목표로 삼아 실제 팔을 이동했으며 위치 차이는 14.256–14.257 mm다. 기존 배치의 약 30 mm 이동과 같은 스트레스 크기로 간주하지 않는다. [준비·위치 선택·16개 상태 검증](./drawer_heldout_starts.py)
+
+네 복귀 자세 × 두 그리퍼 위치의 실제 개방 상태 8개와 대응하는 76 mm 상태 8개가 그릇·접시의 테이블 지지, 로봇 및 서랍 비접촉, 20회 정지, 원래 제어기 복원을 모두 통과했다. 그리퍼 목표 위치 오차는 최대 0.00325 mm, 방향 오차는 0.00124°였다. 보정 후 예상 물체 위치와의 오차 및 정지 중 위치 변화는 0이었다. 112개 물체 자세 비교에서 측정 회전 차이는 0°였고, 회전 표현의 성분 차이는 최대 1.22×10⁻¹⁷이었다. 각 실제/76 mm 쌍에서 준비 명령·팔·물체·고유감각이 같고, 최종 적분 상태는 아래 서랍 위치 하나만 다름을 확인했다. 원본 및 압축 해제한 자료에서 후보 탐색 전체와 선택 결과를 다시 계산했다.
+
+다섯 일정·76 mm 폭·0.00/0.25/0.50/0.75초 질의·접촉 후 중단을 [직전 손목 비교](./drawer/drawer_wrist_timing.json)에서 그대로 가져왔다. 두 카메라는 매번 입력한다. 같은 시작점·모델 실행의 다섯 경로가 한 묶음이며, 64개 상태/시드 조합을 새 모델 두 번에서 반복해 128묶음·640경로를 비교한다. 두 번째 배정은 역순이고 각 모델의 컴파일 캐시는 비어 있었다. 시뮬레이터 여섯 개로 모델별 320경로를 수집하는 데 50.5분·50.1분이 걸렸다. 160회 준비 뒤 팔 복귀 60회와 정책 540회를 20 Hz로 실행하며, 15/30초 시점에는 복귀 3초가 포함된다. 지지·해제는 종료 시점의 위 서랍 접촉과 직전 20회 제어 동안 위 칸 점유·그리퍼 비접촉을 함께 요구한다. [실행](./drawer_heldout_timing.py) · [집계와 독립 판정](./drawer_heldout_timing_score.py)
+
+로컬 Docker endpoint `unix:///var/run/docker.sock`, daemon `hlab`, linux/amd64, 24 CPU·67,038,052,352바이트 메모리를 확인했다. RTX 5090·드라이버 580.178.04, CUDA runtime 12.6.77, JAX 0.5.3, MuJoCo 3.2.3과 기존 체크포인트 파일 17개를 사용했다. 수집 소스 91개와 분석·보관·그림 소스 10개를 해시로 고정했다. 정책·시뮬레이션·분석·그림 생성은 Docker 안에서 실행했다. 수집 전 다중 환경의 렌더 문맥이 섞여 영상 사전 검사가 중단된 한 시도는 정책 경로·수신 기록이 모두 0이었다. 시작 상태별 별도 프로세스로 분리한 뒤 8개 상태의 160개 영상 선택이 모두 통과했다. 실패 로그·당시 소스와 수정 소스 해시는 보관본에 남겼다. [영상 복원과 접촉 중단 검사](./drawer_heldout_timing_audit.py)
+
+69,120건의 정책 수신 기록과 저장 제어를 원시 접촉·수납 기하에서 검산했다. 모든 경로가 예정된 교환을 마쳤고, 실제 교환은 2,048질의·3,072장이었다. 첫 네 질의의 실제 폭은 159.931–159.963 mm였고, 참조 영상 복원 시 기록된 차이는 한 카메라의 1픽셀 한 건이었다. 시드 0·첫 모델의 40경로를 따로 복원해 첫 네 질의 160/160회의 원래 영상·수신 영상·지정된 좁은 폭 영상이 같음을 확인했다. 이 경로들의 첫 실제 접촉 이후 교환 지정 384건도 모두 중단됐다. 접촉 뒤 검사는 출발 상태 참조에 묶인 질의 0을 제외한 질의 1–3에 해당한다. [전체 검산](./results/2026-12-01-drawer-heldout-timing/verification.json)
+
+128묶음 모두 최초 물리 상태·고유감각·원래 영상·난수가 같았다. 앞 손목 없음·있음 양쪽의 뒤 손목 추가 비교는 앞 수신 기록·첫 열 제어·0.50초 직전 물리 상태·고유감각·원래 영상이 각각 128쌍 모두 같았다. 76 mm 영상까지 같았던 쌍은 각각 127개·128개다. 예외는 배치 4·원래 위치·`drawer-heldout-4-k1`·두 번째 모델·시드 7로, 손목 교환 없음과 뒤 손목만의 0.50초 좁은 폭 손목 영상 해시가 달랐다. 해당 묶음은 전체 두 시야에서만 30초 위 칸을 점유했으며 주 집계에서 제외하지 않았다.
+
+같은 시작 조합의 두 모델 실행 320쌍은 최초 입력·난수가 같았지만 첫 응답 명령 해시는 모두 달랐다. 첫 제어의 최대 절댓값 차이는 0.00452였다. 첫 접촉은 245/320쌍, 15초·30초 칸 점유는 317/320쌍·277/320쌍에서 같았다. 정책 재실행의 변동과 저장 명령의 물리 재현을 구분한다.
+
+원본과 압축 해제한 보관본의 640경로를 각각 재생했다. 매 재생에서 서랍 열기 준비 102,400개·팔 복귀 38,400개·정책 345,600개 제어를 실행했고, 모든 정책 제어 뒤 접촉·수납 판정과 마지막 물리 상태 해시가 수집본과 같았다. 재렌더 영상 해시 또는 변경 픽셀 수의 차이가 기록된 질의는 69,120개 중 원본 12개·보관본 19개였으며, 첫 네 질의에서는 각각 한 개였다. 영상 렌더 차이와 물리 재현을 구분한다. [두 재생의 경로별 기록](./results/2026-12-01-drawer-heldout-timing/physical_replay.json)
+
+서랍 열기 4경로·팔 복귀 4경로·최종 준비 16상태의 총 24건도 원본과 보관본에서 각각 재생해 물리 상태가 일치했다. 각 재생의 서랍 열기 질의 한 건에서 영상 해시가 달랐고, 복귀·준비 상태의 첫 영상 차이는 없었다. [준비 재생 기록](./results/2026-12-01-drawer-heldout-timing/preparation_replay.json) · [보관 파일 해시](./results/2026-12-01-drawer-heldout-timing/SHA256SUMS)
+
+공식 원본·준비 경로·후보 탐색·출발 상태·수집 및 분석 소스·감사 기록은 [첫 모델 보관본](./results/2026-12-01-drawer-heldout-timing/model-1.tar.xz)에 담았다. [두 번째 모델 보관본](./results/2026-12-01-drawer-heldout-timing/model-2.tar.xz)은 역순 실행의 경로·명령·수신 기록을 담는다. 중복 로그는 한 번씩 보관하고 원래 경로를 `audit/log-index.json`에 남겼다.
+
+결과 폴더 전체를 검산하려면 다음을 실행한다. 두 `model-*.tar.xz`가 함께 있어야 한다.
+
+```sh
+recipe='work/research_topics/instruction_revision/재현 방법'
+packet=$(cd "$recipe" && pwd)
+archive="$packet/results/2026-12-01-drawer-heldout-timing"
+(cd "$archive" && sha256sum -c SHA256SUMS)
+docker run --rm --pull never --network none \
+  -e PYTHONDONTWRITEBYTECODE=1 -v "$packet:/packet:ro" -v "$archive:/trial:ro" \
+  --entrypoint /opt/resteer/.venv/bin/python paper-revision-p0:7329c159 \
+  /packet/drawer_heldout_timing_report.py /trial verify
+```
+
+<details>
+<summary>새 정책 실행부터 준비·검산·보관까지</summary>
+
+```sh
+run_dir=$(mktemp -d)
+sh "$packet/drawer_heldout_gate.sh" "$run_dir/donors"
+simcheck() {
+  docker run --rm --pull never --network none --gpus device=0 --shm-size 2g \
+    -e PYTHONDONTWRITEBYTECODE=1 -e MUJOCO_EGL_DEVICE_ID=0 \
+    -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 \
+    -v "$packet:/packet:ro" -v "$run_dir:/runs" \
+    --entrypoint /opt/resteer/.venv/bin/python paper-revision-p0:7329c159 "$@"
+}
+simcheck /packet/drawer_heldout_gate_verify.py /runs/donors --install
+simcheck /packet/drawer_heldout_starts.py /runs/prepared prepare /runs/donors
+# prepared/qualification.json의 QUALIFIED 16/16일 때만 다음 수집이 시작된다.
+sh "$packet/drawer_heldout_timing.sh" "$run_dir/study" "$run_dir/prepared"
+docker run --rm --pull never --network bridge \
+  -v "$packet:/packet:ro" -v "$run_dir:/runs" \
+  --entrypoint /usr/bin/python3 paper-feedback-p0:6013881b0df1d40e \
+  /packet/drawer_heldout_source.py /runs/study
+for stage in pixels prepare-replay score replay; do
+  simcheck /packet/drawer_heldout_timing_report.py /runs/study "$stage"
+done
+simcheck /packet/drawer_heldout_timing_report.py /runs/study pack /runs/result
+```
+
+공식 원본을 이미 보관했다면 마지막 출처 검사에 `--source <컨테이너 안의 원본 경로>`를 주고 네트워크를 끈다. 이번 실행은 [완료 경로별 재생](./drawer_heldout_timing_replay.py)을 세 프로세스로 수집과 병행했다. 경로·수신 기록·실험 배정·수집 소스 해시가 일치하는 캐시만 재사용한다. 위 명령의 순차 `replay`도 같은 명령 재생을 수행한다. 압축 보관본은 별도로 다시 재생한다.
+
+그림은 보조 Docker 이미지에서 `plot_drawer_heldout_timing.py <verification.json> <출력 PNG>`로 만든다. 그림을 결과 폴더에 추가한 경우 `SHA256SUMS`도 다시 만든 뒤 `verify`한다. 기존 보관본의 정책 경로를 다시 실행하려면 GPU를 연결한 같은 이미지에서 `drawer_heldout_timing_report.py <결과 폴더> replay <새 출력 JSON>`을 실행한다.
+
+</details>
+
 <a id="drawer-wrist-timing"></a>
 
 ## 외부 시야를 고정한 손목 단서의 앞·뒤 구간 비교

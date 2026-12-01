@@ -1,0 +1,21 @@
+{
+  "url": "https://raw.githubusercontent.com/Lifelong-Robot-Learning/LIBERO/8f1084e3132a39270c3a13ebe37270a43ece2a01/libero/libero/init_files/libero_goal/open_the_middle_drawer_of_the_cabinet.pruned_init",
+  "commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "sha256": "977efe1216bee72bb4e9fa9ec4be1bcfe37fb00ece815eac117feba019b34b9f",
+  "bytes": 37615,
+  "rows": 50,
+  "shape": [
+    50,
+    79
+  ],
+  "selected": [
+    4,
+    5
+  ],
+  "previous_rows_verified": [
+    0,
+    1,
+    2,
+    3
+  ]
+}
