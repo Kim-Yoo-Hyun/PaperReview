@@ -4,11 +4,11 @@
 
 ## 최근 실험
 
-첫 1초에 외부 시야만 좁은 아래 서랍으로 바꾸면 30초 위 칸 점유는 **42/128**, 지지·해제는 **37/128**이었다. 앞 두 시야·뒤 외부 교환 기준은 36/128·31/128이었다. 앞 손목 단서를 빼면 기준의 점유 34회를 유지하고 2회를 잃었으며 8회를 추가했다. 첫 1초 전체 두 시야 대조는 74/128·61/128이었다. 두 카메라 입력은 항상 유지했다. [조건별 결과와 한계](./work/research_topics/instruction_revision/내용/README.md#drawer-camera-prefix) · [앞 구간 시야 비교 그림](./work/research_topics/instruction_revision/재현%20방법/results/2026-12-01-drawer-camera-prefix/drawer_camera_prefix.png)
+첫 1초의 외부 시야 교환을 유지하고 손목 단서를 뒤 0.5초에만 주면 30초 위 칸 점유는 **72/128**, 지지·해제는 **61/128**이었다. 전체 두 시야 대조는 72/128·60/128이었다. 뒤 손목만은 대조의 점유 64회를 유지하고 8회를 잃었으며 다른 8회를 추가했다. 합계는 같지만 모든 기존 성공을 보존하지는 못했다. 두 카메라 입력은 항상 유지했다. [조건별 결과와 한계](./work/research_topics/instruction_revision/내용/README.md#drawer-wrist-timing) · [손목 단서 시점 비교 그림](./work/research_topics/instruction_revision/재현%20방법/results/2026-12-01-drawer-wrist-timing/drawer_wrist_timing.png)
 
 | 하려는 일 | 시작점 |
 |---|---|
-| 측정값을 검산하거나 같은 실험 실행 | [로컬 Docker 재현](./work/research_topics/instruction_revision/재현%20방법/README.md#drawer-camera-prefix) |
+| 측정값을 검산하거나 같은 실험 실행 | [로컬 Docker 재현](./work/research_topics/instruction_revision/재현%20방법/README.md#drawer-wrist-timing) |
 | 후속 실험의 대조 조건 확인 | [다음 작업](./TODO.md) |
 | 1,260편의 논문 검색 | [분야별 목록](./PAPER.md) · [태그·별칭 색인](./research/REGISTRY_INDEX.csv) |
 | 정독 순서·기록·분야별 비교 | [논문 읽기](./research/README.md) · [7개 분야의 합성](./synthesis/README.md) |

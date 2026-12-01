@@ -1,5 +1,64 @@
 # LIBERO 서랍 실험 재현
 
+<a id="drawer-wrist-timing"></a>
+
+## 외부 시야를 고정한 손목 단서의 앞·뒤 구간 비교
+
+실제 아래 서랍은 약 160 mm로 유지한다. 네 조건의 외부 시야는 정책 시작 후 0.00·0.25·0.50·0.75초에 모두 76 mm로 교환하고, 손목은 없음·앞 두 질의만·뒤 두 질의만·네 질의 모두로 나눈다. 전체 실제 폭 대조도 실행한다. 현재 장면에서 아래 서랍만 다시 그리며 두 카메라 입력을 항상 전달한다. 그리퍼가 그릇이나 서랍에 닿으면 다음 질의부터 교환을 중단한다. [설계](./drawer/drawer_wrist_timing.json) · [영상 선택과 실행](./drawer_wrist_timing.py)
+
+두 배치의 복귀 자세 네 개 × 그리퍼 출발 위치 두 개 × 여덟 시드, 64개 조합을 두 새 모델 프로세스·별도 빈 컴파일 캐시에서 반복했다. 두 번째 배정은 역순이다. 모델마다 시뮬레이터 여섯 개로 320경로를 실행하는 데 50.3분·50.2분이 걸렸다. 경로별 준비 160개·팔 복귀 60개·정책 540개 제어를 20 Hz로 실행했다. 로컬 Docker(`unix:///var/run/docker.sock`, linux/amd64)의 RTX 5090, CUDA 12.6, EGL, JAX 0.5.3, MuJoCo 3.2.3과 기존 `pi05_libero` 체크포인트를 확인했다. 이미지 ID·체크포인트 파일 17개·수집 소스 81개의 해시를 대조하고 분석·보관·그림 소스 8개를 별도로 고정했다.
+
+128묶음·640경로의 주 지표는 팔 복귀 3초를 포함한 30초 위 칸 점유와 지지·해제다. 후자는 종료 시점의 그릇–위 서랍 접촉과 직전 20개 제어 동안의 위 칸 점유·그리퍼 비접촉을 함께 요구한다. 성공으로 조기 종료하지 않는다. 전체 두 시야 대비 유지·상실·추가와 앞 손목 유무에 따른 뒤 손목 추가 효과를 계산한다. 같은 여섯 장을 교환한 앞만·뒤만도 직접 비교한다. 0.50초·0.75초의 그리퍼 위치·방향·손가락 상태, 원래·전달 영상과 제어를 보관한다. [원시 기하·수신 기록의 독립 검산](./drawer_wrist_timing_score.py)
+
+수집 전 여덟 출발 상태의 160개 영상 선택을 확인했고, 첫 실제 접촉 이후 지정한 96건의 교환은 모두 중단됐다. 첫 질의의 참조 영상은 출발 상태에서만 검사하므로 접촉 뒤 검사는 질의 1–3의 교환 예정 조건에 해당한다. 시드 0·첫 모델의 40경로에서 첫 네 질의를 별도로 복원했다. 160/160회 원래 영상·서버 수신 영상이 같았고, 교환한 질의의 76 mm 영상도 수집본과 일치했다. [출발·접촉 중단·영상 복원](./drawer_wrist_timing_audit.py) · [검산·보관](./drawer_wrist_timing_report.py)
+
+69,120건의 정책 수신 기록을 검산했다. 모든 경로가 예정된 교환을 마쳤으며 실제 교환은 2,048질의·3,072장이었다. 앞·뒤 구간은 각각 1,536장이다. 실제 아래 서랍 폭은 159.840–159.916 mm였다. 실제 폭 참조를 복원할 때 기록된 렌더 차이는 11건이며 한 카메라에서 최대 2픽셀이었다. [교환 횟수·픽셀·경로별 판정](./results/2026-12-01-drawer-wrist-timing/verification.json)
+
+128묶음 모두 최초 물리 상태·고유감각·교환 전 영상·난수가 같았다. 앞 손목만과 전체 두 시야는 첫 두 수신 기록·첫 열 제어 및 0.50초 직전 물리 상태·고유감각·원래 영상·76 mm 영상이 128쌍 모두 같았다. 손목 교환 없음과 뒤 손목만은 앞 수신 기록·제어와 0.50초 상태가 127쌍에서 같았고, 76 mm 영상까지 같았던 쌍은 126개였다. 예외는 모두 첫 모델·배치 3·`drawer-1-3-k0`·시드 2다.
+
+- 원래 그리퍼 위치에서는 0.25초의 물리 상태와 76 mm 영상은 같았지만 실제 폭 손목 영상 해시가 달랐다. 전달 영상과 다음 제어도 달라져 0.50초 상태가 어긋났다. 해당 묶음의 다섯 경로 모두 30초 위 칸 점유가 없었다.
+- 옮긴 위치에서는 0.50초 물리 상태·고유감각·원래 영상은 같았지만 76 mm 외부 영상 해시가 달랐다. 해당 묶음은 뒤 손목만과 전체 두 시야에서 위 칸을 점유했다.
+
+두 예외도 전체 128묶음의 주 결과에 포함했다. 뒤 손목 추가의 조건부 비교는 각 비교쌍의 입력 일치 여부로 따로 제한했다. 앞 손목만과 뒤 손목만의 0.50초 위치 차이는 중앙값 0.80 mm·방향 차이는 0.15°, 0.75초 위치 차이는 1.76 mm였다. 손목 교환 없음 → 뒤 손목만의 0.75초 위치 차이는 중앙값 1.47 mm였다. 앞 관측으로 달라진 물리 상태를 정책 내부 기억의 효과와 분리한 검사는 아니다.
+
+두 모델 실행의 대응 320쌍은 최초 입력·난수가 같았지만 첫 응답 명령 해시는 모두 달랐다. 첫 제어의 최대 절댓값 차이는 0.00494였다. 첫 접촉은 279/320쌍, 15초·30초 칸 점유는 298/320쌍·265/320쌍에서 같았다. 첫 모델 기동 시 연결 재시도 로그가 4건 있었으며, 완료된 모든 경로는 108개 질의·수신 기록과 예정된 난수 순서를 충족했다. 직전 실험과 공유하는 네 조건의 512경로도 원시 기하와 수신 기록에서 다시 셌다. 이전과 이번의 첫 접촉은 447/512쌍, 15초·30초 점유는 487/512쌍·448/512쌍에서 같았다. 새 정책 실행의 변동과 저장 명령의 물리 재현은 별도로 판단한다.
+
+```sh
+recipe='work/research_topics/instruction_revision/재현 방법'
+archive="$recipe/results/2026-12-01-drawer-wrist-timing"
+(cd "$archive" && sha256sum -c SHA256SUMS)
+sh "$recipe/drawer_wrist_timing.sh" verify "$archive"
+run_dir=$(mktemp -d)
+sh "$recipe/drawer_wrist_timing.sh" replay "$archive" "$run_dir/replay.json"
+# 같은 설계로 정책부터 새로 수집할 때
+sh "$recipe/drawer_wrist_timing.sh" collect "$run_dir/new-study"
+```
+
+<details>
+<summary>새 수집의 영상 복원·채점·물리 재생·보관</summary>
+
+```sh
+packet=$(cd "$recipe" && pwd)
+docker run --rm --pull never --network none --gpus device=0 --shm-size 2g \
+  -e MUJOCO_EGL_DEVICE_ID=0 -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 \
+  -v "$packet:/packet:ro" -v "$run_dir:/runs" --entrypoint /opt/resteer/.venv/bin/python \
+  paper-revision-p0:7329c159 /packet/drawer_wrist_timing_audit.py /runs/new-study
+sh "$recipe/drawer_wrist_timing.sh" score "$run_dir/new-study"
+sh "$recipe/drawer_wrist_timing.sh" pack "$run_dir/new-study" "$run_dir/result"
+docker run --rm --pull never --network none -v "$packet:/packet:ro" -v "$run_dir:/runs" \
+  --entrypoint /bin/sh paper-feedback-p0:6013881b0df1d40e -c \
+  'python3 /packet/plot_drawer_wrist_timing.py /runs/result/verification.json /runs/result/drawer_wrist_timing.png &&
+   cd /runs/result && sha256sum drawer_wrist_timing.png >> SHA256SUMS &&
+   LC_ALL=C sort -k2,2 -o SHA256SUMS SHA256SUMS'
+sh "$recipe/drawer_wrist_timing.sh" verify "$run_dir/result"
+```
+
+</details>
+
+원본과 압축 해제한 보관본의 640경로를 각각 물리 재생했다. 매 재생에서 준비 제어 102,400개, 팔 복귀 38,400개, 정책 제어 345,600개를 실행했다. 모든 정책 제어 뒤의 접촉·수납 상태와 마지막 물리 상태 해시가 수집본과 같았다. 재렌더 영상 해시 또는 변경 픽셀 수에 차이가 기록된 질의는 69,120개 중 원본 31개·보관본 37개였고, 첫 네 질의에서는 각각 1개·2개였다. 저장 명령의 물리 재현과 영상 렌더의 동일성을 구분한다. [두 재생의 경로별 기록](./results/2026-12-01-drawer-wrist-timing/physical_replay.json) · [보관 파일 해시](./results/2026-12-01-drawer-wrist-timing/SHA256SUMS)
+
+공통 출발 상태·난수·환경·수집 및 분석 소스·감사 기록은 [첫 모델 보관본](./results/2026-12-01-drawer-wrist-timing/model-1.tar.xz)에, 역순 실행의 경로·명령·서버 수신 기록은 [두 번째 모델 보관본](./results/2026-12-01-drawer-wrist-timing/model-2.tar.xz)에 담았다. 중복 로그는 한 번씩 보관하고 원래 경로를 `audit/log-index.json`에 남겼다. `verify`와 `replay`는 두 파일이 함께 있는 결과 폴더를 입력으로 받는다.
+
 <a id="drawer-camera-prefix"></a>
 
 ## 뒤 외부 카메라 교환을 고정한 앞 0.5초의 시야 비교

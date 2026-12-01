@@ -1,0 +1,59 @@
+{
+  "parent": "results/2026-11-26-drawer-camera-window/study.zip",
+  "parent_sha256": "6e15be9f15b58be2e11fbb06988a5674ed479a01ff2c31f2e19139fa55ee25cc",
+  "parent_verification_sha256": "5cfd1c77b2a9fe6b58a4d78a540b4656b1f39a0a7a3f31e6a7cd2d7cdccdd6c8",
+  "rng_sha256": "bb4ce793ca07d6d2a0c05ef7469627535cd3bb6b2c26b2d24c216d7be1b57344",
+  "camera_width_m": 0.076,
+  "question": "With external-camera narrow-width cues throughout the first second, can late-only wrist cues preserve upper placement from full both-camera cues?",
+  "queries": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "routes": {
+    "self": [
+      "self",
+      "self",
+      "self",
+      "self"
+    ],
+    "both": [
+      "both",
+      "both",
+      "both",
+      "both"
+    ],
+    "wrist_none": [
+      "external",
+      "external",
+      "external",
+      "external"
+    ],
+    "wrist_early": [
+      "both",
+      "both",
+      "external",
+      "external"
+    ],
+    "wrist_late": [
+      "external",
+      "external",
+      "both",
+      "both"
+    ]
+  },
+  "protocol": "Keep the upper-drawer instruction and physical bottom opening approximately 160 mm. Rerender the current trajectory with only the bottom opening at 76 mm in assigned cameras. Both camera inputs remain present in every query. All four factorial conditions swap the external image at queries 0, 1, 2 and 3; swap wrist images at neither half, only the early half, only the late half, or both halves. Include a full actual-width control. Stop exchanges after the first gripper contact with the bowl or any drawer. Restore the same eight starts: two layouts, four return postures, original and moved gripper positions. Eight seeds, two fresh model processes with distinct empty caches and reversed assignment order; six concurrent simulators. Each path executes 160 preparation, 60 arm-return and 540 policy controls at 20 Hz. Do not stop early at success; 15/30-second endpoints include arm return.",
+  "primary": "Within all 128 assigned quintets compare 30-second upper occupancy and endpoint upper support plus preceding 20-control release. Report retained, lost, gained and neither relative to full both-camera cues. Report late-wrist effects conditional on early-wrist absence/presence and the paired difference in those effects. Compare equal six-frame early-only and late-only schedules. Split by layout, gripper start, posture and model load. The 128 repeats represent 64 initial-state/seed combinations, not independent starts.",
+  "secondary": "Check common initial physics, native images, proprioception and random keys; first replies; camera-specific exposure counts and contact cutoffs. Measure 0.50/0.75-second tool pose, native/delivered images and executed controls. Validate common early receipts, controls and the pre-intervention 0.50-second physics/proprioception/native/narrow images for no-wrist versus late-wrist and early-wrist versus full-both pairs. Count upper exits and gripper recontacts after 15 seconds. Independently recount primitive geometry and receipts, compare four shared schedules with their matched previous schedules, and physically replay raw and archived commands.",
+  "historical": "results/2026-12-01-drawer-camera-prefix",
+  "historical_verification_sha256": "6391edd449cfa04fccb5729267dcb4b0c4d27672aaa797b34cac3b7f01e17ddf",
+  "historical_manifest_sha256": "31a3a750e68a579b367ab80aa2ad4359dfe132f0024b970ae7a453d9d0d74adb",
+  "historical_views": {
+    "self": "self",
+    "both": "both",
+    "wrist_none": "prefix_external",
+    "wrist_early": "prefix_both"
+  },
+  "figure": "drawer_wrist_timing.png"
+}
