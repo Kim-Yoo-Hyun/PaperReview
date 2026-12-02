@@ -1,0 +1,150 @@
+{
+  "raw": {
+    "original-4/original": {
+      "physics": "8b24920312b4811e6f4f166b53bccde65fe50018f8c47c4c22d4bacad339de08",
+      "first_rgb_changed": false,
+      "prefix_controls": 0,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "original-5/original": {
+      "physics": "7396273e82783f19e3ea6ce5db61a8a5ac3489697ff9db80c847bed175e6c415",
+      "first_rgb_changed": false,
+      "prefix_controls": 0,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-4-k0/native-closed": {
+      "physics": "8569b2cf1a784e10b2e9c74df4752c871049a1472f8535522da04ffd0b8058a6",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-4-k0/crossed-closed": {
+      "physics": "812b927d02a31c919580c8ad2de992278e96944d6f0f0b4a8760e6678be714fc",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-4-k1/native-closed": {
+      "physics": "5e2d6c97a2abf16e2da9281ab617662b16defe3b0c7580d6b4cb8aa79fea7a1e",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-4-k1/crossed-closed": {
+      "physics": "234db220633d85a90ee1b3809f8caff065b8f8891529e6297dbf939d14659eef",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-5-k0/native-closed": {
+      "physics": "e1c4696c8a2e27c9cd8b7d961dcabc6a08431bfbe6173d44affcc3ab1ee2f44d",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-5-k0/crossed-closed": {
+      "physics": "507ad6caf44fe85990c508f7a1f66ffd5c079e4a33c6ac9b3c99a94f746653a2",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-5-k1/native-closed": {
+      "physics": "d71ec879f9ece43ece86ccb2b69798bf510aa9f0dd3819f86dfa0693cc3c32fd",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-5-k1/crossed-closed": {
+      "physics": "afcff0a7b001f24a2e2c0bdcfaf6dea1fdc0380504202695f46d3c4a83465735",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    }
+  },
+  "archived": {
+    "original-4/original": {
+      "physics": "8b24920312b4811e6f4f166b53bccde65fe50018f8c47c4c22d4bacad339de08",
+      "first_rgb_changed": false,
+      "prefix_controls": 0,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "original-5/original": {
+      "physics": "7396273e82783f19e3ea6ce5db61a8a5ac3489697ff9db80c847bed175e6c415",
+      "first_rgb_changed": false,
+      "prefix_controls": 0,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-4-k0/native-closed": {
+      "physics": "8569b2cf1a784e10b2e9c74df4752c871049a1472f8535522da04ffd0b8058a6",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-4-k0/crossed-closed": {
+      "physics": "812b927d02a31c919580c8ad2de992278e96944d6f0f0b4a8760e6678be714fc",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-4-k1/native-closed": {
+      "physics": "5e2d6c97a2abf16e2da9281ab617662b16defe3b0c7580d6b4cb8aa79fea7a1e",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-4-k1/crossed-closed": {
+      "physics": "234db220633d85a90ee1b3809f8caff065b8f8891529e6297dbf939d14659eef",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-5-k0/native-closed": {
+      "physics": "e1c4696c8a2e27c9cd8b7d961dcabc6a08431bfbe6173d44affcc3ab1ee2f44d",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-5-k0/crossed-closed": {
+      "physics": "507ad6caf44fe85990c508f7a1f66ffd5c079e4a33c6ac9b3c99a94f746653a2",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-5-k1/native-closed": {
+      "physics": "d71ec879f9ece43ece86ccb2b69798bf510aa9f0dd3819f86dfa0693cc3c32fd",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    },
+    "drawer-heldout-5-k1/crossed-closed": {
+      "physics": "afcff0a7b001f24a2e2c0bdcfaf6dea1fdc0380504202695f46d3c4a83465735",
+      "first_rgb_changed": false,
+      "prefix_controls": 160,
+      "lead": 60,
+      "stationary_controls": 20
+    }
+  },
+  "block_sha256": {
+    "model-1.tar.xz": "ec91f47761b5d3266642227b5f52d971a4cb4950c08ecc90e4f46c1b25923c18",
+    "model-2.tar.xz": "e6b6b7e37eae8ca44d589f45bb571927a497ca5fc7ae222f29e4fb1a7722eda9"
+  }
+}

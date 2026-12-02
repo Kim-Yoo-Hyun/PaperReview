@@ -4,11 +4,11 @@
 
 ## 최근 실험
 
-일정 선택에 쓰지 않은 공식 배치 4·5에서 다섯 조건 **640경로**를 검증했다. 첫 1초의 외부 시야 교환과 뒤 0.5초의 손목 교환을 유지하면 30초 위 칸 점유는 **37/128**, 지지·해제는 **32/128**이었다. 실제 폭 영상은 모두 0/128이고 전체 두 시야 교환은 39/128·35/128이었다. 뒤 손목만의 실제 폭 대비 개선은 두 배치·두 모델 실행에서 모두 나왔지만, 전체 두 시야의 점유 4회와 지지·해제 7회를 잃었다. 물체 위치를 충돌 없이 보정한 장면의 진단이며 두 카메라는 계속 입력했다. [조건별 결과와 한계](./work/research_topics/instruction_revision/내용/README.md#drawer-heldout-timing) · [새 배치 검증 그림](./work/research_topics/instruction_revision/재현%20방법/results/2026-12-01-drawer-heldout-timing/drawer_heldout_timing.png)
+공식 배치 4·5에서 영상 교환 없이 기본 수납 능력 **160경로**를 검증했다. 원래 시작 상태의 30초 위 칸 점유·지지·해제는 **32/32·26/32**, 물체 보정과 팔 복귀를 유지하고 서랍을 닫은 상태는 **125/128·95/128**이었다. 상단에 넣는 행동은 가능했지만 배치·위치·모델 실행별 사전 기준은 모두 통과하지 못했다. 특히 배치 5는 원래 상태에서도 놓은 그릇에 다시 접촉하며 완료율이 달라졌다. 영상 일정과 학습 확대는 보류하고, 저장 명령의 교차 재생으로 새 장면의 물리적 수납 가능 범위를 마무리한다. [기본 능력과 해석 범위](./work/research_topics/instruction_revision/내용/README.md#drawer-basic-control) · [결과 그림](./work/research_topics/instruction_revision/재현%20방법/results/2026-12-02-drawer-basic-control/drawer_basic_control.png)
 
 | 하려는 일 | 시작점 |
 |---|---|
-| 측정값을 검산하거나 같은 실험 실행 | [로컬 Docker 재현](./work/research_topics/instruction_revision/재현%20방법/README.md#drawer-heldout-timing) |
+| 측정값을 검산하거나 같은 실험 실행 | [로컬 Docker 재현](./work/research_topics/instruction_revision/재현%20방법/README.md#drawer-basic-control) |
 | 후속 실험의 대조 조건 확인 | [다음 작업](./TODO.md) |
 | 1,260편의 논문 검색 | [분야별 목록](./PAPER.md) · [태그·별칭 색인](./research/REGISTRY_INDEX.csv) |
 | 정독 순서·기록·분야별 비교 | [논문 읽기](./research/README.md) · [7개 분야의 합성](./synthesis/README.md) |

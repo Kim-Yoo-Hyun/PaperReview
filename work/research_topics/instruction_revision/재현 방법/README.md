@@ -1,5 +1,78 @@
 # LIBERO 서랍 실험 재현
 
+<a id="drawer-basic-control"></a>
+
+## 원래 상태와 준비된 닫힌 서랍 상태의 기본 수납 대조
+
+중간 서랍 열기 과제의 공식 초기 상태 4·5를 기존 위 칸 수납 BDDL에 복원했다. 원래 물체 배치·팔 자세의 두 상태와, 직전 실험의 네 복귀 자세 × 두 그리퍼 위치를 유지한 여덟 상태를 비교한다. 후자는 그릇·접시 보정을 그대로 두고 중간·아래 서랍을 닫는다. 각 상태를 여덟 시드와 같은 체크포인트의 새 모델 프로세스 두 번에서 실행해 원래 상태 32경로·준비 상태 128경로, 총 160경로를 배정했다. 두 번째 순서는 첫 번째의 역순이고 컴파일 캐시는 각각 비운다. 이 두 상태의 결과를 공식 상단 수납 벤치마크 점수로 취급하지 않는다. [수집 전에 고정한 설계](./drawer/drawer_basic_control.json) · [실행 배정](./drawer_basic_control.py)
+
+기본 능력의 탐색용 기준은 **각 배치·모델 실행의 원래 상태에서 30초 지지·해제 6/8 이상**, 준비 상태는 **각 배치·그리퍼 위치·모델 실행에서 12/16 이상이며 원래 상태보다 12.5%p 넘게 낮아지지 않는 것**이다. 준비 상태의 16경로는 두 복귀 자세에서 각각 여덟 시드를 실행한 수다. 원래 상태 8경로를 16개의 독립 관측으로 늘려 세지 않는다. 작은 반복 표본의 운영 기준이며 모집단 신뢰도나 통계적 동등성 검정은 아니다. [원시 기하·수신 기록 검산과 판정](./drawer_basic_control_score.py)
+
+원래 상태는 표준 초기화 뒤 같은 팔 자세에서 기존 `wait` 준비를 60회 제어한다. 처음 8회는 위치 이동 없는 OSC 명령, 다음 52회는 시작 관절을 목표로 한 관절 제어다. 그리퍼에는 개방 명령을 준다. 준비 상태는 보관한 서랍 열기 160회와 정확히 같은 복귀 명령 60회를 재생하고, 기존 분기 함수의 아래 서랍 폭만 0으로 설정한다. 물체 보정·팔·고유감각을 유지하며, 직전 실제 개방 상태와 마지막 적분 상태는 아래 서랍 위치 하나만 다름을 확인했다. 이는 시작 상태를 바꾸는 진단이며 로봇의 실제 닫기 행동이나 그 비용을 측정하지 않는다. [준비·허용 오차·복원](./drawer_basic_control_sim.py)
+
+모든 상태가 테이블 지지, 로봇·서랍·물체 비접촉, 빈 서랍, 원래 제어기 복원과 기존 20회 정지 검사를 통과했다. 원래 상태의 팔 목표 오차는 최대 0.1473 mm·0.0316°, 개방 목표의 손가락 간격 오차는 0.1706 mm로 기존 0.2 mm 한계 안이었다. 물체 위치 오차는 최대 0.000279 mm, 정지 검사 중 물체·서랍의 이동은 0이었다. 준비 상태 여덟 개는 직전 대응 상태와 팔·물체 좌표가 정확히 같았다. 열 개 상태를 별도 프로세스에서 다시 복원해 물리 상태와 정지 궤적이 모두 일치했고 첫 영상 차이는 없었다.
+
+첫 준비 검사는 원래 상태 두 개의 손가락 간격을 준비 전의 부분 개방 값과 비교해 2.3712 mm 차이를 실패로 판정했다. 의도한 명령은 완전 개방이므로 모델의 두 손가락 관절 한계에서 얻은 80 mm 간격을 기준으로 교정했다. **0.2 mm 허용 오차, 물리 명령, 상태와 성능 기준은 유지했다.** 교정 전 정책 경로·수신 기록은 0건이며, 재실행한 열 개 준비의 명령·물리 상태·정지 궤적이 교정 전과 같음을 확인했다. 최초 설계·소스·실패 판정·준비 궤적과 교정 대조는 보관본의 `audit/preflight_failure/`와 `audit/preflight_correction.json`에 남겼다.
+
+정책에는 매 질의의 실제 외부·손목 영상을 그대로 입력하며 영상 교환은 없다. 20 Hz에서 준비 60회와 정책 540회를 실행하고, 정책 응답마다 처음 다섯 명령을 사용한다. 15/30초에는 준비 3초가 포함되며 정책은 각각 12/27초다. 준비 상태의 앞선 서랍 열기 8초는 이 예산 밖이며, 원래 상태에는 해당 이력이 없다. 성공으로 조기 종료하지 않는다. 30초 지지·해제는 마지막 그릇–위 서랍 접촉과 직전 20회 제어 동안 위 칸 점유·그리퍼 비접촉을 요구한다. 앞선 실험의 실제 폭·뒤 손목·전체 두 시야 384경로·41,472건 수신 기록도 별도로 검산했으며, 서로 다른 모델 실행 사이의 기술적 성공률 비교로만 사용한다.
+
+로컬 Docker endpoint `unix:///var/run/docker.sock`, daemon `hlab`, linux/amd64, 24 CPU·67,038,052,352바이트 메모리에서 실행했다. RTX 5090·드라이버 580.178.04, CUDA runtime 12.6.77, JAX 0.5.3, MuJoCo 3.2.3과 기존 체크포인트 파일 17개를 확인했다. 수집 소스 95개와 분석·보관·그림 소스 8개를 해시로 고정했다. 공식 원본 해시와 0–5행의 정확한 일치는 보조 Docker에서 다시 확인했다. 정책·시뮬레이션·분석은 Docker 안에서 실행한다. [공식 원본과 직전 준비의 출처](#drawer-heldout-timing)
+
+두 모델 실행에서 각각 80경로를 수집하는 데 9.9분·9.8분이 걸렸다. 160경로·17,280건 수신 기록의 실제 두 영상·고유감각·난수·응답 명령과 실행 제어를 대조했다. 원시 좌표·영역·접촉 쌍에서 독립적으로 다시 계산한 15/30초 점유·지지·해제와 이후 이탈·재접촉 판정이 모두 일치했다. 첫 모델·시드 0의 열 개 시작 상태를 별도 복원한 첫 네 질의 40/40회의 영상도 같았다. 같은 시작점·시드의 모델 간 80쌍은 최초 입력·난수가 같았으나 첫 응답 해시는 모두 달랐고, 첫 제어 성분의 최대 절댓값 차이는 0.003174였다. 첫 과제 접촉은 80/80쌍, 30초 칸 점유는 79/80쌍에서 같았다. [전체 검산과 반복 비교](./results/2026-12-02-drawer-basic-control/verification.json)
+
+원본과 압축 해제한 보관본에서 160경로씩 명령을 다시 재생했다. 매 재생에서 앞선 열기 20,480개·준비 9,600개·정책 86,400개 제어를 실행했고, 정책 제어 뒤 원시 접촉·점유 행과 마지막 물리 상태 해시가 모두 같았다. 재렌더 영상 해시 차이는 17,280질의 중 원본 10개·보관본 13개에서 기록됐고 첫 네 질의에서는 없었다. 물리 재현과 렌더 해시 일치를 구분한다. 열 개 준비 상태도 원본·보관본에서 각각 복원해 물리 상태·정지 궤적과 첫 영상이 모두 같음을 확인했다. [두 번의 경로 재생](./results/2026-12-02-drawer-basic-control/physical_replay.json) · [준비 복원](./results/2026-12-02-drawer-basic-control/preparation_replay.json) · [파일 해시](./results/2026-12-02-drawer-basic-control/SHA256SUMS)
+
+결과 폴더의 두 모델 보관본을 함께 두고 다음을 실행한다.
+
+```sh
+recipe='work/research_topics/instruction_revision/재현 방법'
+packet=$(cd "$recipe" && pwd)
+archive="$packet/results/2026-12-02-drawer-basic-control"
+(cd "$archive" && sha256sum -c SHA256SUMS)
+docker run --rm --pull never --network none -e PYTHONDONTWRITEBYTECODE=1 \
+  -v "$packet:/packet:ro" -v "$archive:/trial:ro" \
+  --entrypoint /opt/resteer/.venv/bin/python paper-revision-p0:7329c159 \
+  /packet/drawer_basic_control_report.py /trial verify
+```
+
+<details>
+<summary>새 정책 실행부터 검산·재생·보관까지</summary>
+
+```sh
+run_dir=$(mktemp -d)
+sh "$packet/drawer_basic_control.sh" "$run_dir/study"
+# 모든 준비 상태가 통과해야 정책 수집이 시작된다.
+simcheck() {
+  docker run --rm --pull never --network none --gpus device=0 --shm-size 2g \
+    -e PYTHONDONTWRITEBYTECODE=1 -e MUJOCO_EGL_DEVICE_ID=0 \
+    -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 \
+    -v "$packet:/packet:ro" -v "$run_dir:/runs" \
+    --entrypoint /opt/resteer/.venv/bin/python paper-revision-p0:7329c159 "$@"
+}
+docker run --rm --pull never --network none -e PYTHONDONTWRITEBYTECODE=1 \
+  -v "$packet:/packet:ro" -v "$run_dir:/runs" \
+  --entrypoint /bin/sh paper-feedback-p0:6013881b0df1d40e -ec '
+  python3 /packet/drawer_heldout_source.py /runs/study/parent \
+    --source /runs/study/parent/donors/official-drawer.pruned_init
+  cp /runs/study/parent/audit/official_rows.json /runs/study/audit/official_rows_current.json'
+for stage in pixels score replay; do
+  simcheck /packet/drawer_basic_control_report.py /runs/study "$stage"
+done
+simcheck /packet/drawer_basic_control_report.py /runs/study pack /runs/result
+docker run --rm --pull never --network none \
+  -v "$packet:/packet:ro" -v "$run_dir:/runs" \
+  --entrypoint /bin/sh paper-feedback-p0:6013881b0df1d40e -ec '
+  python3 /packet/plot_drawer_basic_control.py /runs/result/verification.json /runs/result/drawer_basic_control.png
+  cd /runs/result
+  sha256sum drawer_basic_control.png >> SHA256SUMS
+  LC_ALL=C sort -k2,2 -o SHA256SUMS SHA256SUMS'
+simcheck /packet/drawer_basic_control_report.py /runs/result verify
+```
+
+수집기는 고정된 부모 보관본에서 공식 원본의 해시를 먼저 검사한다. 보조 Docker의 출처 검사는 그 파일을 다시 해독해 기존·선택 행까지 대조한다. 보관본의 저장 명령만 다시 재생하려면 GPU를 연결한 같은 이미지에서 `drawer_basic_control_report.py <결과 폴더> replay <새 출력 JSON>`을 실행한다. `pack`은 원본 재생 증거를 확인한 뒤 압축 해제한 자료의 모든 경로와 출발 상태를 별도로 재생한다.
+
+</details>
+
 <a id="drawer-heldout-timing"></a>
 
 ## 선택에 쓰지 않은 공식 초기 배치 4·5에서 고정 일정을 검증
