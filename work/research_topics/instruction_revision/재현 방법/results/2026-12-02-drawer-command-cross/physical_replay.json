@@ -1,0 +1,3209 @@
+{
+  "archive_sha256": "38cf7b1d236206c5abc633c7b34e24330206c874692bfed95cf7c973caa3b649",
+  "raw": {
+    "started": "2026-12-02T01:30:08.452860+00:00",
+    "order": [
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s0",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s1",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s2",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s3",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s4",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s5",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s6",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s7",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s0",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s1",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s2",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s3",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s4",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s5",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s6",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s7",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s0",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s1",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s2",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s3",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s4",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s5",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s6",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s7",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s0",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s1",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s2",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s3",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s4",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s5",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s6",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s7",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s0",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s1",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s2",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s3",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s4",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s5",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s6",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s7",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s0",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s1",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s2",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s3",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s4",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s5",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s6",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s7",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s0",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s1",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s2",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s3",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s4",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s5",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s6",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s7",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s0",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s1",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s2",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s3",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s4",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s5",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s6",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s7",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s7",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s6",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s5",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s4",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s3",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s2",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s1",
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s0",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s7",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s6",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s5",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s4",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s3",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s2",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s1",
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s0",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s7",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s6",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s5",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s4",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s3",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s2",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s1",
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s0",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s7",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s6",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s5",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s4",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s3",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s2",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s1",
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s0",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s7",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s6",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s5",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s4",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s3",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s2",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s1",
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s0",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s7",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s6",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s5",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s4",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s3",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s2",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s1",
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s0",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s7",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s6",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s5",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s4",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s3",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s2",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s1",
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s0",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s7",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s6",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s5",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s4",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s3",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s2",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s1",
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s0",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s0",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s0",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s1",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s1",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s2",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s2",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s3",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s3",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s4",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s4",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s5",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s5",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s6",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s6",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s7",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s7",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s0",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s0",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s1",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s1",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s2",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s2",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s3",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s3",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s4",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s4",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s5",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s5",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s6",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s6",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s7",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s7",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s0",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s0",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s1",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s1",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s2",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s2",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s3",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s3",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s4",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s4",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s5",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s5",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s6",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s6",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s7",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s7",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s0",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s0",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s1",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s1",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s2",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s2",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s3",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s3",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s4",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s4",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s5",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s5",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s6",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s6",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s7",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s7",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s7",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s7",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s6",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s6",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s5",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s5",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s4",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s4",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s3",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s3",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s2",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s2",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s1",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s1",
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s0",
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s0",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s7",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s7",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s6",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s6",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s5",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s5",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s4",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s4",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s3",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s3",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s2",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s2",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s1",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s1",
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s0",
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s0",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s7",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s7",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s6",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s6",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s5",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s5",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s4",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s4",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s3",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s3",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s2",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s2",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s1",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s1",
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s0",
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s0",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s7",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s7",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s6",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s6",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s5",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s5",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s4",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s4",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s3",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s3",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s2",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s2",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s1",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s1",
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s0",
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s0"
+    ],
+    "policy_calls": 0,
+    "runs": {
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s0": {
+        "file_sha256": "45eeca7b6619e80a790f2f133c99d47bd692b95b87e2ded551b67a166a456aa1",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s1": {
+        "file_sha256": "44f5c7d5fa4d977b14ba841b7400ba6f7dfaad0fdbca191a6c96b70c2215ef38",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s2": {
+        "file_sha256": "3690a5979dcfbc32fea7efd76d39670bef3aa6ed42b989c4e6ba701b8beda0e6",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s3": {
+        "file_sha256": "4899e3f37420869d8f12bafc94d5aa8abe80acc48efad683a74cad55ec80345b",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s4": {
+        "file_sha256": "fbdd6093e41f2ca3dcb0b1709cc09d333e4bc2f83b76575573c557a200bf2c28",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s5": {
+        "file_sha256": "3b5b95569233c670d5b6b2ed7fe6550c79632b010af6f9f46132bd95b4ab9721",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s6": {
+        "file_sha256": "803262b32e5814330dff95228b941d08707e33081a44bb14d6b7cb4876bf34f3",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s7": {
+        "file_sha256": "b1adea9954feeaf25563f54880d38639e42b77fd379662c0c23766dc6e040380",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s0": {
+        "file_sha256": "4cecc19478328bad92019524b66fb22cc16e83a9b244541c2442d4000e2e391a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s1": {
+        "file_sha256": "2f05d1247fc039ee9f7062cddb3ccfa8f002c21c583ced1b3df494c3d8d0ff7a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s2": {
+        "file_sha256": "1d4752849dca81ead1642fa10fcc0b31db32e1d010d82f9f02b5d0cbd2f92457",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s3": {
+        "file_sha256": "2154648e9952c13c530fa9ee83d84f34368756ea12dabbfcf192bf999fbb4ddb",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s4": {
+        "file_sha256": "09f0ff269d625965b6238fcda8d862956da5a90399ed1907b83b9c0bd74a5b31",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s5": {
+        "file_sha256": "6325229529680adc9729fa78c08823f483d0ab5be097bb41be38f1a56aba40c6",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s6": {
+        "file_sha256": "447272dad4696c52aa2ac5e28c2ce01de2b34ea9c814118c40d3ca6e2f4f729f",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s7": {
+        "file_sha256": "4931a6abc5c81c132da238dfa97fbde24a4ddf86a068171033551479649283ca",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s0": {
+        "file_sha256": "f07a5030c64fb6ba55f9e27706c0f11c6c319542fc7855cc3d930ea98dbd4447",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s1": {
+        "file_sha256": "b5e442cfbf8b9594f222221e87642aef257801769d3fe819106ab26abfd8463c",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s2": {
+        "file_sha256": "f959544e446e9f8e417099548d8912fbd3be54d55f6a1b9d8acfc99f4c8cfc02",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s3": {
+        "file_sha256": "cc0aff945aa8657e8d98fb43f65d56146a3b0bcfacc9a6c9d15f9ff92fecaacb",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s4": {
+        "file_sha256": "8ac820b0e978d1558c1b130d440a30867572325f6420799ea2b165ee2f678702",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s5": {
+        "file_sha256": "69a840e89f54ede2428da9cb793d5df5236df921db91cc968dfc5427da04086f",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s6": {
+        "file_sha256": "7787834c01edcd31d27304243c86f8e72a65438134348cf569e39f687a5e8c51",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s7": {
+        "file_sha256": "48bf07779b17f67f0046ba6b23714dd6101d6f89ef747c1dfa5ba69e78aa3623",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s0": {
+        "file_sha256": "4614bd099acfed9ca95b01b598c7097862a0374458f50285839971d910039431",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s1": {
+        "file_sha256": "37bff9a12b13b86429f2ace3af0d300a72462efbd24901028ef26801a349cd99",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s2": {
+        "file_sha256": "5164a4986dc5cc8b3a0989f790dd24c3b59d182df9980efac0967ff4e00a4f94",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s3": {
+        "file_sha256": "b68659fa33dab66f1d7801d8faaf66a9578eb9e7c881ad4e913ebe0e27f45b58",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s4": {
+        "file_sha256": "54049c2beb4e27fbb96f43eb3334e1a887fa1f2954832ea1bb1a33af7610e7ad",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s5": {
+        "file_sha256": "f09731bf31537f2e0cb863403cb86c6b5cf90fdfa2b75379b27d8a50d05e4fe3",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s6": {
+        "file_sha256": "75851115b79e982e6b368860297a7b5364725ff6bde14fde949424f30140e9ad",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s7": {
+        "file_sha256": "5115ea4ce6917662138401b475abd7d5b7cb6683d457e5a35101a0f69a8be96c",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s0": {
+        "file_sha256": "6594e8c189c00937f674f42a2b66d6a43039b0bed46157775938e8667e697688",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s1": {
+        "file_sha256": "b1b78a053a3d5ec21068103cbb849eecae0a95c5d1aa865444baaf8261ce0bb1",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s2": {
+        "file_sha256": "ff7af4e7eb1535f6c06d5ee813379142fb3135c1911e01516e61969e050238e4",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s3": {
+        "file_sha256": "59ffa73339882d78697a63b0559551d1f1fa395e2139ff1c3ccd1eafa7d4cb21",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s4": {
+        "file_sha256": "12c896d52134176f7e8c42a1c878fa986e328271fcab2e5ca42a0462be8833bc",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s5": {
+        "file_sha256": "7ab7ff40f9c51eeb6f8b1e831e909522d2b66d020cd7f929a5cf04cf62141754",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s6": {
+        "file_sha256": "986886e44cb43ec9fad7f106f445ced2ea11672a75e7958b180136be97419a56",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s7": {
+        "file_sha256": "fc0d141371793e7a4c52fcd0834e159bb5748ae51a168ebedf978ceed86c7f0f",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s0": {
+        "file_sha256": "bc9f9c8cd8a7d35a65bba9d6ca4a6095d83cd23a22ddd845cf50c70f9deaa28c",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s1": {
+        "file_sha256": "6cf02882a6cc8d34b446fbb69d55ea69c9a377215e534b8e661c8f458534ed9a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s2": {
+        "file_sha256": "c4ffee7ba23bb3b97412b2d007d1d3f5ee3d2c89ec9482d3259179ee134c423f",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s3": {
+        "file_sha256": "09edc3b9b4b4ace1922c436ff588270c89e99f73918d1e10727836f98e94bf86",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s4": {
+        "file_sha256": "909cf1cc5826279d238dda29776f99768fe015ae290442216e0338865288ee2a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s5": {
+        "file_sha256": "23560375324951d234722c1e14271c41a50a1a4f34da67b48c1007d4b96c623b",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s6": {
+        "file_sha256": "36c3d1c15dc25fc1df351e0b722c48fa4fe4828cf7991bb4f6e0daccda3d4339",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s7": {
+        "file_sha256": "0f1ab206eefaab914f7963bc511dc78f4a1a9219659d845b9d2a71a99e5765e9",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s0": {
+        "file_sha256": "44f3590ea06a268e0c887c8afd9d182c0192593a5eed9f7e2c6de70b311fa93a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s1": {
+        "file_sha256": "12d934b59b4ec7620f871d04b4bfb5c5789d70a285cf0474e592a7074176181e",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s2": {
+        "file_sha256": "68b6f5f72b1d01244ca4bb14d3af71fabce527e4d2df70347e68a47d2f1a7ad6",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s3": {
+        "file_sha256": "7a178745f42df3c5ba4b77313f00fb277c82dac792a3456ebf70658fc8f3b188",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s4": {
+        "file_sha256": "8efe7eb03e4910f37982c79428360a54a59df73554cd76f2bf9705b52fd1ed3d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s5": {
+        "file_sha256": "faf904e7f6e4a9d74a3298d4a825fe04dca5c418a46d92902d6b019978e6aac8",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s6": {
+        "file_sha256": "5542cdd86e6408f0486e64059f434be7577872f83c7c2328c9fdb673668b7e16",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s7": {
+        "file_sha256": "19602c70fbaca473e0f21796658f1eb7692895e63f6b6961a96bd9c6b52ab4f2",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s0": {
+        "file_sha256": "e353319d46ec0da03f91c62b6c04c224e5dd265335927b23adb8641207e5c2b4",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s1": {
+        "file_sha256": "181c88cb311c1666b4f01d8ac31b7f466b8a35b2403324986f7af84b68a36943",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s2": {
+        "file_sha256": "915a23dc93f0c6bcf19291c7b348fd85b87e47504d796802db4dd8815b4fd271",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s3": {
+        "file_sha256": "d4415bf917c4e1560a7adf0d2592ccb03e26d757bb4d81e70e176d55ded2731a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s4": {
+        "file_sha256": "fbf655b2b94e7994996706cf1bdb2f14a47be66445ae102e1ab4ca3892676b33",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s5": {
+        "file_sha256": "741c3ad264d01456cbe3e4e0762c275eb293ebe89a69d93a4a5bcf448e0e601a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s6": {
+        "file_sha256": "d6b9f8b1f192cb31fe63896b585ba65fa61ecc8996661806824ced55c140aeb0",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s7": {
+        "file_sha256": "1d1ab782b8618728699d7886e63342d60c7ab04296e795fc515e4f1358e94c43",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s7": {
+        "file_sha256": "3c9007848310610f9923ac00ad29d8cd7cbc9df5e200d353e953e67861d7ed9c",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s6": {
+        "file_sha256": "e88e40e65c2be70775c42b63790c1ef182a3e4091a1d5d2b4f426d7abfcd8c04",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s5": {
+        "file_sha256": "e5a4af5ad1e47c434133714ab9ffd4a527e97a2dde956d6c9498f17f3cb45fbd",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s4": {
+        "file_sha256": "98c8da362ccb5a4dd90042865c17485d1854c03888493c7d8eb3f9a20af383b5",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s3": {
+        "file_sha256": "06565150e6ef0d19ba7f325f86c7cf66d907930203355edfcb373cc4ef92ec44",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s2": {
+        "file_sha256": "facd9ed5606f201433673854ad6d01d2bba670ce91b0d1869cf89d68169c03a7",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s1": {
+        "file_sha256": "e3d2a8c9bcd82053451aeeee74c79e3727c4e99b307735fff6fcb8e73a28c425",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s0": {
+        "file_sha256": "61c5704f09038d8808b5d43577e716a7f0b9588cce52ce771187eb643229939c",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s7": {
+        "file_sha256": "f140732bcf568f917fab05f18d08ec7de8cc487a73fe29e7c3acf6420534d2ec",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s6": {
+        "file_sha256": "dc6e62a6886842a507c27ed57afe84a07013ffee44a2ae4f05c96b1c2dedb475",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s5": {
+        "file_sha256": "78b45c00eb6c649baf651a1d1469ac0e444f4eebfdfde57ce94cc2d20ef57e68",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s4": {
+        "file_sha256": "523ca21f904c6cca8c4f60f69db6e3b6b563dde2f825b206ca17a2d766fbd23b",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s3": {
+        "file_sha256": "4ee78c46a4a6faa61dc351dedaa10c3ccc26c89c9125ea8ed11398cf5a99ae1d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s2": {
+        "file_sha256": "249eb36029b8817beb6830ff61cf2808a787e125db25beb7c6fdf7bae7bf971e",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s1": {
+        "file_sha256": "d1505bc4988e5e5a982e81ab6dac2efd5345d10370c9b7498683f49ce8d6517d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s0": {
+        "file_sha256": "1516a9e922c0debc4498110b48360838154c87c6deb7bed87d95d9991fa36ca8",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s7": {
+        "file_sha256": "1dbc037c11f00ff4ed4e00647c1a69a06bc0245e84b25eb0eee707f62b874786",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s6": {
+        "file_sha256": "a4793190282fa3f49e74da8d9c25b47991f5574229d14dc81e82e06a96369b15",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s5": {
+        "file_sha256": "ce61d7dc34dee5cf3a1fe82af91bb990d00d6f08128531549400afa53f898f38",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s4": {
+        "file_sha256": "177fe7ec84f4e12407b34a6533627f0400af9e57901e64eb85d0e1374abf2aa4",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s3": {
+        "file_sha256": "4008f4fa13667bc047b327e89b0abc8d8bbc7f86e671ece19e5decc897e76bea",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s2": {
+        "file_sha256": "bb406e324f111ba4a9623c7e00364984b010c4cef2a5237c6e0102d9a550bf82",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s1": {
+        "file_sha256": "c9650b85958bc0e87921d1648552f44fde7667861b12540e7ff0c8c16bf0bc12",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s0": {
+        "file_sha256": "ccbe1c93c2ad0d3ebd99a72efaeb5eab7e64cfabf3e1cafb183b84ce923418f0",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s7": {
+        "file_sha256": "3e19092fba725e1828b27c387541b1853014a442497bbf78d70d97cd80b9e188",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s6": {
+        "file_sha256": "b5a68297b8f9bd32df7a15fed6e98a8b47d34e160242164568c3a67a332257c1",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s5": {
+        "file_sha256": "a2d252cc50cdd7f8502c8a70dc9b1adda0f4eb8dc479d01f3504542d3e2aa647",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s4": {
+        "file_sha256": "cbeaa818324342fdbf47a123c0c9d0df86fc68ac1ca7817db008c99daf490dbe",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s3": {
+        "file_sha256": "69a86acb3533882eb481d5e4011e80cf1b33b2f0e2a98168549ab2b9f53992b3",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s2": {
+        "file_sha256": "740c8fa0b9e4bbfc0d13e4b8c70dd9cfb194f89ed5dedc406247644cb6cf7151",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s1": {
+        "file_sha256": "bb1b3b5296149c61e87b4b8dc8d188e396e4794ea8e044e2e8f348ca18aeec46",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s0": {
+        "file_sha256": "45ea06dcc82590641cd97d2261c0b603e0de8be511c13125c3936e567dbc9f81",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s7": {
+        "file_sha256": "3bfa8b03b2fb01a7d019e5800703a82c01c80c283906b5ba66ba24a41aaa1743",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s6": {
+        "file_sha256": "17fa4ac9d01ed01b725db3af4ba6856118ffb3a3a5d3c4fe199ac594ec18d06e",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s5": {
+        "file_sha256": "2caf9331fdd0ff9f55ff62878e8000aa8e26849ed2d75e56e78ca6e454c95686",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s4": {
+        "file_sha256": "9c933ad9f952e03acfc36d1bca7696d4ad4ad79dcb24dde31f138f1c7680adb5",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s3": {
+        "file_sha256": "4598fa287fd3e284fe45c0776a862d4a8987d818e52fad2e3311fada88beb753",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s2": {
+        "file_sha256": "20cabbc820be0fca524f303ba000fc896c37f293f2e5c357dc4af3a6b2c56c54",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s1": {
+        "file_sha256": "299e4d50a73cc17d09cb382f3d8dff39acdc166a2d7bddcb69560966b296e414",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s0": {
+        "file_sha256": "423753cdbf6dd05d550b286822f519272c57b0245a79e4984832bd7123205bd1",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s7": {
+        "file_sha256": "631381ede4e9acf231a1820f20884226e64b94003765d7179c0567c1a8019451",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s6": {
+        "file_sha256": "19d13176696e54028d0a9366ca1c74343a85d54ff09a49abc34a9c966196c0a5",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s5": {
+        "file_sha256": "f66c21d439b6ea8d172d193a763c876e07fd58a1eac7fd207a84d92152d6dec0",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s4": {
+        "file_sha256": "d56b200847e31df39bc5a49956d6357a64eb62432efdae36d3dad762d8a52d78",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s3": {
+        "file_sha256": "d6dcc81b3ae530b6ba78f211ac850942029e445948548547c6606d8dec4fdc7a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s2": {
+        "file_sha256": "7e4d14fab003f8680a86bd6cf0b0c0a8d13da46e1c09792a60ac6bc001507b26",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s1": {
+        "file_sha256": "a3cc13f7df748121ab7c02458fc67e4bc3595b99ce6bc96ebb3ed64b637bda6d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s0": {
+        "file_sha256": "2bdd45a06b62a4354a924676ed5aa699f60342c15ebeb006756418dbcd03928a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s7": {
+        "file_sha256": "2561a93b408ea85f126baf0575a2f4aa636a7697e148fae1028d84a1058afd69",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s6": {
+        "file_sha256": "f68d3d99a7de2542388d4e3ae40c3614e9d1e093b3aff3f43d19cdec5767f2ab",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s5": {
+        "file_sha256": "b44cbe3a02719863da04ca7bbf198f8d7ffcedf645542cc6bb261e80158d1462",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s4": {
+        "file_sha256": "64af8ce651966e70a0dcaae720bee5819f858fb536902a636fdd06392ba18070",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s3": {
+        "file_sha256": "66d88ae436b676eadd209015586eb162d2f5940dfa6a33dde62ac804c88b9e44",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s2": {
+        "file_sha256": "67f47c389374051919c3c4a1ead2f67d2fc9ce7e762da273ef1edf35a1d5fc8e",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s1": {
+        "file_sha256": "bc75e0811b65ac3d30800087e37a86dca6ac88282a2cf16180dbf256d396b60b",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s0": {
+        "file_sha256": "0b38f21a17814ca0fd762fbc45b981339844fc930741483845961fa045a43478",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s7": {
+        "file_sha256": "4c96dc7613d48f02192b8770f17f402e9022055576434a1511c672046b277edb",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s6": {
+        "file_sha256": "1096ae5217d51f653bff8182fa44a120209f1e07608268237959cca27f12181d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s5": {
+        "file_sha256": "7ab40f4be2877334bca8394c4397ac62220e26fefed7462ff5f9caccc18d711e",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s4": {
+        "file_sha256": "f598d528038debb7814b8748a4674eb6a32835f20a4bc85d1e453da34da7e5bf",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s3": {
+        "file_sha256": "fc9ec5b2eed125d2793de07bc7d30b5128de5b29e73bbcac411b9b97312d6357",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s2": {
+        "file_sha256": "71e67d8952479343db6a614cd2877a915657a4912c51782b678c21805b5c5b0d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s1": {
+        "file_sha256": "d01afc266d1c6952dc68248e6a21d76b13bd0cde87c48f84c9c4831dad6cddcc",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s0": {
+        "file_sha256": "04cefce364e57d9e8031e88cf5149394d122196068203fa51f075ebac953b49b",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s0": {
+        "file_sha256": "7054c2feae7add6a95c02c4b94917c5435d3d5c506fd5744af9a7ab026256cd5",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s0": {
+        "file_sha256": "c9b522697b7f58035be554b928bfca54f87d4a272fd2264a42d4b4656bd805fe",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s1": {
+        "file_sha256": "bed0f91d7babfb3a0bb73aaa4d465865e30497a4cdd01576102ef5b8af323c83",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s1": {
+        "file_sha256": "ae5d27979f28eed8757017af5b5c7602b7d14939515c3d9a8e5cee8de69c00f4",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s2": {
+        "file_sha256": "f8396ccf0a96ced5f4d36c4c0210ecef73f9dcf0ca3527d7e3addfedc76585de",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s2": {
+        "file_sha256": "9c2abb9b399e411ad86e4c69e8f5749abf6dd989ed279b9cdc60020995cae127",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s3": {
+        "file_sha256": "d6cfbc0990e4d4f50c883f155703ae8f6b0fb3addfb4083d837854f5d841985a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s3": {
+        "file_sha256": "667c06978f888158f1ea664122d7aefe2c4123a88de93841312777703c88c807",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s4": {
+        "file_sha256": "932b7224293673876350ca0d6094903cbfb81ced2e93836238d2a8468652e430",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s4": {
+        "file_sha256": "f190063004ada4a4837971da8325f8c03597e59dae5b57eb03b04f90ae9206fc",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s5": {
+        "file_sha256": "6446a7482556e25d0384a3bc2362221b005a6974a033e458ed5df0195e0b62b2",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s5": {
+        "file_sha256": "0479f38b0e5fed31bfb7bc7d4ff1d8ef4ab09b71732b69a74b01f73c7c8670e0",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s6": {
+        "file_sha256": "3719e816dad2d1aa878aad2b6973daa88205bd754eac414cb6ee1de722942102",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s6": {
+        "file_sha256": "ae1800f9a912ad134923545bd05d77f1f566a1f474e046ed9a3516cbdd807982",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s7": {
+        "file_sha256": "ccf062ea5239cc63b2e9ae54ac1faba0f1dfa5a2a2876dbea2bd0c1ffbd9cf7c",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s7": {
+        "file_sha256": "9c60e3cc391a748b4c0ce5b240fb1a0f8688da77b79596ece437b05ddb85a0fe",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s0": {
+        "file_sha256": "0212a57f1e5d02eb420bd2e6e6a9fb789e4ada025e50597cf34cad08cb5c7222",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s0": {
+        "file_sha256": "1622633b1c11770df4fed0087095e1f723cea2bd9c945c628c3b00041aae9512",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s1": {
+        "file_sha256": "783f02513b7ec413d2180f56bedd6f33027f33583f6c9e5f700f991d0d4cb901",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s1": {
+        "file_sha256": "69b1d12a4dc9bf73365abfb8bc81cde9f4c7719db415f6ca98d86cb74423db58",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s2": {
+        "file_sha256": "89cc71bc011c03f126e7ae649033c4fcd845a4eee398019b6e27c58a833d70b0",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s2": {
+        "file_sha256": "f22a60477ce3bddf94e71796170383c6b4f278e935199a6542e62dd7c54704d6",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s3": {
+        "file_sha256": "db1ac2050ad9053deda09221b787f030666eb1cb7839faebc584a6e172109540",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s3": {
+        "file_sha256": "849c1d266c2b87518ef7a0af938f558e9991299649090b8dddb9d2a951d1d910",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s4": {
+        "file_sha256": "9cff23be45a23a6b267437ea0d33e6c41b6cc8589dfef423e9e917b947a87ae5",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s4": {
+        "file_sha256": "95095db8ccbd6e5bc2abfbbfcdfa368af36f65413ff7491ac008eb9b4151aa0d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s5": {
+        "file_sha256": "0a20b4ea8069a300779c3f03b5639971874cc9bdf958e9f204a19514ca8d32e8",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s5": {
+        "file_sha256": "2be48ba74ea3a4982d1c5d42a67fbdc21c80cf44e9b8894ac776fc3d281a8775",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s6": {
+        "file_sha256": "1441c24ad0eb499b1b1ff9cb1655734f3eca05623c5ae915c9387d10e108c609",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s6": {
+        "file_sha256": "cfe16c858682a9df58f0cf140d7af762f80a7cfe7bcf7d2637865ee516a54f4a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s7": {
+        "file_sha256": "a3a5e3a9852819c19087850be2609e1a5519faca75de407df81c0a17b3d1639d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s7": {
+        "file_sha256": "562f994779d0dcd355ba6288e38405479297594f21a5a43020456a63e26cc902",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s0": {
+        "file_sha256": "14b0f7ced8b11612190e2d152e582efbcc1d1e2271b40b3f7cb3ca24762f7eef",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s0": {
+        "file_sha256": "4c41474fa9aa1402d4ccc624a52e880ff19a789e3fa8ff2fca456b399a902132",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s1": {
+        "file_sha256": "327ed6d20069d93e386064aefcc32889908cdce322b10888caeefecbe6561a21",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s1": {
+        "file_sha256": "b5ee9f4304ab8bc6f55d7fd8d13deb231cffb32ade185f6f1a674fdbea4793c4",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s2": {
+        "file_sha256": "df929b56f66d16d852621c7ed8faa71fefedfd1d2e4443ca911f0bdd04089353",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s2": {
+        "file_sha256": "7b83e336f182a41c5c7f07b635a348d7ed0ce31d245ab76202e16f90edcbfd61",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s3": {
+        "file_sha256": "85812da9e3e04ee1401ef65529a0d59c9b447271fb1a37d96d77c0d7a374be3e",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s3": {
+        "file_sha256": "975ff9c454866be0e95b4fe10f06af479d1113b261b8797fa76da99b0f1c68c7",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s4": {
+        "file_sha256": "387438849e38c20b2d3cb6eb0c4fbafc3e647789521a0bcddf2d848d5935d930",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s4": {
+        "file_sha256": "454ab6c4716e83bb491804dc47da5c16d582f81ea5741ca1875bffd7b9b545e3",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s5": {
+        "file_sha256": "be8011815287f88766657e7817a34fb3a05b9b963c64b4885d508ffd2cdeef3c",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s5": {
+        "file_sha256": "ad70fd3509db7a8a88c18c51919ba2298efe51a19018df0d0f4248b70673f8a4",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s6": {
+        "file_sha256": "d368730eabb9ff5bc40e14d16c1f65e909909814f7e37a38d1263391168441ae",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s6": {
+        "file_sha256": "b0ee7331f7e76efe7f975bb68eeccc946fdb316e07eb72397dadd096865b8f3a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s7": {
+        "file_sha256": "d66c577073dd9a2f38570901d5914c44930426bc0e1bb9ae139cc0b95a92686e",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s7": {
+        "file_sha256": "94ebb94f11b0050c0247868a85e3771049d108c06bcac776a6267f00e3b6d6d4",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s0": {
+        "file_sha256": "02f722274c53cb07803f908422b506cfaa28517700cf4235984a5cb67e7413a0",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s0": {
+        "file_sha256": "ecf6dc066bedbfefb86664ab1b783ac809b88b2ee9c7b3ef80f2ab7f53e864aa",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s1": {
+        "file_sha256": "863647f65432fba0ef37ed136a96b45a45249fe3e3f29f1dbff2e41551b3af07",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s1": {
+        "file_sha256": "575970e7ee5473e00b530d209f43d9ec88fdc277879d84abe22c45e897074ca5",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s2": {
+        "file_sha256": "c4108caa08755b552921ec97cf88c6e23885561c1404ad70d391d0b0b8e6700a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s2": {
+        "file_sha256": "be4f27f98cb9dca08f0f606cc3152205d5a2f2b91ace407d4da5995cecca269a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s3": {
+        "file_sha256": "7e4e1ee9b5efb2ab301252a5dd88535c4fc5f292d627864524dfb9a766177dd7",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s3": {
+        "file_sha256": "76076cb4e8b84294564bf59e476c504c1d2cc12cc826272d098f9a253b202052",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s4": {
+        "file_sha256": "6405454b5a9f2b86da0fbb1253441a9412a5f5b948ef1381258a0c72bc6f1772",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s4": {
+        "file_sha256": "ff43f502004683d6113f7aedcab5ccc3294685e63047222560df1c85972f3527",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s5": {
+        "file_sha256": "e549d15c46d475d827b4353f6f6a9e195fd5310a4a87e67dcc9ff5def8e78b4c",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s5": {
+        "file_sha256": "a65d8b018d10977da935ea830707255378a58fb67f37d3b252b7262124f3ebab",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s6": {
+        "file_sha256": "795e72ab5de45b03b34dcd2e5662933cf34e3b24f366d97d15855f995c1ea8b6",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s6": {
+        "file_sha256": "4e7bceb136f71c5a46a647baae83a06a8df6676fd6c2dc70b0984b216909d960",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s7": {
+        "file_sha256": "6ab4fb2c365a704a1fe760d495e6551fd43c0ac7749d5b4e5a2ac80b1c039370",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s7": {
+        "file_sha256": "5c7bba831546a0a863b4e64c0f11a64c86b2b78500f414bbb1ccbff537404eb8",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s7": {
+        "file_sha256": "1dc5541a0db915d211dbdcf0f1c450b75c8f8977d01b356599fc4e84279ccc65",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s7": {
+        "file_sha256": "edc6ca2a9fca0cc1e5f75518ac3cfc374bdcf0c4ca1b1c669134ff1fe6cfbf38",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s6": {
+        "file_sha256": "ab7ce3ab24e961385ed83bd403fefbb9f2cfe7fdb7c8eb9dcbbaa7633e8097b2",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s6": {
+        "file_sha256": "556dbb9c5f12ed7a58b64f8df603dd28c5e2e0be0a661f2acc5f3ff2e599848e",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s5": {
+        "file_sha256": "0bb0c89bc0a5412427fed212a03b6dc133a5285396d50419d0e292bfe161d007",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s5": {
+        "file_sha256": "c1b4efa232da9c518043fe4fee183ad443a4ee73d5e8eb10f4d354d910e3e84b",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s4": {
+        "file_sha256": "1335cc5f463d40296fea54ec690f6622be946e9904e968a850dd05d323c497e5",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s4": {
+        "file_sha256": "e6a9edb26212c71e79fb3f5a1306c15fe20dd9b22c54bc647540b21227de9972",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s3": {
+        "file_sha256": "ac8bf862f62bccfc79c82bf267a27bbc45615cd917a0727c0f00152318194bea",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s3": {
+        "file_sha256": "f6d8f39ae8985be463a5c54314f95f555d3b02db2ac699acb867e71547ba4a53",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s2": {
+        "file_sha256": "c386543ab802b4197468ac30d340891a7d6673ba0235eff32b56b82a169ff83c",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s2": {
+        "file_sha256": "06247e50e0005624bdbf527cd5e4984faabfe3046fc03a90579bbfeb43ccb448",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s1": {
+        "file_sha256": "94342e0b1d9f9d3760293060fadb68521be6299035af138f76c1909a578ebc4a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s1": {
+        "file_sha256": "be06b953b439441dfab3a85bc97babf324aee6427be71242a6648f4fd2d7c0bb",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s0": {
+        "file_sha256": "e5f3a874e17323e0bc4a6f1aa6bffffc08032376663d7de1b0a6f4a8cda167f0",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s0": {
+        "file_sha256": "0793acf3777179737d54a49c5d236e009b295ce6a2eab1e54e9f81bca3e1da91",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s7": {
+        "file_sha256": "930a3acd740281a3789207657fb5f4846ececdf635147a0caa66da556b7ff045",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s7": {
+        "file_sha256": "5aa6d76a17f89a11fae8dc0f11aa93a38d123ccedb193ef01882ac300276ce6d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s6": {
+        "file_sha256": "d8895f5d26a61e40ffe23c1c48e45b466ded18f4ea8d14300e1745086a4ea8e1",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s6": {
+        "file_sha256": "2d9a20eafa19c0726d82c0f528093b16f9deae2494670c1b07aba9e65965e34d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s5": {
+        "file_sha256": "073e43fe4ffad46ada7e9eb8004681354bb43f0c84666c662f3a2a8a40d191ba",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s5": {
+        "file_sha256": "ad51eeb08c79e6cab5c7eb93e2ea1c3c36e00bd7b0e8a673f55ed8c9186f802f",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s4": {
+        "file_sha256": "7a4087f977c1bc9b0a3e8fa22945bd3e8f2801746285c2cc7206d541e7aec558",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s4": {
+        "file_sha256": "c36d728e028f9f9576d11adc758be967ff004ee6d9278ae1929fc489f52c59d7",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s3": {
+        "file_sha256": "afd1d15fa72a1f5fa90d0720e48d7a446282ce4bc36977b1d90a79515e71d571",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s3": {
+        "file_sha256": "f6c7f5d2cb7865d0ebb670376aaed07b446982fb6eed276e7c40a7213359562a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s2": {
+        "file_sha256": "6492bc2ba079167fc9404cdcd9cb82449524b99a2b4795e2996e90ac147efa3a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s2": {
+        "file_sha256": "197a00e2636b45827f5b254d03a1f1477ed3e7c9af9130f6a8bdbaa0783676f5",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s1": {
+        "file_sha256": "b2eac8a143a83f2d4be06e79b8d63b86ed0d9fc6c0cf10431ed8f33049a1055d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s1": {
+        "file_sha256": "98c882451ba2f273f5f6e3b2cb814affc0d8f81e48259578cb0761140068dcab",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s0": {
+        "file_sha256": "e425ca46e3b20ef4e98579d7a62a41d1ebbe1fa750fa135b900498fca3f4506f",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s0": {
+        "file_sha256": "7c831c3410f0e1434510a685b1f41e48ec4e2f7371abe36495f97f35db0fcba6",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s7": {
+        "file_sha256": "fb72b7a28afbcc9fc4f37f2db8cf4708d6c16797dc54f25c458a8f9c1e027aaa",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s7": {
+        "file_sha256": "aa303f3d629ddeffc52a8830f77a5e799f7228557d0cafb1462d7dd9521649ae",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s6": {
+        "file_sha256": "2a86a22ad4ab9daa497d750024557cd4ed7a9a06a438a9909621a7b23e2c2e4d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s6": {
+        "file_sha256": "dcbea54ef599579d552e301e80f35692914a59a648bdf169524b209e87fb85bb",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s5": {
+        "file_sha256": "25f12e5e93ce1138518032d152ec8e50071172f0349c78244834f5bf9df65f9b",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s5": {
+        "file_sha256": "216e2513051076139f990cb4c0077b6baccfed4c4a4e4ce4887b5e72833faf03",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s4": {
+        "file_sha256": "8aea6b0b20e2ddf00290168018277fb75e7fae31a98694537666b59e62b823a6",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s4": {
+        "file_sha256": "db4a0cdc825d62e1b68b663781eaa90fe03507c9c2bf6db69672f79da98739c7",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s3": {
+        "file_sha256": "48b6d875468bfbb3aa990c521978ddc42af4b47473abfb9a748879858c82f432",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s3": {
+        "file_sha256": "a3e727c7a3ca3c8876db5a6c0868776c15d1206a80e834a783c236502872ab0d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s2": {
+        "file_sha256": "99a75630cc7c232987fb902c57a7ff6c4b62f54c4dc5b915ec0f0cf5e6f9afed",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s2": {
+        "file_sha256": "1e4eed733fe26819555958da49f5265fcf5cf5f70d623bfb9152e600ffeaf2d7",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s1": {
+        "file_sha256": "39e73bab72df245747079f3e8609b5dda534f6c00eba6c2fbb6803b4cab89175",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s1": {
+        "file_sha256": "ce8f31078875f6baecb0e11b346f4dc63d835be222ef207b821e55062d6e01ca",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s0": {
+        "file_sha256": "67fa4772b67f7e5abf9518c343cef93fc0dde306403335450c1d3bdedda827c5",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s0": {
+        "file_sha256": "f94e01f9438b523597478fd495cba0b8f260af21febdf2007140b684addae7a1",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s7": {
+        "file_sha256": "7b96c5a2dcffc6f88446a84bb2717e4bb7facba96a4e98c2e667f9114450b0e3",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s7": {
+        "file_sha256": "8045ac846658277a766f6728bad5882874be548c3e2adc5401a696820488e799",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s6": {
+        "file_sha256": "2b864dc76c6e7872925278de8789858cd807b4f1b4ec3392c7bf71c4afbac5cf",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s6": {
+        "file_sha256": "659f684196327b382cbcd0bfde48f30c917668ae703615d1eefc32c40b12c434",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s5": {
+        "file_sha256": "51231d170f9e951e692fe837bdd0d4ee2616dfd90727e592ffcf7ae3a14a3121",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s5": {
+        "file_sha256": "937a6c52c36306f91d6209b0e69af884f6b1278eaa8d5a28d9f79601d5ebc115",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s4": {
+        "file_sha256": "f251d42824983a9eba0e66dc36ad048791d6259fe5238bf95b1128c80cd4221e",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s4": {
+        "file_sha256": "4f1393675366b1d42b03d90967524ed9c87e27f0467412c96671bf2bcba741b0",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s3": {
+        "file_sha256": "c1cc479e3560e88f32492741ef871ff6bcf49c98ec75e34d1d44ea3c5afeda7a",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s3": {
+        "file_sha256": "7229bc84cea85b26c5ee7db4c5520c8cdb5e6848578a4cf6fadf821e396b9071",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s2": {
+        "file_sha256": "13500e96518c287f34897da3a47677c33d5f3ebf7feca33b5d6c2326a42ea109",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s2": {
+        "file_sha256": "5bcda918895797f1e842b0d6801e8a4a094ffca339fed650241bab20ded0371d",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s1": {
+        "file_sha256": "5f5ad22d100d1d99678c89e74c27f610291fd56e48d013585b9aea3e8a6a1f9e",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s1": {
+        "file_sha256": "29b747489909f4eb71238046424ec52d960a67c365d4c8b399449456f48f6a61",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s0": {
+        "file_sha256": "de73f0edcee611f468d294519b64e25decd5311658a22ad559bc4e808e4417d0",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      },
+      "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s0": {
+        "file_sha256": "8962378e8602819fec07c381e6a257ff603f1256809bfddd38359790944653cb",
+        "native_rgb_changed": false,
+        "cross_rgb_changed": false
+      }
+    },
+    "closed": "2026-12-02T01:41:24.440920+00:00"
+  },
+  "archived": {
+    "run": {
+      "started": "2026-12-02T01:42:08.222502+00:00",
+      "order": [
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s0",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s0",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s1",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s1",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s2",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s2",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s3",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s3",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s4",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s4",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s5",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s5",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s6",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s6",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s7",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s7",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s0",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s0",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s1",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s1",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s2",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s2",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s3",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s3",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s4",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s4",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s5",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s5",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s6",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s6",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s7",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s7",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s0",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s0",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s1",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s1",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s2",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s2",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s3",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s3",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s4",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s4",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s5",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s5",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s6",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s6",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s7",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s7",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s0",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s0",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s1",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s1",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s2",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s2",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s3",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s3",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s4",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s4",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s5",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s5",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s6",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s6",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s7",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s7",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s7",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s7",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s6",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s6",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s5",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s5",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s4",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s4",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s3",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s3",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s2",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s2",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s1",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s1",
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s0",
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s0",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s7",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s7",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s6",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s6",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s5",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s5",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s4",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s4",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s3",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s3",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s2",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s2",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s1",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s1",
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s0",
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s0",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s7",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s7",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s6",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s6",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s5",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s5",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s4",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s4",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s3",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s3",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s2",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s2",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s1",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s1",
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s0",
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s0",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s7",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s7",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s6",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s6",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s5",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s5",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s4",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s4",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s3",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s3",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s2",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s2",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s1",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s1",
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s0",
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s0",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s0",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s1",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s2",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s3",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s4",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s5",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s6",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s7",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s0",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s1",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s2",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s3",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s4",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s5",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s6",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s7",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s0",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s1",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s2",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s3",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s4",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s5",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s6",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s7",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s0",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s1",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s2",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s3",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s4",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s5",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s6",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s7",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s0",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s1",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s2",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s3",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s4",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s5",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s6",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s7",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s0",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s1",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s2",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s3",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s4",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s5",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s6",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s7",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s0",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s1",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s2",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s3",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s4",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s5",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s6",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s7",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s0",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s1",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s2",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s3",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s4",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s5",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s6",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s7",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s7",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s6",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s5",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s4",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s3",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s2",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s1",
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s0",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s7",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s6",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s5",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s4",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s3",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s2",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s1",
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s0",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s7",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s6",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s5",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s4",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s3",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s2",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s1",
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s0",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s7",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s6",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s5",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s4",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s3",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s2",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s1",
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s0",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s7",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s6",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s5",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s4",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s3",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s2",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s1",
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s0",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s7",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s6",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s5",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s4",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s3",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s2",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s1",
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s0",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s7",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s6",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s5",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s4",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s3",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s2",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s1",
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s0",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s7",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s6",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s5",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s4",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s3",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s2",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s1",
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s0"
+      ],
+      "policy_calls": 0,
+      "runs": {
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s0": {
+          "file_sha256": "8962378e8602819fec07c381e6a257ff603f1256809bfddd38359790944653cb",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s0": {
+          "file_sha256": "de73f0edcee611f468d294519b64e25decd5311658a22ad559bc4e808e4417d0",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s1": {
+          "file_sha256": "29b747489909f4eb71238046424ec52d960a67c365d4c8b399449456f48f6a61",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s1": {
+          "file_sha256": "5f5ad22d100d1d99678c89e74c27f610291fd56e48d013585b9aea3e8a6a1f9e",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s2": {
+          "file_sha256": "5bcda918895797f1e842b0d6801e8a4a094ffca339fed650241bab20ded0371d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s2": {
+          "file_sha256": "13500e96518c287f34897da3a47677c33d5f3ebf7feca33b5d6c2326a42ea109",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s3": {
+          "file_sha256": "7229bc84cea85b26c5ee7db4c5520c8cdb5e6848578a4cf6fadf821e396b9071",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s3": {
+          "file_sha256": "c1cc479e3560e88f32492741ef871ff6bcf49c98ec75e34d1d44ea3c5afeda7a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s4": {
+          "file_sha256": "4f1393675366b1d42b03d90967524ed9c87e27f0467412c96671bf2bcba741b0",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s4": {
+          "file_sha256": "f251d42824983a9eba0e66dc36ad048791d6259fe5238bf95b1128c80cd4221e",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s5": {
+          "file_sha256": "937a6c52c36306f91d6209b0e69af884f6b1278eaa8d5a28d9f79601d5ebc115",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s5": {
+          "file_sha256": "51231d170f9e951e692fe837bdd0d4ee2616dfd90727e592ffcf7ae3a14a3121",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s6": {
+          "file_sha256": "659f684196327b382cbcd0bfde48f30c917668ae703615d1eefc32c40b12c434",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s6": {
+          "file_sha256": "2b864dc76c6e7872925278de8789858cd807b4f1b4ec3392c7bf71c4afbac5cf",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b2-s7": {
+          "file_sha256": "8045ac846658277a766f6728bad5882874be548c3e2adc5401a696820488e799",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b2-s7": {
+          "file_sha256": "7b96c5a2dcffc6f88446a84bb2717e4bb7facba96a4e98c2e667f9114450b0e3",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s0": {
+          "file_sha256": "f94e01f9438b523597478fd495cba0b8f260af21febdf2007140b684addae7a1",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s0": {
+          "file_sha256": "67fa4772b67f7e5abf9518c343cef93fc0dde306403335450c1d3bdedda827c5",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s1": {
+          "file_sha256": "ce8f31078875f6baecb0e11b346f4dc63d835be222ef207b821e55062d6e01ca",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s1": {
+          "file_sha256": "39e73bab72df245747079f3e8609b5dda534f6c00eba6c2fbb6803b4cab89175",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s2": {
+          "file_sha256": "1e4eed733fe26819555958da49f5265fcf5cf5f70d623bfb9152e600ffeaf2d7",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s2": {
+          "file_sha256": "99a75630cc7c232987fb902c57a7ff6c4b62f54c4dc5b915ec0f0cf5e6f9afed",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s3": {
+          "file_sha256": "a3e727c7a3ca3c8876db5a6c0868776c15d1206a80e834a783c236502872ab0d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s3": {
+          "file_sha256": "48b6d875468bfbb3aa990c521978ddc42af4b47473abfb9a748879858c82f432",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s4": {
+          "file_sha256": "db4a0cdc825d62e1b68b663781eaa90fe03507c9c2bf6db69672f79da98739c7",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s4": {
+          "file_sha256": "8aea6b0b20e2ddf00290168018277fb75e7fae31a98694537666b59e62b823a6",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s5": {
+          "file_sha256": "216e2513051076139f990cb4c0077b6baccfed4c4a4e4ce4887b5e72833faf03",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s5": {
+          "file_sha256": "25f12e5e93ce1138518032d152ec8e50071172f0349c78244834f5bf9df65f9b",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s6": {
+          "file_sha256": "dcbea54ef599579d552e301e80f35692914a59a648bdf169524b209e87fb85bb",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s6": {
+          "file_sha256": "2a86a22ad4ab9daa497d750024557cd4ed7a9a06a438a9909621a7b23e2c2e4d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b2-s7": {
+          "file_sha256": "aa303f3d629ddeffc52a8830f77a5e799f7228557d0cafb1462d7dd9521649ae",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b2-s7": {
+          "file_sha256": "fb72b7a28afbcc9fc4f37f2db8cf4708d6c16797dc54f25c458a8f9c1e027aaa",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s0": {
+          "file_sha256": "7c831c3410f0e1434510a685b1f41e48ec4e2f7371abe36495f97f35db0fcba6",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s0": {
+          "file_sha256": "e425ca46e3b20ef4e98579d7a62a41d1ebbe1fa750fa135b900498fca3f4506f",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s1": {
+          "file_sha256": "98c882451ba2f273f5f6e3b2cb814affc0d8f81e48259578cb0761140068dcab",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s1": {
+          "file_sha256": "b2eac8a143a83f2d4be06e79b8d63b86ed0d9fc6c0cf10431ed8f33049a1055d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s2": {
+          "file_sha256": "197a00e2636b45827f5b254d03a1f1477ed3e7c9af9130f6a8bdbaa0783676f5",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s2": {
+          "file_sha256": "6492bc2ba079167fc9404cdcd9cb82449524b99a2b4795e2996e90ac147efa3a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s3": {
+          "file_sha256": "f6c7f5d2cb7865d0ebb670376aaed07b446982fb6eed276e7c40a7213359562a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s3": {
+          "file_sha256": "afd1d15fa72a1f5fa90d0720e48d7a446282ce4bc36977b1d90a79515e71d571",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s4": {
+          "file_sha256": "c36d728e028f9f9576d11adc758be967ff004ee6d9278ae1929fc489f52c59d7",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s4": {
+          "file_sha256": "7a4087f977c1bc9b0a3e8fa22945bd3e8f2801746285c2cc7206d541e7aec558",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s5": {
+          "file_sha256": "ad51eeb08c79e6cab5c7eb93e2ea1c3c36e00bd7b0e8a673f55ed8c9186f802f",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s5": {
+          "file_sha256": "073e43fe4ffad46ada7e9eb8004681354bb43f0c84666c662f3a2a8a40d191ba",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s6": {
+          "file_sha256": "2d9a20eafa19c0726d82c0f528093b16f9deae2494670c1b07aba9e65965e34d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s6": {
+          "file_sha256": "d8895f5d26a61e40ffe23c1c48e45b466ded18f4ea8d14300e1745086a4ea8e1",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b2-s7": {
+          "file_sha256": "5aa6d76a17f89a11fae8dc0f11aa93a38d123ccedb193ef01882ac300276ce6d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b2-s7": {
+          "file_sha256": "930a3acd740281a3789207657fb5f4846ececdf635147a0caa66da556b7ff045",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s0": {
+          "file_sha256": "0793acf3777179737d54a49c5d236e009b295ce6a2eab1e54e9f81bca3e1da91",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s0": {
+          "file_sha256": "e5f3a874e17323e0bc4a6f1aa6bffffc08032376663d7de1b0a6f4a8cda167f0",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s1": {
+          "file_sha256": "be06b953b439441dfab3a85bc97babf324aee6427be71242a6648f4fd2d7c0bb",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s1": {
+          "file_sha256": "94342e0b1d9f9d3760293060fadb68521be6299035af138f76c1909a578ebc4a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s2": {
+          "file_sha256": "06247e50e0005624bdbf527cd5e4984faabfe3046fc03a90579bbfeb43ccb448",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s2": {
+          "file_sha256": "c386543ab802b4197468ac30d340891a7d6673ba0235eff32b56b82a169ff83c",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s3": {
+          "file_sha256": "f6d8f39ae8985be463a5c54314f95f555d3b02db2ac699acb867e71547ba4a53",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s3": {
+          "file_sha256": "ac8bf862f62bccfc79c82bf267a27bbc45615cd917a0727c0f00152318194bea",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s4": {
+          "file_sha256": "e6a9edb26212c71e79fb3f5a1306c15fe20dd9b22c54bc647540b21227de9972",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s4": {
+          "file_sha256": "1335cc5f463d40296fea54ec690f6622be946e9904e968a850dd05d323c497e5",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s5": {
+          "file_sha256": "c1b4efa232da9c518043fe4fee183ad443a4ee73d5e8eb10f4d354d910e3e84b",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s5": {
+          "file_sha256": "0bb0c89bc0a5412427fed212a03b6dc133a5285396d50419d0e292bfe161d007",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s6": {
+          "file_sha256": "556dbb9c5f12ed7a58b64f8df603dd28c5e2e0be0a661f2acc5f3ff2e599848e",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s6": {
+          "file_sha256": "ab7ce3ab24e961385ed83bd403fefbb9f2cfe7fdb7c8eb9dcbbaa7633e8097b2",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b2-s7": {
+          "file_sha256": "edc6ca2a9fca0cc1e5f75518ac3cfc374bdcf0c4ca1b1c669134ff1fe6cfbf38",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b2-s7": {
+          "file_sha256": "1dc5541a0db915d211dbdcf0f1c450b75c8f8977d01b356599fc4e84279ccc65",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s7": {
+          "file_sha256": "5c7bba831546a0a863b4e64c0f11a64c86b2b78500f414bbb1ccbff537404eb8",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s7": {
+          "file_sha256": "6ab4fb2c365a704a1fe760d495e6551fd43c0ac7749d5b4e5a2ac80b1c039370",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s6": {
+          "file_sha256": "4e7bceb136f71c5a46a647baae83a06a8df6676fd6c2dc70b0984b216909d960",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s6": {
+          "file_sha256": "795e72ab5de45b03b34dcd2e5662933cf34e3b24f366d97d15855f995c1ea8b6",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s5": {
+          "file_sha256": "a65d8b018d10977da935ea830707255378a58fb67f37d3b252b7262124f3ebab",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s5": {
+          "file_sha256": "e549d15c46d475d827b4353f6f6a9e195fd5310a4a87e67dcc9ff5def8e78b4c",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s4": {
+          "file_sha256": "ff43f502004683d6113f7aedcab5ccc3294685e63047222560df1c85972f3527",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s4": {
+          "file_sha256": "6405454b5a9f2b86da0fbb1253441a9412a5f5b948ef1381258a0c72bc6f1772",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s3": {
+          "file_sha256": "76076cb4e8b84294564bf59e476c504c1d2cc12cc826272d098f9a253b202052",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s3": {
+          "file_sha256": "7e4e1ee9b5efb2ab301252a5dd88535c4fc5f292d627864524dfb9a766177dd7",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s2": {
+          "file_sha256": "be4f27f98cb9dca08f0f606cc3152205d5a2f2b91ace407d4da5995cecca269a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s2": {
+          "file_sha256": "c4108caa08755b552921ec97cf88c6e23885561c1404ad70d391d0b0b8e6700a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s1": {
+          "file_sha256": "575970e7ee5473e00b530d209f43d9ec88fdc277879d84abe22c45e897074ca5",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s1": {
+          "file_sha256": "863647f65432fba0ef37ed136a96b45a45249fe3e3f29f1dbff2e41551b3af07",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-crossed-bottom.self-b1-s0": {
+          "file_sha256": "ecf6dc066bedbfefb86664ab1b783ac809b88b2ee9c7b3ef80f2ab7f53e864aa",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k1-native-bottom.self-b1-s0": {
+          "file_sha256": "02f722274c53cb07803f908422b506cfaa28517700cf4235984a5cb67e7413a0",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s7": {
+          "file_sha256": "94ebb94f11b0050c0247868a85e3771049d108c06bcac776a6267f00e3b6d6d4",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s7": {
+          "file_sha256": "d66c577073dd9a2f38570901d5914c44930426bc0e1bb9ae139cc0b95a92686e",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s6": {
+          "file_sha256": "b0ee7331f7e76efe7f975bb68eeccc946fdb316e07eb72397dadd096865b8f3a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s6": {
+          "file_sha256": "d368730eabb9ff5bc40e14d16c1f65e909909814f7e37a38d1263391168441ae",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s5": {
+          "file_sha256": "ad70fd3509db7a8a88c18c51919ba2298efe51a19018df0d0f4248b70673f8a4",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s5": {
+          "file_sha256": "be8011815287f88766657e7817a34fb3a05b9b963c64b4885d508ffd2cdeef3c",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s4": {
+          "file_sha256": "454ab6c4716e83bb491804dc47da5c16d582f81ea5741ca1875bffd7b9b545e3",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s4": {
+          "file_sha256": "387438849e38c20b2d3cb6eb0c4fbafc3e647789521a0bcddf2d848d5935d930",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s3": {
+          "file_sha256": "975ff9c454866be0e95b4fe10f06af479d1113b261b8797fa76da99b0f1c68c7",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s3": {
+          "file_sha256": "85812da9e3e04ee1401ef65529a0d59c9b447271fb1a37d96d77c0d7a374be3e",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s2": {
+          "file_sha256": "7b83e336f182a41c5c7f07b635a348d7ed0ce31d245ab76202e16f90edcbfd61",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s2": {
+          "file_sha256": "df929b56f66d16d852621c7ed8faa71fefedfd1d2e4443ca911f0bdd04089353",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s1": {
+          "file_sha256": "b5ee9f4304ab8bc6f55d7fd8d13deb231cffb32ade185f6f1a674fdbea4793c4",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s1": {
+          "file_sha256": "327ed6d20069d93e386064aefcc32889908cdce322b10888caeefecbe6561a21",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-crossed-bottom.self-b1-s0": {
+          "file_sha256": "4c41474fa9aa1402d4ccc624a52e880ff19a789e3fa8ff2fca456b399a902132",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-5-k0-native-bottom.self-b1-s0": {
+          "file_sha256": "14b0f7ced8b11612190e2d152e582efbcc1d1e2271b40b3f7cb3ca24762f7eef",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s7": {
+          "file_sha256": "562f994779d0dcd355ba6288e38405479297594f21a5a43020456a63e26cc902",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s7": {
+          "file_sha256": "a3a5e3a9852819c19087850be2609e1a5519faca75de407df81c0a17b3d1639d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s6": {
+          "file_sha256": "cfe16c858682a9df58f0cf140d7af762f80a7cfe7bcf7d2637865ee516a54f4a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s6": {
+          "file_sha256": "1441c24ad0eb499b1b1ff9cb1655734f3eca05623c5ae915c9387d10e108c609",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s5": {
+          "file_sha256": "2be48ba74ea3a4982d1c5d42a67fbdc21c80cf44e9b8894ac776fc3d281a8775",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s5": {
+          "file_sha256": "0a20b4ea8069a300779c3f03b5639971874cc9bdf958e9f204a19514ca8d32e8",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s4": {
+          "file_sha256": "95095db8ccbd6e5bc2abfbbfcdfa368af36f65413ff7491ac008eb9b4151aa0d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s4": {
+          "file_sha256": "9cff23be45a23a6b267437ea0d33e6c41b6cc8589dfef423e9e917b947a87ae5",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s3": {
+          "file_sha256": "849c1d266c2b87518ef7a0af938f558e9991299649090b8dddb9d2a951d1d910",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s3": {
+          "file_sha256": "db1ac2050ad9053deda09221b787f030666eb1cb7839faebc584a6e172109540",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s2": {
+          "file_sha256": "f22a60477ce3bddf94e71796170383c6b4f278e935199a6542e62dd7c54704d6",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s2": {
+          "file_sha256": "89cc71bc011c03f126e7ae649033c4fcd845a4eee398019b6e27c58a833d70b0",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s1": {
+          "file_sha256": "69b1d12a4dc9bf73365abfb8bc81cde9f4c7719db415f6ca98d86cb74423db58",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s1": {
+          "file_sha256": "783f02513b7ec413d2180f56bedd6f33027f33583f6c9e5f700f991d0d4cb901",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-native-bottom.self-b1-s0": {
+          "file_sha256": "1622633b1c11770df4fed0087095e1f723cea2bd9c945c628c3b00041aae9512",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k1-crossed-bottom.self-b1-s0": {
+          "file_sha256": "0212a57f1e5d02eb420bd2e6e6a9fb789e4ada025e50597cf34cad08cb5c7222",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s7": {
+          "file_sha256": "9c60e3cc391a748b4c0ce5b240fb1a0f8688da77b79596ece437b05ddb85a0fe",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s7": {
+          "file_sha256": "ccf062ea5239cc63b2e9ae54ac1faba0f1dfa5a2a2876dbea2bd0c1ffbd9cf7c",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s6": {
+          "file_sha256": "ae1800f9a912ad134923545bd05d77f1f566a1f474e046ed9a3516cbdd807982",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s6": {
+          "file_sha256": "3719e816dad2d1aa878aad2b6973daa88205bd754eac414cb6ee1de722942102",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s5": {
+          "file_sha256": "0479f38b0e5fed31bfb7bc7d4ff1d8ef4ab09b71732b69a74b01f73c7c8670e0",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s5": {
+          "file_sha256": "6446a7482556e25d0384a3bc2362221b005a6974a033e458ed5df0195e0b62b2",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s4": {
+          "file_sha256": "f190063004ada4a4837971da8325f8c03597e59dae5b57eb03b04f90ae9206fc",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s4": {
+          "file_sha256": "932b7224293673876350ca0d6094903cbfb81ced2e93836238d2a8468652e430",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s3": {
+          "file_sha256": "667c06978f888158f1ea664122d7aefe2c4123a88de93841312777703c88c807",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s3": {
+          "file_sha256": "d6cfbc0990e4d4f50c883f155703ae8f6b0fb3addfb4083d837854f5d841985a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s2": {
+          "file_sha256": "9c2abb9b399e411ad86e4c69e8f5749abf6dd989ed279b9cdc60020995cae127",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s2": {
+          "file_sha256": "f8396ccf0a96ced5f4d36c4c0210ecef73f9dcf0ca3527d7e3addfedc76585de",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s1": {
+          "file_sha256": "ae5d27979f28eed8757017af5b5c7602b7d14939515c3d9a8e5cee8de69c00f4",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s1": {
+          "file_sha256": "bed0f91d7babfb3a0bb73aaa4d465865e30497a4cdd01576102ef5b8af323c83",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-crossed-bottom.self-b1-s0": {
+          "file_sha256": "c9b522697b7f58035be554b928bfca54f87d4a272fd2264a42d4b4656bd805fe",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "open-to-closed--drawer-heldout-4-k0-native-bottom.self-b1-s0": {
+          "file_sha256": "7054c2feae7add6a95c02c4b94917c5435d3d5c506fd5744af9a7ab026256cd5",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s0": {
+          "file_sha256": "04cefce364e57d9e8031e88cf5149394d122196068203fa51f075ebac953b49b",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s1": {
+          "file_sha256": "d01afc266d1c6952dc68248e6a21d76b13bd0cde87c48f84c9c4831dad6cddcc",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s2": {
+          "file_sha256": "71e67d8952479343db6a614cd2877a915657a4912c51782b678c21805b5c5b0d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s3": {
+          "file_sha256": "fc9ec5b2eed125d2793de07bc7d30b5128de5b29e73bbcac411b9b97312d6357",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s4": {
+          "file_sha256": "f598d528038debb7814b8748a4674eb6a32835f20a4bc85d1e453da34da7e5bf",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s5": {
+          "file_sha256": "7ab40f4be2877334bca8394c4397ac62220e26fefed7462ff5f9caccc18d711e",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s6": {
+          "file_sha256": "1096ae5217d51f653bff8182fa44a120209f1e07608268237959cca27f12181d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b2-s7": {
+          "file_sha256": "4c96dc7613d48f02192b8770f17f402e9022055576434a1511c672046b277edb",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s0": {
+          "file_sha256": "0b38f21a17814ca0fd762fbc45b981339844fc930741483845961fa045a43478",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s1": {
+          "file_sha256": "bc75e0811b65ac3d30800087e37a86dca6ac88282a2cf16180dbf256d396b60b",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s2": {
+          "file_sha256": "67f47c389374051919c3c4a1ead2f67d2fc9ce7e762da273ef1edf35a1d5fc8e",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s3": {
+          "file_sha256": "66d88ae436b676eadd209015586eb162d2f5940dfa6a33dde62ac804c88b9e44",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s4": {
+          "file_sha256": "64af8ce651966e70a0dcaae720bee5819f858fb536902a636fdd06392ba18070",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s5": {
+          "file_sha256": "b44cbe3a02719863da04ca7bbf198f8d7ffcedf645542cc6bb261e80158d1462",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s6": {
+          "file_sha256": "f68d3d99a7de2542388d4e3ae40c3614e9d1e093b3aff3f43d19cdec5767f2ab",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b2-s7": {
+          "file_sha256": "2561a93b408ea85f126baf0575a2f4aa636a7697e148fae1028d84a1058afd69",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s0": {
+          "file_sha256": "2bdd45a06b62a4354a924676ed5aa699f60342c15ebeb006756418dbcd03928a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s1": {
+          "file_sha256": "a3cc13f7df748121ab7c02458fc67e4bc3595b99ce6bc96ebb3ed64b637bda6d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s2": {
+          "file_sha256": "7e4d14fab003f8680a86bd6cf0b0c0a8d13da46e1c09792a60ac6bc001507b26",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s3": {
+          "file_sha256": "d6dcc81b3ae530b6ba78f211ac850942029e445948548547c6606d8dec4fdc7a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s4": {
+          "file_sha256": "d56b200847e31df39bc5a49956d6357a64eb62432efdae36d3dad762d8a52d78",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s5": {
+          "file_sha256": "f66c21d439b6ea8d172d193a763c876e07fd58a1eac7fd207a84d92152d6dec0",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s6": {
+          "file_sha256": "19d13176696e54028d0a9366ca1c74343a85d54ff09a49abc34a9c966196c0a5",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b2-s7": {
+          "file_sha256": "631381ede4e9acf231a1820f20884226e64b94003765d7179c0567c1a8019451",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s0": {
+          "file_sha256": "423753cdbf6dd05d550b286822f519272c57b0245a79e4984832bd7123205bd1",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s1": {
+          "file_sha256": "299e4d50a73cc17d09cb382f3d8dff39acdc166a2d7bddcb69560966b296e414",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s2": {
+          "file_sha256": "20cabbc820be0fca524f303ba000fc896c37f293f2e5c357dc4af3a6b2c56c54",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s3": {
+          "file_sha256": "4598fa287fd3e284fe45c0776a862d4a8987d818e52fad2e3311fada88beb753",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s4": {
+          "file_sha256": "9c933ad9f952e03acfc36d1bca7696d4ad4ad79dcb24dde31f138f1c7680adb5",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s5": {
+          "file_sha256": "2caf9331fdd0ff9f55ff62878e8000aa8e26849ed2d75e56e78ca6e454c95686",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s6": {
+          "file_sha256": "17fa4ac9d01ed01b725db3af4ba6856118ffb3a3a5d3c4fe199ac594ec18d06e",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b2-s7": {
+          "file_sha256": "3bfa8b03b2fb01a7d019e5800703a82c01c80c283906b5ba66ba24a41aaa1743",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s0": {
+          "file_sha256": "45ea06dcc82590641cd97d2261c0b603e0de8be511c13125c3936e567dbc9f81",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s1": {
+          "file_sha256": "bb1b3b5296149c61e87b4b8dc8d188e396e4794ea8e044e2e8f348ca18aeec46",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s2": {
+          "file_sha256": "740c8fa0b9e4bbfc0d13e4b8c70dd9cfb194f89ed5dedc406247644cb6cf7151",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s3": {
+          "file_sha256": "69a86acb3533882eb481d5e4011e80cf1b33b2f0e2a98168549ab2b9f53992b3",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s4": {
+          "file_sha256": "cbeaa818324342fdbf47a123c0c9d0df86fc68ac1ca7817db008c99daf490dbe",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s5": {
+          "file_sha256": "a2d252cc50cdd7f8502c8a70dc9b1adda0f4eb8dc479d01f3504542d3e2aa647",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s6": {
+          "file_sha256": "b5a68297b8f9bd32df7a15fed6e98a8b47d34e160242164568c3a67a332257c1",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b2-s7": {
+          "file_sha256": "3e19092fba725e1828b27c387541b1853014a442497bbf78d70d97cd80b9e188",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s0": {
+          "file_sha256": "ccbe1c93c2ad0d3ebd99a72efaeb5eab7e64cfabf3e1cafb183b84ce923418f0",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s1": {
+          "file_sha256": "c9650b85958bc0e87921d1648552f44fde7667861b12540e7ff0c8c16bf0bc12",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s2": {
+          "file_sha256": "bb406e324f111ba4a9623c7e00364984b010c4cef2a5237c6e0102d9a550bf82",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s3": {
+          "file_sha256": "4008f4fa13667bc047b327e89b0abc8d8bbc7f86e671ece19e5decc897e76bea",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s4": {
+          "file_sha256": "177fe7ec84f4e12407b34a6533627f0400af9e57901e64eb85d0e1374abf2aa4",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s5": {
+          "file_sha256": "ce61d7dc34dee5cf3a1fe82af91bb990d00d6f08128531549400afa53f898f38",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s6": {
+          "file_sha256": "a4793190282fa3f49e74da8d9c25b47991f5574229d14dc81e82e06a96369b15",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b2-s7": {
+          "file_sha256": "1dbc037c11f00ff4ed4e00647c1a69a06bc0245e84b25eb0eee707f62b874786",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s0": {
+          "file_sha256": "1516a9e922c0debc4498110b48360838154c87c6deb7bed87d95d9991fa36ca8",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s1": {
+          "file_sha256": "d1505bc4988e5e5a982e81ab6dac2efd5345d10370c9b7498683f49ce8d6517d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s2": {
+          "file_sha256": "249eb36029b8817beb6830ff61cf2808a787e125db25beb7c6fdf7bae7bf971e",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s3": {
+          "file_sha256": "4ee78c46a4a6faa61dc351dedaa10c3ccc26c89c9125ea8ed11398cf5a99ae1d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s4": {
+          "file_sha256": "523ca21f904c6cca8c4f60f69db6e3b6b563dde2f825b206ca17a2d766fbd23b",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s5": {
+          "file_sha256": "78b45c00eb6c649baf651a1d1469ac0e444f4eebfdfde57ce94cc2d20ef57e68",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s6": {
+          "file_sha256": "dc6e62a6886842a507c27ed57afe84a07013ffee44a2ae4f05c96b1c2dedb475",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b2-s7": {
+          "file_sha256": "f140732bcf568f917fab05f18d08ec7de8cc487a73fe29e7c3acf6420534d2ec",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s0": {
+          "file_sha256": "61c5704f09038d8808b5d43577e716a7f0b9588cce52ce771187eb643229939c",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s1": {
+          "file_sha256": "e3d2a8c9bcd82053451aeeee74c79e3727c4e99b307735fff6fcb8e73a28c425",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s2": {
+          "file_sha256": "facd9ed5606f201433673854ad6d01d2bba670ce91b0d1869cf89d68169c03a7",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s3": {
+          "file_sha256": "06565150e6ef0d19ba7f325f86c7cf66d907930203355edfcb373cc4ef92ec44",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s4": {
+          "file_sha256": "98c8da362ccb5a4dd90042865c17485d1854c03888493c7d8eb3f9a20af383b5",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s5": {
+          "file_sha256": "e5a4af5ad1e47c434133714ab9ffd4a527e97a2dde956d6c9498f17f3cb45fbd",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s6": {
+          "file_sha256": "e88e40e65c2be70775c42b63790c1ef182a3e4091a1d5d2b4f426d7abfcd8c04",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b2-s7": {
+          "file_sha256": "3c9007848310610f9923ac00ad29d8cd7cbc9df5e200d353e953e67861d7ed9c",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s7": {
+          "file_sha256": "1d1ab782b8618728699d7886e63342d60c7ab04296e795fc515e4f1358e94c43",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s6": {
+          "file_sha256": "d6b9f8b1f192cb31fe63896b585ba65fa61ecc8996661806824ced55c140aeb0",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s5": {
+          "file_sha256": "741c3ad264d01456cbe3e4e0762c275eb293ebe89a69d93a4a5bcf448e0e601a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s4": {
+          "file_sha256": "fbf655b2b94e7994996706cf1bdb2f14a47be66445ae102e1ab4ca3892676b33",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s3": {
+          "file_sha256": "d4415bf917c4e1560a7adf0d2592ccb03e26d757bb4d81e70e176d55ded2731a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s2": {
+          "file_sha256": "915a23dc93f0c6bcf19291c7b348fd85b87e47504d796802db4dd8815b4fd271",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s1": {
+          "file_sha256": "181c88cb311c1666b4f01d8ac31b7f466b8a35b2403324986f7af84b68a36943",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-crossed-closed-b1-s0": {
+          "file_sha256": "e353319d46ec0da03f91c62b6c04c224e5dd265335927b23adb8641207e5c2b4",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s7": {
+          "file_sha256": "19602c70fbaca473e0f21796658f1eb7692895e63f6b6961a96bd9c6b52ab4f2",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s6": {
+          "file_sha256": "5542cdd86e6408f0486e64059f434be7577872f83c7c2328c9fdb673668b7e16",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s5": {
+          "file_sha256": "faf904e7f6e4a9d74a3298d4a825fe04dca5c418a46d92902d6b019978e6aac8",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s4": {
+          "file_sha256": "8efe7eb03e4910f37982c79428360a54a59df73554cd76f2bf9705b52fd1ed3d",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s3": {
+          "file_sha256": "7a178745f42df3c5ba4b77313f00fb277c82dac792a3456ebf70658fc8f3b188",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s2": {
+          "file_sha256": "68b6f5f72b1d01244ca4bb14d3af71fabce527e4d2df70347e68a47d2f1a7ad6",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s1": {
+          "file_sha256": "12d934b59b4ec7620f871d04b4bfb5c5789d70a285cf0474e592a7074176181e",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k1-native-closed-b1-s0": {
+          "file_sha256": "44f3590ea06a268e0c887c8afd9d182c0192593a5eed9f7e2c6de70b311fa93a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s7": {
+          "file_sha256": "0f1ab206eefaab914f7963bc511dc78f4a1a9219659d845b9d2a71a99e5765e9",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s6": {
+          "file_sha256": "36c3d1c15dc25fc1df351e0b722c48fa4fe4828cf7991bb4f6e0daccda3d4339",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s5": {
+          "file_sha256": "23560375324951d234722c1e14271c41a50a1a4f34da67b48c1007d4b96c623b",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s4": {
+          "file_sha256": "909cf1cc5826279d238dda29776f99768fe015ae290442216e0338865288ee2a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s3": {
+          "file_sha256": "09edc3b9b4b4ace1922c436ff588270c89e99f73918d1e10727836f98e94bf86",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s2": {
+          "file_sha256": "c4ffee7ba23bb3b97412b2d007d1d3f5ee3d2c89ec9482d3259179ee134c423f",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s1": {
+          "file_sha256": "6cf02882a6cc8d34b446fbb69d55ea69c9a377215e534b8e661c8f458534ed9a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-crossed-closed-b1-s0": {
+          "file_sha256": "bc9f9c8cd8a7d35a65bba9d6ca4a6095d83cd23a22ddd845cf50c70f9deaa28c",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s7": {
+          "file_sha256": "fc0d141371793e7a4c52fcd0834e159bb5748ae51a168ebedf978ceed86c7f0f",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s6": {
+          "file_sha256": "986886e44cb43ec9fad7f106f445ced2ea11672a75e7958b180136be97419a56",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s5": {
+          "file_sha256": "7ab7ff40f9c51eeb6f8b1e831e909522d2b66d020cd7f929a5cf04cf62141754",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s4": {
+          "file_sha256": "12c896d52134176f7e8c42a1c878fa986e328271fcab2e5ca42a0462be8833bc",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s3": {
+          "file_sha256": "59ffa73339882d78697a63b0559551d1f1fa395e2139ff1c3ccd1eafa7d4cb21",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s2": {
+          "file_sha256": "ff7af4e7eb1535f6c06d5ee813379142fb3135c1911e01516e61969e050238e4",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s1": {
+          "file_sha256": "b1b78a053a3d5ec21068103cbb849eecae0a95c5d1aa865444baaf8261ce0bb1",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-5-k0-native-closed-b1-s0": {
+          "file_sha256": "6594e8c189c00937f674f42a2b66d6a43039b0bed46157775938e8667e697688",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s7": {
+          "file_sha256": "5115ea4ce6917662138401b475abd7d5b7cb6683d457e5a35101a0f69a8be96c",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s6": {
+          "file_sha256": "75851115b79e982e6b368860297a7b5364725ff6bde14fde949424f30140e9ad",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s5": {
+          "file_sha256": "f09731bf31537f2e0cb863403cb86c6b5cf90fdfa2b75379b27d8a50d05e4fe3",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s4": {
+          "file_sha256": "54049c2beb4e27fbb96f43eb3334e1a887fa1f2954832ea1bb1a33af7610e7ad",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s3": {
+          "file_sha256": "b68659fa33dab66f1d7801d8faaf66a9578eb9e7c881ad4e913ebe0e27f45b58",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s2": {
+          "file_sha256": "5164a4986dc5cc8b3a0989f790dd24c3b59d182df9980efac0967ff4e00a4f94",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s1": {
+          "file_sha256": "37bff9a12b13b86429f2ace3af0d300a72462efbd24901028ef26801a349cd99",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-crossed-closed-b1-s0": {
+          "file_sha256": "4614bd099acfed9ca95b01b598c7097862a0374458f50285839971d910039431",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s7": {
+          "file_sha256": "48bf07779b17f67f0046ba6b23714dd6101d6f89ef747c1dfa5ba69e78aa3623",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s6": {
+          "file_sha256": "7787834c01edcd31d27304243c86f8e72a65438134348cf569e39f687a5e8c51",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s5": {
+          "file_sha256": "69a840e89f54ede2428da9cb793d5df5236df921db91cc968dfc5427da04086f",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s4": {
+          "file_sha256": "8ac820b0e978d1558c1b130d440a30867572325f6420799ea2b165ee2f678702",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s3": {
+          "file_sha256": "cc0aff945aa8657e8d98fb43f65d56146a3b0bcfacc9a6c9d15f9ff92fecaacb",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s2": {
+          "file_sha256": "f959544e446e9f8e417099548d8912fbd3be54d55f6a1b9d8acfc99f4c8cfc02",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s1": {
+          "file_sha256": "b5e442cfbf8b9594f222221e87642aef257801769d3fe819106ab26abfd8463c",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k1-native-closed-b1-s0": {
+          "file_sha256": "f07a5030c64fb6ba55f9e27706c0f11c6c319542fc7855cc3d930ea98dbd4447",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s7": {
+          "file_sha256": "4931a6abc5c81c132da238dfa97fbde24a4ddf86a068171033551479649283ca",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s6": {
+          "file_sha256": "447272dad4696c52aa2ac5e28c2ce01de2b34ea9c814118c40d3ca6e2f4f729f",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s5": {
+          "file_sha256": "6325229529680adc9729fa78c08823f483d0ab5be097bb41be38f1a56aba40c6",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s4": {
+          "file_sha256": "09f0ff269d625965b6238fcda8d862956da5a90399ed1907b83b9c0bd74a5b31",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s3": {
+          "file_sha256": "2154648e9952c13c530fa9ee83d84f34368756ea12dabbfcf192bf999fbb4ddb",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s2": {
+          "file_sha256": "1d4752849dca81ead1642fa10fcc0b31db32e1d010d82f9f02b5d0cbd2f92457",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s1": {
+          "file_sha256": "2f05d1247fc039ee9f7062cddb3ccfa8f002c21c583ced1b3df494c3d8d0ff7a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-crossed-closed-b1-s0": {
+          "file_sha256": "4cecc19478328bad92019524b66fb22cc16e83a9b244541c2442d4000e2e391a",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s7": {
+          "file_sha256": "b1adea9954feeaf25563f54880d38639e42b77fd379662c0c23766dc6e040380",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s6": {
+          "file_sha256": "803262b32e5814330dff95228b941d08707e33081a44bb14d6b7cb4876bf34f3",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s5": {
+          "file_sha256": "3b5b95569233c670d5b6b2ed7fe6550c79632b010af6f9f46132bd95b4ab9721",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s4": {
+          "file_sha256": "fbdd6093e41f2ca3dcb0b1709cc09d333e4bc2f83b76575573c557a200bf2c28",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s3": {
+          "file_sha256": "4899e3f37420869d8f12bafc94d5aa8abe80acc48efad683a74cad55ec80345b",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s2": {
+          "file_sha256": "3690a5979dcfbc32fea7efd76d39670bef3aa6ed42b989c4e6ba701b8beda0e6",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s1": {
+          "file_sha256": "44f5c7d5fa4d977b14ba841b7400ba6f7dfaad0fdbca191a6c96b70c2215ef38",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        },
+        "closed-to-open--drawer-heldout-4-k0-native-closed-b1-s0": {
+          "file_sha256": "45eeca7b6619e80a790f2f133c99d47bd692b95b87e2ded551b67a166a456aa1",
+          "native_rgb_changed": false,
+          "cross_rgb_changed": false
+        }
+      },
+      "closed": "2026-12-02T01:53:28.480034+00:00"
+    },
+    "preparation": {
+      "closed/drawer-heldout-4-k0/native": {
+        "physics": "8569b2cf1a784e10b2e9c74df4752c871049a1472f8535522da04ffd0b8058a6",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "closed/drawer-heldout-4-k0/crossed": {
+        "physics": "812b927d02a31c919580c8ad2de992278e96944d6f0f0b4a8760e6678be714fc",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "closed/drawer-heldout-4-k1/native": {
+        "physics": "5e2d6c97a2abf16e2da9281ab617662b16defe3b0c7580d6b4cb8aa79fea7a1e",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "closed/drawer-heldout-4-k1/crossed": {
+        "physics": "234db220633d85a90ee1b3809f8caff065b8f8891529e6297dbf939d14659eef",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "closed/drawer-heldout-5-k0/native": {
+        "physics": "e1c4696c8a2e27c9cd8b7d961dcabc6a08431bfbe6173d44affcc3ab1ee2f44d",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "closed/drawer-heldout-5-k0/crossed": {
+        "physics": "507ad6caf44fe85990c508f7a1f66ffd5c079e4a33c6ac9b3c99a94f746653a2",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "closed/drawer-heldout-5-k1/native": {
+        "physics": "d71ec879f9ece43ece86ccb2b69798bf510aa9f0dd3819f86dfa0693cc3c32fd",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "closed/drawer-heldout-5-k1/crossed": {
+        "physics": "afcff0a7b001f24a2e2c0bdcfaf6dea1fdc0380504202695f46d3c4a83465735",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "open/drawer-heldout-4-k0/native": {
+        "physics": "224ba94154e43919a55d4dface298a861516ed9fb8243dc57da802afdd3a8c9e",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "open/drawer-heldout-4-k0/crossed": {
+        "physics": "6797b5470ed6ff9abb9c89e16edd286841ef017fe51b7f355543142cbefa27c7",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "open/drawer-heldout-4-k1/native": {
+        "physics": "c831ca2b962ed76b4986c5d8d9bfec84ab3b8971ae907e2b346cd15aa930a66e",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "open/drawer-heldout-4-k1/crossed": {
+        "physics": "9086222cdd6fdae47a59c9e88c36755868ce4de9f40236427b970d770eadb777",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "open/drawer-heldout-5-k0/native": {
+        "physics": "d0f673bd00934b1a4458154b597f0f66913f8a4626d158ace13d49f19522e8f3",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "open/drawer-heldout-5-k0/crossed": {
+        "physics": "190bc9afd00a35e684a2704aa1913d41b7b9ae9c6697e4b36359a06744c502a2",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "open/drawer-heldout-5-k1/native": {
+        "physics": "1186e8d8f975e53b8142ba5b1fb86c61eacf171d3f61298b87263746d1565a0a",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      },
+      "open/drawer-heldout-5-k1/crossed": {
+        "physics": "bfef084ca9c62a1d7d6c7626582507e0c3d17d2ce6df58c28ebdcd77ad19efc5",
+        "first_rgb_changed": false,
+        "native_controller": true,
+        "stationary_controls": 20,
+        "renderer": "NVIDIA GeForce RTX 5090/PCIe/SSE2"
+      }
+    }
+  }
+}

@@ -1,5 +1,62 @@
 # LIBERO 서랍 실험 재현
 
+<a id="drawer-command-cross"></a>
+
+## 저장 명령을 닫힘·개방 장면 사이에 교차 재생
+
+[기본 능력 대조](#drawer-basic-control)의 준비된 닫힘 128경로와 [새 배치 일정 검증](#drawer-heldout-timing)의 실제 폭 영상 128경로를 사용한다. 각 경로의 정책 명령 540개를 원래 장면에서 먼저 재현한 뒤 반대 장면에 그대로 실행한다. 총 256개 교차 경로와 256개 원래 장면 대조이며, 새 정책 추론은 0회다. 원래 물체·팔의 두 시작 상태는 포함하지 않는다. 성공·실패 모두 배정하고 배치·위치·시드·명령을 교체하지 않는다. [수집 전 설계와 부모 파일 해시](./drawer/drawer_command_cross.json) · [배정·복원·실행](./drawer_command_cross.py)
+
+네 복귀 자세 × 두 그리퍼 위치에서 닫힘·개방 8쌍을 비교했다. 모든 쌍의 팔·물체·준비 명령·고유감각과 서랍을 바꾸기 전 물리 상태가 같았다. 바꾼 뒤의 전체 적분 상태에서는 아래 서랍 위치에 해당하는 40번 항목 하나만 달랐고, 개방 폭은 159.931–159.963 mm였다. 16개 출발 상태를 새 프로세스에서 복원해 테이블 지지·빈 서랍·로봇 및 서랍 간섭 없음·원래 제어기 복원·기존 20회 정지 궤적을 검사했다. 첫 영상 차이는 없었다. 원래 물체 위치에서 서랍을 열면 생기는 간섭을 피하기 위한 기존 보정은 양쪽에 똑같이 유지했다. 닫힘·개방은 초기 상태 설정이며 로봇의 실제 닫기 동작이나 비용을 측정하지 않는다.
+
+20 Hz에서 서랍 열기 이력 160회와 팔 복귀 60회를 복원하고 저장 명령 540회를 실행한다. 15/30초 판정에는 복귀 3초가 포함되고 앞선 서랍 열기 8초는 제외된다. 상단 지지·해제는 마지막 그릇–위 서랍 접촉과 직전 20회 제어 동안 상단 점유·그리퍼 비접촉을 요구한다. 성공으로 조기 종료하지 않는다. 카메라는 각 복원 직후 한 번 진단용으로 렌더하며, 이후에는 저장 명령을 그대로 실행한다. 원래 장면 대조는 기존 108개 질의 시점의 물리 상태, 모든 제어 뒤 측정 행과 최종 상태 해시를 확인한다. 이 과정의 렌더는 새 정책 입력이나 질의가 아니다.
+
+로컬 endpoint `unix:///var/run/docker.sock`, daemon `hlab`, linux/amd64, 24 CPU·67,038,052,352바이트 메모리와 RTX 5090·드라이버 580.178.04를 확인했다. 기존 revision 이미지에서 MuJoCo 3.2.3·robosuite 1.4.1, ReSteer·openpi 커밋과 체크포인트 파일 17개를 재검산했다. 설치된 정책 환경은 Python 3.11.13·JAX 0.5.3·CUDA runtime 12.6.77이며 이번에는 모델을 불러오지 않는다. 주요 실행·분석 소스 101개를 수집 전에 고정했고 기존 공용 분석 의존성 9개도 `dependency_sources.json`과 보관본의 `sources/`에 남겼다. 시뮬레이션·집계·그림 생성은 모두 Docker에서 실행한다.
+
+원래 정책의 수신 기록 27,648건과 모든 저장 제어를 대조했다. 원시 좌표·영역·접촉 쌍에서 독립적으로 계산한 도착 칸, 15/30초 점유·지지·해제, 이후 이탈·재접촉이 기존 판정식과 모두 일치했다. 256개 원래 장면 대조와 256개 교차 경로의 수집은 11.27분, 압축을 풀고 순서를 뒤집은 같은 재생은 11.34분 걸렸다. 각 회차에서 앞선 열기 81,920개·팔 복귀 30,720개·저장 명령 276,480개 제어를 실행했다. 모든 원래 장면의 질의 시점 물리 상태·제어 뒤 측정·최종 상태가 과거 수집본과 같았고, 교차 경로도 원본·보관본 사이에 모든 측정 행·108개 시점 상태 해시·최종 상태가 일치했다. 총 1,024회 물리 실행은 256개 명령열의 재현 검사이며 독립 표본 수가 아니다. [판정과 경로별 대응](./results/2026-12-02-drawer-command-cross/verification.json)
+
+원본·보관본의 각 회차에서 512회 경로 복원 직후의 진단 영상은 해당 준비 참조와 모두 같았다. 별도로 재검사한 준비 16상태도 두 회차 모두 물리 상태·기존 정지 궤적이 같았고 첫 영상 차이는 없었다. 명령 실행 중에는 카메라 영상을 다시 수집하지 않았으므로 중간 프레임의 픽셀 재현까지 검사한 결과는 아니다. [실행 순서·시간·원래 장면 대조·보관본 반복·준비 복원](./results/2026-12-02-drawer-command-cross/physical_replay.json) · [해시](./results/2026-12-02-drawer-command-cross/SHA256SUMS)
+
+결과 폴더와 부모 결과 폴더를 저장소의 원래 상대 위치에 두고 검산한다. 보관본은 새 원시 기하·명령·소스·복원 증거를 담고, 원래 수신 기록과 명령은 해시로 고정한 부모 보관본을 다시 읽는다.
+
+```sh
+recipe='work/research_topics/instruction_revision/재현 방법'
+packet=$(cd "$recipe" && pwd)
+archive="$packet/results/2026-12-02-drawer-command-cross"
+(cd "$archive" && sha256sum -c SHA256SUMS)
+docker run --rm --pull never --network none -e PYTHONDONTWRITEBYTECODE=1 \
+  -v "$packet:/packet:ro" -v "$archive:/trial:ro" \
+  --entrypoint /opt/resteer/.venv/bin/python paper-revision-p0:7329c159 \
+  /packet/drawer_command_cross_report.py /trial verify
+```
+
+<details>
+<summary>새 복원·교차 재생부터 보관·반복 검산까지</summary>
+
+```sh
+run_dir=$(mktemp -d)
+sh "$packet/drawer_command_cross.sh" "$run_dir/study"
+simcheck() {
+  docker run --rm --pull never --network none --gpus device=0 --shm-size 2g \
+    -e PYTHONDONTWRITEBYTECODE=1 -e PYTHONPATH=/packet -e MUJOCO_EGL_DEVICE_ID=0 \
+    -e OPENBLAS_NUM_THREADS=1 -e OMP_NUM_THREADS=1 \
+    -v "$packet:/packet:ro" -v "$run_dir:/runs" \
+    --entrypoint /opt/resteer/.venv/bin/python paper-revision-p0:7329c159 "$@"
+}
+simcheck /packet/drawer_command_cross_report.py /runs/study score
+simcheck /packet/drawer_command_cross_report.py /runs/study pack /runs/result
+docker run --rm --pull never --network none \
+  -v "$packet:/packet:ro" -v "$run_dir:/runs" \
+  --entrypoint /bin/sh paper-feedback-p0:6013881b0df1d40e -ec '
+  python3 /packet/plot_drawer_command_cross.py /runs/result/verification.json /runs/result/drawer_command_cross.png
+  cd /runs/result
+  sha256sum drawer_command_cross.png physical_replay.json study.tar.xz verification.json > SHA256SUMS'
+simcheck /packet/drawer_command_cross_report.py /runs/result verify
+```
+
+`pack`은 압축을 푼 뒤 순서를 뒤집고 모든 원래 장면·교차 경로와 16개 준비 상태를 새 환경에서 재생한다. 공개 보관본만 다시 실행하려면 위 `simcheck` 환경에서 `drawer_command_cross_report.py <결과 폴더> replay <새 출력 JSON>`을 사용한다. 명령열 고정 비교는 해당 장면의 물리적 실행 가능성 검사이며, 새 정책의 성공률이나 실제 닫기 전략의 효과가 아니다.
+
+</details>
+
 <a id="drawer-basic-control"></a>
 
 ## 원래 상태와 준비된 닫힌 서랍 상태의 기본 수납 대조

@@ -1,15 +1,15 @@
 # PaperReview
 
-로봇의 관측·제어·접촉·복구를 연결해 문헌을 비교하고, 연구 질문을 실제 정책 행동으로 검증한다. `research1`에서는 **위 칸에 그릇을 넣으라는 지시에서, 다른 서랍의 개방 폭을 어느 카메라에 언제 보여주면 첫 접촉과 수납 위치가 바뀌는가**를 조사한다.
+로봇의 관측·제어·접촉·복구를 연결해 문헌을 비교하고, 연구 질문을 실제 정책 행동으로 검증한다. `research1`에는 **같은 위 칸 수납 지시에서 서랍 상태와 카메라 관측이 접근·수납에 미치는 영향**을 조사한 결과와 Docker 재현 자료를 모았다.
 
 ## 최근 실험
 
-공식 배치 4·5에서 영상 교환 없이 기본 수납 능력 **160경로**를 검증했다. 원래 시작 상태의 30초 위 칸 점유·지지·해제는 **32/32·26/32**, 물체 보정과 팔 복귀를 유지하고 서랍을 닫은 상태는 **125/128·95/128**이었다. 상단에 넣는 행동은 가능했지만 배치·위치·모델 실행별 사전 기준은 모두 통과하지 못했다. 특히 배치 5는 원래 상태에서도 놓은 그릇에 다시 접촉하며 완료율이 달라졌다. 영상 일정과 학습 확대는 보류하고, 저장 명령의 교차 재생으로 새 장면의 물리적 수납 가능 범위를 마무리한다. [기본 능력과 해석 범위](./work/research_topics/instruction_revision/내용/README.md#drawer-basic-control) · [결과 그림](./work/research_topics/instruction_revision/재현%20방법/results/2026-12-02-drawer-basic-control/drawer_basic_control.png)
+배치 4·5의 저장 명령 **256개를 닫힘·개방 장면 사이에 교차 재생**했다. 닫힌 장면에서 완료한 명령 95개 중 **94개가 열린 장면에서도 지지·해제를 유지**했다. 전체 닫힘 출처 128경로의 상단 점유·완료는 124/128·94/128이었다. 반대로 개방 출처 명령 128개는 닫힌 장면에서 모두 미수납으로 끝났다. 관측에 따라 선택한 행동과 물리적 실행 가능성을 구분하는 근거를 남기고 **현 서랍 진단을 마감했다.** 추가 영상 일정 탐색·본격 학습 확대는 보류한다. [최종 판단과 한계](./work/research_topics/instruction_revision/내용/README.md#drawer-conclusion) · [교차 재생 결과](./work/research_topics/instruction_revision/내용/README.md#drawer-command-cross) · [그림](./work/research_topics/instruction_revision/재현%20방법/results/2026-12-02-drawer-command-cross/drawer_command_cross.png)
 
 | 하려는 일 | 시작점 |
 |---|---|
-| 측정값을 검산하거나 같은 실험 실행 | [로컬 Docker 재현](./work/research_topics/instruction_revision/재현%20방법/README.md#drawer-basic-control) |
-| 후속 실험의 대조 조건 확인 | [다음 작업](./TODO.md) |
+| 측정값을 검산하거나 같은 실험 실행 | [로컬 Docker 재현](./work/research_topics/instruction_revision/재현%20방법/README.md#drawer-command-cross) |
+| 다음 검토와 연구 재개 조건 확인 | [다음 작업](./TODO.md) · [종료·보류 결과](./work/research_topics/RESULTS.md) |
 | 1,260편의 논문 검색 | [분야별 목록](./PAPER.md) · [태그·별칭 색인](./research/REGISTRY_INDEX.csv) |
 | 정독 순서·기록·분야별 비교 | [논문 읽기](./research/README.md) · [7개 분야의 합성](./synthesis/README.md) |
 | 원문 확인 범위와 등록 기준 확인 | [원문 감사](./research/SOURCE_AUDIT.md) · [등록 근거](./work/update/REGISTRY.md) · [전체 통계](./research/REGISTRY_STATS.md) |

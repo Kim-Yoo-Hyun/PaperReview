@@ -1,0 +1,38 @@
+{
+  "question": "Do complete stored commands remain physically executable when only the non-target bottom drawer opening changes?",
+  "sources": {
+    "closed": {
+      "folder": "results/2026-12-02-drawer-basic-control",
+      "sha256": {
+        "model-1.tar.xz": "ec91f47761b5d3266642227b5f52d971a4cb4950c08ecc90e4f46c1b25923c18",
+        "model-2.tar.xz": "e6b6b7e37eae8ca44d589f45bb571927a497ca5fc7ae222f29e4fb1a7722eda9",
+        "verification.json": "dbedd19d5697b4544d865f8075e775246e6dae8929526e12bcab3f0f4c1f8749"
+      }
+    },
+    "open": {
+      "folder": "results/2026-12-01-drawer-heldout-timing",
+      "sha256": {
+        "model-1.tar.xz": "2a229b7d68a8bbacf2e56222cca8401ce68bce099701e511c966372ffd2f7e6a",
+        "model-2.tar.xz": "9ce9c31764cc821455080fe07fe07c8940aa41a418894e6d5ca360ccf7cfd091",
+        "verification.json": "3192f9fc8360ab50542a18ea0b1dc8907017ad1d854ce3cb1ad4bfbcfff12bf5"
+      }
+    }
+  },
+  "image": "sha256:9ca0e14cfe436930629c15681c49e8a044b73d327ee097ee8eaf780f5d7be7a7",
+  "checkpoint_manifest_sha256": "3f7c1e54c7ddcac70682ab9a98470f4e2fb76cb8a9ee2c972500b0faf99cab19",
+  "layouts": [4, 5],
+  "positions": ["native", "crossed"],
+  "source_blocks": [1, 2],
+  "source_seeds": [0, 1, 2, 3, 4, 5, 6, 7],
+  "cross_paths": 256,
+  "same_scene_controls": 256,
+  "prefix_controls": 160,
+  "lead_controls": 60,
+  "command_controls": 540,
+  "control_hz": 20,
+  "policy_calls": 0,
+  "qualification": "Restore all 16 closed/open starts before collection. Require identical arm, objects, common prefix, return controls, proprioception and controller; only one bottom-slide qpos entry may differ. Recheck support, no robot/slide obstruction, empty drawers, frozen 20-control stationary trace and existing source qualification. Preserve failures and stop rather than replacing starts.",
+  "execution": "Use all 128 prepared closed source paths and all 128 actual-width self-view paths, including failures. First reconstruct each command stream in its source scene, then replay all 540 commands unchanged in the opposite scene. Reconstruct source query-time physics and every measured control row; observe native cameras only once at each handoff as a diagnostic, with no policy inference. Repeat the complete raw and archived experiment with fresh environments; reverse path order for the archived pass.",
+  "outcomes": "Use the unchanged 15/30-second occupancy and endpoint contact plus preceding 20-control occupancy/release criteria, including 3-second return and excluding 8-second opening prefix. Count task contact, destination, exits and recontact; report layout, tool position and source model load. Count source-to-target retention with all 128 paths and separately the 95 originally successful closed paths. No early stopping or success filtering.",
+  "interpretation": "A same-command physical counterfactual is paired within one recorded command stream. Different source model loads and the open/closed policy cohorts are not paired inference trials. A successful cross replay establishes executable examples under this simulator; failed transfer does not establish physical impossibility. Preserve correlated sample units, preparation interventions and one-checkpoint scope. End the current drawer diagnostic without further timing search or training expansion."
+}
