@@ -1,0 +1,73 @@
+{
+  "compression_episodes": 0,
+  "cpu_observation_action_link": true,
+  "expert_smoke": {
+    "native_success": false,
+    "plan_success": false,
+    "seed": 100006,
+    "status": "completed"
+  },
+  "gates": {
+    "fp_gate": {
+      "controller_failures": 0,
+      "elapsed_s": 165.58280444145203,
+      "episodes": 30,
+      "gate_passed": false,
+      "physics_steps": 108842,
+      "recorded_chunks": 239,
+      "reset_substitutions": 0,
+      "successes": 1
+    },
+    "fp_gate-rl": {
+      "controller_failures": 0,
+      "elapsed_s": 139.74636244773865,
+      "episodes": 30,
+      "gate_passed": false,
+      "physics_steps": 73828,
+      "recorded_chunks": 151,
+      "reset_substitutions": 0,
+      "successes": 18
+    }
+  },
+  "gpu_smoke": {
+    "chunks": 8,
+    "controller_failures": 0,
+    "episodes": 1,
+    "physics_steps": 3640,
+    "successes": 0
+  },
+  "limits": [
+    "Smoke episodes are excluded from the declared 30-seed gate.",
+    "Official seed lists are expert-filtered; no unfiltered-reset claim.",
+    "No PTQ, speedup, energy or memory-saving result is claimed.",
+    "The MPLib expert failed on the smoke seed; its old expert-filter tag is not a present feasibility certificate."
+  ],
+  "loaded_oidn_libraries": [
+    "/opt/venv/openvla-oft/lib/python3.11/site-packages/sapien/oidn_library/libOpenImageDenoise.so.2.3.3",
+    "/opt/venv/openvla-oft/lib/python3.11/site-packages/sapien/oidn_library/libOpenImageDenoise_core.so.2.3.3",
+    "/opt/venv/openvla-oft/lib/python3.11/site-packages/sapien/oidn_library/libOpenImageDenoise_device_cuda.so.2.3.3"
+  ],
+  "observed_pot_models": [
+    0
+  ],
+  "paired_initial_states_and_images_equal": 30,
+  "physical_replay": {
+    "elapsed_s": 196.3576738834381,
+    "matched_outcomes": 60,
+    "matched_pre_action_images": 390,
+    "max_joint_error": 0.0,
+    "max_pot_position_error_m": 0.0,
+    "max_pot_quaternion_component_error": 0.0,
+    "status": "pass"
+  },
+  "protocol_sha256": "6ca16c3a87d80e23675072745a2db7d4232b251955802ff603615aa912fa5e16",
+  "same_seed_reset_equal": true,
+  "split_sizes": [
+    1,
+    10,
+    30,
+    20
+  ],
+  "strict_model_schema_and_projector": true,
+  "verified": true
+}

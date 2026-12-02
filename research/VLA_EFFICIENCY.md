@@ -254,4 +254,4 @@
 [E31]: https://arxiv.org/html/2611.01390v1
 [E32]: https://arxiv.org/html/2609.18207v1
 
-이 비교 이후 다음 후보 심사에서 확인한 HoloQ-VLA·GRASP·ActTune과 공개 코드의 실제 저비트 실행 범위는 [후보 검토](../work/research_topics/bimanual_compression/내용/README.md)에 기록했다. 위 32편의 비교 수와 원장 등록 수에는 합산하지 않았다.
+이 비교 이후 후보 심사에서 확인한 HoloQ-VLA·GRASP·ActTune·BiCAT과 공개 코드의 실제 저비트 실행 범위는 [양팔 관계 보존 후보](../work/research_topics/bimanual_compression/내용/README.md)에 기록했다. 현재 실행 조합은 기본 정책의 능력 기준 미달로 보류했으며 압축 효과는 미측정이다. 추가 선행은 위 32편의 비교 수와 원장 등록 수에 합산하지 않았다.

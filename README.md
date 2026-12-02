@@ -4,7 +4,7 @@
 
 ## 현재 연구 상태
 
-**2026-12-02: 현재 서랍 설계의 추가 실험·학습 투자를 중단했다.** 진단 결과는 확보했지만 독립적인 석사 논문 기여의 근거가 부족하다. 다음은 **양팔 VLA 압축에서 상대 자세·그리퍼 협응 보존**의 소규모 진단 후보를 검토한다. 논문 주제 채택과 효과 검증은 아직 하지 않았다. [선행 대비 차이·보류 기준](./work/research_topics/bimanual_compression/내용/README.md) [중단 판단·최종 결과](./work/research_topics/instruction_revision/내용/README.md#drawer-conclusion) · [다음 검토](./TODO.md)
+**2026-12-02: 현재 채택한 연구 주제는 없다.** 양팔 VLA 압축 후보의 기본 능력 검증과 물리 재생을 완료했으며, 현재 실행 조합은 진행 기준 미달로 보류했다. 관계 보존 가설의 효과는 미측정이다. 서랍 설계의 추가 투자 중단도 유지한다. [양팔 후보의 결과·재개 조건](./work/research_topics/bimanual_compression/내용/README.md) · [서랍 최종 판단](./work/research_topics/instruction_revision/내용/README.md#drawer-conclusion) · [다음 검토](./TODO.md)
 
 | 하려는 일 | 시작점 |
 |---|---|

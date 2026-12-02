@@ -1,6 +1,6 @@
 # PaperReview 작업 규칙
 
-이 규칙은 저장소 전체에 적용한다. 연구 작업은 [TODO](./TODO.md), 실측값과 한계는 [서랍 연구](./work/research_topics/instruction_revision/내용/README.md), 이미 종료한 설계의 재개 조건은 [이전 결과](./work/research_topics/RESULTS.md)에서 확인한다.
+이 규칙은 저장소 전체에 적용한다. 연구 작업은 [TODO](./TODO.md), 주제별 실측값과 한계는 [연구 기록](./work/research_topics/README.md), 종료·보류한 설계의 재개 조건은 [이전 결과](./work/research_topics/RESULTS.md)에서 확인한다.
 
 ## 수정 위치
 
@@ -24,7 +24,7 @@
 
 ## 실행 환경
 
-시뮬레이션, 정책 추론·학습, 성능 측정, 해당 의존성 설치는 사용자가 선택한 컴퓨터의 로컬 Docker 안에서 수행한다. 재개할 때 endpoint·daemon·아키텍처·메모리, 필요한 GPU·CUDA·EGL, 모델과 자산 버전을 실제로 확인한다. 실험 근거에는 배치·자세·시드·시간·비교 단위와 저장 명령의 재생 조건을 적는다. [환경·명령·검산](./work/research_topics/instruction_revision/재현%20방법/README.md)
+시뮬레이션, 정책 추론·학습, 성능 측정, 해당 의존성 설치는 사용자가 선택한 컴퓨터의 로컬 Docker 안에서 수행한다. 재개할 때 endpoint·daemon·아키텍처·메모리, 필요한 GPU·CUDA·EGL, 모델과 자산 버전을 실제로 확인한다. 실험 근거에는 배치·자세·시드·시간·비교 단위와 저장 명령의 재생 조건을 적는다. 주제별 환경·명령·검산은 [연구 기록](./work/research_topics/README.md)에서 해당 재현 문서로 이동한다.
 
 ## 레지스트리 검증
 

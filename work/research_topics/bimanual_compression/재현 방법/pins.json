@@ -1,0 +1,31 @@
+{
+  "base_image": "rlinf/rlinf@sha256:e3952705e6d38d9b5cb6235aaf2661d5e4112ede95fdf61a69c46beb7d14cf3c",
+  "oidn": {
+    "version": "2.3.3",
+    "url": "https://github.com/RenderKit/oidn/releases/download/v2.3.3/oidn-2.3.3.x86_64.linux.tar.gz",
+    "sha256": "3c385230d9e6f63527ba72f2229594dbac5051674219d72e0044b5d0b841796f"
+  },
+  "sources": {
+    "RLinf": {"repo": "RLinf/RLinf", "revision": "28dea4ba95a40111eb9e2c227d86fb63d329d083"},
+    "RoboTwin": {"repo": "RoboTwin-Platform/RoboTwin", "revision": "dca9ec682688821c42944eacd7f5dd9bfb15396f"}
+  },
+  "model": {
+    "repo": "RLinf/RLinf-OpenVLAOFT-RoboTwin-SFT-lift_pot",
+    "revision": "505aa33aab2c1d1b581116730b5dae50038b25cc",
+    "unnorm_key": "lift_pot_1k"
+  },
+  "model_rl": {
+    "repo": "RLinf/RLinf-OpenVLAOFT-RoboTwin-RL-lift_pot",
+    "revision": "a25b1a5ff648110df4601640ec15245a45d58281",
+    "unnorm_key": "lift_pot_1k"
+  },
+  "assets": {
+    "repo": "TianxingChen/RoboTwin2.0",
+    "revision": "3dc3b798668feb99ac61cc9086d84cbcc3d79186",
+    "files": {
+      "embodiments.zip": "85ffeff55a5066def5931224a85cfa3f8abaa1fbf779bd17789a7fb3f85bc789",
+      "objects.zip": "6aa56b3cf1e1064f7c809308144da36b00815f8b137fef2d7e4de856f8becf27",
+      "background_texture.zip": "54ede0fb5b783e0faa2bc98720d3affd6ca3bb9280b225b48c1aafaf31473070"
+    }
+  }
+}

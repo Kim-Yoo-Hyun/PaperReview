@@ -1,27 +1,71 @@
-# 공개 자료 확인과 실행 준비
+# Docker 실행 계약과 기본 능력 검산
 
-**2026-12-02: 공식 문서·소스·모델 파일 목록과 설정만 확인했다. 시뮬레이션, 정책 추론·학습, 성능 측정은 미실행이다.** 모델·자산·새 의존성을 설치하지 않았다. [질문·대조·중단 기준](../내용/README.md)
+**2026-12-02: 모델 로딩·관측·행동·시뮬레이션을 확인하고, 같은 30개 시드에서 SFT/RL 정책을 각각 평가했다.** 저장 명령 60개 실행도 모두 재생했다. SFT 1/30, RL 18/30으로 사전 기준 24/30에 미달해 압축 비교는 보류한다. [질문·선행·해석](../내용/README.md) · [다음 작업](../../../../TODO.md)
 
-## 확인한 고정 자료
+## 보존한 증거
 
-| 대상 | 판본과 확인 범위 |
+| 자료 | 역할 |
 |---|---|
-| [RLinf](https://github.com/RLinf/RLinf/tree/28dea4ba95a40111eb9e2c227d86fb63d329d083) | `28dea4ba95a40111eb9e2c227d86fb63d329d083`; RoboTwin 설정과 OpenVLA-OFT 소스. 설치·실행은 안 함. |
-| [RoboTwin RLinf_support](https://github.com/RoboTwin-Platform/RoboTwin/tree/dca9ec682688821c42944eacd7f5dd9bfb15396f) | `dca9ec682688821c42944eacd7f5dd9bfb15396f`; 세 과제의 배치·성공 판정 소스. main branch의 다른 평가 설정과 섞지 않음. |
-| [QVLA](https://github.com/AutoLab-SAI-SJTU/QVLA/tree/6d0a074459aa7efa09ef0cc86cfc339ce40d8b06) | `6d0a074459aa7efa09ef0cc86cfc339ce40d8b06`; weight-only 안내. fake quantization을 packed 정수 실행으로 취급하지 않음. |
-| [lift_pot SFT](https://huggingface.co/RLinf/RLinf-OpenVLAOFT-RoboTwin-SFT-lift_pot/tree/505aa33aab2c1d1b581116730b5dae50038b25cc) | `505aa33aab2c1d1b581116730b5dae50038b25cc`; 정규화 키 `lift_pot_1k` |
-| [handover_block SFT](https://huggingface.co/RLinf/RLinf-OpenVLAOFT-RoboTwin-SFT-handover_block/tree/372ab6b4f812ebf9d82ccec696fe8631f591141a) | `372ab6b4f812ebf9d82ccec696fe8631f591141a`; 정규화 키 `handover_block_1k` |
-| [pick_dual_bottles SFT](https://huggingface.co/RLinf/RLinf-OpenVLAOFT-RoboTwin-SFT-pick_dual_bottles/tree/6561d2bc4a17d93f6c6f6884787278eb829b981e) | `6561d2bc4a17d93f6c6f6884787278eb829b981e`; 정규화 키 `pick_dual_bottles_1k` |
+| [verification.json](./results/2026-12-02-bootstrap/verification.json) | 분리한 시드, 체크포인트 연결, 두 평가의 분모·성공·초기 상태, 물리 재생 검산 |
+| [physical_replay.json](./results/2026-12-02-bootstrap/physical_replay.json) | 60/60 결과와 390개 입력 영상 일치, 관절·냄비 자세의 재생 오차 0 |
+| [runtime.json](./results/2026-12-02-bootstrap/runtime.json) | 실제 이미지 ID·GPU/CUDA·패키지·의존 소스 버전 |
+| [evidence.tar.xz](./results/2026-12-02-bootstrap/evidence.tar.xz) · [SHA256SUMS](./results/2026-12-02-bootstrap/SHA256SUMS) | 평가별 원자료·고정 실행 코드·입력 파일 해시·실패한 준비 시도. 모델 가중치·전체 자산은 포함하지 않음 |
+| [초기 입력](./results/2026-12-02-bootstrap/initial.png) · [RL 시험 시드 완료](./results/2026-12-02-bootstrap/final_rl.png) | 모델에 제공한 224×224 영상의 육안 확인용. 통계 표본을 추가하지 않음 |
 
-세 checkpoint는 공개·비 gated이며 BF16 shard 4개, proprio projector, 설정·정규화 파일이 있다. 모델 index의 `total_size`는 각 **15,082,474,368바이트**, action 통계는 14차원이다. 파일 목록에는 독립 `action_head` 파일이 없으며 설정은 `OpenVLAForActionPrediction`, `n_action_bins=256`이다. **이름이 OFT라는 이유로 QVLA의 연속 action-head loader와 바로 호환된다고 판단하지 않는다.** 공식/RLinf 구현 선택, 출력 해석과 정상 strict load가 첫 중단 가능 지점이다. 실측 VRAM·메모리 적합성·기본 성공률은 미확인이다.
+정책 평가는 SFT 165.58초, RL 139.75초, 저장 명령 재생은 196.36초였다. 프로세스 벽시계 시간이며 GPU 활성 시간·실시간 배포 지연·효율 비교가 아니다. 별도 시험 시드의 CPU/GPU 실행과 MPLib expert 검사는 주 평가의 분모에서 제외했다. OIDN 2.0.1로 실행한 이전 CPU 시험과 로더의 초기 두 오류는 archive의 `results/legacy_oidn_2_0_1`에 보존했다.
 
-[`lift_pot` 실행 설정](https://github.com/RLinf/RLinf/blob/28dea4ba95a40111eb9e2c227d86fb63d329d083/examples/embodiment/config/robotwin_lift_pot_grpo_openvlaoft.yaml)은 `implement_version=official`, `action_dim=14`, `num_action_chunks=25`, `unnorm_key=lift_pot_1k`다. [해당 추론 코드](https://github.com/RLinf/RLinf/blob/28dea4ba95a40111eb9e2c227d86fb63d329d083/rlinf/models/embodiment/openvla_oft/official/openvla_oft_action_model.py)는 256개 행동 bin의 logits를 선택하고 bin 중심으로 역정규화한다. 따라서 **이 배포본의 행동은 연속 L1 head와 다르다.** QVLA 보정 코드를 그대로 붙일 수 없으며, 실행 행동 기준의 민감도를 연결하는 수정 비용을 준비 상한에 포함한다.
+## 고정 입력과 환경
 
-## 재개 시 순서
+정확한 URL·revision·해시는 [pins.json](./pins.json)과 archive의 `manifests/`가 기준이다.
 
-1. 사용자 컴퓨터의 로컬 Docker에서 endpoint·daemon·아키텍처·메모리·GPU/CUDA/EGL을 다시 확인한다. 이번 관리 작업에서 확인한 daemon은 `hlab`, endpoint는 `unix:///var/run/docker.sock`, linux/x86_64, 24 CPU, 메모리 67,038,052,352바이트다. 새 GPU 실행 가능성을 인증한 값은 아니다.
-2. 고정 소스의 실제 의존성과 실행 경로로 별도 Dockerfile을 만든다. 모델·자산의 라이선스와 파일 해시, 정규화 키, 좌우 팔 순서·관절/그리퍼 단위·좌표계·실행 주기를 기록한다. 첫 모델은 `lift_pot` 하나만 받는다. 다른 프로젝트의 이미지·가상환경을 재활용하거나 변경하지 않는다.
-3. 모델 strict load, 실제 관측의 입력, 14차원 출력의 의미, 한 제어 스텝, 원래 reset·성공 판정을 순서대로 검증한다. 제공 명령이 학습을 시작하는 경우 평가 전용 경로를 분리한다. 아직 검사하지 않은 실행 명령을 완성된 재현 명령으로 남기지 않는다.
-4. 배치·자세·시드·시각·checkpoint·FK 자산·H/E·제어기·압축 설정을 저장하고 [최소 비교](../내용/README.md)의 능력 관문부터 실행한다. 같은 seed의 reset 상태와 접촉 상태가 맞는지 검증한 뒤 paired 비교를 사용한다.
+| 대상 | 고정 판본 |
+|---|---|
+| [RLinf](https://github.com/RLinf/RLinf/tree/28dea4ba95a40111eb9e2c227d86fb63d329d083) | `28dea4ba95a40111eb9e2c227d86fb63d329d083` |
+| [RoboTwin RLinf_support](https://github.com/RoboTwin-Platform/RoboTwin/tree/dca9ec682688821c42944eacd7f5dd9bfb15396f) | `dca9ec682688821c42944eacd7f5dd9bfb15396f` |
+| [lift_pot SFT](https://huggingface.co/RLinf/RLinf-OpenVLAOFT-RoboTwin-SFT-lift_pot/tree/505aa33aab2c1d1b581116730b5dae50038b25cc) | `505aa33aab2c1d1b581116730b5dae50038b25cc` |
+| [lift_pot RL](https://huggingface.co/RLinf/RLinf-OpenVLAOFT-RoboTwin-RL-lift_pot/tree/a25b1a5ff648110df4601640ec15245a45d58281) | `a25b1a5ff648110df4601640ec15245a45d58281`; SFT 미달 후 추가한 같은 계열 기준 정책 |
+| [RoboTwin2.0 자산](https://huggingface.co/datasets/TianxingChen/RoboTwin2.0/tree/3dc3b798668feb99ac61cc9086d84cbcc3d79186) | `3dc3b798668feb99ac61cc9086d84cbcc3d79186`; embodiments·objects·background texture 세 archive의 SHA256 검증 |
 
-현재 종료한 feedback/revision Docker 이미지와 모델 캐시는 이 후보의 의존성이 아니다. 공개 목록의 존재는 정상 실행이나 논문 성능 재현의 근거가 아니다.
+로컬 endpoint는 `unix:///var/run/docker.sock`, daemon은 `hlab`, x86_64, 24 CPU, 호스트 RAM 67,038,052,352바이트다. GPU는 RTX 5090 32GB, driver 580.178.04, CUDA 12.8, compute capability 12.0이다. 평가 컨테이너는 CPU 4개·RAM 30GiB로 제한했다. 사용자가 중지를 승인한 기존 PSI 컨테이너를 종료한 후 GPU 정책 평가를 진행했다.
+
+[Dockerfile](./Dockerfile)은 이미 있던 **공식 RLinf 이미지의 digest**를 읽기 전용 기반으로 사용하며 다른 프로젝트 환경을 수정하지 않는다. 새 이미지 이름은 `paper-bimanual-compression-p0:20261202`, 데이터 volume은 `paper-bimanual-compression-data`다. 호스트에 실험 의존성이나 가상환경을 설치하지 않았다. PyTorch 2.11.0+cu128, SAPIEN 3.0.1, MPLib 0.2.1, TensorFlow 2.15.0을 사용한다. OFT와 transformers의 수정 fork commit은 runtime 자료에 기록했다.
+
+두 의존성 문제를 Docker 안에서 고쳤다. TensorFlow의 요구 범위에 맞춰 protobuf를 4.25.8로 고정했고, SAPIEN의 OIDN 2.0.1을 **Blackwell 지원이 추가된 2.3.3**으로 교체했다. [공식 OIDN 릴리스](https://github.com/RenderKit/oidn/releases/tag/v2.3.3). 라이브러리 파일의 실제 로딩과 렌더링 오류 소멸을 확인했다. SAPIEN의 Vulkan ICD fallback과 사용하지 않는 Curobo의 선택적 import 경고는 남아 있다. 실제 제어기는 MPLib이며, 주 평가의 TOPP 예외는 0건이다. headless 렌더링은 Vulkan 경로로 확인했으며 별도 EGL 컨텍스트 검증을 주장하지 않는다.
+
+## 행동·관측·평가 계약
+
+- **정책:** 기존 BF16 가중치, `implement_version=official`, `ROBOT_PLATFORM=ALOHA`, 14차원, H=25, E=25, argmax. 학습·LoRA 추가·PTQ는 하지 않았다. SFT는 projector가 별도 파일이고 RL은 본체에도 포함돼 있어, index의 전체 키와 별도 projector strict load를 검사한다. 두 곳에 함께 있는 RL projector 값도 대조한다.
+- **출력 head:** 256-class 행동 logits를 bin 중심 255개로 매핑하는 원래 경로다. 연속 L1 head가 아니다. 설치된 fork의 `LlamaSdpaAttention`을 확인한다. 해당 fork의 eager 경로는 causal이므로 동등하다고 가정하지 않는다.
+- **정규화:** `lift_pot_1k`의 **min/max bounds**. 기본 LIBERO 설정의 7차원·8스텝·q01/q99를 사용하면 안 된다. 좌팔 관절 6개(rad), 좌 gripper, 우팔 관절 6개(rad), 우 gripper 순서의 절대 목표값이며 gripper는 0~1이다.
+- **관측:** head RGB를 원래 crop과 processor로 처리한다. wrist 입력은 없다. `states`의 팔 값은 센서 관절각이 아니라 **drive target**이다. 원자료는 측정 팔 관절·실제 gripper·세계 좌표 TCP도 별도 기록한다. Piper URDF 해시는 각 episode에 있다.
+- **제어:** `gen_sparse_reward_data`가 좌우 TOPP를 따로 계산한다. 요청 간격은 1/250초이고 각 팔 궤적을 최대 500점으로 줄인 뒤 정규화된 진행률로 함께 실행한다. 최대 200개 목표점, 즉 8개 청크다. 목표점 수가 고정 물리 시간을 뜻하지 않아 실제 physics step 수도 저장했다. 추론 중 시뮬레이터는 진행하지 않는다.
+- **초기화:** [protocol.json](./protocol.json)의 smoke 1개, 보정 10개, 능력 검사 30개, 압축 비교 20개는 서로 겹치지 않는다. 공식 train/eval 전문가 성공 목록에서 실행 전에 고른 값이다. 자동 seed 증가를 거부하며 실패는 기록한다. 보정·압축 비교 시드는 미사용이다.
+- **성공:** 냄비 세계 z>0.82m, 양손 TCP가 대응 접촉점에서 각각 0.03m 미만, upright 내적>0.8이라는 native 조건이다. 순간 성공이며 지속 운반 보장이 아니다. 평가한 30개는 모두 model 0으로, 물체 종류 일반화는 미검증이다.
+
+## 재현 명령
+
+저장소 루트에서 실행한다. 아래 변수는 이 작업 전용이다. 원자료만 검산하려면 source 준비와 archive 복원만 필요하며 모델·전체 자산을 다시 받을 필요는 없다.
+
+```sh
+BC_RECIPE="$(pwd)/work/research_topics/bimanual_compression/재현 방법"
+BC_IMAGE=paper-bimanual-compression-p0:20261202
+docker build --pull=false -t "$BC_IMAGE" "$BC_RECIPE"
+docker volume create --label org.paperreview.topic=bimanual_compression paper-bimanual-compression-data
+docker run --rm --cpus 2 --memory 4g --mount type=volume,src=paper-bimanual-compression-data,dst=/data --mount "type=bind,src=$BC_RECIPE,dst=/recipe,readonly" "$BC_IMAGE" python /recipe/prepare.py sources
+```
+
+완전한 정책 평가에는 같은 방식으로 `prepare.py model`, `prepare.py model --checkpoint rl`, `prepare.py assets`를 실행한다. 다음 명령은 실행한 RL 기준 평가다. SFT는 `--checkpoint sft`를 사용한다. 기존 결과가 있으면 덮어쓰지 않고 중단한다. 과거 실행과 정확히 같은 코드는 archive의 평가별 `recipe/`와 해시로 확인한다.
+
+```sh
+docker run --rm --gpus all --network none --cpus 4 --memory 30g --memory-swap 30g --mount type=volume,src=paper-bimanual-compression-data,dst=/data --mount "type=bind,src=$BC_RECIPE,dst=/recipe,readonly" "$BC_IMAGE" timeout 28800 python /recipe/evaluate.py --stage fp_gate --checkpoint rl
+```
+
+archive를 빈 재현 volume에 복원하고 검산하는 명령이다. 전체 물리 재생에는 준비한 자산과 GPU가 필요하다. `replay.py`는 모델 가중치 없이 저장 명령만 실행한다.
+
+```sh
+docker run --rm --network none --mount type=volume,src=paper-bimanual-compression-data,dst=/data --mount "type=bind,src=$BC_RECIPE,dst=/recipe,readonly" "$BC_IMAGE" tar -xJf /recipe/results/2026-12-02-bootstrap/evidence.tar.xz -C /data
+docker run --rm --network none --cpus 2 --memory 4g --mount type=volume,src=paper-bimanual-compression-data,dst=/data --mount "type=bind,src=$BC_RECIPE,dst=/recipe,readonly" "$BC_IMAGE" python /recipe/verify.py
+docker run --rm --gpus all --network none --cpus 4 --memory 12g --memory-swap 12g --mount type=volume,src=paper-bimanual-compression-data,dst=/data --mount "type=bind,src=$BC_RECIPE,dst=/recipe,readonly" "$BC_IMAGE" timeout 1800 python /recipe/replay.py
+```
+
+[검산 코드](./verify.py)는 시드 분리, 실제 입력과 행동 파일의 연결, frozen code 해시, 두 평가의 전 시행, 물리 재생 기록을 확인한다. 위 판정은 이 Docker·정책·제어 계약에 한정된다. 논문 보고 성공률의 재현이나 다른 기체·새 checkpoint의 성능으로 확대하지 않는다.

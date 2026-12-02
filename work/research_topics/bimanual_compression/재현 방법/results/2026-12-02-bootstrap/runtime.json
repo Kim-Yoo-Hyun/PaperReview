@@ -1,0 +1,48 @@
+{
+  "image_id": "sha256:1ecf6b34ed530dedfdbcd0d2e42f954916dc65a5527ba5f1e488d2ac02e47399",
+  "docker_endpoint": "unix:///var/run/docker.sock",
+  "daemon": "hlab",
+  "machine": "x86_64",
+  "python": "3.11.14",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "transformers": "4.40.1",
+    "openvla-oft": "0.0.1",
+    "sapien": "3.0.1",
+    "mplib": "0.2.1",
+    "tensorflow": "2.15.0",
+    "protobuf": "4.25.8",
+    "numpy": "1.26.4",
+    "timm": "0.9.10",
+    "accelerate": "1.15.0"
+  },
+  "vcs": {
+    "transformers": {
+      "url": "https://github.com/moojink/transformers-openvla-oft.git",
+      "vcs_info": {
+        "vcs": "git",
+        "commit_id": "bc339d9ad707454c0c115970db43c260067c61ab"
+      }
+    },
+    "openvla-oft": {
+      "url": "https://github.com/RLinf/openvla-oft.git",
+      "vcs_info": {
+        "vcs": "git",
+        "commit_id": "c9f0f3d31f438d98f6137936ea78a47f0b2ab087",
+        "requested_revision": "RLinf/v0.1"
+      }
+    }
+  },
+  "cuda_runtime": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "compute_capability": [
+    12,
+    0
+  ],
+  "driver": "580.178.04",
+  "implementation_sha256": {
+    "sapien/_oidn_tricks.py": "274d911550611b89ef48b302edbaafcb886db81ba05046ed39c1f7b48c770ac9",
+    "prismatic/vla/constants.py": "567ece036c210ab453622b06e30ffe4741dba7c43f5cc7d770a2cb14d4ac3176",
+    "transformers/models/llama/modeling_llama.py": "3aac24cec583a6ef5f60b6ec634a8bd3c8377784c5c63c8cc14cb6790554c52e"
+  }
+}
