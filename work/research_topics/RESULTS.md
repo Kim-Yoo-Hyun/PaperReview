@@ -8,6 +8,8 @@
 
 **2026-12-02 현 실행 조합의 압축 비교 보류.** `lift_pot`의 동일 30개 시드에서 공개 SFT 1/30, 공개 RL 완료 모델 18/30으로 사전 기준 24/30에 미달했다. 저장한 명령의 물리 재생 결과는 60/60개 일치했다. 관계 항의 효용과 압축 비용 이득은 시험하지 않았으므로 가설 자체를 반증한 결과가 아니다. 새 체크포인트 또는 검증 가능한 평가 계약 교정과 기본 능력 관문 통과가 재개 조건이다. [질문·직접 선행·판정](./bimanual_compression/내용/README.md) · [Docker·검산 자료](./bimanual_compression/재현%20방법/README.md)
 
+이후 RLinf–`lift_pot`의 공식 설정과 SimpleVLA-RL–`lift_pot`의 공개 입력을 재심사했다. 저자 RL 보고값도 각각 70.31%, 64.1%이며, 새 실행 근거를 확보하지 못해 추가 정책 시행 없이 보류를 유지했다. 이 두 조합 밖의 정책까지 배제한 결과는 아니다. [재심사 범위와 한계](./bimanual_compression/내용/README.md#execution-review)
+
 <a id="drawer-diagnostic"></a>
 
 ## 서랍의 관측·물리 상태 진단

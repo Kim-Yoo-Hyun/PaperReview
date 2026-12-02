@@ -11,6 +11,7 @@
 | [runtime.json](./results/2026-12-02-bootstrap/runtime.json) | 실제 이미지 ID·GPU/CUDA·패키지·의존 소스 버전 |
 | [evidence.tar.xz](./results/2026-12-02-bootstrap/evidence.tar.xz) · [SHA256SUMS](./results/2026-12-02-bootstrap/SHA256SUMS) | 평가별 원자료·고정 실행 코드·입력 파일 해시·실패한 준비 시도. 모델 가중치·전체 자산은 포함하지 않음 |
 | [초기 입력](./results/2026-12-02-bootstrap/initial.png) · [RL 시험 시드 완료](./results/2026-12-02-bootstrap/final_rl.png) | 모델에 제공한 224×224 영상의 육안 확인용. 통계 표본을 추가하지 않음 |
+| [실행 기반 재심사](./results/2026-12-02-execution-review/execution_review.json) · [점검 코드](./review_execution.py) | 공식 설정과 기존 60개 시행의 대조, 두 조합의 저자 보고값·공개 checkpoint revision. 추가 정책 실행은 0회 |
 
 정책 평가는 SFT 165.58초, RL 139.75초, 저장 명령 재생은 196.36초였다. 프로세스 벽시계 시간이며 GPU 활성 시간·실시간 배포 지연·효율 비교가 아니다. 별도 시험 시드의 CPU/GPU 실행과 MPLib expert 검사는 주 평가의 분모에서 제외했다. OIDN 2.0.1로 실행한 이전 CPU 시험과 로더의 초기 두 오류는 archive의 `results/legacy_oidn_2_0_1`에 보존했다.
 
@@ -69,3 +70,15 @@ docker run --rm --gpus all --network none --cpus 4 --memory 12g --memory-swap 12
 ```
 
 [검산 코드](./verify.py)는 시드 분리, 실제 입력과 행동 파일의 연결, frozen code 해시, 두 평가의 전 시행, 물리 재생 기록을 확인한다. 위 판정은 이 Docker·정책·제어 계약에 한정된다. 논문 보고 성공률의 재현이나 다른 기체·새 checkpoint의 성능으로 확대하지 않는다.
+
+## 실행 기반 재심사 재현
+
+`review_execution.py`는 준비된 source·manifest·평가 기록을 읽고 Hugging Face의 메타데이터와 작은 JSON만 조회한다. 정책·시뮬레이터를 실행하지 않는다. 점검한 항목과 남은 차이는 [재심사 판정](../내용/README.md#execution-review)에 있다. 기존 SFT/RL 저장소의 revision은 최초 평가 때와 같았다. SimpleVLA-RL 대체 입력은 `ed1d1cd992c3a40821849a58dad82521f9a69160`이며, FP32 저장 가중치는 약 30.23GB로 표시되지만 다운로드하지 않았다. 해당 모델의 BF16 실행 능력은 미검증이다.
+
+```sh
+docker run --rm --cpus 2 --memory 4g --mount type=volume,src=paper-bimanual-compression-data,dst=/data --mount "type=bind,src=$BC_RECIPE,dst=/recipe,readonly" "$BC_IMAGE" python /recipe/review_execution.py --output /data/reviews/execution_review.json
+```
+
+이 명령은 원격 메타데이터 조회에 네트워크가 필요하다. 출력 파일이 이미 있으면 중단하며, 재검토는 새 경로에 저장한다. 원격 head와 응답 해시는 조회 시점의 기록이다. 저자 논문 수치는 수동 원문 확인으로 표시해 기계 검산·로컬 실측과 구분한다.
+
+원자료 연결의 한계도 유지한다. 초기 SFT 평가 JSON에는 모델 manifest 해시가 없으며, 당시 고정 코드의 `/data/model` 기본 경로와 별도 manifest로 입력을 추적한다. RL 평가에는 manifest 해시가 직접 남아 있다. SFT 기록에 과거의 해시가 있었던 것처럼 값을 추가하지 않았다. 최초 원자료 archive와 물리 재생 결과는 기존 해시로 보존한다.

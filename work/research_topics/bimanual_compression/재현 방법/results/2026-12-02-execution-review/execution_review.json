@@ -1,0 +1,132 @@
+{
+  "alternative_small_files": {
+    "config.json": {
+      "proprio_dim": 14,
+      "sha256": "44e6a0a63e834a6d89b3a3c391b9980f60b3dab08a581bc4ca494a2886843a6a",
+      "torch_dtype": "float32"
+    },
+    "dataset_statistics.json": {
+      "normalization_keys": [
+        "lift_pot_1k"
+      ],
+      "sha256": "419fac8ce2347cbf937f0c39762a55f3077f5b720dca94cfe12e17cec8e9c951"
+    },
+    "model.safetensors.index.json": {
+      "projector_keys": [
+        "proprio_projector.fc1.bias",
+        "proprio_projector.fc1.weight",
+        "proprio_projector.fc2.bias",
+        "proprio_projector.fc2.weight"
+      ],
+      "sha256": "598095cc658ac91ce890c140b76a202a068cceed60c7efdc2cc10e836b158169",
+      "total_size": 30232319744
+    }
+  },
+  "author_reported_results": [
+    {
+      "policy": "RLinf OpenVLA-OFT",
+      "rl_percent": 70.31,
+      "sft_percent": 3.13,
+      "source": "https://github.com/RLinf/RLinf/blob/28dea4ba95a40111eb9e2c227d86fb63d329d083/docs/source-en/rst_source/examples/embodied/robotwin.rst#L388",
+      "task": "lift_pot"
+    },
+    {
+      "policy": "SimpleVLA-RL OpenVLA-OFT",
+      "rl_percent": 64.1,
+      "sft_percent": 10.1,
+      "source": "https://arxiv.org/html/2509.09674v1#S4.T4",
+      "task": "lift_pot",
+      "verification": "Manual reading of Table 4 and section 4.1; not a local measurement"
+    }
+  ],
+  "candidate_count": 2,
+  "contract_checks": [
+    {
+      "episodes_checked": 30,
+      "manifest_link": "frozen loader default and separate manifest; no contemporaneous manifest hash in evaluation",
+      "stage": "fp_gate",
+      "status": "pass"
+    },
+    {
+      "episodes_checked": 30,
+      "manifest_link": "evaluation records manifest SHA256",
+      "stage": "fp_gate-rl",
+      "status": "pass"
+    }
+  ],
+  "decision": "No supported corrective change or stronger qualified baseline found; do not lower 24/30, download alternative weights, retrain, or repeat the gate on this evidence.",
+  "limits": [
+    "Selected fields and recorded episodes were audited; this is not full upstream evaluation equivalence.",
+    "Our fixed first 30 seeds differ from upstream shuffled parallel evaluation; denominator/distribution differ.",
+    "Single env, no auto-reset, stop on native success; OIDN 2.3.3 and explicit SDPA remain recorded runtime choices.",
+    "Bidirectional SDPA source checked; no FlashAttention-vs-SDPA numerical equivalence claim.",
+    "SimpleVLA-RL paper performance is not cryptographically bound to the named checkpoint.",
+    "OpenReview PDF required browser verification; SimpleVLA numbers refer only to arXiv v1.",
+    "These two combinations do not exhaust all bimanual policies or refute relation-preserving PTQ."
+  ],
+  "local_results": {
+    "fp_gate": {
+      "episodes": 30,
+      "evaluation_sha256": "8a5b75daea6b5fa8e1c18458ee3151a0362272a09763b683a2baccb0a43cd8f2",
+      "successes": 1
+    },
+    "fp_gate-rl": {
+      "episodes": 30,
+      "evaluation_sha256": "d97a4a9a9cda804b428420b366d02fe8ca59dcf5dfdba146de2f7b960f58b859",
+      "successes": 18
+    }
+  },
+  "metadata": [
+    {
+      "head_matches_reviewed_revision": true,
+      "head_response_sha256": "a72711f0574e16592a065c391e054ea66b1193ceea48003757024550b5a3f58a",
+      "head_revision": "505aa33aab2c1d1b581116730b5dae50038b25cc",
+      "pinned_response_sha256": "71a3037e44bfaf9deff7f5a2e0ec3ad3cc48057126dc6ecee0b5dc17a3700be5",
+      "repo": "RLinf/RLinf-OpenVLAOFT-RoboTwin-SFT-lift_pot",
+      "revision": "505aa33aab2c1d1b581116730b5dae50038b25cc",
+      "weight_file_bytes": 15082600832
+    },
+    {
+      "head_matches_reviewed_revision": true,
+      "head_response_sha256": "e6082b96bbe4966367e5f956a58e012bdaf3bf9376927bd5803b35727bdcfd4b",
+      "head_revision": "a25b1a5ff648110df4601640ec15245a45d58281",
+      "pinned_response_sha256": "b261880ea9fefeda301f76138f1b357bee9d5d821415f0592cb0c6514a0d7f48",
+      "repo": "RLinf/RLinf-OpenVLAOFT-RoboTwin-RL-lift_pot",
+      "revision": "a25b1a5ff648110df4601640ec15245a45d58281",
+      "weight_file_bytes": 15116286736
+    },
+    {
+      "head_matches_reviewed_revision": true,
+      "head_response_sha256": "6ba5d4dde91da7619e348b3861bed89085eedb23c902b0f8ffec4895f5283f1c",
+      "head_revision": "ed1d1cd992c3a40821849a58dad82521f9a69160",
+      "pinned_response_sha256": "4e603cef00e8311b9db21ff96e5f62533f329ca8dc484ba194eef6bf1c0015d6",
+      "repo": "Haozhan72/twin2_lift_pot_seed1k_sft_20k_batch64_rl_seed1000_max200_step40",
+      "revision": "ed1d1cd992c3a40821849a58dad82521f9a69160",
+      "weight_file_bytes": 30232445736
+    }
+  ],
+  "new_policy_episodes": 0,
+  "new_weights_downloaded_bytes": 0,
+  "reviewed_at_unix": 1796198267.7824717,
+  "script_sha256": "6a81431d32686215609468d5089cd3b103839b0caf241b3c1bfb8425416164bd",
+  "source_hashes": {
+    "attention": "3aac24cec583a6ef5f60b6ec634a8bd3c8377784c5c63c8cc14cb6790554c52e",
+    "author_results": "b5b2a60d346f5a2c2f4e91d69c8af6969e8f20721cedba9e9e73acb9975c5b9a",
+    "controller": "6b3f74b038509ef989913b3f6f37c74e1d0b7156d201a1bf0100f9ccb6b0d46b",
+    "environment": "db0a3329093ac22defc2e696fa4070e93ff44b2c4c1685f8b8a75761054f759b",
+    "loader": "0df6dadbd4df35dd65ca33b2e9b582c402051e379a5b2d1afa91eaa88d47f89f",
+    "model": "24e20f4eff3a79de18ee18b0ef2a06caaebb4d524fb3f492cd9b8e3c3f5f3c25",
+    "training": "b5b9b44324a43e642f68bbc88604ab26c4aa6be4259c8b61ef7090d82a307723"
+  },
+  "source_pins": {
+    "RLinf": {
+      "repo": "RLinf/RLinf",
+      "revision": "28dea4ba95a40111eb9e2c227d86fb63d329d083"
+    },
+    "RoboTwin": {
+      "repo": "RoboTwin-Platform/RoboTwin",
+      "revision": "dca9ec682688821c42944eacd7f5dd9bfb15396f"
+    }
+  },
+  "status": "bounded_review_complete_hold"
+}
