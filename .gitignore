@@ -31,16 +31,5 @@ runs/
 *.avi
 *.pdf
 
-# Measured drawer trials, their direct control and the source of the two starting postures.
+# Frozen geometry dependency of the retained final drawer results.
 !/work/research_topics/instruction_revision/재현 방법/results/2026-11-26-drawer-camera-window/study.zip
-!/work/research_topics/instruction_revision/재현 방법/results/2026-11-26-drawer-gripper-position/study.zip
-!/work/research_topics/instruction_revision/재현 방법/results/2026-11-26-drawer-gripper-position/independent_repeat.zip
-!/work/research_topics/instruction_revision/재현 방법/results/2026-11-26-drawer-bowl-position/study.zip
-!/work/research_topics/instruction_revision/재현 방법/results/2026-11-26-drawer-view-window-layout3/study.zip
-!/work/research_topics/instruction_revision/재현 방법/results/2026-11-26-drawer-view-window/study.zip
-!/work/research_topics/instruction_revision/재현 방법/results/2026-11-26-drawer-view-duration/study.zip
-!/work/research_topics/instruction_revision/재현 방법/results/2026-11-25-drawer-first-camera/study.zip
-!/work/research_topics/instruction_revision/재현 방법/results/2026-11-25-drawer-location/study.zip
-!/work/research_topics/instruction_revision/재현 방법/results/2026-11-25-drawer-width/study.zip
-!/work/research_topics/instruction_revision/재현 방법/results/2026-11-25-middle-aperture-layout2/study.zip
-!/work/research_topics/instruction_revision/재현 방법/results/2026-11-25-stove-layouts/study.zip

@@ -42,7 +42,7 @@ CoRL 2026은 공식 목록에서 제목과 OpenReview ID를 확인했다. 초록
 
 ## 검증 원장에서 찾은 연구 공백
 
-2026-11-19 기준. 아래는 실험실 장비를 구체화하기 전에 제안했던 다섯 질문의 조사 근거다. 장비 조건을 반영한 [재판정·새 검색](#lab-gap-screen)과 [현행 후보](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/README.md#robotics-gap-candidates)를 함께 참조한다. 전체 1,250편 중 원장의 본문 확인 표시는 991편, 초록 확인은 259편이다. 본문 표시는 확인한 절의 범위를 포함한다. [원장](../sources/papers.json)
+2026-11-19 기준. 아래는 실험실 장비를 구체화하기 전에 제안했던 다섯 질문의 조사 근거다. 장비 조건을 반영한 [당시 재판정·새 검색](#lab-gap-screen)과 [당시 후보](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/README.md#robotics-gap-candidates)를 함께 참조한다. 당시 원장 1,250편 중 본문 확인 표시는 991편, 초록 확인은 259편이다. 본문 표시는 확인한 절의 범위를 포함한다. 현재 후보의 진행 여부는 [연구 주제](../research_topics/README.md), 최신 등록 현황은 [원장](../sources/papers.json)에서 확인한다.
 
 ### 태그 교차 집계
 
