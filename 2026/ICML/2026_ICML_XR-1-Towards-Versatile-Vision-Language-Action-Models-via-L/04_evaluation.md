@@ -153,4 +153,4 @@ PDF body evaluation/result cue (p. 8 (4.4. Generalization Analysis), p. 8 (4.4. 
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.2. Results on Real-World Robotic Tasks), p. 6 (4. Experiments), p. 8 (4.3. Ablation Study), p. 8 (4.4. Generalization Analysis), p. 9 (4.5. Additional Analyses), p. 5 (3.5. Data Collection and Implementation Details), metrics p. 6 (4.1. Experiment Setup), p. 7 (4.1. Experiment Setup), p. 8 (4.3. Ablation Study), p. 8 (4.4. Generalization Analysis), p. 9 (4.4. Generalization Analysis), p. 6 (Figure/Table caption), baselines p. 24 (Figure/Table caption), p. 7 (4.2. Results on Real-World Robotic Tasks), p. 7 (4.2. Results on Real-World Robotic Tasks), p. 6 (4. Experiments), p. 6 (4. Experiments), p. 8 (4.3. Ablation Study), results p. 8 (4.4. Generalization Analysis), p. 8 (4.4. Generalization Analysis), p. 7 (4.1. Experiment Setup), p. 6 (4.1. Experiment Setup), p. 9 (4.4. Generalization Analysis), p. 6 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

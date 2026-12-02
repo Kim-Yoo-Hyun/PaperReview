@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 4 (3 APPROACH), p. 1 (ABSTRACT), p. 2 (1 INTR
 
 - **Evidence anchors reviewed:** datasets p. 4 (3 APPROACH), p. 4 (3 APPROACH), p. 1 (ABSTRACT), p. 5 (3 APPROACH), p. 1 (ABSTRACT), p. 10 (32 Env-Object Pairs), metrics p. 9 (32 Env-Object Pairs), p. 9 (32 Env-Object Pairs), p. 30 (Figure/Table caption), p. 1 (ABSTRACT), p. 2 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), baselines p. 4 (3 APPROACH), p. 6 (3 APPROACH), p. 6 (3 APPROACH), p. 3 (3 APPROACH), p. 5 (3 APPROACH), p. 8 (3 APPROACH), results p. 4 (3 APPROACH), p. 1 (ABSTRACT), p. 2 (1 INTRODUCTION), p. 9 (32 Env-Object Pairs), p. 8 (Figure/Table caption), p. 9 (32 Env-Object Pairs).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

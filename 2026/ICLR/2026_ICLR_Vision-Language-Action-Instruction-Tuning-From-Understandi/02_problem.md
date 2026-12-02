@@ -70,4 +70,4 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 1 (1 INTRODUCTION), p. 1 (1 INTRODUCTION), interface p. 5 (3. Atomic-Instruction Manipulation), p. 5 (3. Atomic-Instruction Manipulation), p. 1 (ABSTRACT), p. 2 (3. Atomic-Instruction Manipulation), objective p. 4 (3. Atomic-Instruction Manipulation), p. 4 (3. Atomic-Instruction Manipulation), p. 5 (3. Atomic-Instruction Manipulation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

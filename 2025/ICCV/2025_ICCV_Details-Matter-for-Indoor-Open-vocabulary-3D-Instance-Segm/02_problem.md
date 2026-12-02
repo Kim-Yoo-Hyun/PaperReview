@@ -72,4 +72,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 1 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), interface p. 5 (3.2. Open-Vocabulary Instance Classification), p. 4 (3.1. Image-based Proposal Generation), p. 4 (3.1. Image-based Proposal Generation), p. 5 (3.2. Open-Vocabulary Instance Classification), objective p. 4 (3.1. Image-based Proposal Generation), p. 4 (3.1. Image-based Proposal Generation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

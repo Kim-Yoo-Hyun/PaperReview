@@ -115,4 +115,4 @@ PDF body evaluation/result cue (p. 8 (B. Hardware Experiments), p. 8 (B. Hardwar
 
 - **Evidence anchors reviewed:** datasets p. 8 (B. Hardware Experiments), p. 8 (B. Hardware Experiments), metrics p. 8 (B. Hardware Experiments), p. 8 (B. Hardware Experiments), baselines p. 8 (B. Hardware Experiments), p. 8 (B. Hardware Experiments), results p. 8 (B. Hardware Experiments), p. 8 (B. Hardware Experiments).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

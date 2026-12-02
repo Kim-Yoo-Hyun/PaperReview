@@ -143,4 +143,4 @@ PDF body evaluation/result cue (p. 6 (15.11 FPS), p. 1 (Figure/Table caption), p
 
 - **Evidence anchors reviewed:** datasets p. 6 (15.11 FPS), p. 7 (5.1. Results), p. 6 (15.11 FPS), p. 7 (5.1. Results), p. 8 (5.1. Results), p. 8 (5.2. Ablation Studies), metrics p. 7 (5.1. Results), p. 7 (5.1. Results), p. 8 (5.2. Ablation Studies), p. 6 (5.1. Results), p. 6 (5.1. Results), p. 8 (5.2. Ablation Studies), baselines p. 6 (5.1. Results), p. 8 (5.1. Results), p. 7 (Figure/Table caption), p. 6 (15.11 FPS), p. 7 (5.1. Results), p. 8 (5.2. Ablation Studies), results p. 6 (15.11 FPS), p. 1 (Figure/Table caption), p. 8 (Figure/Table caption), p. 8 (Figure/Table caption), p. 6 (5.1. Results), p. 7 (5.1. Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

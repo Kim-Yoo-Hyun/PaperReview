@@ -68,4 +68,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 2 (1. Introduction), p. 2 (1. Introduction), p. 6 (4.3. Dataset construction and statistics), objective no optimization/equation sentence selected.
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

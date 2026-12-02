@@ -70,4 +70,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (Abstract), p. 1 (Abstract), interface p. 3 (3.2. Splatting with Medium), p. 3 (3.1. Preliminaries), p. 4 (3.2. Splatting with Medium), p. 4 (3.3. Loss Function Alignment), objective p. 4 (3.3. Loss Function Alignment), p. 3 (3. Method), p. 3 (3.1. Preliminaries), p. 4 (3.3. Loss Function Alignment), p. 5 (3.3. Loss Function Alignment), p. 5 (3.3. Loss Function Alignment).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -145,4 +145,4 @@ PDF body evaluation/result cue (p. 13 (4 Experiment), p. 11 (4 Experiment), p. 1
 
 - **Evidence anchors reviewed:** datasets p. 8 (4 Experiment), p. 11 (4 Experiment), p. 14 (4 Experiment), p. 11 (4 Experiment), p. 8 (4 Experiment), p. 9 (4 Experiment), metrics p. 10 (4 Experiment), p. 8 (4 Experiment), p. 8 (4 Experiment), p. 9 (4 Experiment), p. 9 (4 Experiment), p. 11 (4 Experiment), baselines p. 11 (4 Experiment), p. 9 (4 Experiment), p. 10 (Figure/Table caption), p. 11 (Figure/Table caption), p. 9 (4 Experiment), p. 12 (4 Experiment), results p. 13 (4 Experiment), p. 11 (4 Experiment), p. 11 (4 Experiment), p. 10 (Figure/Table caption), p. 9 (4 Experiment), p. 10 (4 Experiment).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

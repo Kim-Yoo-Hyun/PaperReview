@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 10 (B. Results Comparison), p. 9 (B. Results 
 
 - **Evidence anchors reviewed:** datasets p. 8 (A. Experiment Setups), p. 7 (A. Experiment Setups), p. 8 (A. Experiment Setups), p. 11 (B. Results Comparison), p. 9 (B. Results Comparison), p. 10 (B. Results Comparison), metrics p. 9 (B. Results Comparison), p. 9 (B. Results Comparison), p. 10 (B. Results Comparison), p. 17 (A. Implementation Details of Our BiDP), p. 8 (A. Experiment Setups), p. 8 (B. Results Comparison), baselines p. 11 (B. Results Comparison), p. 8 (A. Experiment Setups), p. 8 (B. Results Comparison), p. 9 (B. Results Comparison), p. 10 (B. Results Comparison), p. 11 (B. Results Comparison), results p. 10 (B. Results Comparison), p. 9 (B. Results Comparison), p. 9 (B. Results Comparison), p. 11 (B. Results Comparison), p. 17 (A. Implementation Details of Our BiDP), p. 10 (B. Results Comparison).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

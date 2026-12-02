@@ -70,7 +70,7 @@ humanoid writing domain maps to observation -> state/world model -> task and mot
 
 - **Evidence anchors reviewed:** problem p. 1 (I. INTRODUCTION), p. 1 (I. INTRODUCTION), p. 2 (I. INTRODUCTION), p. 2 (I. INTRODUCTION), p. 4 (III. RICCATI EQUATIONS FOR THE PROXIMAL LQ PROBLEM), interface p. 4 (III. RICCATI EQUATIONS FOR THE PROXIMAL LQ PROBLEM), p. 3 (III. RICCATI EQUATIONS FOR THE PROXIMAL LQ PROBLEM), p. 3 (III. RICCATI EQUATIONS FOR THE PROXIMAL LQ PROBLEM), p. 1 (I. INTRODUCTION), objective p. 8 (VI. IMPLEMENTATION IN A NONLINEAR TRAJECTORY).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -143,7 +143,7 @@ PDF body evaluation/result cue (p. 8 (4.4. Multi-view Depth), p. 7 (4.2. Multi-v
 
 - **Evidence anchors reviewed:** datasets p. 6 (4. Experiments with DUSt3R), p. 8 (4.4. Multi-view Depth), p. 6 (4. Experiments with DUSt3R), p. 7 (4.1. Visual Localization), p. 7 (4.3. Monocular Depth), p. 8 (4.5. 3D Reconstruction), metrics p. 7 (4.3. Monocular Depth), p. 8 (4.5. 3D Reconstruction), p. 8 (4.5. 3D Reconstruction), p. 9 (15.6 51.5 17.4 (374.2)), p. 7 (4.1. Visual Localization), p. 9 (15.6 51.5 17.4 (374.2)), baselines p. 7 (4.1. Visual Localization), p. 7 (4.3. Monocular Depth), p. 8 (4.4. Multi-view Depth), p. 6 (4. Experiments with DUSt3R), p. 9 (15.6 51.5 17.4 (374.2)), p. 6 (4. Experiments with DUSt3R), results p. 8 (4.4. Multi-view Depth), p. 7 (4.2. Multi-view Pose Estimation), p. 7 (4.1. Visual Localization), p. 9 (4.6. Ablations), p. 6 (4. Experiments with DUSt3R), p. 6 (4. Experiments with DUSt3R).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

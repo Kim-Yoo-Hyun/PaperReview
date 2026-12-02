@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 8 (4.3. Real-World Experiment), p. 7 (15.4 Hz
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Simulation Experiment), p. 8 (4.3. Real-World Experiment), p. 6 (4.1. Simulation Experiment), p. 8 (4.3. Real-World Experiment), p. 7 (15.4 Hz), p. 9 (4.3. Real-World Experiment), metrics p. 6 (4.1. Simulation Experiment), p. 6 (4.1. Simulation Experiment), p. 7 (15.4 Hz), p. 8 (4.3. Real-World Experiment), p. 9 (4.3. Real-World Experiment), p. 7 (15.4 Hz), baselines p. 7 (15.4 Hz), p. 8 (4.3. Real-World Experiment), p. 7 (15.4 Hz), p. 6 (4.1. Simulation Experiment), p. 6 (4.1. Simulation Experiment), p. 19 (Figure/Table caption), results p. 8 (4.3. Real-World Experiment), p. 7 (15.4 Hz), p. 7 (15.4 Hz), p. 8 (4.2. Ablation Study), p. 6 (4.1. Simulation Experiment), p. 9 (4.3. Real-World Experiment).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -73,4 +73,4 @@ robot_data writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1 Introduction), p. 1 (1 Introduction), p. 2 (1 Introduction), p. 2 (1 Introduction), p. 4 (2 Preliminaries), interface p. 5 (2 Preliminaries), p. 2 (1 Introduction), p. 3 (2 Preliminaries), p. 5 (2 Preliminaries), objective p. 1 (Abstract), p. 3 (2 Preliminaries), p. 6 (2 Preliminaries), p. 6 (2 Preliminaries), p. 7 (2 Preliminaries), p. 7 (2 Preliminaries).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

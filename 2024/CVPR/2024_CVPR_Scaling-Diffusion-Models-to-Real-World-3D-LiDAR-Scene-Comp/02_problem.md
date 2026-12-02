@@ -69,4 +69,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (Abstract), p. 1 (Abstract), interface p. 3 (3.2. Diffusion scene completion), p. 3 (3.1. Denoising diffusion probabilistic models), p. 4 (3.2. Diffusion scene completion), p. 6 (4.1. Scene reconstruction), objective p. 3 (3.1. Denoising diffusion probabilistic models), p. 4 (3.4. Noise prediction regularization), p. 4 (3.4. Noise prediction regularization), p. 5 (3.4. Noise prediction regularization), p. 6 (Method).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

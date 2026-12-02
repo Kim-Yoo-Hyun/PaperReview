@@ -71,4 +71,4 @@ robot_data writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (Abstract), p. 3 (II. SELF-ADAPTIVE ROBUST ATTENTION VIA), p. 4 (IV. EXPERIMENTS), interface p. 2 (II. SELF-ADAPTIVE ROBUST ATTENTION VIA), p. 1 (Body text (section not recovered)), p. 1 (Body text (section not recovered)), p. 3 (II. SELF-ADAPTIVE ROBUST ATTENTION VIA), objective no optimization/equation sentence selected.
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

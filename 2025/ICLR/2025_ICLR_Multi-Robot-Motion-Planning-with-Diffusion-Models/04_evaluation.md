@@ -149,4 +149,4 @@ PDF body evaluation/result cue (p. 8 (Figure/Table caption), p. 15 (Figure/Table
 
 - **Evidence anchors reviewed:** datasets p. 20 (A.7 TRAINING AND DATASET GENERATION DETAILS), p. 20 (A.7 TRAINING AND DATASET GENERATION DETAILS), p. 16 (A.3 ADDITIONAL QUALITATIVE RESULTS), p. 17 (A.3 ADDITIONAL QUALITATIVE RESULTS), p. 17 (A.4 IMPLEMENTATION DETAILS), p. 16 (A.3 ADDITIONAL QUALITATIVE RESULTS), metrics p. 8 (Figure/Table caption), p. 15 (Figure/Table caption), p. 6 (Figure/Table caption), p. 19 (Figure/Table caption), p. 16 (A.3 ADDITIONAL QUALITATIVE RESULTS), p. 17 (A.3 ADDITIONAL QUALITATIVE RESULTS), baselines p. 6 (Figure/Table caption), p. 8 (Figure/Table caption), p. 15 (Figure/Table caption), p. 18 (A.4 IMPLEMENTATION DETAILS), results p. 8 (Figure/Table caption), p. 15 (Figure/Table caption), p. 10 (Figure/Table caption), p. 6 (Figure/Table caption), p. 16 (Figure/Table caption), p. 19 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

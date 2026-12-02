@@ -147,4 +147,4 @@ PDF body evaluation/result cue (p. 2 (Figure/Table caption), p. 8 (6. Qualitativ
 
 - **Evidence anchors reviewed:** datasets p. 5 (5. Experiments), p. 6 (5. Experiments), p. 7 (5.2. Pose Estimation), p. 5 (5. Experiments), p. 6 (5. Experiments), p. 8 (6. Qualitative Results), metrics p. 8 (6. Qualitative Results), p. 8 (Figure/Table caption), p. 6 (5.1. Lidar Novel View Synthesis), p. 7 (5.2. Pose Estimation), p. 7 (5.1. Lidar Novel View Synthesis), p. 2 (Figure/Table caption), baselines p. 8 (6. Qualitative Results), p. 7 (5.1. Lidar Novel View Synthesis), p. 7 (5.2. Pose Estimation), p. 3 (Figure/Table caption), p. 8 (Figure/Table caption), p. 12 (Figure/Table caption), results p. 2 (Figure/Table caption), p. 8 (6. Qualitative Results), p. 6 (5.1. Lidar Novel View Synthesis), p. 7 (5.1. Lidar Novel View Synthesis), p. 7 (5.1. Lidar Novel View Synthesis), p. 8 (6. Qualitative Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

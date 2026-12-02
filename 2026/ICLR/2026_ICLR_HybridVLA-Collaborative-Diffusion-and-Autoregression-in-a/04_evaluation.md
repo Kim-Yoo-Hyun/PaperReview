@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 7 (12.3 Hz), p. 7 (12.3 Hz), p. 9 (12.3 Hz), 
 
 - **Evidence anchors reviewed:** datasets p. 8 (12.3 Hz), p. 8 (12.3 Hz), p. 10 (12.3 Hz), p. 6 (4 EXPERIMENT), p. 10 (12.3 Hz), p. 6 (4 EXPERIMENT), metrics p. 7 (4 EXPERIMENT), p. 7 (12.3 Hz), p. 8 (12.3 Hz), p. 9 (12.3 Hz), p. 23 (Figure/Table caption), p. 23 (Figure/Table caption), baselines p. 10 (12.3 Hz), p. 7 (12.3 Hz), p. 9 (12.3 Hz), p. 7 (12.3 Hz), p. 9 (12.3 Hz), p. 24 (Figure/Table caption), results p. 7 (12.3 Hz), p. 7 (12.3 Hz), p. 9 (12.3 Hz), p. 8 (12.3 Hz), p. 2 (Figure/Table caption), p. 10 (12.3 Hz).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

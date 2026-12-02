@@ -148,4 +148,4 @@ PDF body evaluation/result cue (p. 7 (4.2. Results), p. 7 (4.2. Results), p. 5 (
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Datasets), p. 5 (4. Experiments), p. 6 (4.1. Datasets), p. 8 (4.3. Ablations), p. 6 (4.1. Datasets), p. 7 (4.3. Ablations), metrics p. 6 (4.2. Results), p. 7 (4.3. Ablations), p. 8 (4.3. Ablations), p. 8 (4.3. Ablations), p. 6 (4.1. Datasets), p. 5 (4. Experiments), baselines p. 7 (Figure/Table caption), p. 7 (4.3. Ablations), p. 5 (4. Experiments), p. 6 (4.2. Results), p. 6 (4.2. Results), p. 8 (4.3. Ablations), results p. 7 (4.2. Results), p. 7 (4.2. Results), p. 5 (3.3. Implementation Details), p. 5 (4. Experiments), p. 6 (4.1. Datasets), p. 8 (4.3. Ablations).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

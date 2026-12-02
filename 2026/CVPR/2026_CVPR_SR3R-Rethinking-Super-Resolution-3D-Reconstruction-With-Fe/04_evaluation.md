@@ -144,4 +144,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.3. Zero-Shot Generalization), p. 6 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 8 (4.3. Zero-Shot Generalization), p. 7 (4.2. Comparison with State-of-the-Art), p. 8 (4.3. Zero-Shot Generalization), metrics p. 8 (4.4. Ablation Study), p. 7 (4.3. Zero-Shot Generalization), p. 6 (4.1. Experimental Setup), p. 8 (4.4. Ablation Study), p. 7 (4.1. Experimental Setup), p. 1 (Figure/Table caption), baselines p. 6 (Figure/Table caption), p. 7 (4.3. Zero-Shot Generalization), p. 7 (4.3. Zero-Shot Generalization), p. 8 (4.4. Ablation Study), p. 6 (4.1. Experimental Setup), p. 8 (4.4. Ablation Study), results p. 8 (Figure/Table caption), p. 8 (4.4. Ablation Study), p. 7 (4.3. Zero-Shot Generalization), p. 7 (4.1. Experimental Setup), p. 6 (Figure/Table caption), p. 6 (4.1. Experimental Setup).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -69,4 +69,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 4 (3.2. Semantics through Painting), p. 4 (3.1. Semantic Diffusion Features), p. 5 (3.3. Distilling 2D Features to 3D), p. 1 (1. Introduction), objective p. 4 (3.1. Semantic Diffusion Features), p. 4 (3.2. Semantics through Painting), p. 5 (3.2. Semantics through Painting), p. 5 (3.2. Semantics through Painting).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

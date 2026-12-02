@@ -73,7 +73,7 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Ivrropuction), p. 3 (1. Ivrropuction), p. 1 (1. Ivrropuction), p. 1 (1. Ivrropuction), p. 2 (1. Ivrropuction), interface p. 1 (Abstract), p. 2 (1. Ivrropuction), p. 3 (1. Ivrropuction), p. 3 (1. Ivrropuction), objective no optimization/equation sentence selected.
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

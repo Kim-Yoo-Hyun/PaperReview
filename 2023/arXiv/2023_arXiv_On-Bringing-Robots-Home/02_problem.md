@@ -70,4 +70,4 @@ mobile_manipulation writing domain maps to observation -> state/world model -> t
 
 - **Evidence anchors reviewed:** problem p. 4 (1 Introduction), interface p. 6 (C D), p. 6 (C D), p. 7 (C D), p. 7 (C D), objective p. 6 (C D).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -139,7 +139,7 @@ PDF body evaluation/result cue (p. 8 (A. Policy Evaluation in Simulation), p. 8 
 
 - **Evidence anchors reviewed:** datasets p. 7 (VI. BEHAVIOR CLONING EXPERIMENTS), p. 8 (A. Policy Evaluation in Simulation), p. 8 (A. Policy Evaluation in Simulation), p. 14 (B. Policy Implementation Details), p. 7 (A. Policy Evaluation in Simulation), p. 14 (A. CEM Implementation Details), metrics p. 7 (A. Policy Evaluation in Simulation), p. 8 (A. Policy Evaluation in Simulation), p. 8 (A. Policy Evaluation in Simulation), p. 7 (A. Policy Evaluation in Simulation), p. 14 (A. CEM Implementation Details), p. 1 (Figure/Table caption), baselines p. 8 (A. Policy Evaluation in Simulation), p. 8 (A. Policy Evaluation in Simulation), p. 9 (Figure/Table caption), results p. 8 (A. Policy Evaluation in Simulation), p. 8 (A. Policy Evaluation in Simulation), p. 7 (A. Policy Evaluation in Simulation), p. 7 (A. Policy Evaluation in Simulation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

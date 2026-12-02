@@ -70,4 +70,4 @@ robot_data writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (I. INTRODUCTION), p. 2 (I. INTRODUCTION), interface p. 4 (6) Simple deployment. AnyTeleop and all libraries are), p. 8 (VII. APPLICATIONS), p. 4 (IV. TELEOPERATION SERVER), p. 2 (I. INTRODUCTION), objective p. 7 (VII. APPLICATIONS), p. 5 (IV. TELEOPERATION SERVER).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

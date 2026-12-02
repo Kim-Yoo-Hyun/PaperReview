@@ -72,4 +72,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 4 (4. Method), p. 4 (4
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 4 (3.2. Gaussian Splatting), p. 1 (1. Introduction), p. 3 (3.1. Geometric Priors from Handheld Devices), interface p. 6 (4.4. Mesh Extraction), p. 2 (1. Introduction), p. 4 (4. Method), p. 4 (4. Method), objective p. 5 (4.2. Adaptive Normal Regularization), p. 5 (4.3. Optimization).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

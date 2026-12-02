@@ -149,4 +149,4 @@ PDF body evaluation/result cue (p. 6 (4.2. Comparison with the State of the Art)
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Experimental Setup), p. 5 (4.1. Experimental Setup), p. 6 (4.2. Comparison with the State of the Art), p. 8 (4.3. Ablation Study), p. 6 (4.2. Comparison with the State of the Art), p. 7 (4.3. Ablation Study), metrics p. 6 (4.2. Comparison with the State of the Art), p. 5 (4.1. Experimental Setup), p. 8 (4.3. Ablation Study), p. 8 (4.3. Ablation Study), p. 1 (Figure/Table caption), p. 5 (4.1. Experimental Setup), baselines p. 7 (4.3. Ablation Study), p. 8 (Figure/Table caption), p. 6 (4.2. Comparison with the State of the Art), p. 6 (4.2. Comparison with the State of the Art), p. 7 (4.3. Ablation Study), p. 5 (4.1. Experimental Setup), results p. 6 (4.2. Comparison with the State of the Art), p. 6 (4.2. Comparison with the State of the Art), p. 8 (4.3. Ablation Study), p. 8 (4.3. Ablation Study), p. 7 (4.3. Ablation Study), p. 5 (4.1. Experimental Setup).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

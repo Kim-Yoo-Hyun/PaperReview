@@ -73,7 +73,7 @@ robot_data writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (A. Generalization for Imitation Learning), p. 2 (B. Data Generation for Robot Manipulation), p. 1 (1. IyrRopuction), p. 1 (Abstract), p. 4 (A. Data Collection System), interface p. 3 (A. Data Collection System), p. 4 (A. Data Collection System), p. 2 (B. Data Generation for Robot Manipulation), p. 4 (A. Data Collection System), objective p. 5 (B. Training Data Modalities and Preprocessing).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

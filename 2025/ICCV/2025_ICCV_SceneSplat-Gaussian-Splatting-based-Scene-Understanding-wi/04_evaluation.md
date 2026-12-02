@@ -140,4 +140,4 @@ SceneSplat-7K의 7,916개 장면은 일곱 기존 실내 자료에서 구축한 
 
 - **Evidence anchors reviewed:** datasets p. 3 (3. SceneSplat Dataset), p. 8 (5.3. Further Statistical Evaluation), p. 3 (3. SceneSplat Dataset), p. 4 (3.2. Data Statistic), p. 6 (5.1. Vision-Language Pretraining), p. 6 (5.1. Vision-Language Pretraining), metrics p. 7 (Figure/Table caption), p. 8 (5.3. Further Statistical Evaluation), p. 8 (5.3. Further Statistical Evaluation), p. 6 (5.1. Vision-Language Pretraining), p. 6 (5.1. Vision-Language Pretraining), p. 7 (5.3. Further Statistical Evaluation), baselines p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), p. 6 (5.2. Label-free 3DGS Pretraining), p. 8 (5.3. Further Statistical Evaluation), p. 8 (5.3. Further Statistical Evaluation), p. 5 (Figure/Table caption), results p. 6 (5.2. Label-free 3DGS Pretraining), p. 7 (Figure/Table caption), p. 6 (5.1. Vision-Language Pretraining), p. 3 (Figure/Table caption), p. 7 (5.3. Further Statistical Evaluation), p. 8 (5.3. Further Statistical Evaluation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

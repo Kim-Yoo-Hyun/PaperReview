@@ -73,4 +73,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (Abstract), p. 3 (1) Visual con), p. 1 (1. Introduction), p. 2 (1) Visual con), p. 2 (1) Visual contextual), interface p. 3 (3. Methods), p. 4 (3.1. Cross-modality Features Extraction), p. 5 (3.2. Cross-Modality Contrastive Losses), p. 3 (3.1. Cross-modality Features Extraction), objective p. 3 (3. Methods), p. 3 (1) Prompt learning based methods adjust to downstream), p. 4 (3.1. Cross-modality Features Extraction), p. 4 (3.2. Cross-Modality Contrastive Losses), p. 5 (3.2. Cross-Modality Contrastive Losses), p. 5 (3.2. Cross-Modality Contrastive Losses).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

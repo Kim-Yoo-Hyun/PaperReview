@@ -137,4 +137,4 @@ PDF body evaluation/result cue (p. 7 (4.5. Ablations), p. 6 (4.3. 3D Open Vocabu
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Dataset and Task Description), p. 5 (4.1. Dataset and Task Description), p. 6 (4.4. Zero-shot Semantic Occupancy Estimation), p. 6 (4.2. Implementation Details), p. 7 (4.4. Zero-shot Semantic Occupancy Estimation), p. 7 (4.4. Zero-shot Semantic Occupancy Estimation), metrics p. 6 (4.4. Zero-shot Semantic Occupancy Estimation), p. 7 (4.5. Ablations), p. 6 (4.1. Dataset and Task Description), p. 7 (4.5. Ablations), p. 5 (4.1. Dataset and Task Description), p. 4 (Figure/Table caption), baselines p. 6 (4.3. 3D Open Vocabulary Retrieval), p. 6 (4.4. Zero-shot Semantic Occupancy Estimation), p. 7 (4.5. Ablations), p. 7 (4.5. Ablations), p. 8 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 7 (4.5. Ablations), p. 6 (4.3. 3D Open Vocabulary Retrieval), p. 6 (4.4. Zero-shot Semantic Occupancy Estimation), p. 7 (4.5. Ablations), p. 5 (4.1. Dataset and Task Description), p. 4 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

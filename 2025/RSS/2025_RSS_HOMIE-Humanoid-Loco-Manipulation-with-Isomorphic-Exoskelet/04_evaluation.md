@@ -152,7 +152,7 @@ PDF body evaluation/result cue (p. 8 (A. Humanoid Whole-body Control), p. 10 (C.
 
 - **Evidence anchors reviewed:** datasets p. 10 (20 Bet), p. 10 (20 Bet), p. 8 (A. Humanoid Whole-body Control), p. 8 (A. Humanoid Whole-body Control), p. 9 (C. Teleoperation System), p. 9 (C. Teleoperation System), metrics p. 8 (A. Humanoid Whole-body Control), p. 8 (A. Humanoid Whole-body Control), p. 7 (A. Humanoid Whole-body Control), p. 7 (C. Hardware System Design), p. 9 (C. Teleoperation System), p. 10 (C. Teleoperation System), baselines p. 8 (A. Humanoid Whole-body Control), p. 7 (A. Humanoid Whole-body Control), p. 7 (A. Humanoid Whole-body Control), p. 8 (A. Humanoid Whole-body Control), p. 9 (C. Teleoperation System), p. 9 (C. Teleoperation System), results p. 8 (A. Humanoid Whole-body Control), p. 10 (C. Teleoperation System), p. 7 (C. Hardware System Design), p. 7 (A. Humanoid Whole-body Control), p. 8 (A. Humanoid Whole-body Control), p. 9 (B. Teleoperation Hardware Performance).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

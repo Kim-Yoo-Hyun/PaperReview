@@ -123,4 +123,4 @@ PDF body evaluation/result cue (p. 5 (IV. RESULTS), p. 6 (IV. RESULTS)): AtlasBi
 
 - **Evidence anchors reviewed:** datasets p. 6 (IV. RESULTS), p. 6 (IV. RESULTS), p. 5 (IV. RESULTS), p. 5 (IV. RESULTS), metrics p. 6 (IV. RESULTS), p. 1 (Figure/Table caption), p. 5 (IV. RESULTS), p. 5 (IV. RESULTS), p. 6 (IV. RESULTS), baselines p. 5 (IV. RESULTS), p. 5 (IV. RESULTS), results p. 5 (IV. RESULTS), p. 6 (IV. RESULTS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -72,4 +72,4 @@ PDF body contribution framing (p. 4 (1 Introduction), p. 2 (1 Introduction), p. 
 
 - **Evidence anchors reviewed:** problem p. 4 (1 Introduction), p. 2 (1 Introduction), p. 2 (1 Introduction), p. 4 (1 Introduction), interface p. 5 (3 Method), p. 5 (3 Method), p. 2 (1 Introduction), p. 6 (3 Method), objective p. 6 (3 Method), p. 6 (3 Method), p. 7 (3 Method), p. 7 (3 Method), p. 8 (3 Method), p. 8 (3 Method).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

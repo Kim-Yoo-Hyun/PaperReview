@@ -139,4 +139,4 @@ ABC 기반 표 3에서 접촉 영상은 시뮬레이터로 생성했다. 촉각�
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.2. Evaluation on Reconstruction Performance), p. 5 (4.1. Experimental Settings), p. 5 (4.1. Experimental Settings), p. 6 (4.1. Experimental Settings), p. 7 (4.2. Evaluation on Reconstruction Performance), p. 8 (4.4. Ablation Study), metrics p. 6 (4.2. Evaluation on Reconstruction Performance), p. 7 (4.2. Evaluation on Reconstruction Performance), p. 7 (4.4. Ablation Study), p. 5 (4. Experiment), p. 6 (4.1. Experimental Settings), p. 1 (Figure/Table caption), baselines p. 7 (4.3. Evaluation on Policy), p. 7 (4.3. Evaluation on Policy), p. 1 (Figure/Table caption), p. 5 (4. Experiment), p. 6 (4.2. Evaluation on Reconstruction Performance), p. 8 (4.4. Ablation Study), results p. 7 (4.4. Ablation Study), p. 6 (4.2. Evaluation on Reconstruction Performance), p. 7 (4.4. Ablation Study), p. 8 (4.4. Ablation Study), p. 6 (4.2. Evaluation on Reconstruction Performance), p. 8 (4.4. Ablation Study).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

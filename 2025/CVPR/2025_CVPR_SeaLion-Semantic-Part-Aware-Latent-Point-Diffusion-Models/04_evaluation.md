@@ -148,4 +148,4 @@ PDF body evaluation/result cue (p. 7 (4.2. Experimental Results), p. 8 (4.3. Exp
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Setup), p. 5 (3.4. Evaluation Metrics), p. 6 (4.1. Experimental Setup), p. 7 (4.2. Experimental Results), p. 8 (4.4. Applications), p. 8 (4.4. Applications), metrics p. 5 (3.4. Evaluation Metrics), p. 5 (3.4. Evaluation Metrics), p. 6 (3.4. Evaluation Metrics), p. 7 (4.2. Experimental Results), p. 7 (4.2. Experimental Results), p. 8 (4.4. Applications), baselines p. 6 (4.2. Experimental Results), p. 6 (4.2. Experimental Results), p. 7 (4.2. Experimental Results), p. 7 (4.3. Experimental Analysis), p. 8 (4.3. Experimental Analysis), p. 8 (4.4. Applications), results p. 7 (4.2. Experimental Results), p. 8 (4.3. Experimental Analysis), p. 7 (4.2. Experimental Results), p. 8 (4.4. Applications), p. 6 (4.2. Experimental Results), p. 5 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

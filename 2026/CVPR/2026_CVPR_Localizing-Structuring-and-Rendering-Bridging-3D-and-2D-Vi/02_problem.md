@@ -70,4 +70,4 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3.1. Localizing Coarse Target Region), p. 2 (1. Introduction), p. 6 (3.4. Fine-Grained Action Prediction), p. 2 (1. Introduction), objective p. 4 (3.3. Rendering Adaptive Viewpoint), p. 3 (3. Method), p. 4 (3.3. Rendering Adaptive Viewpoint), p. 6 (3.4. Fine-Grained Action Prediction), p. 6 (3.4. Fine-Grained Action Prediction).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

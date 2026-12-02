@@ -73,7 +73,7 @@ il writing domain maps to observation -> state/world model -> task and motion de
 
 - **Evidence anchors reviewed:** problem p. 2 (1. INrRopucTION), p. 4 (0 4 © _ sminge), p. 2 (7 S65 69K- Graplt), p. 3 (7 S65 69K- Graplt), p. 4 (0 4 © _ sminge), interface p. 3 (7 S65 69K- Graplt), p. 5 (0 4 © _ sminge), p. 5 (IV. DEXSIMPLE MopEL), p. 2 (7 S65 69K- Graplt), objective p. 5 (IV. DEXSIMPLE MopEL), p. 5 (IV. DEXSIMPLE MopEL), p. 2 (7 S65 69K- Graplt), p. 2 (1. INrRopucTION), p. 3 (7 S65 69K- Graplt), p. 4 (0 4 © _ sminge).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

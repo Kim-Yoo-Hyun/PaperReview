@@ -73,7 +73,7 @@ humanoid writing domain maps to observation -> state/world model -> task and mot
 
 - **Evidence anchors reviewed:** problem p. 1 (1. IyrRopucTION), p. 1 (Abstract), p. 2 (1. IyrRopucTION), p. 2 (B. Sim-to-Real and Sim-Real Co-Training), p. 4 (IV. Srupy Serur), interface p. 2 (A. Learning Manipulation from Demonstration Data), p. 3 (B. Sim-to-Real and Sim-Real Co-Training), p. 6 (1) The same robot and action spa), p. 4 (IV. Srupy Serur), objective p. 3 (A. Co-Training on Real-World and Simulation Data), p. 3 (A. Co-Training on Real-World and Simulation Data).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

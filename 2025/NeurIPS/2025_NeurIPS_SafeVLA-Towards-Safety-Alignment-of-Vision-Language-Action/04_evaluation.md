@@ -150,4 +150,4 @@ PDF body evaluation/result cue (p. 8 (Figure/Table caption), p. 9 (5 Experiments
 
 - **Evidence anchors reviewed:** datasets p. 7 (5 Experiments), p. 10 (5 Experiments), p. 39 (C.4 Experimental Environment and Costs), p. 34 (C.4 Experimental Environment and Costs), p. 36 (C.4 Experimental Environment and Costs), p. 39 (C.4 Experimental Environment and Costs), metrics p. 8 (5 Experiments), p. 7 (5 Experiments), p. 8 (5 Experiments), p. 9 (5 Experiments), p. 30 (Figure/Table caption), p. 31 (Figure/Table caption), baselines p. 8 (5 Experiments), p. 8 (5 Experiments), p. 6 (5 Experiments), p. 7 (5 Experiments), p. 7 (5 Experiments), p. 9 (5 Experiments), results p. 8 (Figure/Table caption), p. 9 (5 Experiments), p. 8 (5 Experiments), p. 9 (5 Experiments), p. 36 (C.4 Experimental Environment and Costs), p. 7 (5 Experiments).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -70,4 +70,4 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 5 (3.3. Flow Matching Action Decoding), p. 5 (3.3. Flow Matching Action Decoding), p. 4 (3.2. VLM Co-training with Trace and Latent Action), p. 4 (3.1. Semantic Latent Action Tokenizer), objective p. 4 (3.1. Semantic Latent Action Tokenizer), p. 3 (3.1. Semantic Latent Action Tokenizer), p. 4 (3.2. VLM Co-training with Trace and Latent Action), p. 5 (3.3. Flow Matching Action Decoding).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -73,7 +73,7 @@ manipulation writing domain maps to observation -> state/world model -> task and
 
 - **Evidence anchors reviewed:** problem p. 2 (1. INTRODUCTION), p. 2 (1. INTRODUCTION), p. 3 (1. INTRODUCTION), p. 3 (1. INTRODUCTION), p. 5 (A. Preliminaries), interface p. 6 (C. DexGen Model Architecture), p. 6 (C. DexGen Model Architecture), p. 2 (1. INTRODUCTION), p. 3 (1. INTRODUCTION), objective p. 4 (III. THE DEXGEN CONTROLLER), p. 6 (C. DexGen Model Architecture), p. 6 (C. DexGen Model Architecture).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

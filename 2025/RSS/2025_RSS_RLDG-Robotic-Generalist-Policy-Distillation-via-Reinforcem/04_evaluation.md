@@ -145,7 +145,7 @@ PDF body evaluation/result cue (p. 7 (4.2. RLDG vs. Conventional Fine-tuning), p
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Setup and Tasks), p. 5 (4.1. Experimental Setup and Tasks), p. 6 (4.1. Experimental Setup and Tasks), p. 8 (4.3. Generalization of RLDG vs. Original RL), p. 8 (4.3. Generalization of RLDG vs. Original RL), p. 5 (4.1. Experimental Setup and Tasks), metrics p. 7 (4.2. RLDG vs. Conventional Fine-tuning), p. 6 (4.2. RLDG vs. Conventional Fine-tuning), p. 6 (4.2. RLDG vs. Conventional Fine-tuning), p. 7 (4.2. RLDG vs. Conventional Fine-tuning), p. 8 (4.3. Generalization of RLDG vs. Original RL), p. 8 (4.3. Generalization of RLDG vs. Original RL), baselines p. 6 (4.2. RLDG vs. Conventional Fine-tuning), p. 7 (4.2. RLDG vs. Conventional Fine-tuning), p. 7 (4.2. RLDG vs. Conventional Fine-tuning), p. 8 (4.3. Generalization of RLDG vs. Original RL), p. 8 (4.3. Generalization of RLDG vs. Original RL), p. 9 (4.3. Generalization of RLDG vs. Original RL), results p. 7 (4.2. RLDG vs. Conventional Fine-tuning), p. 7 (Figure/Table caption), p. 6 (4.2. RLDG vs. Conventional Fine-tuning), p. 6 (4.2. RLDG vs. Conventional Fine-tuning), p. 9 (5.1. Is RL data better because of better action), p. 2 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

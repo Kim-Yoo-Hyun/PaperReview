@@ -73,7 +73,7 @@ robot_data writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (Abstract), p. 3 (2) A dataset with multi-task labels to support algorithm), p. 3 (2) A dataset with multi-task labels to support algorithm), p. 2 (Abstract), p. 4 (2) A dataset with multi-task labels to support algorithm), interface p. 4 (B. Sensors), p. 1 (1 Seraies), p. 2 (2) A dataset with multi-task labels to support algorithm), p. 2 (Abstract), objective p. 3 (2) A dataset with multi-task labels to support algorithm), p. 11 (B. Motion Policy Learning), p. 11 (B. Motion Policy Learning), p. 12 (B. Motion Policy Learning).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

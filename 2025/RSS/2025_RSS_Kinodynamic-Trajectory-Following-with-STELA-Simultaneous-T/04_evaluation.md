@@ -151,7 +151,7 @@ PDF body evaluation/result cue (p. 11 (Figure/Table caption), p. 12 (A. Experime
 
 - **Evidence anchors reviewed:** datasets p. 5 (V. SIMULTANEOUS TRAIECTORY ESTIMATION), p. 9 (A. Experimemal setup), p. 12 (A. Experimemal setup), p. 8 (A. Experimemal setup), p. 5 (B. Trajectory Optimization as a Motion Planner), p. 6 (B. The STELA Factor Graph), metrics p. 11 (Figure/Table caption), p. 11 (A. Experimemal setup), p. 12 (A. Experimemal setup), p. 10 (A. Experimemal setup), p. 10 (A. Experimemal setup), p. 12 (A. Experimemal setup), baselines p. 10 (A. Experimemal setup), p. 11 (A. Experimemal setup), p. 12 (A. Experimemal setup), p. 9 (A. Experimemal setup), p. 9 (A. Experimemal setup), p. 10 (A. Experimemal setup), results p. 11 (Figure/Table caption), p. 12 (A. Experimemal setup), p. 11 (A. Experimemal setup), p. 12 (A. Experimemal setup), p. 10 (A. Experimemal setup), p. 10 (A. Experimemal setup).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

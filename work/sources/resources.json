@@ -339,12 +339,12 @@
         },
         {
           "paper_id": "pr-0621",
-          "source": "2020/NeurIPS/2020_NeurIPS_MOPO-Model-based-Offline-Policy-Optimization/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2020_NeurIPS_MOPO-Model-based-Offline-Policy-Optimization/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0622",
-          "source": "2020/NeurIPS/2020_NeurIPS_Conservative-Q-Learning-for-Offline-Reinforcement-Learning/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2020_NeurIPS_Conservative-Q-Learning-for-Offline-Reinforcement-Learning/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -766,7 +766,7 @@
         },
         {
           "paper_id": "pr-0945",
-          "source": "2018/T-RO/2018_T-RO_VINS-Mono-A-Robust-and-Versatile-Monocular-Visual-Inertial/04_evaluation.md",
+          "source": "2011-2020/T-RO/2018_T-RO_VINS-Mono-A-Robust-and-Versatile-Monocular-Visual-Inertial/04_evaluation.md",
           "evidence": "cue_only"
         }
       ],
@@ -935,7 +935,7 @@
         },
         {
           "paper_id": "pr-0500",
-          "source": "2019/ICCV/2019_ICCV_Habitat-A-Platform-for-Embodied-AI-Research/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_Habitat-A-Platform-for-Embodied-AI-Research/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -1000,7 +1000,7 @@
         },
         {
           "paper_id": "pr-0950",
-          "source": "2020/CVPR/2020_CVPR_SAPIEN-A-SimulAted-Part-Based-Interactive-ENvironment/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_SAPIEN-A-SimulAted-Part-Based-Interactive-ENvironment/04_evaluation.md",
           "evidence": "cue_only"
         }
       ],
@@ -1149,7 +1149,7 @@
       "paper_references": [
         {
           "paper_id": "pr-0016",
-          "source": "2015/T-RO/2015_T-RO_ORB-SLAM-A-Versatile-and-Accurate-Monocular-SLAM-System/04_evaluation.md",
+          "source": "2011-2020/T-RO/2015_T-RO_ORB-SLAM-A-Versatile-and-Accurate-Monocular-SLAM-System/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -1194,7 +1194,7 @@
         },
         {
           "paper_id": "pr-0301",
-          "source": "2020/CVPR/2020_CVPR_PV-RCNN-Point-Voxel-Feature-Set-Abstraction-for-3D-Object/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_PV-RCNN-Point-Voxel-Feature-Set-Abstraction-for-3D-Object/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -1309,22 +1309,22 @@
         },
         {
           "paper_id": "pr-0482",
-          "source": "2019/ICCV/2019_ICCV_Fully-Convolutional-Geometric-Features/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_Fully-Convolutional-Geometric-Features/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0497",
-          "source": "2019/ICCV/2019_ICCV_SemanticKITTI-A-Dataset-for-Semantic-Scene-Understanding-o/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_SemanticKITTI-A-Dataset-for-Semantic-Scene-Understanding-o/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0504",
-          "source": "2018/CVPR/2018_CVPR_VoxelNet-End-to-End-Learning-for-Point-Cloud-Based-3D-Obje/04_evaluation.md",
+          "source": "2011-2020/CVPR/2018_CVPR_VoxelNet-End-to-End-Learning-for-Point-Cloud-Based-3D-Obje/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0505",
-          "source": "2019/CVPR/2019_CVPR_PointPillars-Fast-Encoders-for-Object-Detection-from-Point/04_evaluation.md",
+          "source": "2011-2020/CVPR/2019_CVPR_PointPillars-Fast-Encoders-for-Object-Detection-from-Point/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -1344,12 +1344,12 @@
         },
         {
           "paper_id": "pr-0519",
-          "source": "2014/NeurIPS/2014_NeurIPS_Depth-Map-Prediction-from-a-Single-Image-using-a-Multi-Sca/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2014_NeurIPS_Depth-Map-Prediction-from-a-Single-Image-using-a-Multi-Sca/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0520",
-          "source": "2019/ICCV/2019_ICCV_Digging-Into-Self-Supervised-Monocular-Depth-Estimation/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_Digging-Into-Self-Supervised-Monocular-Depth-Estimation/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -1359,7 +1359,7 @@
         },
         {
           "paper_id": "pr-0546",
-          "source": "2020/CVPR/2020_CVPR_nuScenes-A-Multimodal-Dataset-for-Autonomous-Driving/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_nuScenes-A-Multimodal-Dataset-for-Autonomous-Driving/04_evaluation.md",
           "evidence": "cue_only"
         }
       ],
@@ -2110,22 +2110,22 @@
         },
         {
           "paper_id": "pr-0499",
-          "source": "2017/3DV/2017_3DV_Matterport3D-Learning-from-RGB-D-Data-in-Indoor-Environmen/04_evaluation.md",
+          "source": "2011-2020/3DV/2017_3DV_Matterport3D-Learning-from-RGB-D-Data-in-Indoor-Environmen/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0500",
-          "source": "2019/ICCV/2019_ICCV_Habitat-A-Platform-for-Embodied-AI-Research/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_Habitat-A-Platform-for-Embodied-AI-Research/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0539",
-          "source": "2018/CVPR/2018_CVPR_Vision-and-Language-Navigation-Interpreting-Visually-Groun/04_evaluation.md",
+          "source": "2011-2020/CVPR/2018_CVPR_Vision-and-Language-Navigation-Interpreting-Visually-Groun/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0541",
-          "source": "2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -2226,7 +2226,7 @@
         },
         {
           "paper_id": "pr-0844",
-          "source": "2019/CoRL/2019_CoRL_Meta-World-A-Benchmark-and-Evaluation-for-Multi-Task-and-M/04_evaluation.md",
+          "source": "2011-2020/CoRL/2019_CoRL_Meta-World-A-Benchmark-and-Evaluation-for-Multi-Task-and-M/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -2269,7 +2269,7 @@
       "paper_references": [
         {
           "paper_id": "pr-0026",
-          "source": "2020/ECCV/2020_ECCV_ReferIt3D-Neural-Listeners-for-Fine-Grained-3D-Object-Iden/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_ReferIt3D-Neural-Listeners-for-Fine-Grained-3D-Object-Iden/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -2547,7 +2547,7 @@
         },
         {
           "paper_id": "pr-0506",
-          "source": "2020/ECCV/2020_ECCV_Lift-Splat-Shoot-Encoding-Images-from-Arbitrary-Camera-Rig/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_Lift-Splat-Shoot-Encoding-Images-from-Arbitrary-Camera-Rig/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -2557,7 +2557,7 @@
         },
         {
           "paper_id": "pr-0546",
-          "source": "2020/CVPR/2020_CVPR_nuScenes-A-Multimodal-Dataset-for-Autonomous-Driving/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_nuScenes-A-Multimodal-Dataset-for-Autonomous-Driving/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -2842,17 +2842,17 @@
         },
         {
           "paper_id": "pr-0539",
-          "source": "2018/CVPR/2018_CVPR_Vision-and-Language-Navigation-Interpreting-Visually-Groun/04_evaluation.md",
+          "source": "2011-2020/CVPR/2018_CVPR_Vision-and-Language-Navigation-Interpreting-Visually-Groun/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0541",
-          "source": "2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0542",
-          "source": "2020/EMNLP/2020_EMNLP_Room-Across-Room-Multilingual-Vision-and-Language-Navigati/04_evaluation.md",
+          "source": "2011-2020/EMNLP/2020_EMNLP_Room-Across-Room-Multilingual-Vision-and-Language-Navigati/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -3023,7 +3023,7 @@
       "paper_references": [
         {
           "paper_id": "pr-0026",
-          "source": "2020/ECCV/2020_ECCV_ReferIt3D-Neural-Listeners-for-Fine-Grained-3D-Object-Iden/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_ReferIt3D-Neural-Listeners-for-Fine-Grained-3D-Object-Iden/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -3409,7 +3409,7 @@
         },
         {
           "paper_id": "pr-0753",
-          "source": "2020/RA-L/2020_RA-L_RLBench-The-Robot-Learning-Benchmark-and-Learning-Environm/04_evaluation.md",
+          "source": "2011-2020/RA-L/2020_RA-L_RLBench-The-Robot-Learning-Benchmark-and-Learning-Environm/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -3648,7 +3648,7 @@
         },
         {
           "paper_id": "pr-0845",
-          "source": "2019/CoRL/2019_CoRL_RoboNet-Large-Scale-Multi-Robot-Learning/04_evaluation.md",
+          "source": "2011-2020/CoRL/2019_CoRL_RoboNet-Large-Scale-Multi-Robot-Learning/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -3809,7 +3809,7 @@
         },
         {
           "paper_id": "pr-0542",
-          "source": "2020/EMNLP/2020_EMNLP_Room-Across-Room-Multilingual-Vision-and-Language-Navigati/04_evaluation.md",
+          "source": "2011-2020/EMNLP/2020_EMNLP_Room-Across-Room-Multilingual-Vision-and-Language-Navigati/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -3877,12 +3877,12 @@
         },
         {
           "paper_id": "pr-0294",
-          "source": "2019/TOG/2019_TOG_Dynamic-Graph-CNN-for-Learning-on-Point-Clouds/04_evaluation.md",
+          "source": "2011-2020/TOG/2019_TOG_Dynamic-Graph-CNN-for-Learning-on-Point-Clouds/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0295",
-          "source": "2019/ICCV/2019_ICCV_KPConv-Flexible-and-Deformable-Convolution-for-Point-Cloud/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_KPConv-Flexible-and-Deformable-Convolution-for-Point-Cloud/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -3917,12 +3917,12 @@
         },
         {
           "paper_id": "pr-0491",
-          "source": "2020/ECCV/2020_ECCV_PointContrast-Unsupervised-Pre-training-for-3D-Point-Cloud/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_PointContrast-Unsupervised-Pre-training-for-3D-Point-Cloud/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0508",
-          "source": "2018/NeurIPS/2018_NeurIPS_PointCNN-Convolution-On-X-Transformed-Points/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2018_NeurIPS_PointCNN-Convolution-On-X-Transformed-Points/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -3950,7 +3950,7 @@
       "paper_references": [
         {
           "paper_id": "pr-0013",
-          "source": "2017/NeurIPS/2017_NeurIPS_PointNet++-Deep-Hierarchical-Feature-Learning-on-Point-Set/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2017_NeurIPS_PointNet++-Deep-Hierarchical-Feature-Learning-on-Point-Set/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -3960,7 +3960,7 @@
         },
         {
           "paper_id": "pr-0025",
-          "source": "2020/ECCV/2020_ECCV_ScanRefer-3D-Object-Localization-in-RGB-D-Scans-using-Natu/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_ScanRefer-3D-Object-Localization-in-RGB-D-Scans-using-Natu/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -4160,12 +4160,12 @@
         },
         {
           "paper_id": "pr-0295",
-          "source": "2019/ICCV/2019_ICCV_KPConv-Flexible-and-Deformable-Convolution-for-Point-Cloud/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_KPConv-Flexible-and-Deformable-Convolution-for-Point-Cloud/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0296",
-          "source": "2019/CVPR/2019_CVPR_4D-Spatio-Temporal-ConvNets-Minkowski-Convolutional-Neural/04_evaluation.md",
+          "source": "2011-2020/CVPR/2019_CVPR_4D-Spatio-Temporal-ConvNets-Minkowski-Convolutional-Neural/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -4375,12 +4375,12 @@
         },
         {
           "paper_id": "pr-0491",
-          "source": "2020/ECCV/2020_ECCV_PointContrast-Unsupervised-Pre-training-for-3D-Point-Cloud/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_PointContrast-Unsupervised-Pre-training-for-3D-Point-Cloud/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0496",
-          "source": "2017/CVPR/2017_CVPR_ScanNet-Richly-annotated-3D-Reconstructions-of-Indoor-Scen/04_evaluation.md",
+          "source": "2011-2020/CVPR/2017_CVPR_ScanNet-Richly-annotated-3D-Reconstructions-of-Indoor-Scen/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -4390,12 +4390,12 @@
         },
         {
           "paper_id": "pr-0499",
-          "source": "2017/3DV/2017_3DV_Matterport3D-Learning-from-RGB-D-Data-in-Indoor-Environmen/04_evaluation.md",
+          "source": "2011-2020/3DV/2017_3DV_Matterport3D-Learning-from-RGB-D-Data-in-Indoor-Environmen/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0508",
-          "source": "2018/NeurIPS/2018_NeurIPS_PointCNN-Convolution-On-X-Transformed-Points/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2018_NeurIPS_PointCNN-Convolution-On-X-Transformed-Points/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -4674,12 +4674,12 @@
       "paper_references": [
         {
           "paper_id": "pr-0025",
-          "source": "2020/ECCV/2020_ECCV_ScanRefer-3D-Object-Localization-in-RGB-D-Scans-using-Natu/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_ScanRefer-3D-Object-Localization-in-RGB-D-Scans-using-Natu/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0026",
-          "source": "2020/ECCV/2020_ECCV_ReferIt3D-Neural-Listeners-for-Fine-Grained-3D-Object-Iden/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_ReferIt3D-Neural-Listeners-for-Fine-Grained-3D-Object-Iden/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -4867,7 +4867,7 @@
         },
         {
           "paper_id": "pr-0497",
-          "source": "2019/ICCV/2019_ICCV_SemanticKITTI-A-Dataset-for-Semantic-Scene-Understanding-o/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_SemanticKITTI-A-Dataset-for-Semantic-Scene-Understanding-o/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -5093,7 +5093,7 @@
       "paper_references": [
         {
           "paper_id": "pr-0026",
-          "source": "2020/ECCV/2020_ECCV_ReferIt3D-Neural-Listeners-for-Fine-Grained-3D-Object-Iden/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_ReferIt3D-Neural-Listeners-for-Fine-Grained-3D-Object-Iden/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -5242,7 +5242,7 @@
       "paper_references": [
         {
           "paper_id": "pr-0016",
-          "source": "2015/T-RO/2015_T-RO_ORB-SLAM-A-Versatile-and-Accurate-Monocular-SLAM-System/04_evaluation.md",
+          "source": "2011-2020/T-RO/2015_T-RO_ORB-SLAM-A-Versatile-and-Accurate-Monocular-SLAM-System/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -5262,7 +5262,7 @@
         },
         {
           "paper_id": "pr-0526",
-          "source": "2014/ECCV/2014_ECCV_LSD-SLAM-Large-Scale-Direct-Monocular-SLAM/04_evaluation.md",
+          "source": "2011-2020/ECCV/2014_ECCV_LSD-SLAM-Large-Scale-Direct-Monocular-SLAM/04_evaluation.md",
           "evidence": "cue_only"
         }
       ],
@@ -5351,7 +5351,7 @@
         },
         {
           "paper_id": "pr-0541",
-          "source": "2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -5429,7 +5429,7 @@
         },
         {
           "paper_id": "pr-0301",
-          "source": "2020/CVPR/2020_CVPR_PV-RCNN-Point-Voxel-Feature-Set-Abstraction-for-3D-Object/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_PV-RCNN-Point-Voxel-Feature-Set-Abstraction-for-3D-Object/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -5489,7 +5489,7 @@
         },
         {
           "paper_id": "pr-0546",
-          "source": "2020/CVPR/2020_CVPR_nuScenes-A-Multimodal-Dataset-for-Autonomous-Driving/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_nuScenes-A-Multimodal-Dataset-for-Autonomous-Driving/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -5499,7 +5499,7 @@
         },
         {
           "paper_id": "pr-0548",
-          "source": "2020/CVPR/2020_CVPR_Waymo-Open-Dataset-An-Autonomous-Driving-Dataset/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_Waymo-Open-Dataset-An-Autonomous-Driving-Dataset/04_evaluation.md",
           "evidence": "cue_only"
         }
       ],
@@ -13879,7 +13879,7 @@
       "paper_references": [
         {
           "paper_id": "pr-0013",
-          "source": "2017/NeurIPS/2017_NeurIPS_PointNet++-Deep-Hierarchical-Feature-Learning-on-Point-Set/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2017_NeurIPS_PointNet++-Deep-Hierarchical-Feature-Learning-on-Point-Set/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -13999,12 +13999,12 @@
         },
         {
           "paper_id": "pr-0493",
-          "source": "2019/ICCV/2019_ICCV_3D-Scene-Graph-A-Structure-for-Unified-Semantics-3D-Space/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_3D-Scene-Graph-A-Structure-for-Unified-Semantics-3D-Space/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0504",
-          "source": "2018/CVPR/2018_CVPR_VoxelNet-End-to-End-Learning-for-Point-Cloud-Based-3D-Obje/04_evaluation.md",
+          "source": "2011-2020/CVPR/2018_CVPR_VoxelNet-End-to-End-Learning-for-Point-Cloud-Based-3D-Obje/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -14014,12 +14014,12 @@
         },
         {
           "paper_id": "pr-0546",
-          "source": "2020/CVPR/2020_CVPR_nuScenes-A-Multimodal-Dataset-for-Autonomous-Driving/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_nuScenes-A-Multimodal-Dataset-for-Autonomous-Driving/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0548",
-          "source": "2020/CVPR/2020_CVPR_Waymo-Open-Dataset-An-Autonomous-Driving-Dataset/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_Waymo-Open-Dataset-An-Autonomous-Driving-Dataset/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -14054,7 +14054,7 @@
         },
         {
           "paper_id": "pr-0838",
-          "source": "1999/NeurIPS/1999_NeurIPS_Policy-Gradient-Methods-for-Reinforcement-Learning-with-Fu/04_evaluation.md",
+          "source": "1960-2010/NeurIPS/1999_NeurIPS_Policy-Gradient-Methods-for-Reinforcement-Learning-with-Fu/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -14064,7 +14064,7 @@
         },
         {
           "paper_id": "pr-0950",
-          "source": "2020/CVPR/2020_CVPR_SAPIEN-A-SimulAted-Part-Based-Interactive-ENvironment/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_SAPIEN-A-SimulAted-Part-Based-Interactive-ENvironment/04_evaluation.md",
           "evidence": "cue_only"
         }
       ],
@@ -14331,12 +14331,12 @@
       "paper_references": [
         {
           "paper_id": "pr-0001",
-          "source": "2017/NeurIPS/2017_NeurIPS_Attention-Is-All-You-Need/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2017_NeurIPS_Attention-Is-All-You-Need/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0003",
-          "source": "2020/NeurIPS/2020_NeurIPS_Language-Models-are-Few-Shot-Learners/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2020_NeurIPS_Language-Models-are-Few-Shot-Learners/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -14789,7 +14789,7 @@
         },
         {
           "paper_id": "pr-0635",
-          "source": "2019/CoRL/2019_CoRL_Relay-Policy-Learning-Solving-Long-Horizon-Tasks-via-Imita/04_evaluation.md",
+          "source": "2011-2020/CoRL/2019_CoRL_Relay-Policy-Learning-Solving-Long-Horizon-Tasks-via-Imita/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -14819,12 +14819,12 @@
       "paper_references": [
         {
           "paper_id": "pr-0002",
-          "source": "2019/NAACL/2019_NAACL_BERT-Pre-training-of-Deep-Bidirectional-Transformers-for-L/04_evaluation.md",
+          "source": "2011-2020/NAACL/2019_NAACL_BERT-Pre-training-of-Deep-Bidirectional-Transformers-for-L/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0003",
-          "source": "2020/NeurIPS/2020_NeurIPS_Language-Models-are-Few-Shot-Learners/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2020_NeurIPS_Language-Models-are-Few-Shot-Learners/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -15147,17 +15147,17 @@
       "paper_references": [
         {
           "paper_id": "pr-0001",
-          "source": "2017/NeurIPS/2017_NeurIPS_Attention-Is-All-You-Need/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2017_NeurIPS_Attention-Is-All-You-Need/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0002",
-          "source": "2019/NAACL/2019_NAACL_BERT-Pre-training-of-Deep-Bidirectional-Transformers-for-L/04_evaluation.md",
+          "source": "2011-2020/NAACL/2019_NAACL_BERT-Pre-training-of-Deep-Bidirectional-Transformers-for-L/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0003",
-          "source": "2020/NeurIPS/2020_NeurIPS_Language-Models-are-Few-Shot-Learners/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2020_NeurIPS_Language-Models-are-Few-Shot-Learners/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -15267,7 +15267,7 @@
         },
         {
           "paper_id": "pr-0493",
-          "source": "2019/ICCV/2019_ICCV_3D-Scene-Graph-A-Structure-for-Unified-Semantics-3D-Space/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_3D-Scene-Graph-A-Structure-for-Unified-Semantics-3D-Space/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -15321,7 +15321,7 @@
         },
         {
           "paper_id": "pr-0012",
-          "source": "2017/CVPR/2017_CVPR_PointNet-Deep-Learning-on-Point-Sets-for-3D-Classification/04_evaluation.md",
+          "source": "2011-2020/CVPR/2017_CVPR_PointNet-Deep-Learning-on-Point-Sets-for-3D-Classification/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -15331,7 +15331,7 @@
         },
         {
           "paper_id": "pr-0025",
-          "source": "2020/ECCV/2020_ECCV_ScanRefer-3D-Object-Localization-in-RGB-D-Scans-using-Natu/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_ScanRefer-3D-Object-Localization-in-RGB-D-Scans-using-Natu/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -15526,17 +15526,17 @@
         },
         {
           "paper_id": "pr-0294",
-          "source": "2019/TOG/2019_TOG_Dynamic-Graph-CNN-for-Learning-on-Point-Clouds/04_evaluation.md",
+          "source": "2011-2020/TOG/2019_TOG_Dynamic-Graph-CNN-for-Learning-on-Point-Clouds/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0295",
-          "source": "2019/ICCV/2019_ICCV_KPConv-Flexible-and-Deformable-Convolution-for-Point-Cloud/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_KPConv-Flexible-and-Deformable-Convolution-for-Point-Cloud/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0296",
-          "source": "2019/CVPR/2019_CVPR_4D-Spatio-Temporal-ConvNets-Minkowski-Convolutional-Neural/04_evaluation.md",
+          "source": "2011-2020/CVPR/2019_CVPR_4D-Spatio-Temporal-ConvNets-Minkowski-Convolutional-Neural/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -15551,7 +15551,7 @@
         },
         {
           "paper_id": "pr-0301",
-          "source": "2020/CVPR/2020_CVPR_PV-RCNN-Point-Voxel-Feature-Set-Abstraction-for-3D-Object/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_PV-RCNN-Point-Voxel-Feature-Set-Abstraction-for-3D-Object/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -15681,7 +15681,7 @@
         },
         {
           "paper_id": "pr-0491",
-          "source": "2020/ECCV/2020_ECCV_PointContrast-Unsupervised-Pre-training-for-3D-Point-Cloud/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_PointContrast-Unsupervised-Pre-training-for-3D-Point-Cloud/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -15691,27 +15691,27 @@
         },
         {
           "paper_id": "pr-0497",
-          "source": "2019/ICCV/2019_ICCV_SemanticKITTI-A-Dataset-for-Semantic-Scene-Understanding-o/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_SemanticKITTI-A-Dataset-for-Semantic-Scene-Understanding-o/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0504",
-          "source": "2018/CVPR/2018_CVPR_VoxelNet-End-to-End-Learning-for-Point-Cloud-Based-3D-Obje/04_evaluation.md",
+          "source": "2011-2020/CVPR/2018_CVPR_VoxelNet-End-to-End-Learning-for-Point-Cloud-Based-3D-Obje/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0505",
-          "source": "2019/CVPR/2019_CVPR_PointPillars-Fast-Encoders-for-Object-Detection-from-Point/04_evaluation.md",
+          "source": "2011-2020/CVPR/2019_CVPR_PointPillars-Fast-Encoders-for-Object-Detection-from-Point/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0506",
-          "source": "2020/ECCV/2020_ECCV_Lift-Splat-Shoot-Encoding-Images-from-Arbitrary-Camera-Rig/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_Lift-Splat-Shoot-Encoding-Images-from-Arbitrary-Camera-Rig/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0508",
-          "source": "2018/NeurIPS/2018_NeurIPS_PointCNN-Convolution-On-X-Transformed-Points/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2018_NeurIPS_PointCNN-Convolution-On-X-Transformed-Points/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -15721,7 +15721,7 @@
         },
         {
           "paper_id": "pr-0512",
-          "source": "2017/CVPR/2017_CVPR_SSCNet-Semantic-Scene-Completion-from-a-Single-Depth-Image/04_evaluation.md",
+          "source": "2011-2020/CVPR/2017_CVPR_SSCNet-Semantic-Scene-Completion-from-a-Single-Depth-Image/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -15751,7 +15751,7 @@
         },
         {
           "paper_id": "pr-0546",
-          "source": "2020/CVPR/2020_CVPR_nuScenes-A-Multimodal-Dataset-for-Autonomous-Driving/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_nuScenes-A-Multimodal-Dataset-for-Autonomous-Driving/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -15761,7 +15761,7 @@
         },
         {
           "paper_id": "pr-0548",
-          "source": "2020/CVPR/2020_CVPR_Waymo-Open-Dataset-An-Autonomous-Driving-Dataset/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_Waymo-Open-Dataset-An-Autonomous-Driving-Dataset/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -15856,7 +15856,7 @@
         },
         {
           "paper_id": "pr-0950",
-          "source": "2020/CVPR/2020_CVPR_SAPIEN-A-SimulAted-Part-Based-Interactive-ENvironment/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_SAPIEN-A-SimulAted-Part-Based-Interactive-ENvironment/04_evaluation.md",
           "evidence": "cue_only"
         }
       ],
@@ -15875,7 +15875,7 @@
       "paper_references": [
         {
           "paper_id": "pr-0010",
-          "source": "2020/ECCV/2020_ECCV_NeRF-Representing-Scenes-as-Neural-Radiance-Fields-for-Vie/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_NeRF-Representing-Scenes-as-Neural-Radiance-Fields-for-Vie/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -16279,7 +16279,7 @@
         },
         {
           "paper_id": "pr-0010",
-          "source": "2020/ECCV/2020_ECCV_NeRF-Representing-Scenes-as-Neural-Radiance-Fields-for-Vie/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_NeRF-Representing-Scenes-as-Neural-Radiance-Fields-for-Vie/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -16289,17 +16289,17 @@
         },
         {
           "paper_id": "pr-0012",
-          "source": "2017/CVPR/2017_CVPR_PointNet-Deep-Learning-on-Point-Sets-for-3D-Classification/04_evaluation.md",
+          "source": "2011-2020/CVPR/2017_CVPR_PointNet-Deep-Learning-on-Point-Sets-for-3D-Classification/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0013",
-          "source": "2017/NeurIPS/2017_NeurIPS_PointNet++-Deep-Hierarchical-Feature-Learning-on-Point-Set/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2017_NeurIPS_PointNet++-Deep-Hierarchical-Feature-Learning-on-Point-Set/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0014",
-          "source": "2020/NeurIPS/2020_NeurIPS_SE3-Transformers-3D-Roto-Translation-Equivariant-Attention/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2020_NeurIPS_SE3-Transformers-3D-Roto-Translation-Equivariant-Attention/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -16309,7 +16309,7 @@
         },
         {
           "paper_id": "pr-0016",
-          "source": "2015/T-RO/2015_T-RO_ORB-SLAM-A-Versatile-and-Accurate-Monocular-SLAM-System/04_evaluation.md",
+          "source": "2011-2020/T-RO/2015_T-RO_ORB-SLAM-A-Versatile-and-Accurate-Monocular-SLAM-System/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -16324,12 +16324,12 @@
         },
         {
           "paper_id": "pr-0025",
-          "source": "2020/ECCV/2020_ECCV_ScanRefer-3D-Object-Localization-in-RGB-D-Scans-using-Natu/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_ScanRefer-3D-Object-Localization-in-RGB-D-Scans-using-Natu/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0026",
-          "source": "2020/ECCV/2020_ECCV_ReferIt3D-Neural-Listeners-for-Fine-Grained-3D-Object-Iden/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_ReferIt3D-Neural-Listeners-for-Fine-Grained-3D-Object-Iden/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -17119,17 +17119,17 @@
         },
         {
           "paper_id": "pr-0294",
-          "source": "2019/TOG/2019_TOG_Dynamic-Graph-CNN-for-Learning-on-Point-Clouds/04_evaluation.md",
+          "source": "2011-2020/TOG/2019_TOG_Dynamic-Graph-CNN-for-Learning-on-Point-Clouds/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0295",
-          "source": "2019/ICCV/2019_ICCV_KPConv-Flexible-and-Deformable-Convolution-for-Point-Cloud/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_KPConv-Flexible-and-Deformable-Convolution-for-Point-Cloud/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0296",
-          "source": "2019/CVPR/2019_CVPR_4D-Spatio-Temporal-ConvNets-Minkowski-Convolutional-Neural/04_evaluation.md",
+          "source": "2011-2020/CVPR/2019_CVPR_4D-Spatio-Temporal-ConvNets-Minkowski-Convolutional-Neural/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -17154,7 +17154,7 @@
         },
         {
           "paper_id": "pr-0301",
-          "source": "2020/CVPR/2020_CVPR_PV-RCNN-Point-Voxel-Feature-Set-Abstraction-for-3D-Object/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_PV-RCNN-Point-Voxel-Feature-Set-Abstraction-for-3D-Object/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -17914,12 +17914,12 @@
         },
         {
           "paper_id": "pr-0482",
-          "source": "2019/ICCV/2019_ICCV_Fully-Convolutional-Geometric-Features/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_Fully-Convolutional-Geometric-Features/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0483",
-          "source": "2019/ICCV/2019_ICCV_Deep-Closest-Point-Learning-Representations-for-Point-Clou/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_Deep-Closest-Point-Learning-Representations-for-Point-Clou/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -17929,22 +17929,22 @@
         },
         {
           "paper_id": "pr-0488",
-          "source": "2016/CVPR/2016_CVPR_Structure-from-Motion-Revisited/04_evaluation.md",
+          "source": "2011-2020/CVPR/2016_CVPR_Structure-from-Motion-Revisited/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0489",
-          "source": "2011/ISMAR/2011_ISMAR_KinectFusion-Real-Time-Dense-Surface-Mapping-and-Tracking/04_evaluation.md",
+          "source": "2011-2020/ISMAR/2011_ISMAR_KinectFusion-Real-Time-Dense-Surface-Mapping-and-Tracking/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0490",
-          "source": "2017/TOG/2017_TOG_BundleFusion-Real-time-Globally-Consistent-3D-Reconstructi/04_evaluation.md",
+          "source": "2011-2020/TOG/2017_TOG_BundleFusion-Real-time-Globally-Consistent-3D-Reconstructi/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0491",
-          "source": "2020/ECCV/2020_ECCV_PointContrast-Unsupervised-Pre-training-for-3D-Point-Cloud/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_PointContrast-Unsupervised-Pre-training-for-3D-Point-Cloud/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -17954,7 +17954,7 @@
         },
         {
           "paper_id": "pr-0493",
-          "source": "2019/ICCV/2019_ICCV_3D-Scene-Graph-A-Structure-for-Unified-Semantics-3D-Space/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_3D-Scene-Graph-A-Structure-for-Unified-Semantics-3D-Space/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -17974,22 +17974,22 @@
         },
         {
           "paper_id": "pr-0504",
-          "source": "2018/CVPR/2018_CVPR_VoxelNet-End-to-End-Learning-for-Point-Cloud-Based-3D-Obje/04_evaluation.md",
+          "source": "2011-2020/CVPR/2018_CVPR_VoxelNet-End-to-End-Learning-for-Point-Cloud-Based-3D-Obje/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0505",
-          "source": "2019/CVPR/2019_CVPR_PointPillars-Fast-Encoders-for-Object-Detection-from-Point/04_evaluation.md",
+          "source": "2011-2020/CVPR/2019_CVPR_PointPillars-Fast-Encoders-for-Object-Detection-from-Point/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0506",
-          "source": "2020/ECCV/2020_ECCV_Lift-Splat-Shoot-Encoding-Images-from-Arbitrary-Camera-Rig/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_Lift-Splat-Shoot-Encoding-Images-from-Arbitrary-Camera-Rig/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0508",
-          "source": "2018/NeurIPS/2018_NeurIPS_PointCNN-Convolution-On-X-Transformed-Points/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2018_NeurIPS_PointCNN-Convolution-On-X-Transformed-Points/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -18009,7 +18009,7 @@
         },
         {
           "paper_id": "pr-0512",
-          "source": "2017/CVPR/2017_CVPR_SSCNet-Semantic-Scene-Completion-from-a-Single-Depth-Image/04_evaluation.md",
+          "source": "2011-2020/CVPR/2017_CVPR_SSCNet-Semantic-Scene-Completion-from-a-Single-Depth-Image/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -18024,22 +18024,22 @@
         },
         {
           "paper_id": "pr-0517",
-          "source": "2018/arxiv/2018_arxiv_Tensor-Field-Networks-Rotation-and-Translation-Equivariant/04_evaluation.md",
+          "source": "2011-2020/arxiv/2018_arxiv_Tensor-Field-Networks-Rotation-and-Translation-Equivariant/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0518",
-          "source": "2016/ICML/2016_ICML_Group-Equivariant-Convolutional-Networks/04_evaluation.md",
+          "source": "2011-2020/ICML/2016_ICML_Group-Equivariant-Convolutional-Networks/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0519",
-          "source": "2014/NeurIPS/2014_NeurIPS_Depth-Map-Prediction-from-a-Single-Image-using-a-Multi-Sca/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2014_NeurIPS_Depth-Map-Prediction-from-a-Single-Image-using-a-Multi-Sca/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0520",
-          "source": "2019/ICCV/2019_ICCV_Digging-Into-Self-Supervised-Monocular-Depth-Estimation/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_Digging-Into-Self-Supervised-Monocular-Depth-Estimation/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -18049,17 +18049,17 @@
         },
         {
           "paper_id": "pr-0525",
-          "source": "2007/ISMAR/2007_ISMAR_PTAM-Parallel-Tracking-and-Mapping-for-Small-AR-Workspaces/04_evaluation.md",
+          "source": "1960-2010/ISMAR/2007_ISMAR_PTAM-Parallel-Tracking-and-Mapping-for-Small-AR-Workspaces/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0526",
-          "source": "2014/ECCV/2014_ECCV_LSD-SLAM-Large-Scale-Direct-Monocular-SLAM/04_evaluation.md",
+          "source": "2011-2020/ECCV/2014_ECCV_LSD-SLAM-Large-Scale-Direct-Monocular-SLAM/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0527",
-          "source": "2015/RSS/2015_RSS_ElasticFusion-Dense-SLAM-Without-A-Pose-Graph/04_evaluation.md",
+          "source": "2011-2020/RSS/2015_RSS_ElasticFusion-Dense-SLAM-Without-A-Pose-Graph/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -18089,7 +18089,7 @@
         },
         {
           "paper_id": "pr-0541",
-          "source": "2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -18109,7 +18109,7 @@
         },
         {
           "paper_id": "pr-0546",
-          "source": "2020/CVPR/2020_CVPR_nuScenes-A-Multimodal-Dataset-for-Autonomous-Driving/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_nuScenes-A-Multimodal-Dataset-for-Autonomous-Driving/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -18119,42 +18119,42 @@
         },
         {
           "paper_id": "pr-0551",
-          "source": "1996/IEEE-T-RA/1996_IEEE-T-RA_Probabilistic-Roadmaps-for-Path-Planning-in-High-Dimension/04_evaluation.md",
+          "source": "1960-2010/IEEE-T-RA/1996_IEEE-T-RA_Probabilistic-Roadmaps-for-Path-Planning-in-High-Dimension/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0552",
-          "source": "1998/Technical-Report/1998_Technical-Report_Rapidly-Exploring-Random-Trees-A-New-Tool-for-Path-Plannin/04_evaluation.md",
+          "source": "1960-2010/Technical-Report/1998_Technical-Report_Rapidly-Exploring-Random-Trees-A-New-Tool-for-Path-Plannin/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0553",
-          "source": "2002/AAAI/2002_AAAI_D-Lite/04_evaluation.md",
+          "source": "1960-2010/AAAI/2002_AAAI_D-Lite/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0554",
-          "source": "2002/AAAI/2002_AAAI_FastSLAM-A-Factored-Solution-to-the-Simultaneous-Localizat/04_evaluation.md",
+          "source": "1960-2010/AAAI/2002_AAAI_FastSLAM-A-Factored-Solution-to-the-Simultaneous-Localizat/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0555",
-          "source": "2009/ICRA/2009_ICRA_CHOMP-Gradient-Optimization-Techniques-for-Efficient-Motio/04_evaluation.md",
+          "source": "1960-2010/ICRA/2009_ICRA_CHOMP-Gradient-Optimization-Techniques-for-Efficient-Motio/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0556",
-          "source": "2011/ICRA/2011_ICRA_STOMP-Stochastic-Trajectory-Optimization-for-Motion-Planni/04_evaluation.md",
+          "source": "2011-2020/ICRA/2011_ICRA_STOMP-Stochastic-Trajectory-Optimization-for-Motion-Planni/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0557",
-          "source": "2011/IJRR/2011_IJRR_Sampling-based-Algorithms-for-Optimal-Motion-Planning/04_evaluation.md",
+          "source": "2011-2020/IJRR/2011_IJRR_Sampling-based-Algorithms-for-Optimal-Motion-Planning/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0558",
-          "source": "2014/IJRR/2014_IJRR_Motion-Planning-with-Sequential-Convex-Optimization-and-Co/04_evaluation.md",
+          "source": "2011-2020/IJRR/2014_IJRR_Motion-Planning-with-Sequential-Convex-Optimization-and-Co/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -18199,7 +18199,7 @@
         },
         {
           "paper_id": "pr-0655",
-          "source": "2020/Science-Robotics/2020_Science-Robotics_Learning-Quadrupedal-Locomotion-over-Challenging-Terrain/04_evaluation.md",
+          "source": "2011-2020/Science-Robotics/2020_Science-Robotics_Learning-Quadrupedal-Locomotion-over-Challenging-Terrain/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -18289,7 +18289,7 @@
         },
         {
           "paper_id": "pr-0738",
-          "source": "2020/CoRL/2020_CoRL_SoftGym-Benchmarking-Deep-Reinforcement-Learning-for-Defor/04_evaluation.md",
+          "source": "2011-2020/CoRL/2020_CoRL_SoftGym-Benchmarking-Deep-Reinforcement-Learning-for-Defor/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -18299,7 +18299,7 @@
         },
         {
           "paper_id": "pr-0748",
-          "source": "2020/ICAPS/2020_ICAPS_PDDLStream-Integrating-Symbolic-Planners-and-Blackbox-Samp/04_evaluation.md",
+          "source": "2011-2020/ICAPS/2020_ICAPS_PDDLStream-Integrating-Symbolic-Planners-and-Blackbox-Samp/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -18484,42 +18484,42 @@
         },
         {
           "paper_id": "pr-0821",
-          "source": "1998/Artificial-Intelligence/1998_Artificial-Intelligence_Planning-and-Acting-in-Partially-Observable-Stochastic-Dom/04_evaluation.md",
+          "source": "1960-2010/Artificial-Intelligence/1998_Artificial-Intelligence_Planning-and-Acting-in-Partially-Observable-Stochastic-Dom/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0822",
-          "source": "1968/IEEE-Transactions-on-Sys/1968_IEEE-Transactions-on-Sys_A-Formal-Basis-for-the-Heuristic-Determination-of-Minimum/04_evaluation.md",
+          "source": "1960-2010/IEEE-Transactions-on-Sys/1968_IEEE-Transactions-on-Sys_A-Formal-Basis-for-the-Heuristic-Determination-of-Minimum/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0826",
-          "source": "1992/IEEE-Transactions-on-Pat/1992_IEEE-Transactions-on-Pat_A-Method-for-Registration-of-3-D-Shapes/04_evaluation.md",
+          "source": "1960-2010/IEEE-Transactions-on-Pat/1992_IEEE-Transactions-on-Pat_A-Method-for-Registration-of-3-D-Shapes/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0829",
-          "source": "2011/ICRA/2011_ICRA_Hierarchical-Task-and-Motion-Planning-in-the-Now/04_evaluation.md",
+          "source": "2011-2020/ICRA/2011_ICRA_Hierarchical-Task-and-Motion-Planning-in-the-Now/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0832",
-          "source": "2015/IJCAI/2015_IJCAI_Logic-Geometric-Programming-An-Optimization-Based-Approach/04_evaluation.md",
+          "source": "2011-2020/IJCAI/2015_IJCAI_Logic-Geometric-Programming-An-Optimization-Based-Approach/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0833",
-          "source": "2017/ICRA/2017_ICRA_Information-Theoretic-MPC-for-Model-Based-Reinforcement-Le/04_evaluation.md",
+          "source": "2011-2020/ICRA/2017_ICRA_Information-Theoretic-MPC-for-Model-Based-Reinforcement-Le/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0834",
-          "source": "2018/The-International-Journa/2018_The-International-Journa_FFRob-Leveraging-Symbolic-Planning-for-Efficient-Task-and/04_evaluation.md",
+          "source": "2011-2020/The-International-Journa/2018_The-International-Journa_FFRob-Leveraging-Symbolic-Planning-for-Efficient-Task-and/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0840",
-          "source": "2018/CoRL/2018_CoRL_Dense-Object-Nets-Learning-Dense-Visual-Object-Descriptors/04_evaluation.md",
+          "source": "2011-2020/CoRL/2018_CoRL_Dense-Object-Nets-Learning-Dense-Visual-Object-Descriptors/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -18589,12 +18589,12 @@
         },
         {
           "paper_id": "pr-0945",
-          "source": "2018/T-RO/2018_T-RO_VINS-Mono-A-Robust-and-Versatile-Monocular-Visual-Inertial/04_evaluation.md",
+          "source": "2011-2020/T-RO/2018_T-RO_VINS-Mono-A-Robust-and-Versatile-Monocular-Visual-Inertial/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0946",
-          "source": "2020/IROS/2020_IROS_LIO-SAM-Tightly-coupled-Lidar-Inertial-Odometry-via-Smooth/04_evaluation.md",
+          "source": "2011-2020/IROS/2020_IROS_LIO-SAM-Tightly-coupled-Lidar-Inertial-Odometry-via-Smooth/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -18697,7 +18697,7 @@
         },
         {
           "paper_id": "pr-0012",
-          "source": "2017/CVPR/2017_CVPR_PointNet-Deep-Learning-on-Point-Sets-for-3D-Classification/04_evaluation.md",
+          "source": "2011-2020/CVPR/2017_CVPR_PointNet-Deep-Learning-on-Point-Sets-for-3D-Classification/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -18837,12 +18837,12 @@
         },
         {
           "paper_id": "pr-0295",
-          "source": "2019/ICCV/2019_ICCV_KPConv-Flexible-and-Deformable-Convolution-for-Point-Cloud/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_KPConv-Flexible-and-Deformable-Convolution-for-Point-Cloud/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0296",
-          "source": "2019/CVPR/2019_CVPR_4D-Spatio-Temporal-ConvNets-Minkowski-Convolutional-Neural/04_evaluation.md",
+          "source": "2011-2020/CVPR/2019_CVPR_4D-Spatio-Temporal-ConvNets-Minkowski-Convolutional-Neural/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -19002,12 +19002,12 @@
         },
         {
           "paper_id": "pr-0497",
-          "source": "2019/ICCV/2019_ICCV_SemanticKITTI-A-Dataset-for-Semantic-Scene-Understanding-o/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_SemanticKITTI-A-Dataset-for-Semantic-Scene-Understanding-o/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0508",
-          "source": "2018/NeurIPS/2018_NeurIPS_PointCNN-Convolution-On-X-Transformed-Points/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2018_NeurIPS_PointCNN-Convolution-On-X-Transformed-Points/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -19166,12 +19166,12 @@
         },
         {
           "paper_id": "pr-0541",
-          "source": "2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0542",
-          "source": "2020/EMNLP/2020_EMNLP_Room-Across-Room-Multilingual-Vision-and-Language-Navigati/04_evaluation.md",
+          "source": "2011-2020/EMNLP/2020_EMNLP_Room-Across-Room-Multilingual-Vision-and-Language-Navigati/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -19205,7 +19205,7 @@
       "paper_references": [
         {
           "paper_id": "pr-0010",
-          "source": "2020/ECCV/2020_ECCV_NeRF-Representing-Scenes-as-Neural-Radiance-Fields-for-Vie/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_NeRF-Representing-Scenes-as-Neural-Radiance-Fields-for-Vie/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -19798,12 +19798,12 @@
         },
         {
           "paper_id": "pr-0482",
-          "source": "2019/ICCV/2019_ICCV_Fully-Convolutional-Geometric-Features/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_Fully-Convolutional-Geometric-Features/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0550",
-          "source": "1987/IEEE-JRA/1987_IEEE-JRA_A-Unified-Approach-for-Motion-and-Force-Control-of-Robot-M/04_evaluation.md",
+          "source": "1960-2010/IEEE-JRA/1987_IEEE-JRA_A-Unified-Approach-for-Motion-and-Force-Control-of-Robot-M/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -20090,7 +20090,7 @@
         },
         {
           "paper_id": "pr-0500",
-          "source": "2019/ICCV/2019_ICCV_Habitat-A-Platform-for-Embodied-AI-Research/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_Habitat-A-Platform-for-Embodied-AI-Research/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -20100,12 +20100,12 @@
         },
         {
           "paper_id": "pr-0541",
-          "source": "2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0542",
-          "source": "2020/EMNLP/2020_EMNLP_Room-Across-Room-Multilingual-Vision-and-Language-Navigati/04_evaluation.md",
+          "source": "2011-2020/EMNLP/2020_EMNLP_Room-Across-Room-Multilingual-Vision-and-Language-Navigati/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -20484,7 +20484,7 @@
         },
         {
           "paper_id": "pr-0491",
-          "source": "2020/ECCV/2020_ECCV_PointContrast-Unsupervised-Pre-training-for-3D-Point-Cloud/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_PointContrast-Unsupervised-Pre-training-for-3D-Point-Cloud/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -20494,17 +20494,17 @@
         },
         {
           "paper_id": "pr-0541",
-          "source": "2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0542",
-          "source": "2020/EMNLP/2020_EMNLP_Room-Across-Room-Multilingual-Vision-and-Language-Navigati/04_evaluation.md",
+          "source": "2011-2020/EMNLP/2020_EMNLP_Room-Across-Room-Multilingual-Vision-and-Language-Navigati/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0548",
-          "source": "2020/CVPR/2020_CVPR_Waymo-Open-Dataset-An-Autonomous-Driving-Dataset/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_Waymo-Open-Dataset-An-Autonomous-Driving-Dataset/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -20703,7 +20703,7 @@
       "paper_references": [
         {
           "paper_id": "pr-0010",
-          "source": "2020/ECCV/2020_ECCV_NeRF-Representing-Scenes-as-Neural-Radiance-Fields-for-Vie/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_NeRF-Representing-Scenes-as-Neural-Radiance-Fields-for-Vie/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -22033,7 +22033,7 @@
         },
         {
           "paper_id": "pr-0501",
-          "source": "2020/CoRL/2020_CoRL_Transporter-Networks-Rearranging-the-Visual-World-for-Robo/04_evaluation.md",
+          "source": "2011-2020/CoRL/2020_CoRL_Transporter-Networks-Rearranging-the-Visual-World-for-Robo/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -22048,17 +22048,17 @@
         },
         {
           "paper_id": "pr-0522",
-          "source": "2011/AISTATS/2011_AISTATS_A-Reduction-of-Imitation-Learning-and-Structured-Predictio/04_evaluation.md",
+          "source": "2011-2020/AISTATS/2011_AISTATS_A-Reduction-of-Imitation-Learning-and-Structured-Predictio/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0523",
-          "source": "2016/NeurIPS/2016_NeurIPS_Generative-Adversarial-Imitation-Learning/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2016_NeurIPS_Generative-Adversarial-Imitation-Learning/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0524",
-          "source": "2017/arxiv/2017_arxiv_Proximal-Policy-Optimization-Algorithms/04_evaluation.md",
+          "source": "2011-2020/arxiv/2017_arxiv_Proximal-Policy-Optimization-Algorithms/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -22073,7 +22073,7 @@
         },
         {
           "paper_id": "pr-0539",
-          "source": "2018/CVPR/2018_CVPR_Vision-and-Language-Navigation-Interpreting-Visually-Groun/04_evaluation.md",
+          "source": "2011-2020/CVPR/2018_CVPR_Vision-and-Language-Navigation-Interpreting-Visually-Groun/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -22083,32 +22083,32 @@
         },
         {
           "paper_id": "pr-0541",
-          "source": "2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
+          "source": "2011-2020/ECCV/2020_ECCV_Beyond-the-Nav-Graph-Vision-and-Language-Navigation-in-Con/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0551",
-          "source": "1996/IEEE-T-RA/1996_IEEE-T-RA_Probabilistic-Roadmaps-for-Path-Planning-in-High-Dimension/04_evaluation.md",
+          "source": "1960-2010/IEEE-T-RA/1996_IEEE-T-RA_Probabilistic-Roadmaps-for-Path-Planning-in-High-Dimension/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0558",
-          "source": "2014/IJRR/2014_IJRR_Motion-Planning-with-Sequential-Convex-Optimization-and-Co/04_evaluation.md",
+          "source": "2011-2020/IJRR/2014_IJRR_Motion-Planning-with-Sequential-Convex-Optimization-and-Co/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0561",
-          "source": "2017/IROS/2017_IROS_Domain-Randomization-for-Transferring-Deep-Neural-Networks/04_evaluation.md",
+          "source": "2011-2020/IROS/2017_IROS_Domain-Randomization-for-Transferring-Deep-Neural-Networks/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0562",
-          "source": "2017/RSS/2017_RSS_Dex-Net-2.0-Deep-Learning-to-Plan-Robust-Grasps-with-Synth/04_evaluation.md",
+          "source": "2011-2020/RSS/2017_RSS_Dex-Net-2.0-Deep-Learning-to-Plan-Robust-Grasps-with-Synth/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0563",
-          "source": "2018/CoRL/2018_CoRL_QT-Opt-Scalable-Deep-Reinforcement-Learning-for-Vision-Bas/04_evaluation.md",
+          "source": "2011-2020/CoRL/2018_CoRL_QT-Opt-Scalable-Deep-Reinforcement-Learning-for-Vision-Bas/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -22233,27 +22233,27 @@
         },
         {
           "paper_id": "pr-0591",
-          "source": "2002/ICRA/2002_ICRA_A-Realtime-Pattern-Generator-for-Biped-Walking/04_evaluation.md",
+          "source": "1960-2010/ICRA/2002_ICRA_A-Realtime-Pattern-Generator-for-Biped-Walking/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0592",
-          "source": "2005/IJHR/2005_IJHR_Synthesis-of-Whole-Body-Behaviors-through-Hierarchical-Con/04_evaluation.md",
+          "source": "1960-2010/IJHR/2005_IJHR_Synthesis-of-Whole-Body-Behaviors-through-Hierarchical-Con/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0593",
-          "source": "2016/Autonomous-Robots/2016_Autonomous-Robots_Momentum-Control-with-Hierarchical-Inverse-Dynamics-on-a-T/04_evaluation.md",
+          "source": "2011-2020/Autonomous-Robots/2016_Autonomous-Robots_Momentum-Control-with-Hierarchical-Inverse-Dynamics-on-a-T/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0594",
-          "source": "2016/Autonomous-Robots/2016_Autonomous-Robots_Optimization-Based-Locomotion-Planning-Estimation-and-Cont/04_evaluation.md",
+          "source": "2011-2020/Autonomous-Robots/2016_Autonomous-Robots_Optimization-Based-Locomotion-Planning-Estimation-and-Cont/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0595",
-          "source": "2018/TOG-SIGGRAPH/2018_TOG-SIGGRAPH_DeepMimic-Example-Guided-Deep-Reinforcement-Learning-of-Ph/04_evaluation.md",
+          "source": "2011-2020/TOG-SIGGRAPH/2018_TOG-SIGGRAPH_DeepMimic-Example-Guided-Deep-Reinforcement-Learning-of-Ph/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -22328,27 +22328,27 @@
         },
         {
           "paper_id": "pr-0615",
-          "source": "2015/ICML/2015_ICML_Trust-Region-Policy-Optimization/04_evaluation.md",
+          "source": "2011-2020/ICML/2015_ICML_Trust-Region-Policy-Optimization/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0616",
-          "source": "2016/ICLR/2016_ICLR_Continuous-Control-with-Deep-Reinforcement-Learning/04_evaluation.md",
+          "source": "2011-2020/ICLR/2016_ICLR_Continuous-Control-with-Deep-Reinforcement-Learning/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0617",
-          "source": "2017/NeurIPS/2017_NeurIPS_Hindsight-Experience-Replay/04_evaluation.md",
+          "source": "2011-2020/NeurIPS/2017_NeurIPS_Hindsight-Experience-Replay/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0619",
-          "source": "2018/ICML/2018_ICML_Addressing-Function-Approximation-Error-in-Actor-Critic-Me/04_evaluation.md",
+          "source": "2011-2020/ICML/2018_ICML_Addressing-Function-Approximation-Error-in-Actor-Critic-Me/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0620",
-          "source": "2018/ICML/2018_ICML_Soft-Actor-Critic-Off-Policy-Maximum-Entropy-Deep-Reinforc/04_evaluation.md",
+          "source": "2011-2020/ICML/2018_ICML_Soft-Actor-Critic-Off-Policy-Maximum-Entropy-Deep-Reinforc/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -22368,32 +22368,32 @@
         },
         {
           "paper_id": "pr-0629",
-          "source": "2004/ICML/2004_ICML_Apprenticeship-Learning-via-Inverse-Reinforcement-Learning/04_evaluation.md",
+          "source": "1960-2010/ICML/2004_ICML_Apprenticeship-Learning-via-Inverse-Reinforcement-Learning/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0630",
-          "source": "2008/AAAI/2008_AAAI_Maximum-Entropy-Inverse-Reinforcement-Learning/04_evaluation.md",
+          "source": "1960-2010/AAAI/2008_AAAI_Maximum-Entropy-Inverse-Reinforcement-Learning/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0632",
-          "source": "2018/ICLR/2018_ICLR_Learning-Robust-Rewards-with-Adversarial-Inverse-Reinforce/04_evaluation.md",
+          "source": "2011-2020/ICLR/2018_ICLR_Learning-Robust-Rewards-with-Adversarial-Inverse-Reinforce/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0633",
-          "source": "2018/RSS/2018_RSS_Learning-Complex-Dexterous-Manipulation-with-Deep-Reinforc/04_evaluation.md",
+          "source": "2011-2020/RSS/2018_RSS_Learning-Complex-Dexterous-Manipulation-with-Deep-Reinforc/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0634",
-          "source": "2019/CoRL/2019_CoRL_Learning-Latent-Plans-from-Play/04_evaluation.md",
+          "source": "2011-2020/CoRL/2019_CoRL_Learning-Latent-Plans-from-Play/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0635",
-          "source": "2019/CoRL/2019_CoRL_Relay-Policy-Learning-Solving-Long-Horizon-Tasks-via-Imita/04_evaluation.md",
+          "source": "2011-2020/CoRL/2019_CoRL_Relay-Policy-Learning-Solving-Long-Horizon-Tasks-via-Imita/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -22443,12 +22443,12 @@
         },
         {
           "paper_id": "pr-0653",
-          "source": "2019/Science-Robotics/2019_Science-Robotics_Learning-Agile-and-Dynamic-Motor-Skills-for-Legged-Robots/04_evaluation.md",
+          "source": "2011-2020/Science-Robotics/2019_Science-Robotics_Learning-Agile-and-Dynamic-Motor-Skills-for-Legged-Robots/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0655",
-          "source": "2020/Science-Robotics/2020_Science-Robotics_Learning-Quadrupedal-Locomotion-over-Challenging-Terrain/04_evaluation.md",
+          "source": "2011-2020/Science-Robotics/2020_Science-Robotics_Learning-Quadrupedal-Locomotion-over-Challenging-Terrain/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -22473,17 +22473,17 @@
         },
         {
           "paper_id": "pr-0666",
-          "source": "2013/T-RO/2013_T-RO_Dynamic-Whole-Body-Motion-Generation-under-Rigid-Contacts/04_evaluation.md",
+          "source": "2011-2020/T-RO/2013_T-RO_Dynamic-Whole-Body-Motion-Generation-under-Rigid-Contacts/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0667",
-          "source": "2014/IJRR/2014_IJRR_Hierarchical-Quadratic-Programming-Fast-Online-Humanoid-Ro/04_evaluation.md",
+          "source": "2011-2020/IJRR/2014_IJRR_Hierarchical-Quadratic-Programming-Fast-Online-Humanoid-Ro/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0668",
-          "source": "2018/RA-L/2018_RA-L_Whole-Body-Nonlinear-Model-Predictive-Control-Through-Cont/04_evaluation.md",
+          "source": "2011-2020/RA-L/2018_RA-L_Whole-Body-Nonlinear-Model-Predictive-Control-Through-Cont/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -22973,37 +22973,37 @@
         },
         {
           "paper_id": "pr-0828",
-          "source": "2003/ICRA/2003_ICRA_Biped-Walking-Pattern-Generation-by-using-Preview-Control/04_evaluation.md",
+          "source": "1960-2010/ICRA/2003_ICRA_Biped-Walking-Pattern-Generation-by-using-Preview-Control/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0830",
-          "source": "2011/ICML/2011_ICML_PILCO-A-Model-Based-and-Data-Efficient-Approach-to-Policy/04_evaluation.md",
+          "source": "2011-2020/ICML/2011_ICML_PILCO-A-Model-Based-and-Data-Efficient-Approach-to-Policy/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0834",
-          "source": "2018/The-International-Journa/2018_The-International-Journa_FFRob-Leveraging-Symbolic-Planning-for-Efficient-Task-and/04_evaluation.md",
+          "source": "2011-2020/The-International-Journa/2018_The-International-Journa_FFRob-Leveraging-Symbolic-Planning-for-Efficient-Task-and/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0835",
-          "source": "1988/Machine-Learning/1988_Machine-Learning_Learning-to-Predict-by-the-Methods-of-Temporal-Differences/04_evaluation.md",
+          "source": "1960-2010/Machine-Learning/1988_Machine-Learning_Learning-to-Predict-by-the-Methods-of-Temporal-Differences/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0836",
-          "source": "1992/Machine-Learning/1992_Machine-Learning_Q-Learning/04_evaluation.md",
+          "source": "1960-2010/Machine-Learning/1992_Machine-Learning_Q-Learning/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0837",
-          "source": "1992/Machine-Learning/1992_Machine-Learning_Simple-Statistical-Gradient-Following-Algorithms-for-Conne/04_evaluation.md",
+          "source": "1960-2010/Machine-Learning/1992_Machine-Learning_Simple-Statistical-Gradient-Following-Algorithms-for-Conne/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0838",
-          "source": "1999/NeurIPS/1999_NeurIPS_Policy-Gradient-Methods-for-Reinforcement-Learning-with-Fu/04_evaluation.md",
+          "source": "1960-2010/NeurIPS/1999_NeurIPS_Policy-Gradient-Methods-for-Reinforcement-Learning-with-Fu/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -23028,12 +23028,12 @@
         },
         {
           "paper_id": "pr-0844",
-          "source": "2019/CoRL/2019_CoRL_Meta-World-A-Benchmark-and-Evaluation-for-Multi-Task-and-M/04_evaluation.md",
+          "source": "2011-2020/CoRL/2019_CoRL_Meta-World-A-Benchmark-and-Evaluation-for-Multi-Task-and-M/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0845",
-          "source": "2019/CoRL/2019_CoRL_RoboNet-Large-Scale-Multi-Robot-Learning/04_evaluation.md",
+          "source": "2011-2020/CoRL/2019_CoRL_RoboNet-Large-Scale-Multi-Robot-Learning/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -23048,12 +23048,12 @@
         },
         {
           "paper_id": "pr-0854",
-          "source": "2016/ICML/2016_ICML_Asynchronous-Methods-for-Deep-Reinforcement-Learning/04_evaluation.md",
+          "source": "2011-2020/ICML/2016_ICML_Asynchronous-Methods-for-Deep-Reinforcement-Learning/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0855",
-          "source": "2018/ICLR/2018_ICLR_Maximum-a-Posteriori-Policy-Optimisation/04_evaluation.md",
+          "source": "2011-2020/ICLR/2018_ICLR_Maximum-a-Posteriori-Policy-Optimisation/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -23428,7 +23428,7 @@
         },
         {
           "paper_id": "pr-0950",
-          "source": "2020/CVPR/2020_CVPR_SAPIEN-A-SimulAted-Part-Based-Interactive-ENvironment/04_evaluation.md",
+          "source": "2011-2020/CVPR/2020_CVPR_SAPIEN-A-SimulAted-Part-Based-Interactive-ENvironment/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -23517,7 +23517,7 @@
         },
         {
           "paper_id": "pr-0482",
-          "source": "2019/ICCV/2019_ICCV_Fully-Convolutional-Geometric-Features/04_evaluation.md",
+          "source": "2011-2020/ICCV/2019_ICCV_Fully-Convolutional-Geometric-Features/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -23527,7 +23527,7 @@
         },
         {
           "paper_id": "pr-0561",
-          "source": "2017/IROS/2017_IROS_Domain-Randomization-for-Transferring-Deep-Neural-Networks/04_evaluation.md",
+          "source": "2011-2020/IROS/2017_IROS_Domain-Randomization-for-Transferring-Deep-Neural-Networks/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
@@ -23547,12 +23547,12 @@
         },
         {
           "paper_id": "pr-0945",
-          "source": "2018/T-RO/2018_T-RO_VINS-Mono-A-Robust-and-Versatile-Monocular-Visual-Inertial/04_evaluation.md",
+          "source": "2011-2020/T-RO/2018_T-RO_VINS-Mono-A-Robust-and-Versatile-Monocular-Visual-Inertial/04_evaluation.md",
           "evidence": "cue_only"
         },
         {
           "paper_id": "pr-0946",
-          "source": "2020/IROS/2020_IROS_LIO-SAM-Tightly-coupled-Lidar-Inertial-Odometry-via-Smooth/04_evaluation.md",
+          "source": "2011-2020/IROS/2020_IROS_LIO-SAM-Tightly-coupled-Lidar-Inertial-Odometry-via-Smooth/04_evaluation.md",
           "evidence": "cue_only"
         }
       ],

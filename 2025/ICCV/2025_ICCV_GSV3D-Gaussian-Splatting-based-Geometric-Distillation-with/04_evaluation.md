@@ -145,4 +145,4 @@ PDF body evaluation/result cue (p. 8 (4.3. Ablation Studies), p. 7 (4.2. Evaluta
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Settings), p. 6 (4.1. Experimental Settings), p. 7 (4.2. Evalutaion on 3D Generation), p. 7 (4.2. Evalutaion on 3D Generation), p. 8 (4.3. Ablation Studies), metrics p. 6 (4.1. Experimental Settings), p. 7 (4.2. Evalutaion on 3D Generation), p. 7 (4.2. Evalutaion on 3D Generation), p. 8 (4.2. Evalutaion on 3D Generation), p. 8 (4.3. Ablation Studies), p. 6 (4.2. Evalutaion on 3D Generation), baselines p. 6 (4.1. Experimental Settings), p. 8 (4.3. Ablation Studies), p. 6 (4.1. Experimental Settings), p. 7 (4.2. Evalutaion on 3D Generation), p. 7 (4.2. Evalutaion on 3D Generation), p. 8 (4.2. Evalutaion on 3D Generation), results p. 8 (4.3. Ablation Studies), p. 7 (4.2. Evalutaion on 3D Generation), p. 7 (4.2. Evalutaion on 3D Generation), p. 8 (4.3. Ablation Studies), p. 6 (4.1. Experimental Settings), p. 6 (4.2. Evalutaion on 3D Generation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

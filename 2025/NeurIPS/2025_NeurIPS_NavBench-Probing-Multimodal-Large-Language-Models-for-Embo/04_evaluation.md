@@ -143,4 +143,4 @@ PDF body evaluation/result cue (p. 9 (5.3 Discussion), p. 9 (5.3 Discussion), p.
 
 - **Evidence anchors reviewed:** datasets p. 5 (C Progress Level), p. 5 (C Progress Level), p. 6 (C Progress Level), p. 8 (C Progress Level), p. 7 (C Progress Level), p. 7 (C Progress Level), metrics p. 8 (C Progress Level), p. 9 (5.3 Discussion), p. 9 (C Progress Level), p. 7 (C Progress Level), p. 8 (Figure/Table caption), p. 7 (Figure/Table caption), baselines p. 9 (5.3 Discussion), p. 8 (Figure/Table caption), p. 9 (5.3 Discussion), results p. 9 (5.3 Discussion), p. 9 (5.3 Discussion), p. 8 (C Progress Level), p. 7 (C Progress Level), p. 8 (C Progress Level), p. 4 (C Progress Level).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

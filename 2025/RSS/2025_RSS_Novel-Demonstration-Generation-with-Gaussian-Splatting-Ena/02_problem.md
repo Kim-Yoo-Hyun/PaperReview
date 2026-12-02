@@ -73,7 +73,7 @@ il writing domain maps to observation -> state/world model -> task and motion de
 
 - **Evidence anchors reviewed:** problem p. 1 (1. INrRopucTION), p. 3 (C. Gaussian planting in Roboties), p. 2 (B. Data Augmentation for Policy Learning), p. 1 (Abstract), p. 2 (1. INrRopucTION), interface p. 4 (A. Reconstruction and Preprocessing), p. 6 (C. Policy Training), p. 6 (C. Policy Training), p. 2 (B. Data Augmentation for Policy Learning), objective p. 5 (A. Reconstruction and Preprocessing), p. 2 (A. Generalizable Policy in Robot Manipulation), p. 4 (A. Reconstruction and Preprocessing), p. 4 (A. Reconstruction and Preprocessing), p. 6 (C. Policy Training).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

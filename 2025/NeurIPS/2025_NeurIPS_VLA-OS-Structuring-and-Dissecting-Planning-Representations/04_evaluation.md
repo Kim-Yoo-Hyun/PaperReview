@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 2 (Figure/Table caption), p. 7 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 8 (3.1 Preliminaries), p. 8 (3.1 Preliminaries), p. 9 (3.1 Preliminaries), p. 9 (3.1 Preliminaries), p. 11 (1. Why are visually grounded representations better than language?), p. 10 (3.1 Preliminaries), metrics p. 2 (Figure/Table caption), p. 8 (3.1 Preliminaries), p. 7 (Figure/Table caption), p. 9 (3.1 Preliminaries), p. 9 (3.1 Preliminaries), p. 10 (3.1 Preliminaries), baselines p. 7 (Figure/Table caption), p. 5 (Figure/Table caption), p. 8 (3.1 Preliminaries), p. 9 (3.1 Preliminaries), p. 11 (3.1 Preliminaries), p. 2 (Figure/Table caption), results p. 2 (Figure/Table caption), p. 7 (Figure/Table caption), p. 9 (3.1 Preliminaries), p. 9 (3.1 Preliminaries), p. 10 (3.1 Preliminaries), p. 11 (1. Why are visually grounded representations better than language?).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

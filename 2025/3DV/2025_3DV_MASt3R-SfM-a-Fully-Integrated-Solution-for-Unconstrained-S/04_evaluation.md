@@ -152,4 +152,4 @@ PDF body evaluation/result cue (p. 7 (5.2. Comparison with the state of the art)
 
 - **Evidence anchors reviewed:** datasets p. 7 (5.2. Comparison with the state of the art), p. 6 (5.1. Experimental setup), p. 6 (5.1. Experimental setup), p. 7 (5.2. Comparison with the state of the art), p. 8 (8.4 GB), p. 8 (8.4 GB), metrics p. 8 (8.4 GB), p. 15 (Figure/Table caption), p. 6 (5.1. Experimental setup), p. 7 (5.2. Comparison with the state of the art), p. 9 (8.4 GB), p. 4 (Figure/Table caption), baselines p. 8 (8.4 GB), p. 6 (5. Experimental Results), p. 7 (5.2. Comparison with the state of the art), p. 7 (5.2. Comparison with the state of the art), p. 8 (8.4 GB), p. 6 (5. Experimental Results), results p. 7 (5.2. Comparison with the state of the art), p. 7 (5.2. Comparison with the state of the art), p. 8 (8.4 GB), p. 9 (8.4 GB), p. 8 (8.4 GB), p. 9 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

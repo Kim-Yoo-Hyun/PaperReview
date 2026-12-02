@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 7 (5.1. Real-Robot Task Finetuning), p. 5 (4.
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.4. CALVIN), p. 4 (4. Simulation Experiments), p. 4 (4. Simulation Experiments), p. 5 (4.3. LIBERO), p. 7 (5.1. Real-Robot Task Finetuning), p. 7 (5. Real-Robot Experiments), metrics p. 5 (4.1. Baselines), p. 5 (4.3. LIBERO), p. 6 (4.6. Ablation Study), p. 6 (4.4. CALVIN), p. 7 (5.1. Real-Robot Task Finetuning), p. 8 (5.1. Real-Robot Task Finetuning), baselines p. 6 (4.4. CALVIN), p. 6 (4.4. CALVIN), p. 7 (5.1. Real-Robot Task Finetuning), p. 8 (5.2. Qualitative Comparison), p. 5 (4.1. Baselines), p. 5 (4.4. CALVIN), results p. 7 (5.1. Real-Robot Task Finetuning), p. 5 (4.1. Baselines), p. 5 (4.4. CALVIN), p. 6 (4.6. Ablation Study), p. 6 (4.4. CALVIN), p. 8 (5.1. Real-Robot Task Finetuning).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

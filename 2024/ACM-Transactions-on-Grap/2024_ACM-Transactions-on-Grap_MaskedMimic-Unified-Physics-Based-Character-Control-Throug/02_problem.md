@@ -71,7 +71,7 @@ humanoid writing domain maps to observation -> state/world model -> task and mot
 
 - **Evidence anchors reviewed:** problem p. 2 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), p. 4 (3 PRELIMINARIES), interface p. 4 (3 PRELIMINARIES), p. 5 (3. Inference), p. 4 (3 PRELIMINARIES), p. 5 (3. Inference), objective p. 7 (3. Inference), p. 1 (Body text (section boundary not confidently recovered)), p. 2 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), p. 4 (3 PRELIMINARIES), p. 4 (3 PRELIMINARIES).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

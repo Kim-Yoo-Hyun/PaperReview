@@ -144,7 +144,7 @@ PDF body evaluation/result cue (p. 7 (VI. BENCHMARKING RESULTS), p. 7 (VI. BENCH
 
 - **Evidence anchors reviewed:** datasets p. 7 (VI. BENCHMARKING RESULTS), p. 7 (VI. BENCHMARKING RESULTS), p. 6 (V. EXPERIMENTAL SETUP), p. 8 (VI. BENCHMARKING RESULTS), p. 8 (VI. BENCHMARKING RESULTS), p. 6 (V. EXPERIMENTAL SETUP), metrics p. 8 (Figure/Table caption), p. 7 (VI. BENCHMARKING RESULTS), p. 7 (VI. BENCHMARKING RESULTS), p. 6 (Figure/Table caption), p. 9 (Figure/Table caption), p. 35 (Figure/Table caption), baselines p. 6 (V. EXPERIMENTAL SETUP), p. 6 (V. EXPERIMENTAL SETUP), p. 7 (VI. BENCHMARKING RESULTS), p. 8 (VI. BENCHMARKING RESULTS), p. 7 (VI. BENCHMARKING RESULTS), p. 8 (VI. BENCHMARKING RESULTS), results p. 7 (VI. BENCHMARKING RESULTS), p. 7 (VI. BENCHMARKING RESULTS), p. 8 (VI. BENCHMARKING RESULTS), p. 6 (Figure/Table caption), p. 8 (VI. BENCHMARKING RESULTS), p. 9 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

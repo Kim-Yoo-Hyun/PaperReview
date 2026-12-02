@@ -72,4 +72,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 4 (3.2. Binary Episodic Feedback), p. 3 (3.1. Task Description), p. 3 (3.2. Binary Episodic Feedback), p. 4 (3.2. Binary Episodic Feedback), objective p. 4 (3.3. Stochastic Gradient Reversion), p. 5 (3.3. Stochastic Gradient Reversion), p. 5 (3.3. Stochastic Gradient Reversion), p. 3 (3.2. Binary Episodic Feedback), p. 3 (3.2. Binary Episodic Feedback), p. 4 (3.2. Binary Episodic Feedback).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

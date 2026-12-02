@@ -137,4 +137,4 @@ ScanQA 표 2의 질문은 총 41,363개로, 고유한 질문 문구는 32,337개
 
 - **Evidence anchors reviewed:** datasets p. 4 (3.3. Dataset Statistics), p. 3 (3.2. Question-Answer Collection), p. 3 (3.3. Dataset Statistics), p. 4 (3.3. Dataset Statistics), p. 2 (3. ScanQA Dataset), p. 7 (5.2. Quantitative Analysis), metrics p. 13 (Figure/Table caption), p. 8 (5.4. Qualitative Analysis), p. 1 (Figure/Table caption), p. 5 (5.1. Experimental Setup), p. 5 (5.1. Experimental Setup), p. 6 (Figure/Table caption), baselines p. 7 (5.2. Quantitative Analysis), p. 7 (5.2. Quantitative Analysis), p. 6 (Figure/Table caption), p. 15 (Figure/Table caption), p. 8 (5.4. Qualitative Analysis), p. 12 (Figure/Table caption), results p. 7 (5.2. Quantitative Analysis), p. 7 (5.2. Quantitative Analysis), p. 8 (Figure/Table caption), p. 13 (Figure/Table caption), p. 13 (Figure/Table caption), p. 15 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

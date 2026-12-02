@@ -68,4 +68,4 @@ il writing domain maps to observation -> state/world model -> task and motion de
 
 - **Evidence anchors reviewed:** problem p. 2 (1 Introduction), p. 2 (1 Introduction), interface p. 14 (B.4 Contrastive RL), p. 2 (1 Introduction), p. 2 (1 Introduction), p. 14 (B.1 Goal-conditioned behavior cloning), objective p. 14 (B.4 Contrastive RL), p. 14 (B.2 Diffusion goal-conditioned behavior cloning).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

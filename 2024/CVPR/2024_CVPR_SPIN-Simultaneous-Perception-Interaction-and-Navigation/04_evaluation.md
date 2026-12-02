@@ -152,7 +152,7 @@ PDF body evaluation/result cue (p. 7 (4.3. Simulation results), p. 7 (4.3. Simul
 
 - **Evidence anchors reviewed:** datasets p. 5 (4. Results and Analysis), p. 7 (4.3. Simulation results), p. 5 (4. Results and Analysis), p. 7 (4.2. Real-world results), p. 6 (4.1. Emergent Behavior), p. 8 (4.3. Simulation results), metrics p. 7 (4.2. Real-world results), p. 7 (4.3. Simulation results), p. 8 (4.3. Simulation results), p. 5 (3. Experimental Setup), p. 8 (4.3. Simulation results), p. 5 (3. Experimental Setup), baselines p. 8 (4.3. Simulation results), p. 5 (4. Results and Analysis), p. 5 (4. Results and Analysis), p. 7 (4.2. Real-world results), p. 7 (4.3. Simulation results), p. 8 (4.3. Simulation results), results p. 7 (4.3. Simulation results), p. 7 (4.3. Simulation results), p. 8 (4.3. Simulation results), p. 8 (4.3. Simulation results), p. 5 (4. Results and Analysis), p. 5 (4. Results and Analysis).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

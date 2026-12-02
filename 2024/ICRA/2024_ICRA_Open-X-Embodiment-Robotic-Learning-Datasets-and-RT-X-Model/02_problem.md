@@ -69,7 +69,7 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 2 (I. INTRODUCTION), p. 2 (I. INTRODUCTION), interface p. 4 (5 Hz), p. 4 (IV. RT-X DESIGN), p. 3 (III. THE OPEN X-EMBODIMENT REPOSITORY), p. 1 (Abstract), objective p. 4 (IV. RT-X DESIGN), p. 1 (Body text (section boundary not confidently recovered)).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

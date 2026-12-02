@@ -114,7 +114,7 @@ PDF body evaluation/result cue (p. 10 (2.0 Pro Experimental)): (* ImVoxelNet (Ru
 
 - **Evidence anchors reviewed:** datasets p. 5 (2.1. Embodied Reasoning Question Answering (ERQA) Benchmark), p. 4 (2.1. Embodied Reasoning Question Answering (ERQA) Benchmark), p. 4 (2.1. Embodied Reasoning Question Answering (ERQA) Benchmark), metrics p. 10 (2.0 Pro Experimental), baselines p. 10 (2.0 Pro Experimental), results p. 10 (2.0 Pro Experimental).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

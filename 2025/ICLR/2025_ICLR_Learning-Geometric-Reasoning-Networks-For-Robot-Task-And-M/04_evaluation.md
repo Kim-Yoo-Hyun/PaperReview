@@ -153,4 +153,4 @@ PDF body evaluation/result cue (p. 9 (6 RESULTS), p. 8 (6 RESULTS), p. 9 (6 RESU
 
 - **Evidence anchors reviewed:** datasets p. 7 (5 EXPERIMENTS), p. 7 (5 EXPERIMENTS), p. 9 (6 RESULTS), p. 10 (6 RESULTS), p. 8 (5 EXPERIMENTS), p. 10 (6 RESULTS), metrics p. 8 (6 RESULTS), p. 8 (5 EXPERIMENTS), p. 9 (6 RESULTS), p. 9 (6 RESULTS), p. 10 (6 RESULTS), p. 10 (6 RESULTS), baselines p. 8 (6 RESULTS), p. 7 (5 EXPERIMENTS), p. 9 (6 RESULTS), p. 6 (5 EXPERIMENTS), p. 7 (5 EXPERIMENTS), p. 8 (6 RESULTS), results p. 9 (6 RESULTS), p. 8 (6 RESULTS), p. 9 (6 RESULTS), p. 10 (6 RESULTS), p. 8 (6 RESULTS), p. 10 (6 RESULTS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

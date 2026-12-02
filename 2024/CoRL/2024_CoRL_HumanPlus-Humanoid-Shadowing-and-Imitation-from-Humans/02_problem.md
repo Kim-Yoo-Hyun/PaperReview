@@ -71,7 +71,7 @@ humanoid writing domain maps to observation -> state/world model -> task and mot
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 3 (1. Introduction), interface p. 2 (1. Introduction), p. 5 (5. Shadowing of Human Motion), p. 2 (1. Introduction), p. 3 (1. Introduction), objective p. 7 (6. Imitation of Human Skills).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

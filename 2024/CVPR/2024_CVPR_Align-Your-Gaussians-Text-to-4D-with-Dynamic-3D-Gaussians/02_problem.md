@@ -68,4 +68,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), interface p. 1 (Abstract), p. 4 (3.2. Text-to-4D as Compositional Generation), p. 6 (3.3. AYG's Score Distillation in Practice), p. 2 (1. Introduction), objective p. 3 (2. Background), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 3 (2. Background), p. 4 (3.2. Text-to-4D as Compositional Generation), p. 5 (3.2. Text-to-4D as Compositional Generation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

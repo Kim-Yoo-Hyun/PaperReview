@@ -73,4 +73,4 @@ humanoid writing domain maps to observation -> state/world model -> task and mot
 
 - **Evidence anchors reviewed:** problem p. 1 (1. INrRopucTION), p. 1 (Abstract), p. 2 (1. INrRopucTION), p. 2 (1. INrRopucTION), p. 3 (B. Reinforcement Learning in Locomotion Control), interface p. 5 (C. Learning Terrain-Aware Locomotion via Two-Stage RL), p. 4 (C. Learning Terrain-Aware Locomotion via Two-Stage RL), p. 1 (Abstract), p. 2 (1. INrRopucTION), objective p. 3 (B. Double Critic for Sparse Reward Learning), p. 2 (1. INrRopucTION), p. 2 (1. INrRopucTION), p. 3 (B. Reinforcement Learning in Locomotion Control), p. 4 (C. Learning Terrain-Aware Locomotion via Two-Stage RL), p. 4 (C. Learning Terrain-Aware Locomotion via Two-Stage RL).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

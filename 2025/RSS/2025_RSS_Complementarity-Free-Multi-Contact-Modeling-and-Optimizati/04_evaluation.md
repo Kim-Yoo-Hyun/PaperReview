@@ -139,7 +139,7 @@ PDF body evaluation/result cue (p. 10 (B. MPC Setting and Results), p. 10 (B. MP
 
 - **Evidence anchors reviewed:** datasets p. 9 (B. MPC Setting and Results), p. 9 (B. MPC Setting and Results), p. 10 (B. MPC Setting and Results), p. 10 (B. MPC Setting and Results), metrics p. 12 (Figure/Table caption), p. 10 (B. MPC Setting and Results), p. 10 (B. MPC Setting and Results), p. 9 (B. MPC Setting and Results), p. 9 (B. MPC Setting and Results), p. 13 (Figure/Table caption), baselines p. 10 (B. MPC Setting and Results), p. 8 (Figure/Table caption), p. 8 (Figure/Table caption), p. 10 (B. MPC Setting and Results), results p. 10 (B. MPC Setting and Results), p. 10 (B. MPC Setting and Results), p. 12 (Figure/Table caption), p. 9 (B. MPC Setting and Results), p. 9 (B. MPC Setting and Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

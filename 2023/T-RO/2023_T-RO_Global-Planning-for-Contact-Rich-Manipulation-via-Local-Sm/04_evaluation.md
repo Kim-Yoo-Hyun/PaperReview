@@ -135,7 +135,7 @@ PDF body evaluation/result cue (p. 17 (Figure/Table caption), p. 18 (IX. SIM2REA
 
 - **Evidence anchors reviewed:** datasets p. 18 (IX. SIM2REAL TRANSFER & HARDWARE RESULTS), p. 18 (IX. SIM2REAL TRANSFER & HARDWARE RESULTS), p. 17 (IX. SIM2REAL TRANSFER & HARDWARE RESULTS), p. 17 (IX. SIM2REAL TRANSFER & HARDWARE RESULTS), metrics p. 17 (IX. SIM2REAL TRANSFER & HARDWARE RESULTS), p. 18 (IX. SIM2REAL TRANSFER & HARDWARE RESULTS), p. 18 (IX. SIM2REAL TRANSFER & HARDWARE RESULTS), p. 11 (Figure/Table caption), p. 1 (Figure/Table caption), p. 15 (VIII. PLANNING RESULTS & DISCUSSION), baselines p. 17 (IX. SIM2REAL TRANSFER & HARDWARE RESULTS), p. 13 (Figure/Table caption), p. 15 (Figure/Table caption), p. 17 (Figure/Table caption), results p. 17 (Figure/Table caption), p. 18 (IX. SIM2REAL TRANSFER & HARDWARE RESULTS), p. 15 (Figure/Table caption), p. 17 (IX. SIM2REAL TRANSFER & HARDWARE RESULTS), p. 18 (IX. SIM2REAL TRANSFER & HARDWARE RESULTS), p. 11 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -151,4 +151,4 @@ PDF body evaluation/result cue (p. 8 (Figure/Table caption), p. 2 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 8 (5.4. Multi-modal Diffusion Denoising Analysis), p. 8 (5.4. Multi-modal Diffusion Denoising Analysis), p. 6 (5.2. Benchmark Models), p. 3 (3.4. Adverse Weather Simulation), p. 3 (3.1. Simulator Selection), p. 6 (5.2. Benchmark Models), metrics p. 8 (Figure/Table caption), p. 8 (5.4. Multi-modal Diffusion Denoising Analysis), p. 6 (5.2. Benchmark Models), p. 6 (5.2. Benchmark Models), p. 7 (5.3. Benchmark Analysis), p. 1 (Figure/Table caption), baselines p. 6 (5.2. Benchmark Models), p. 7 (5.3. Benchmark Analysis), p. 8 (Figure/Table caption), p. 2 (Figure/Table caption), p. 7 (5.3. Benchmark Analysis), p. 8 (Figure/Table caption), results p. 8 (Figure/Table caption), p. 2 (Figure/Table caption), p. 8 (5.4. Multi-modal Diffusion Denoising Analysis), p. 7 (5.3. Benchmark Analysis), p. 7 (5.3. Benchmark Analysis), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

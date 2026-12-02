@@ -128,7 +128,7 @@ PDF body evaluation/result cue (p. 6 (B. Perception Manipulation Funnet), p. 8 (
 
 - **Evidence anchors reviewed:** datasets p. 5 (A. Task Mechanics and Interaction Primitives), p. 6 (2 Sample grid points G - Area), p. 5 (A. Task Mechanics and Interaction Primitives), p. 7 (2 Sample grid points G - Area), p. 7 (2 Sample grid points G - Area), p. 8 (2 Sample grid points G - Area), metrics p. 1 (Figure/Table caption), p. 5 (A. Task Mechanics and Interaction Primitives), p. 5 (A. Task Mechanics and Interaction Primitives), p. 7 (2 Sample grid points G - Area), p. 7 (2 Sample grid points G - Area), p. 8 (2 Sample grid points G - Area), baselines p. 7 (2 Sample grid points G - Area), p. 11 (Figure/Table caption), results p. 6 (B. Perception Manipulation Funnet), p. 8 (2 Sample grid points G - Area), p. 11 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -73,7 +73,7 @@ humanoid writing domain maps to observation -> state/world model -> task and mot
 
 - **Evidence anchors reviewed:** problem p. 2 (A. Teleoperation Systems), p. 1 (Abstract), p. 1 (Abstract), p. 2 (Abstract), p. 3 (B. Whole-body Loco-Manipulation), interface p. 4 (B. Humanoid Whole-body Control), p. 4 (B. Humanoid Whole-body Control), p. 2 (Abstract), p. 5 (C. Hardware System Design), objective p. 7 (A. Humanoid Whole-body Control), p. 4 (B. Humanoid Whole-body Control), p. 5 (1 2001p), p. 5 (1 2001p), p. 6 (C. Hardware System Design), p. 7 (A. Humanoid Whole-body Control).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

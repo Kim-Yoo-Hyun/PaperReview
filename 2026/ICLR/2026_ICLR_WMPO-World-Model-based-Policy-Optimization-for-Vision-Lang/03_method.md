@@ -119,7 +119,7 @@ PDF body method statement (p. 2 (1 Introduction), p. 4 (1. Imagined Trajectory G
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

@@ -148,4 +148,4 @@ PDF body evaluation/result cue (p. 6 (B. Main Results), p. 6 (B. Main Results), 
 
 - **Evidence anchors reviewed:** datasets p. 8 (A. Main Results), p. 9 (B. Sim-to-real Analysis), p. 13 (B. More Implementation Details), p. 13 (B. More Implementation Details), p. 6 (B. Main Results), p. 6 (B. Main Results), metrics p. 6 (B. Main Results), p. 6 (B. Main Results), p. 8 (A. Main Results), p. 12 (B. More Implementation Details), p. 12 (B. More Implementation Details), p. 8 (A. Main Results), baselines p. 6 (B. Main Results), p. 8 (A. Main Results), p. 12 (B. More Implementation Details), p. 6 (B. Main Results), p. 8 (A. Main Results), p. 12 (B. More Implementation Details), results p. 6 (B. Main Results), p. 6 (B. Main Results), p. 8 (A. Main Results), p. 8 (A. Main Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

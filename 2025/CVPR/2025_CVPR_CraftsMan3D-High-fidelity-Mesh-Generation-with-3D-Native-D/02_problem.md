@@ -71,4 +71,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), interface p. 5 (3.2. Multi-view guided 3D generation model), p. 4 (3.1. Data Preprocessing), p. 4 (3.1. Data Preprocessing), p. 5 (3.3. Normal-based Geometry Refinement), objective p. 5 (3.3. Normal-based Geometry Refinement), p. 5 (3.3. Normal-based Geometry Refinement).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

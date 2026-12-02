@@ -73,7 +73,7 @@ manipulation writing domain maps to observation -> state/world model -> task and
 
 - **Evidence anchors reviewed:** problem p. 3 (V. BACKGROUND AND OPTIMIZATION TOOLS), p. 1 (I. INTRODUCTION), p. 1 (I. INTRODUCTION), p. 3 (V. BACKGROUND AND OPTIMIZATION TOOLS), p. 2 (I. INTRODUCTION), interface p. 6 (VII. MOTION PLANNING FOR PLANAR PUSHING), p. 7 (VII. MOTION PLANNING FOR PLANAR PUSHING), p. 7 (VII. MOTION PLANNING FOR PLANAR PUSHING), p. 3 (III. PROBLEM STATEMENT), objective p. 7 (VII. MOTION PLANNING FOR PLANAR PUSHING), p. 3 (V. BACKGROUND AND OPTIMIZATION TOOLS), p. 3 (IV. HIGH-LEVEL APPROACH), p. 5 (VII. MOTION PLANNING FOR PLANAR PUSHING), p. 6 (VII. MOTION PLANNING FOR PLANAR PUSHING), p. 6 (VII. MOTION PLANNING FOR PLANAR PUSHING).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

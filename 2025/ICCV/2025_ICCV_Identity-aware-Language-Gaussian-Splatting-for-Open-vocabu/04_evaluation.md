@@ -137,4 +137,4 @@ PDF body evaluation/result cue (p. 5 (4.3. Performance Evaluation), p. 5 (4.3. P
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.2. Datasets and Evaluation Metrics), p. 5 (4.2. Datasets and Evaluation Metrics), p. 7 (4.3. Performance Evaluation), p. 6 (4.3. Performance Evaluation), p. 6 (4.3. Performance Evaluation), p. 7 (4.3. Performance Evaluation), metrics p. 5 (4.2. Datasets and Evaluation Metrics), p. 5 (4.2. Datasets and Evaluation Metrics), p. 6 (4.3. Performance Evaluation), p. 7 (4.4. Ablation Study), p. 7 (4.4. Ablation Study), p. 8 (4.5. 3D Scene Editing), baselines p. 7 (4.3. Performance Evaluation), p. 6 (4.3. Performance Evaluation), p. 5 (4.3. Performance Evaluation), p. 5 (4.3. Performance Evaluation), p. 6 (4.3. Performance Evaluation), p. 7 (4.4. Ablation Study), results p. 5 (4.3. Performance Evaluation), p. 5 (4.3. Performance Evaluation), p. 7 (4.4. Ablation Study), p. 7 (4.4. Ablation Study), p. 8 (4.4. Ablation Study), p. 6 (4.3. Performance Evaluation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

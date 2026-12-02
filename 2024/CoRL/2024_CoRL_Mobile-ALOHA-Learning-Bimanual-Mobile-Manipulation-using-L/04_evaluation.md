@@ -144,7 +144,7 @@ PDF body evaluation/result cue (p. 8 (6.1. Co-training Improves Performance), p.
 
 - **Evidence anchors reviewed:** datasets p. 8 (6.1. Co-training Improves Performance), p. 8 (6.1. Co-training Improves Performance), p. 9 (6.1. Co-training Improves Performance), p. 9 (6.1. Co-training Improves Performance), p. 10 (6.1. Co-training Improves Performance), metrics p. 7 (Figure/Table caption), p. 8 (6.1. Co-training Improves Performance), p. 8 (6.1. Co-training Improves Performance), p. 9 (6.1. Co-training Improves Performance), p. 3 (Figure/Table caption), p. 20 (Figure/Table caption), baselines p. 9 (6.1. Co-training Improves Performance), p. 8 (6.1. Co-training Improves Performance), results p. 8 (6.1. Co-training Improves Performance), p. 7 (Figure/Table caption), p. 9 (Figure/Table caption), p. 9 (6.1. Co-training Improves Performance), p. 8 (6.1. Co-training Improves Performance).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -72,4 +72,4 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 3 (3.1. Preliminaries), p. 3 (3.1. Preliminaries), interface p. 4 (3.2. LaST0 Architecture), p. 4 (3.2. LaST0 Architecture), p. 3 (3.1. Preliminaries), p. 5 (3.4. Dual-System Coordination), objective p. 4 (3.2. LaST0 Architecture), p. 3 (3.1. Preliminaries), p. 5 (3.3. Latent Spatio-Temporal Chain-of-Thought), p. 5 (3.3. Latent Spatio-Temporal Chain-of-Thought), p. 6 (3.5. Training Recipe), p. 4 (3.2. LaST0 Architecture).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -137,4 +137,4 @@ Multisensory Universe는 실내 스캔에 배치한 물체와 시뮬레이션 �
 
 - **Evidence anchors reviewed:** datasets p. 3 (3. The Multisensory-Universe Dataset), p. 3 (3.1. Inputting Interactive Objects into 3D Scenes), p. 6 (5. Experiments), p. 6 (5.1. Object Retrieval), p. 4 (3.3. Embodied Agents for Data Collection), p. 7 (5.2. Tool Use), metrics p. 8 (5.4. Task Decomposition), p. 8 (5.4. Task Decomposition), p. 6 (5.1. Object Retrieval), p. 6 (5.1. Object Retrieval), p. 7 (5.1. Object Retrieval), p. 7 (5.2. Tool Use), baselines p. 7 (5.1. Object Retrieval), p. 6 (5.1. Object Retrieval), p. 6 (5.1. Object Retrieval), p. 7 (5.1. Object Retrieval), p. 8 (5.4. Task Decomposition), p. 8 (5.4. Task Decomposition), results p. 6 (5.1. Object Retrieval), p. 8 (5.4. Task Decomposition), p. 8 (5.4. Task Decomposition), p. 7 (5.1. Object Retrieval), p. 7 (5.1. Object Retrieval), p. 6 (5.1. Object Retrieval).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

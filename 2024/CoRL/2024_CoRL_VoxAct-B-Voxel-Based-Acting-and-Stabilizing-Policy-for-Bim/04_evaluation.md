@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 16 (C Additional Implementation Details for t
 
 - **Evidence anchors reviewed:** datasets p. 6 (5 Experiments), p. 6 (5 Experiments), p. 7 (5 Experiments), p. 14 (A.1 Additional Implementation Details), p. 7 (6 Results), p. 14 (A.1 Additional Implementation Details), metrics p. 14 (A.1 Additional Implementation Details), p. 16 (C Additional Implementation Details for the Baselines), p. 7 (6 Results), p. 8 (6 Results), p. 8 (6 Results), p. 6 (5 Experiments), baselines p. 7 (6 Results), p. 6 (5 Experiments), p. 17 (Figure/Table caption), p. 6 (5 Experiments), p. 7 (6 Results), p. 8 (6 Results), results p. 16 (C Additional Implementation Details for the Baselines), p. 6 (5 Experiments), p. 7 (6 Results), p. 17 (Figure/Table caption), p. 7 (6 Results), p. 16 (C Additional Implementation Details for the Baselines).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

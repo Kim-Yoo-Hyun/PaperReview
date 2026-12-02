@@ -113,7 +113,7 @@ PDF body method statement (p. 25 (A.2.2 Diffusion Action Expert), p. 25 (A.4 Inf
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

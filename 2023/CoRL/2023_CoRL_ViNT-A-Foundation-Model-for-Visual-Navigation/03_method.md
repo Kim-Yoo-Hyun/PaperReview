@@ -120,7 +120,7 @@ PDF body method statement (p. 18 (B.2 Subgoal Diffusion), p. 18 (B.2 Subgoal Dif
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

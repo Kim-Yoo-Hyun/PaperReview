@@ -132,4 +132,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 5 (4. Experiments), p. 6 (4.3. Evaluation on Raylet Sampling in Testing), p. 6 (4.2. Evaluation on Point Clouds), p. 7 (4.3. Evaluation on Raylet Sampling in Testing), p. 5 (4.1. Evaluation on 3D Gaussians), p. 7 (4.3. Evaluation on Raylet Sampling in Testing), metrics p. 5 (4. Experiments), p. 5 (4. Experiments), p. 6 (4.1. Evaluation on 3D Gaussians), p. 7 (4.4. Ablations), p. 6 (4.2. Evaluation on Point Clouds), p. 7 (4.4. Ablations), baselines p. 5 (4. Experiments), p. 1 (Figure/Table caption), p. 6 (4.2. Evaluation on Point Clouds), p. 5 (4.1. Evaluation on 3D Gaussians), p. 6 (4.2. Evaluation on Point Clouds), p. 8 (Figure/Table caption), results p. 6 (4.1. Evaluation on 3D Gaussians), p. 6 (4.1. Evaluation on 3D Gaussians), p. 5 (4. Experiments), p. 5 (4.1. Evaluation on 3D Gaussians), p. 7 (4.4. Ablations), p. 7 (4.4. Ablations).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -69,4 +69,4 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 4 (3.4. Co-fine-tuning for Robot Manipulation), p. 2 (1. Introduction), p. 4 (3.3. Motion Token Autoregressive Pre-training), p. 3 (3.1. Overview), objective p. 4 (3.2. Latent Motion Tokenizer), p. 4 (3.4. Co-fine-tuning for Robot Manipulation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

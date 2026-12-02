@@ -146,4 +146,4 @@ LERF-OVS 표 1의 4.2초는 특징 증류 시간이다. 입력은 여러 뷰의 
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Experimental Setup), p. 8 (4.3. 3D Semantic Segmentation), p. 5 (4.1. Experimental Setup), p. 6 (4.2. 3D Object Selection), p. 6 (4.2. 3D Object Selection), p. 7 (4.3. 3D Semantic Segmentation), metrics p. 1 (Figure/Table caption), p. 8 (4.3. 3D Semantic Segmentation), p. 5 (4.1. Experimental Setup), p. 5 (4.1. Experimental Setup), p. 6 (4.3. 3D Semantic Segmentation), p. 6 (4.2. 3D Object Selection), baselines p. 3 (Figure/Table caption), p. 8 (4.3. 3D Semantic Segmentation), p. 5 (4.2. 3D Object Selection), p. 5 (4.1. Experimental Setup), p. 6 (4.2. 3D Object Selection), p. 6 (4.2. 3D Object Selection), results p. 7 (4.3. 3D Semantic Segmentation), p. 1 (Figure/Table caption), p. 5 (4.2. 3D Object Selection), p. 5 (4.2. 3D Object Selection), p. 6 (4.3. 3D Semantic Segmentation), p. 6 (4.2. 3D Object Selection).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

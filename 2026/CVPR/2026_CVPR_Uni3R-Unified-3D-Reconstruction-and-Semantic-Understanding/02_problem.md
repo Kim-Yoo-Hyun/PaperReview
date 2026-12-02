@@ -69,4 +69,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 5 (3.2. Rendering with Open-Vocabulary Semantics), p. 2 (1. Introduction), p. 4 (3.1.2. Cross-View Transformer Encoder), p. 5 (3.3. Training Objectives), objective p. 6 (3.3. Training Objectives), p. 3 (3. Method), p. 3 (3. Method), p. 5 (3.3. Training Objectives), p. 5 (3.3. Training Objectives), p. 6 (3.3. Training Objectives).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

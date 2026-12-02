@@ -152,4 +152,4 @@ PDF body evaluation/result cue (p. 8 (5.4. Results on Real-world Benchmark), p. 
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.2. Real-world Benchmarks), p. 6 (4.2. Real-world Benchmarks), p. 8 (5.4. Results on Real-world Benchmark), p. 7 (5.1. Experimental Setup), p. 7 (5.1. Experimental Setup), p. 8 (5.3. Results on Simulation Benchmarks), metrics p. 45 (Figure/Table caption), p. 7 (5.1. Experimental Setup), p. 7 (5.1. Experimental Setup), p. 9 (5.5. Error Case Analysis), p. 9 (Figure/Table caption), p. 8 (5.2. Baselines), baselines p. 7 (5.1. Experimental Setup), p. 8 (5.3. Results on Simulation Benchmarks), p. 8 (5.2. Baselines), p. 7 (Figure/Table caption), p. 6 (5. Experiments), p. 19 (Figure/Table caption), results p. 8 (5.4. Results on Real-world Benchmark), p. 7 (5.1. Experimental Setup), p. 8 (5.2. Baselines), p. 7 (5.1. Experimental Setup), p. 9 (5.5. Error Case Analysis), p. 45 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

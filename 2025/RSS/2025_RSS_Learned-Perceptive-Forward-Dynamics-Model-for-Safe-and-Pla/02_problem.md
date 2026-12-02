@@ -73,7 +73,7 @@ locomotion writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Inrropucrion), p. 2 (1. Inrropucrion), p. 1 (Body text (section boundary not confidently recovered)), p. 3 (B. Planning), p. 3 (A. Dynamics Modeling), interface p. 3 (A. Dynamics Modeling), p. 2 (A. Dynamics Modeling), p. 3 (A. Dynamics Modeling), p. 5 (B. Model Architecture), objective p. 4 (A. Dynamics Modeling), p. 5 (B. Model Architecture), p. 4 (B. Planning), p. 5 (B. Model Architecture), p. 3 (B. Model Predictive Path Integral Control), p. 3 (B. Model Predictive Path Integral Control).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

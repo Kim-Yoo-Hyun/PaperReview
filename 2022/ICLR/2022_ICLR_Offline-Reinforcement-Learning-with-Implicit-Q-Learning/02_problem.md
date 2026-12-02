@@ -73,7 +73,7 @@ offline_rl writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1 INTRODUCTION), p. 1 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), p. 3 (3 PRELIMINARIES), interface p. 3 (3 PRELIMINARIES), p. 7 (3 PRELIMINARIES), p. 1 (ABSTRACT), p. 2 (1 INTRODUCTION), objective p. 4 (3 PRELIMINARIES), p. 5 (3 PRELIMINARIES), p. 5 (3 PRELIMINARIES), p. 3 (3 PRELIMINARIES), p. 2 (1 INTRODUCTION), p. 3 (3 PRELIMINARIES).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

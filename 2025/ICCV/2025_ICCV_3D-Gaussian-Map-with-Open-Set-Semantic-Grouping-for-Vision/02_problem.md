@@ -71,4 +71,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 4 (3.3. Multi-Level Action Prediction (MAP)), p. 3 (3. Method), p. 3 (3. Method), p. 1 (1. Introduction), objective p. 4 (3.1. Egocentric Scene Map (ESM)), p. 4 (3.1. Egocentric Scene Map (ESM)), p. 5 (3.5. Implementation Details), p. 5 (3.4. Loss Function for Gaussian Rendering).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

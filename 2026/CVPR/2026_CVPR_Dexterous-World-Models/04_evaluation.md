@@ -145,7 +145,7 @@ PDF body evaluation/result cue (p. 8 (4.2. Qualitative Results), p. 6 (4.1. Comp
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Comparison), p. 5 (3.3. Paired Interaction Video Dataset Construction), p. 7 (4.1. Comparison), p. 5 (3.3. Paired Interaction Video Dataset Construction), p. 6 (4.1. Comparison), p. 7 (4.1. Comparison), metrics p. 6 (4. Experiments), p. 6 (3.4. Action Evaluation with DWM), p. 7 (4.2. Qualitative Results), p. 7 (4.1. Comparison), p. 8 (4.2. Qualitative Results), p. 8 (4.2. Qualitative Results), baselines p. 6 (4.1. Comparison), p. 6 (4.1. Comparison), p. 7 (4.1. Comparison), p. 7 (4.2. Qualitative Results), p. 8 (4.2. Qualitative Results), p. 8 (4.2. Qualitative Results), results p. 8 (4.2. Qualitative Results), p. 6 (4.1. Comparison), p. 8 (4.3. Ablation Study), p. 6 (4.1. Comparison), p. 7 (4.2. Qualitative Results), p. 7 (4.1. Comparison).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

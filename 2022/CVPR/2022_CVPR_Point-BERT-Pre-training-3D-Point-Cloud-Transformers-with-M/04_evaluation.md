@@ -148,4 +148,4 @@ PDF body evaluation/result cue (p. 8 (4.4. Visualization), p. 6 (4.2. Downstream
 
 - **Evidence anchors reviewed:** datasets p. 8 (4.4. Visualization), p. 7 (4.2. Downstream Tasks), p. 8 (4.4. Visualization), p. 5 (4.1. Pre-training Setups), p. 7 (4.2. Downstream Tasks), p. 6 (4.2. Downstream Tasks), metrics p. 8 (4.4. Visualization), p. 6 (4.2. Downstream Tasks), p. 8 (4.4. Visualization), p. 6 (4.1. Pre-training Setups), p. 7 (4.2. Downstream Tasks), p. 7 (4.2. Downstream Tasks), baselines p. 6 (4.2. Downstream Tasks), p. 6 (4.1. Pre-training Setups), p. 7 (4.2. Downstream Tasks), p. 7 (4.2. Downstream Tasks), p. 8 (4.3. Ablation Study), p. 8 (4.4. Visualization), results p. 8 (4.4. Visualization), p. 6 (4.2. Downstream Tasks), p. 6 (4.2. Downstream Tasks), p. 2 (Figure/Table caption), p. 7 (4.2. Downstream Tasks), p. 7 (4.2. Downstream Tasks).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

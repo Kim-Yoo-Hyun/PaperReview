@@ -148,7 +148,7 @@ PDF body evaluation/result cue (p. 6 (II. METHOD), p. 6 (II. METHOD), p. 7 (II. 
 
 - **Evidence anchors reviewed:** datasets p. 7 (II. METHOD), p. 5 (II. METHOD), p. 3 (II. METHOD), p. 3 (II. METHOD), p. 6 (II. METHOD), p. 7 (II. METHOD), metrics p. 6 (II. METHOD), p. 7 (II. METHOD), p. 5 (II. METHOD), p. 6 (II. METHOD), p. 7 (II. METHOD), p. 1 (Figure/Table caption), baselines p. 6 (II. METHOD), p. 7 (II. METHOD), p. 7 (II. METHOD), p. 3 (II. METHOD), p. 6 (II. METHOD), results p. 6 (II. METHOD), p. 6 (II. METHOD), p. 7 (II. METHOD), p. 7 (II. METHOD), p. 5 (II. METHOD), p. 3 (II. METHOD).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

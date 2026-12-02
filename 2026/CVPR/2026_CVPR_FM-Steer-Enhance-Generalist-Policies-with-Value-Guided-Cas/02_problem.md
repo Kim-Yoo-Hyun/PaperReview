@@ -70,4 +70,4 @@ safety writing domain maps to observation -> state/world model -> task and motio
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3. Preliminaries), p. 4 (4.2. Cascaded Action Denoising), p. 4 (4.1. Value-Guided Test-Time Sampling), p. 2 (1. Introduction), objective p. 3 (4.1. Value-Guided Test-Time Sampling), p. 4 (4.1. Value-Guided Test-Time Sampling).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

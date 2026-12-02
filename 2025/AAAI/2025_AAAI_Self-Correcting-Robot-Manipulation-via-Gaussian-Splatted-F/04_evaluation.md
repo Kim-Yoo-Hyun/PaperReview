@@ -150,7 +150,7 @@ PDF body evaluation/result cue (p. 7 (2. By incorporating the proposed self-corr
 
 - **Evidence anchors reviewed:** datasets p. 5 (2. By incorporating the proposed self-correction scheme), p. 6 (2. By incorporating the proposed self-correction scheme), p. 4 (2. By incorporating the proposed self-correction scheme), p. 5 (2. By incorporating the proposed self-correction scheme), p. 7 (2. By incorporating the proposed self-correction scheme), p. 3 (2. By incorporating the proposed self-correction scheme), metrics p. 6 (Figure/Table caption), p. 7 (2. By incorporating the proposed self-correction scheme), p. 6 (2. By incorporating the proposed self-correction scheme), p. 7 (Figure/Table caption), p. 5 (2. By incorporating the proposed self-correction scheme), p. 1 (Figure/Table caption), baselines p. 7 (2. By incorporating the proposed self-correction scheme), p. 7 (Figure/Table caption), p. 6 (2. By incorporating the proposed self-correction scheme), p. 6 (2. By incorporating the proposed self-correction scheme), p. 3 (2. By incorporating the proposed self-correction scheme), results p. 7 (2. By incorporating the proposed self-correction scheme), p. 6 (2. By incorporating the proposed self-correction scheme), p. 6 (2. By incorporating the proposed self-correction scheme), p. 7 (2. By incorporating the proposed self-correction scheme), p. 3 (2. By incorporating the proposed self-correction scheme), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

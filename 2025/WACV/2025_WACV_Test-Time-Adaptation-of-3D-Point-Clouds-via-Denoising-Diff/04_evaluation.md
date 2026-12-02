@@ -143,4 +143,4 @@ ShapeNet, ModelNet40, ScanObjectNN을 이용해 점군 훼손에 대한 적응�
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Datasets and Corruption Methods), p. 7 (4.3. Results), p. 6 (4.1. Datasets and Corruption Methods), p. 7 (4.3. Results), p. 8 (4.4. Ablation Study), metrics p. 6 (4.3. Results), p. 7 (4.3. Results), p. 8 (4.4. Ablation Study), p. 8 (4.4. Ablation Study), p. 6 (4.3. Results), p. 7 (4.3. Results), baselines p. 6 (4.3. Results), p. 6 (4.3. Results), p. 7 (4.3. Results), p. 7 (4.4. Ablation Study), p. 2 (Figure/Table caption), results p. 6 (4.3. Results), p. 6 (4.3. Results), p. 7 (4.3. Results), p. 7 (4.3. Results), p. 5 (Figure/Table caption), p. 8 (4.4. Ablation Study).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

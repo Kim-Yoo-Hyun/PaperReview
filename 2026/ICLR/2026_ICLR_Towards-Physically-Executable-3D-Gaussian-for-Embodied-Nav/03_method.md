@@ -114,7 +114,7 @@ PDF body method statement (p. 15 (A IMPLEMENTATION DETAILS), p. 15 (A IMPLEMENTA
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

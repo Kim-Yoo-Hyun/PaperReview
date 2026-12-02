@@ -129,4 +129,4 @@ PDF body evaluation/result cue (p. 6 (5.3. Comparison with SOTA Methods), p. 8 (
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.2. Datasets), p. 6 (5.3. Comparison with SOTA Methods), p. 7 (5.3. Comparison with SOTA Methods), p. 7 (5.3. Comparison with SOTA Methods), metrics p. 6 (5.3. Comparison with SOTA Methods), p. 6 (5.1. Implementation Details), p. 8 (Figure/Table caption), p. 8 (Figure/Table caption), p. 7 (5.3. Comparison with SOTA Methods), p. 7 (5.3. Comparison with SOTA Methods), baselines p. 8 (Figure/Table caption), p. 1 (Figure/Table caption), p. 6 (5.1. Implementation Details), p. 6 (5.1. Implementation Details), p. 7 (5.4. Ablation study), p. 2 (Figure/Table caption), results p. 6 (5.3. Comparison with SOTA Methods), p. 8 (Figure/Table caption), p. 6 (5.3. Comparison with SOTA Methods), p. 7 (5.3. Comparison with SOTA Methods), p. 7 (5.3. Comparison with SOTA Methods), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -147,7 +147,7 @@ PDF body evaluation/result cue (p. 7 (34.04 Hz), p. 7 (4.4. Ablation Study), p. 
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Setup), p. 7 (4.3. Evaluation on Generalization Performance), p. 6 (4.1. Experimental Setup), p. 7 (4.4. Ablation Study), metrics p. 6 (4.1. Experimental Setup), p. 6 (Figure/Table caption), p. 7 (34.04 Hz), p. 7 (4.4. Ablation Study), p. 8 (Figure/Table caption), p. 8 (Figure/Table caption), baselines p. 7 (4.2. Evaluation on Pose-aware Manipulation Tasks), p. 7 (4.4. Ablation Study), p. 6 (4.2. Evaluation on Pose-aware Manipulation Tasks), p. 6 (4.1. Experimental Setup), p. 8 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 7 (34.04 Hz), p. 7 (4.4. Ablation Study), p. 8 (Figure/Table caption), p. 6 (4.1. Experimental Setup), p. 8 (Figure/Table caption), p. 6 (4.2. Evaluation on Pose-aware Manipulation Tasks).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

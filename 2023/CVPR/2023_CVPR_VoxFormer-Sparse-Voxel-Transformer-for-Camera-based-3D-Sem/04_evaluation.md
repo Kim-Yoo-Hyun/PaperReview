@@ -136,4 +136,4 @@ PDF body evaluation/result cue (p. 7 (4.2. Performance), p. 6 (4.2. Performance)
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Experimental Setup), p. 5 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 7 (4.2. Performance), p. 6 (4.2. Performance), p. 7 (4.2. Performance), metrics p. 6 (4.2. Performance), p. 7 (4.2. Performance), p. 6 (4.2. Performance), p. 7 (4.2. Performance), p. 8 (4.2. Performance), p. 8 (Figure/Table caption), baselines p. 6 (4.1. Experimental Setup), p. 7 (4.2. Performance), p. 7 (4.2. Performance), p. 6 (4.1. Experimental Setup), p. 1 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 7 (4.2. Performance), p. 6 (4.2. Performance), p. 6 (4.2. Performance), p. 7 (4.2. Performance), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

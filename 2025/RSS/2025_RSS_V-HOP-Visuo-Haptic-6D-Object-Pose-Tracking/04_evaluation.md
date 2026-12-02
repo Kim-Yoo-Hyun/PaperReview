@@ -139,7 +139,7 @@ PDF body evaluation/result cue (p. 7 (experiment), p. 7 (experiment), p. 8 (B. B
 
 - **Evidence anchors reviewed:** datasets p. 5 (A. Multi-embodied Dataset), p. 5 (A. Multi-embodied Dataset), p. 7 (experiment), p. 7 (experiment), p. 8 (B. Bimanual Handover Experiment), p. 8 (B. Bimanual Handover Experiment), metrics p. 8 (B. Bimanual Handover Experiment), p. 8 (B. Bimanual Handover Experiment), p. 9 (C. Can-in-Mug Experiment), p. 7 (experiment), p. 7 (experiment), p. 9 (C. Can-in-Mug Experiment), baselines p. 7 (experiment), p. 7 (experiment), p. 8 (B. Bimanual Handover Experiment), p. 5 (A. Multi-embodied Dataset), p. 5 (A. Multi-embodied Dataset), results p. 7 (experiment), p. 7 (experiment), p. 8 (B. Bimanual Handover Experiment), p. 8 (B. Bimanual Handover Experiment), p. 9 (C. Can-in-Mug Experiment), p. 5 (A. Multi-embodied Dataset).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

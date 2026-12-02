@@ -142,4 +142,4 @@ PDF body evaluation/result cue (p. 8 (4.6. Analysis of Computation Costs), p. 7 
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Ref-LERF Dataset and Evaluation Metrics), p. 7 (4.3. Ablation Study), p. 6 (4.1. Ref-LERF Dataset and Evaluation Metrics), p. 8 (4.6. Analysis of Computation Costs), p. 8 (4.3. Ablation Study), p. 7 (4.3. Ablation Study), metrics p. 7 (4.3. Ablation Study), p. 6 (4.1. Ref-LERF Dataset and Evaluation Metrics), p. 7 (4.3. Ablation Study), p. 6 (4.1. Ref-LERF Dataset and Evaluation Metrics), p. 8 (4.3. Ablation Study), p. 8 (4.3. Ablation Study), baselines p. 7 (4.3. Ablation Study), p. 7 (4.3. Ablation Study), p. 6 (4.1. Ref-LERF Dataset and Evaluation Metrics), p. 8 (4.7. Choice of Language Encoder), p. 8 (4.5. 3D Open-Vocabulary Segmentation Result), p. 2 (Figure/Table caption), results p. 8 (4.6. Analysis of Computation Costs), p. 7 (4.3. Ablation Study), p. 7 (4.3. Ablation Study), p. 8 (4.7. Choice of Language Encoder).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

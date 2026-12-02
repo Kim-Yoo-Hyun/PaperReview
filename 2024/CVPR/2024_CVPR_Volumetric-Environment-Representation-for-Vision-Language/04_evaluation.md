@@ -141,7 +141,7 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 7 (4.2. Diagnost
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Performance on VLN), p. 8 (4.3. Analysis on 3D Representation Learning), p. 6 (4.1. Performance on VLN), p. 7 (4.1. Performance on VLN), p. 7 (4.2. Diagnostic Experiment), p. 8 (4.3. Analysis on 3D Representation Learning), metrics p. 6 (4.1. Performance on VLN), p. 7 (4.1. Performance on VLN), p. 8 (4.3. Analysis on 3D Representation Learning), p. 8 (4.3. Analysis on 3D Representation Learning), p. 6 (4.1. Performance on VLN), p. 7 (4.2. Diagnostic Experiment), baselines p. 6 (4.1. Performance on VLN), p. 7 (4.1. Performance on VLN), p. 7 (4.1. Performance on VLN), p. 8 (4.3. Analysis on 3D Representation Learning), p. 8 (4.3. Analysis on 3D Representation Learning), results p. 7 (Figure/Table caption), p. 7 (4.2. Diagnostic Experiment), p. 8 (4.3. Analysis on 3D Representation Learning), p. 6 (4.1. Performance on VLN), p. 6 (4.1. Performance on VLN), p. 8 (4.3. Analysis on 3D Representation Learning).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

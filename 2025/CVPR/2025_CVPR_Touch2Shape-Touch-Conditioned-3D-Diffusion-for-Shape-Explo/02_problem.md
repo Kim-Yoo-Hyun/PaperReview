@@ -65,4 +65,4 @@ tactile writing domain maps to observation -> state/world model -> task and moti
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 4 (3. Method), p. 2 (1. Introduction), p. 4 (3.1. Touch-conditioned Diffusion Model), p. 2 (1. Introduction), objective p. 5 (3.3. Policy Training), p. 4 (3.1. Touch-conditioned Diffusion Model), p. 4 (3.1. Touch-conditioned Diffusion Model), p. 5 (3.3. Policy Training).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

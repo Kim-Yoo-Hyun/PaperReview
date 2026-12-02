@@ -72,4 +72,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 1 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), interface p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 4 (4. Method), objective p. 5 (4.3. Gradient Low-Rank Mechanism for Semantic), p. 5 (4.3. Gradient Low-Rank Mechanism for Semantic), p. 4 (4. Method), p. 4 (4.3. Gradient Low-Rank Mechanism for Semantic), p. 6 (4.4. Detection of Invisible Classes), p. 6 (4.4. Detection of Invisible Classes).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

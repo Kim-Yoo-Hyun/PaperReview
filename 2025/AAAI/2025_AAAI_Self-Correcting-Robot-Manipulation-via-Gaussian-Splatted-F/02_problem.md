@@ -73,7 +73,7 @@ safety writing domain maps to observation -> state/world model -> task and motio
 
 - **Evidence anchors reviewed:** problem p. 3 (2. By incorporating the proposed self-correction scheme), p. 1 (Abstract), p. 1 (Abstract), p. 2 (2. By incorporating the proposed self-correction scheme), p. 3 (2. By incorporating the proposed self-correction scheme), interface p. 3 (2. By incorporating the proposed self-correction scheme), p. 2 (2. By incorporating the proposed self-correction scheme), p. 2 (2. By incorporating the proposed self-correction scheme), p. 1 (Abstract), objective p. 1 (Abstract), p. 2 (2. By incorporating the proposed self-correction scheme), p. 2 (2. By incorporating the proposed self-correction scheme), p. 3 (2. By incorporating the proposed self-correction scheme), p. 3 (2. By incorporating the proposed self-correction scheme), p. 4 (2. By incorporating the proposed self-correction scheme).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

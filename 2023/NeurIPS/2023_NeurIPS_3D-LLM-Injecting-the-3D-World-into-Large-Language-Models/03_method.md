@@ -115,7 +115,7 @@ PDF body method statement (p. 2 (5. Facing the mirror and dress), p. 6 (5. Facin
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

@@ -151,7 +151,7 @@ PDF body evaluation/result cue (p. 7 (V. EXPERIMENTS), p. 7 (V. EXPERIMENTS), p.
 
 - **Evidence anchors reviewed:** datasets p. 7 (V. EXPERIMENTS), p. 7 (V. EXPERIMENTS), p. 8 (V. EXPERIMENTS), p. 8 (V. EXPERIMENTS), p. 16 (B. Implementation Details of TactR), p. 16 (B. Implementation Details of TactR), metrics p. 9 (B. Results), p. 8 (V. EXPERIMENTS), p. 8 (V. EXPERIMENTS), p. 7 (V. EXPERIMENTS), p. 7 (V. EXPERIMENTS), p. 9 (B. Results), baselines p. 7 (V. EXPERIMENTS), p. 7 (V. EXPERIMENTS), p. 8 (V. EXPERIMENTS), p. 9 (B. Results), p. 9 (B. Results), p. 10 (Figure/Table caption), results p. 7 (V. EXPERIMENTS), p. 7 (V. EXPERIMENTS), p. 16 (B. Implementation Details of TactR), p. 16 (B. Implementation Details of TactR), p. 8 (V. EXPERIMENTS), p. 8 (V. EXPERIMENTS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

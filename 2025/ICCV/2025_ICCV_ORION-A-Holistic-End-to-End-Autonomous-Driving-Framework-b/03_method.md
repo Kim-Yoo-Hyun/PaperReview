@@ -112,7 +112,7 @@ PDF body method statement (p. 3 (3.1. QT-Former), p. 4 (3.3. Generative Planner)
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

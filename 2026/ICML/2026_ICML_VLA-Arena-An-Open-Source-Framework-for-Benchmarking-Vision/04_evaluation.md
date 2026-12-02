@@ -149,7 +149,7 @@ PDF body evaluation/result cue (p. 7 (4.2. Analysis of Performance and Failure M
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.1. Experimental Setup), p. 7 (4.1. Experimental Setup), p. 8 (4.5. Ablation Study), p. 8 (4.5. Ablation Study), p. 6 (4. Experiments), p. 6 (4.1. Experimental Setup), metrics p. 7 (4.1. Experimental Setup), p. 8 (4.3. Diagnosing Semantic and Visual Grounding), p. 5 (Figure/Table caption), p. 47 (Figure/Table caption), p. 3 (Figure/Table caption), p. 8 (4.4. Disentangling Memorization from Generalization), baselines p. 7 (4.2. Analysis of Performance and Failure Modes), p. 6 (4.1. Experimental Setup), p. 6 (4. Experiments), p. 8 (4.5. Ablation Study), p. 20 (Figure/Table caption), p. 7 (4.2. Analysis of Performance and Failure Modes), results p. 7 (4.2. Analysis of Performance and Failure Modes), p. 7 (4.1. Experimental Setup), p. 8 (4.3. Diagnosing Semantic and Visual Grounding), p. 5 (Figure/Table caption), p. 47 (Figure/Table caption), p. 8 (4.4. Disentangling Memorization from Generalization).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

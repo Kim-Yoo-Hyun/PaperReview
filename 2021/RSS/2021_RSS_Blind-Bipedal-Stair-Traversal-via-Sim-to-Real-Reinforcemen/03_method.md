@@ -111,7 +111,7 @@ PDF body method statement (p. 3 (II. REINFORCEMENT LEARNING FORMULATION), p. 2 (
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

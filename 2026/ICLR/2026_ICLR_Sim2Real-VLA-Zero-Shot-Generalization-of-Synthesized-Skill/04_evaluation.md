@@ -142,4 +142,4 @@ PDF body evaluation/result cue (p. 9 (Figure/Table caption), p. 24 (Figure/Table
 
 - **Evidence anchors reviewed:** datasets p. 17 (A.3 DETAILS ON REAL2SIM DATA PROJECTION), p. 17 (A.3 DETAILS ON REAL2SIM DATA PROJECTION), p. 16 (A.1 MODEL ARCHITECTURE & KEY PARAMETERS), p. 18 (A.3 DETAILS ON REAL2SIM DATA PROJECTION), p. 16 (A.1 MODEL ARCHITECTURE & KEY PARAMETERS), metrics p. 9 (Figure/Table caption), p. 24 (Figure/Table caption), p. 25 (Figure/Table caption), p. 23 (Figure/Table caption), p. 24 (Figure/Table caption), p. 17 (A.2 CONFIGURING REWARDS IN VLA MODELS), baselines p. 24 (Figure/Table caption), p. 9 (Figure/Table caption), p. 23 (Figure/Table caption), p. 24 (Figure/Table caption), p. 17 (A.1 MODEL ARCHITECTURE & KEY PARAMETERS), p. 25 (Figure/Table caption), results p. 9 (Figure/Table caption), p. 24 (Figure/Table caption), p. 25 (Figure/Table caption), p. 24 (Figure/Table caption), p. 17 (A.1 MODEL ARCHITECTURE & KEY PARAMETERS), p. 23 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

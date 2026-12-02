@@ -148,4 +148,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.3. Semantic segmentation), p. 5 (4.2. Shape classification), p. 7 (4.3. Semantic segmentation), p. 6 (4.3. Semantic segmentation), p. 5 (4. Experiments), p. 6 (4.3. Semantic segmentation), metrics p. 5 (4.2. Shape classification), p. 6 (4.2. Shape classification), p. 6 (4.2. Shape classification), p. 12 (Figure/Table caption), p. 1 (Figure/Table caption), p. 7 (4.3. Semantic segmentation), baselines p. 7 (4.3. Semantic segmentation), p. 5 (4.2. Shape classification), p. 6 (4.2. Shape classification), p. 6 (4.2. Shape classification), p. 7 (4.3. Semantic segmentation), p. 8 (4.3. Semantic segmentation), results p. 6 (4.2. Shape classification), p. 7 (Figure/Table caption), p. 6 (4.2. Shape classification), p. 7 (4.3. Semantic segmentation), p. 14 (Figure/Table caption), p. 15 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

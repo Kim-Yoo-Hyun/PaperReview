@@ -71,4 +71,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 3 (3.1. Background on 3D generation), p. 4 (3.1. Background on 3D generation), interface p. 4 (3.2. Multi-view part segmentation), p. 3 (3.1. Background on 3D generation), p. 3 (3.1. Background on 3D generation), p. 4 (3.2. Multi-view part segmentation), objective p. 5 (3.5. Training data).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

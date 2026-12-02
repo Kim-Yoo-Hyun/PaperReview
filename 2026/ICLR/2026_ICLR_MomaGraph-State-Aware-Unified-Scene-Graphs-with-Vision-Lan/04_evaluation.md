@@ -155,7 +155,7 @@ PDF body evaluation/result cue (p. 11 (6 EXPERIMENTS), p. 22 (Figure/Table capti
 
 - **Evidence anchors reviewed:** datasets p. 19 (A.4.1 BENCHMARK DESIGN), p. 17 (A.1.1 REAL-WORLD DATASET SOURCE AND COLLECTION), p. 18 (A.1.4 MULTI-ASPECT STATISTICS OF THE TRAINING DATASET), p. 10 (6 EXPERIMENTS), p. 10 (6 EXPERIMENTS), p. 18 (A.1.4 MULTI-ASPECT STATISTICS OF THE TRAINING DATASET), metrics p. 11 (6 EXPERIMENTS), p. 20 (Figure/Table caption), p. 11 (6 EXPERIMENTS), p. 9 (6 EXPERIMENTS), p. 22 (Figure/Table caption), p. 9 (6 EXPERIMENTS), baselines p. 9 (6 EXPERIMENTS), p. 10 (6 EXPERIMENTS), p. 22 (Figure/Table caption), p. 21 (Figure/Table caption), p. 8 (6 EXPERIMENTS), p. 9 (6 EXPERIMENTS), results p. 11 (6 EXPERIMENTS), p. 22 (Figure/Table caption), p. 11 (6 EXPERIMENTS), p. 9 (6 EXPERIMENTS), p. 9 (6 EXPERIMENTS), p. 10 (6 EXPERIMENTS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

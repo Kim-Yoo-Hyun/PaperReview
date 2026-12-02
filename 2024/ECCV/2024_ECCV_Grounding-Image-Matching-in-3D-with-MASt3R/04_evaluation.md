@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 7 (4.2. Map-free localization), p. 7 (4.2. Ma
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Training), p. 6 (4. Experimental results), p. 7 (4.2. Map-free localization), p. 9 (4.4. Visual localization), p. 7 (4.2. Map-free localization), p. 8 (4.2. Map-free localization), metrics p. 9 (4.5. Multiview 3D reconstruction), p. 7 (4.2. Map-free localization), p. 7 (4.2. Map-free localization), p. 8 (4.3. Relative pose estimation), p. 9 (4.4. Visual localization), p. 8 (4.2. Map-free localization), baselines p. 9 (4.5. Multiview 3D reconstruction), p. 7 (4.2. Map-free localization), p. 7 (4.2. Map-free localization), p. 8 (4.3. Relative pose estimation), p. 9 (4.5. Multiview 3D reconstruction), p. 4 (Figure/Table caption), results p. 7 (4.2. Map-free localization), p. 7 (4.2. Map-free localization), p. 9 (4.4. Visual localization), p. 9 (4.5. Multiview 3D reconstruction), p. 8 (4.3. Relative pose estimation), p. 6 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

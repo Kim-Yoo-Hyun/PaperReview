@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 9 (Figure/Table caption), p. 7 (V. EXPERIMENT
 
 - **Evidence anchors reviewed:** datasets p. 5 (IV. DROID DATASET ANALYSIS), p. 3 (Dataset), p. 8 (V. EXPERIMENTS), p. 3 (Dataset), p. 6 (IV. DROID DATASET ANALYSIS), p. 8 (V. EXPERIMENTS), metrics p. 9 (Figure/Table caption), p. 7 (V. EXPERIMENTS), p. 22 (Figure/Table caption), p. 1 (Figure/Table caption), p. 6 (V. EXPERIMENTS), p. 7 (V. EXPERIMENTS), baselines p. 8 (V. EXPERIMENTS), p. 8 (V. EXPERIMENTS), p. 9 (V. EXPERIMENTS), p. 9 (V. EXPERIMENTS), p. 7 (V. EXPERIMENTS), p. 3 (Dataset), results p. 9 (Figure/Table caption), p. 7 (V. EXPERIMENTS), p. 8 (V. EXPERIMENTS), p. 1 (Figure/Table caption), p. 8 (V. EXPERIMENTS), p. 20 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

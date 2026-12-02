@@ -137,4 +137,4 @@ PDF body evaluation/result cue (p. 6 (4. Experiments), p. 7 (4.1. Pairwise OOR G
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.2. Multi-object OOR Generation), p. 7 (4.3. Applications of OOR), p. 6 (4.1. Pairwise OOR Generation), p. 6 (4.1. Pairwise OOR Generation), p. 8 (4.3. Applications of OOR), p. 8 (4.3. Applications of OOR), metrics p. 7 (4.2. Multi-object OOR Generation), p. 7 (4.2. Multi-object OOR Generation), p. 6 (4.1. Pairwise OOR Generation), p. 6 (4.1. Pairwise OOR Generation), p. 5 (Figure/Table caption), p. 5 (4. Experiments), baselines p. 6 (4.1. Pairwise OOR Generation), p. 7 (4.1. Pairwise OOR Generation), p. 6 (4. Experiments), p. 7 (4.1. Pairwise OOR Generation), results p. 6 (4. Experiments), p. 7 (4.1. Pairwise OOR Generation), p. 6 (4.1. Pairwise OOR Generation), p. 7 (4.2. Multi-object OOR Generation), p. 8 (4.3. Applications of OOR), p. 5 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

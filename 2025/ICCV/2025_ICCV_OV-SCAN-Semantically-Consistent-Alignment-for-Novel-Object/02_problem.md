@@ -72,4 +72,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 2 (1. Introduction), p. 3 (3.1. Notation and Preliminaries), p. 3 (3.1. Notation and Preliminaries), p. 4 (3.1. Notation and Preliminaries), objective p. 3 (3.1. Notation and Preliminaries), p. 4 (3.2. Semantically Consistent NOD (SC-NOD)), p. 4 (3.1. Notation and Preliminaries), p. 5 (3.2. Semantically Consistent NOD (SC-NOD)), p. 5 (3.2. Semantically Consistent NOD (SC-NOD)), p. 6 (3.4. Training).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

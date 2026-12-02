@@ -115,7 +115,7 @@ PDF body method statement (p. 18 (C. Implementation Derails), p. 18 (C. Implemen
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

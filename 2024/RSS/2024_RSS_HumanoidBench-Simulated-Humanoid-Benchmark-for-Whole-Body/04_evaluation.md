@@ -146,7 +146,7 @@
 
 - **Evidence anchors reviewed:** datasets p. 7 (V. BENCHMARKING RESULTS), p. 8 (B. Results), p. 7 (V. BENCHMARKING RESULTS), p. 9 (B. Results), p. 8 (B. Results), p. 9 (B. Results), metrics p. 8 (B. Results), p. 9 (B. Results), p. 7 (Figure/Table caption), p. 8 (B. Results), p. 9 (B. Results), p. 4 (Figure/Table caption), baselines p. 9 (B. Results), p. 8 (B. Results), p. 8 (B. Results), p. 9 (B. Results), results p. 9 (B. Results), p. 9 (B. Results), p. 8 (B. Results), p. 8 (B. Results), p. 7 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -150,7 +150,7 @@ PDF body evaluation/result cue (p. 5 (4.2. Dynamic Evaluation), p. 9 (5.6. Ablat
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.3. Real-Time Evaluation), p. 9 (5.4. Real-Time Evaluation Results), p. 3 (2.2. Benchmark and Failure Evaluation of VLM), p. 4 (4.2. Dynamic Evaluation), p. 5 (4.2. Dynamic Evaluation), p. 9 (5.6. Ablation Study), metrics p. 8 (5.2. Static Evaluation Results), p. 16 (Figure/Table caption), p. 4 (4.2. Dynamic Evaluation), p. 9 (5.6. Ablation Study), p. 8 (5.3. Dynamic Evaluation Results), p. 6 (Figure/Table caption), baselines p. 5 (4.2. Dynamic Evaluation), p. 8 (5.4. Real-Time Evaluation Results), p. 8 (5.3. Dynamic Evaluation Results), p. 3 (2.2. Benchmark and Failure Evaluation of VLM), p. 4 (4. FaultEval Evaluation Framework), p. 5 (4.2. Dynamic Evaluation), results p. 5 (4.2. Dynamic Evaluation), p. 9 (5.6. Ablation Study), p. 6 (4.2. Dynamic Evaluation), p. 8 (5.2. Static Evaluation Results), p. 8 (5.2. Static Evaluation Results), p. 9 (5.5. Alignment Between Static and Dynamic Evaluation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

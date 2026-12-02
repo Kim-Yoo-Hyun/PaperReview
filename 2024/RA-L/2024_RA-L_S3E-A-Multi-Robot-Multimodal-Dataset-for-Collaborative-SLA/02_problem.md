@@ -73,4 +73,4 @@ benchmark writing domain maps to observation -> state/world model -> task and mo
 
 - **Evidence anchors reviewed:** problem p. 1 (Abstract), p. 1 (Abstract), p. 4 (III. S3E DATASET), p. 4 (III. S3E DATASET), p. 2 (3 UGVs), interface p. 1 (Abstract), p. 1 (C OLLABORATIVE Simultaneous Localization and Map), p. 3 (III. S3E DATASET), p. 4 (III. S3E DATASET), objective p. 1 (C OLLABORATIVE Simultaneous Localization and Map).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

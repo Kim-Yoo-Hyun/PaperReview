@@ -110,7 +110,7 @@ PDF body method statement (p. 5 (3.3. Fusion Alignment Module), p. 4 (3.1. Multi
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

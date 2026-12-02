@@ -73,7 +73,7 @@ safety writing domain maps to observation -> state/world model -> task and motio
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Iyrropuction), p. 2 (A. Non-Prehensile Manipulation), p. 1 (1. Iyrropuction), p. 2 (2 Wuhan Universi), p. 3 (B. World Models for Policy Learning), interface p. 1 (Abstract), p. 5 (B. Physics-INformed World Model), p. 14 (A. Implementation Details for Baselines), p. 1 (Abstract), objective p. 5 (B. Physics-INformed World Model), p. 6 (B. Physics-INformed World Model), p. 5 (B. Physics-INformed World Model), p. 3 (B. World Models for Policy Learning), p. 3 (B. World Models for Policy Learning), p. 4 (B. Physics-INformed World Model).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -144,7 +144,7 @@ PDF body evaluation/result cue (p. 9 (Figure/Table caption), p. 9 (3 PRELIMINARI
 
 - **Evidence anchors reviewed:** datasets p. 7 (3 PRELIMINARIES), p. 7 (3 PRELIMINARIES), p. 4 (3 PRELIMINARIES), p. 5 (3 PRELIMINARIES), p. 8 (3 PRELIMINARIES), p. 9 (3 PRELIMINARIES), metrics p. 5 (3 PRELIMINARIES), p. 7 (3 PRELIMINARIES), p. 7 (3 PRELIMINARIES), p. 8 (Figure/Table caption), p. 9 (3 PRELIMINARIES), p. 9 (3 PRELIMINARIES), baselines p. 8 (Figure/Table caption), p. 8 (3 PRELIMINARIES), p. 9 (3 PRELIMINARIES), p. 9 (3 PRELIMINARIES), p. 4 (3 PRELIMINARIES), p. 4 (3 PRELIMINARIES), results p. 9 (Figure/Table caption), p. 9 (3 PRELIMINARIES), p. 8 (Figure/Table caption), p. 5 (3 PRELIMINARIES), p. 6 (3 PRELIMINARIES), p. 7 (3 PRELIMINARIES).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

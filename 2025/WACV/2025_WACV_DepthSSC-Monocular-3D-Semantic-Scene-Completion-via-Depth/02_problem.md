@@ -71,4 +71,4 @@ PDF body contribution framing (p. 2 (44.89 IoU on the SemanticKITTI benchmark (h
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), interface p. 3 (3.1. Preliminary), p. 3 (3.1. Preliminary), p. 1 (1. Introduction), p. 2 (1. Introduction), objective p. 4 (3.2. Spatially-Transformed Graph Fusion), p. 4 (3.2. Spatially-Transformed Graph Fusion), p. 3 (3.1. Preliminary).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

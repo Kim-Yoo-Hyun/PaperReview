@@ -70,4 +70,4 @@ humanoid writing domain maps to observation -> state/world model -> task and mot
 
 - **Evidence anchors reviewed:** problem p. 1 (Introduction), p. 1 (Architecture), p. 2 (Generalization to novel behaviors using Neural Trajectories), p. 2 (Learning to manipulate novel objects from human ego videos), p. 3 (Post-training on Unitree G1), interface p. 1 (Architecture), p. 1 (Architecture), p. 2 (Real GR-1 language following), p. 2 (Learning to manipulate novel objects from human ego videos), objective p. 1 (Architecture), p. 1 (Architecture).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

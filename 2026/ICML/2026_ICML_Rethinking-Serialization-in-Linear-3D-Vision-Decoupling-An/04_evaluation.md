@@ -146,4 +146,4 @@ PDF body evaluation/result cue (p. 8 (4.4. Efficiency Analysis), p. 6 (4.1. Expe
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.3. Analysis and Ablation), p. 8 (4.3. Analysis and Ablation), p. 5 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 6 (4.2. Main Results), p. 7 (4.3. Analysis and Ablation), metrics p. 8 (4.4. Efficiency Analysis), p. 8 (4.4. Efficiency Analysis), p. 6 (4.2. Main Results), p. 7 (4.3. Analysis and Ablation), p. 13 (Figure/Table caption), p. 13 (Figure/Table caption), baselines p. 6 (4.2. Main Results), p. 7 (4.3. Analysis and Ablation), p. 6 (4.2. Main Results), p. 8 (4.4. Efficiency Analysis), p. 7 (4.3. Analysis and Ablation), p. 8 (4.4. Efficiency Analysis), results p. 8 (4.4. Efficiency Analysis), p. 6 (4.1. Experimental Setup), p. 6 (4.2. Main Results), p. 7 (4.3. Analysis and Ablation), p. 7 (4.3. Analysis and Ablation), p. 8 (4.4. Efficiency Analysis).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

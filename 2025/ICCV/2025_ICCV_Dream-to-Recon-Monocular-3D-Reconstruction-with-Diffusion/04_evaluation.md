@@ -142,4 +142,4 @@ KITTI-360과 Waymo에서 장면 기하를 평가하고 가상 시점 선택과 �
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Setup), p. 6 (4.2. Scene Reconstruction), p. 5 (4.1. Setup), p. 6 (4.2. Scene Reconstruction), p. 8 (4.3.3. Viewpoint sampling), p. 7 (4.3.1. Conditioning of the VCM), metrics p. 7 (4.3.2. Occlusion detection in novel views), p. 6 (4.1. Setup), p. 6 (4.1. Setup), p. 8 (4.4. Distillation into a Feed-Forward Model), p. 8 (Figure/Table caption), p. 5 (4.1. Setup), baselines p. 6 (4.2. Scene Reconstruction), p. 7 (4.3.1. Conditioning of the VCM), p. 6 (4.1. Setup), p. 8 (4.3.3. Viewpoint sampling), p. 8 (4.3.2. Occlusion detection in novel views), p. 4 (Figure/Table caption), results p. 6 (4.2. Scene Reconstruction), p. 8 (4.3.2. Occlusion detection in novel views), p. 6 (4.2. Scene Reconstruction), p. 7 (4.3.1. Conditioning of the VCM), p. 7 (4.3.1. Conditioning of the VCM), p. 8 (4.4. Distillation into a Feed-Forward Model).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

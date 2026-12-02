@@ -69,4 +69,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), interface p. 6 (3.2. Architecture), p. 6 (3.2. Architecture), p. 1 (1. Introduction), p. 2 (1. Introduction), objective p. 5 (3.1. Cone Tracing and Positional Encoding), p. 6 (3.2. Architecture), p. 6 (3.2. Architecture).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

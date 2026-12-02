@@ -70,7 +70,7 @@ rl writing domain maps to observation -> state/world model -> task and motion de
 
 - **Evidence anchors reviewed:** problem p. 3 (1 Introduction), p. 3 (1 Introduction), interface p. 3 (1 Introduction), p. 4 (2 Preliminaries), p. 4 (2 Preliminaries), p. 5 (3 Method), objective p. 5 (3 Method), p. 6 (3 Method), p. 6 (3 Method).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

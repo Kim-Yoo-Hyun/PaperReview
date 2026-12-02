@@ -72,4 +72,4 @@ PDF body contribution framing (p. 3 (III. OUR APPROACH), p. 3 (III. OUR APPROACH
 
 - **Evidence anchors reviewed:** problem p. 2 (A CTIVE exploration and reconstruction of unknown), p. 1 (Abstract), p. 2 (A CTIVE exploration and reconstruction of unknown), p. 1 (A CTIVE exploration and reconstruction of unknown), p. 3 (III. OUR APPROACH), interface p. 3 (III. OUR APPROACH), p. 3 (III. OUR APPROACH), p. 4 (III. OUR APPROACH), p. 4 (III. OUR APPROACH), objective p. 3 (III. OUR APPROACH), p. 4 (III. OUR APPROACH), p. 4 (III. OUR APPROACH), p. 2 (A CTIVE exploration and reconstruction of unknown), p. 3 (III. OUR APPROACH), p. 5 (III. OUR APPROACH).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

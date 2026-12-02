@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 10 (Figure/Table caption), p. 6 (Figure/Table
 
 - **Evidence anchors reviewed:** datasets p. 6 (8 GPUs), p. 6 (8 GPUs), p. 8 (8 GPUs), p. 7 (8 GPUs), p. 10 (8 GPUs), p. 7 (8 GPUs), metrics p. 10 (Figure/Table caption), p. 8 (8 GPUs), p. 10 (8 GPUs), p. 6 (8 GPUs), p. 7 (8 GPUs), p. 8 (8 GPUs), baselines p. 10 (8 GPUs), p. 8 (8 GPUs), p. 8 (8 GPUs), p. 10 (8 GPUs), p. 3 (Figure/Table caption), p. 6 (8 GPUs), results p. 10 (Figure/Table caption), p. 6 (Figure/Table caption), p. 8 (Figure/Table caption), p. 8 (8 GPUs), p. 10 (8 GPUs), p. 7 (8 GPUs).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

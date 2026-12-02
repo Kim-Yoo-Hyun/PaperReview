@@ -142,4 +142,4 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 5 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 17 (A.2 More Analysis on Frequency Ablation), metrics p. 4 (Figure/Table caption), p. 7 (Figure/Table caption), p. 16 (Figure/Table caption), p. 17 (Figure/Table caption), p. 15 (Figure/Table caption), p. 6 (Figure/Table caption), baselines p. 5 (Figure/Table caption), p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), p. 1 (Figure/Table caption), p. 7 (Figure/Table caption), p. 15 (Figure/Table caption), results p. 7 (Figure/Table caption), p. 5 (Figure/Table caption), p. 6 (Figure/Table caption), p. 15 (Figure/Table caption), p. 16 (Figure/Table caption), p. 17 (A.2 More Analysis on Frequency Ablation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

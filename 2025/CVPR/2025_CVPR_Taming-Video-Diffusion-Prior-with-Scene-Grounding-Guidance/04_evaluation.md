@@ -139,4 +139,4 @@ PDF body evaluation/result cue (p. 6 (4.2. Comparisons), p. 8 (Figure/Table capt
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Setups), p. 6 (4.2. Comparisons), p. 8 (4.3. Ablation Studies), p. 7 (4.3. Ablation Studies), p. 7 (4.2. Comparisons), p. 8 (4.3. Ablation Studies), metrics p. 6 (4.1. Experimental Setups), p. 8 (4.4. Further Comparisons with Inpainting Methods), p. 8 (4.3. Ablation Studies), p. 6 (4.2. Comparisons), p. 7 (4.2. Comparisons), p. 7 (4.3. Ablation Studies), baselines p. 6 (4.1. Experimental Setups), p. 7 (4.2. Comparisons), p. 6 (4.1. Experimental Setups), p. 7 (4.3. Ablation Studies), p. 8 (4.4. Further Comparisons with Inpainting Methods), p. 8 (4.3. Ablation Studies), results p. 6 (4.2. Comparisons), p. 8 (Figure/Table caption), p. 7 (4.3. Ablation Studies), p. 7 (4.3. Ablation Studies), p. 8 (4.3. Ablation Studies), p. 6 (4.1. Experimental Setups).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

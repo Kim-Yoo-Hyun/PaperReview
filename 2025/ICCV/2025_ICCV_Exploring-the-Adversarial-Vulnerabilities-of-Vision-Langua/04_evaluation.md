@@ -155,4 +155,4 @@ PDF body evaluation/result cue (p. 6 (4.3. Main Result), p. 8 (4.3. Main Result)
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.3. Main Result), p. 6 (4.2. Experiment Setup), p. 7 (4.3. Main Result), p. 8 (4.3. Main Result), p. 5 (4.1. Implementation Details), p. 7 (4.3. Main Result), metrics p. 8 (4.3. Main Result), p. 8 (Figure/Table caption), p. 6 (4.2. Experiment Setup), p. 3 (Figure/Table caption), p. 6 (4.2. Experiment Setup), p. 7 (4.3. Main Result), baselines p. 6 (4.1. Implementation Details), p. 6 (4.1. Implementation Details), p. 4 (4. Experiments), p. 8 (4.4. Diagnostic Experiment), p. 8 (4.3. Main Result), p. 1 (Figure/Table caption), results p. 6 (4.3. Main Result), p. 8 (4.3. Main Result), p. 8 (4.4. Diagnostic Experiment), p. 6 (4.2. Experiment Setup), p. 5 (4.1. Implementation Details), p. 5 (4. Experiments).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

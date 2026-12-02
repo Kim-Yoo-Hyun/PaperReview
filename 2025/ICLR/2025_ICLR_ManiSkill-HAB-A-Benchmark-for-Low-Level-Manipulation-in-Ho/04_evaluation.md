@@ -153,4 +153,4 @@ PDF body evaluation/result cue (p. 8 (6 RESULTS), p. 10 (6 RESULTS), p. 19 (Figu
 
 - **Evidence anchors reviewed:** datasets p. 9 (6 RESULTS), p. 18 (A.4.1 DATASET SIZE), p. 10 (6 RESULTS), p. 18 (A.4.1 DATASET SIZE), p. 22 (A.6.1 DATASET FILTERING AND GENERATION), p. 10 (6 RESULTS), metrics p. 8 (6 RESULTS), p. 9 (6 RESULTS), p. 8 (6 RESULTS), p. 10 (6 RESULTS), p. 18 (A.4.1 DATASET SIZE), p. 19 (Figure/Table caption), baselines p. 8 (6 RESULTS), p. 8 (6 RESULTS), p. 10 (6 RESULTS), p. 9 (Figure/Table caption), p. 10 (6 RESULTS), p. 22 (A.6.1 DATASET FILTERING AND GENERATION), results p. 8 (6 RESULTS), p. 10 (6 RESULTS), p. 19 (Figure/Table caption), p. 9 (6 RESULTS), p. 8 (6 RESULTS), p. 10 (6 RESULTS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

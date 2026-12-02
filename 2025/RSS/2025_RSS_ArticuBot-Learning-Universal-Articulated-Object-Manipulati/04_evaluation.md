@@ -137,4 +137,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 13 (C. Mobile X-Arm Results), p. 7 (V. SIMULATION RESULTS), p. 12 (B. Table-Top Franka Arm Results), p. 12 (B. Table-Top Franka Arm Results), p. 13 (C. Mobile X-Arm Results), p. 7 (V. SIMULATION RESULTS), metrics p. 12 (C. Mobile X-Arm Results), p. 12 (B. Table-Top Franka Arm Results), p. 13 (C. Mobile X-Arm Results), p. 13 (C. Mobile X-Arm Results), p. 4 (Figure/Table caption), baselines p. 12 (B. Table-Top Franka Arm Results), p. 12 (B. Table-Top Franka Arm Results), p. 13 (C. Mobile X-Arm Results), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 11 (Figure/Table caption), results p. 12 (B. Table-Top Franka Arm Results), p. 12 (C. Mobile X-Arm Results), p. 13 (C. Mobile X-Arm Results), p. 13 (C. Mobile X-Arm Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

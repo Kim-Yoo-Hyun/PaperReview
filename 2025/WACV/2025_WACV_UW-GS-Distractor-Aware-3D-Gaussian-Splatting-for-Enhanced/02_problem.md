@@ -73,4 +73,4 @@ PDF body contribution framing (p. 4 (3.3. Color Appearance Model), p. 1 (1. Intr
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 3 (3.1. Problem formulation), p. 4 (3.1. Problem formulation), p. 1 (1. Introduction), interface p. 4 (3.2. Overview of UW-GS), p. 4 (3.3. Color Appearance Model), p. 6 (3.6. Loss Function), p. 6 (3.6. Loss Function), objective p. 4 (3.4. Physical-based Density Control), p. 6 (3.6. Loss Function), p. 3 (3.1. Problem formulation), p. 3 (3.1. Problem formulation), p. 4 (3.4. Physical-based Density Control), p. 5 (3.4. Physical-based Density Control).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

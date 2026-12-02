@@ -104,7 +104,7 @@ PDF body evaluation/result cue (Evaluation/Results): evaluation statement was no
 
 - **Evidence anchors reviewed:** datasets p. 7 (A. Experiment Design), metrics p. 7 (A. Experiment Design), p. 7 (Figure/Table caption), p. 10 (Figure/Table caption), baselines p. 10 (Figure/Table caption), results 본문 anchor 없음.
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

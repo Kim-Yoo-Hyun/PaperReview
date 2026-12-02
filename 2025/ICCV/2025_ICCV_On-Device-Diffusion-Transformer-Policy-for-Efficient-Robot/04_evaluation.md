@@ -148,4 +148,4 @@ PDF body evaluation/result cue (p. 6 (5.3. Evaluation on DiffusionPolicy Transfo
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.1. Benchmarks and Evaluation Metrics), p. 8 (5.6. Qualitative Results), p. 6 (5.1. Benchmarks and Evaluation Metrics), p. 7 (5.4. Evaluation on MDT-V), p. 5 (5. Experiments), p. 5 (5.1. Benchmarks and Evaluation Metrics), metrics p. 6 (5.1. Benchmarks and Evaluation Metrics), p. 7 (5.4. Evaluation on MDT-V), p. 6 (5.3. Evaluation on DiffusionPolicy Transformer), p. 8 (5.6. Qualitative Results), p. 8 (Figure/Table caption), p. 7 (5.4. Evaluation on MDT-V), baselines p. 7 (Figure/Table caption), p. 5 (5. Experiments), p. 5 (5. Experiments), p. 6 (5.2. Implementation Details), p. 7 (5.4. Evaluation on MDT-V), p. 4 (4.2. Latency Analysis of Diffusion Policies), results p. 6 (5.3. Evaluation on DiffusionPolicy Transformer), p. 6 (5.3. Evaluation on DiffusionPolicy Transformer), p. 7 (5.4. Evaluation on MDT-V), p. 7 (5.4. Evaluation on MDT-V), p. 8 (5.6. Qualitative Results), p. 8 (5.6. Qualitative Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

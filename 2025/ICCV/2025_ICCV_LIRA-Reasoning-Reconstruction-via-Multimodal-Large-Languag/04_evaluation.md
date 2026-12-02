@@ -130,4 +130,4 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 8 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 5 (3.4. Benchmark), p. 6 (3.4. Benchmark), p. 6 (3.4. Benchmark), p. 5 (3.4. Benchmark), metrics p. 6 (4.2. Evaluation Metrics), p. 7 (Figure/Table caption), p. 7 (4.5. Runtime Analysis), p. 8 (Figure/Table caption), p. 6 (3.4. Benchmark), p. 3 (Figure/Table caption), baselines p. 7 (Figure/Table caption), p. 7 (4.5. Runtime Analysis), p. 8 (Figure/Table caption), p. 8 (4.7. Qualitative Results), p. 6 (3.4. Benchmark), results p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 6 (4.3. Reasoning Reconstruction Results), p. 7 (Figure/Table caption), p. 6 (4.2. Evaluation Metrics), p. 8 (4.7. Qualitative Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

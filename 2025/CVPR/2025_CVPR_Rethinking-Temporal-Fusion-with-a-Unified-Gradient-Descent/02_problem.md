@@ -69,4 +69,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), interface p. 2 (1. Introduction), p. 7 (5.1. Memory Consumption), p. 7 (Method), p. 1 (1. Introduction), objective p. 4 (4.1. Modeling RNN Dynamics via Gradient Descent), p. 5 (4.1. Modeling RNN Dynamics via Gradient Descent), p. 4 (4.1. Modeling RNN Dynamics via Gradient Descent), p. 5 (4.1. Modeling RNN Dynamics via Gradient Descent).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

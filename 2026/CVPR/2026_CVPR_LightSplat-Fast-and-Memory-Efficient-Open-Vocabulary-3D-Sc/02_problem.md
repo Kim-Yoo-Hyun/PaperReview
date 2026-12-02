@@ -72,4 +72,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 4 (3.3. Indexed Feature Injection), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 3 (3.1. Overview), objective p. 4 (3.3. Indexed Feature Injection).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

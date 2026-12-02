@@ -72,4 +72,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 1 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3.2.1. Point-based Visibility), p. 4 (3.4. Controllable Level-of-detail), p. 4 (3.5. Quality Enhancements), p. 5 (3.5.1. Appearance Transform Module), objective p. 6 (3.6. Loss of Individual Partition Training), p. 5 (3.5.2. Scale Regularization), p. 3 (3.3. In-Partition Prioritized Densification), p. 3 (3.4. Controllable Level-of-detail), p. 4 (3.4. Controllable Level-of-detail), p. 5 (3.5.1. Appearance Transform Module).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

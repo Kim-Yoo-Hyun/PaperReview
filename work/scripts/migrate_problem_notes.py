@@ -16,7 +16,6 @@ the method and evaluation sections.  Run without --apply for a dry run.
 from __future__ import annotations
 
 import argparse
-import csv
 import json
 import re
 from collections import Counter
@@ -26,7 +25,6 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[2]
 MANIFEST = ROOT / "work" / "sources" / "papers.json"
-STATUS = ROOT / "research" / "READING_STATUS.csv"
 IMPORT_DIR = ROOT / "work" / "sources" / "imports"
 
 VALID_EVIDENCE = {
@@ -3688,19 +3686,15 @@ def extract_evidence(markdown: str) -> str:
     return value if value in VALID_EVIDENCE else ""
 
 
-def read_tracker() -> dict[str, dict[str, str]]:
-    if not STATUS.exists():
-        return {}
-    tracker: dict[str, dict[str, str]] = {}
-    with STATUS.open(encoding="utf-8", newline="") as handle:
-        for row in csv.DictReader(handle):
-            overview = row.get("overview_path", "").removeprefix("./")
-            if not overview:
-                continue
-            folder = overview.removesuffix("/01_overview.md")
-            tracker[folder] = row
-            tracker[folder.casefold()] = row
-    return tracker
+def read_tier_evidence() -> dict[str, dict[str, str]]:
+    records = {}
+    for paper in json.loads(MANIFEST.read_text(encoding="utf-8")):
+        if paper.get("curation", {}).get("scope_status") != "active":
+            continue
+        row = {"evidence_level": paper.get("provenance", {}).get("content_evidence", "CURATION_ONLY")}
+        records[paper["folder"]] = row
+        records[paper["folder"].casefold()] = row
+    return records
 
 
 def resolve_folder(folder_name: str) -> Path:
@@ -3751,7 +3745,7 @@ def compact_cue(block: str, fallback: str, limit: int = 3) -> str:
 
 
 def evidence_for(item: dict[str, Any], old: str, overview: str, tracker: dict[str, dict[str, str]]) -> str:
-    # The tracker is the canonical source for the 190 intensive-reading rows.
+    # Source evidence comes from the canonical manifest.
     row = tracker.get(str(item["folder"])) or tracker.get(str(item["folder"]).casefold())
     if row and row.get("evidence_level") in VALID_EVIDENCE:
         return row["evidence_level"]
@@ -3922,7 +3916,7 @@ def main() -> None:
     args = parser.parse_args()
 
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
-    tracker = read_tracker()
+    tracker = read_tier_evidence()
     counts: Counter[str] = Counter()
     changed = 0
     missing_profiles: list[str] = []

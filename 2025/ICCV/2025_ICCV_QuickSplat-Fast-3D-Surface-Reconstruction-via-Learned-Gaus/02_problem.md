@@ -71,4 +71,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), interface p. 2 (3. Method), p. 2 (1. Introduction), p. 3 (3. Method), p. 5 (3.3. Iterative Gaussian Optimization), objective p. 3 (3. Method), p. 4 (3.3. Iterative Gaussian Optimization), p. 5 (3.3. Iterative Gaussian Optimization), p. 5 (3.3. Iterative Gaussian Optimization), p. 3 (3. Method), p. 4 (3.2. Initialization Prior).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

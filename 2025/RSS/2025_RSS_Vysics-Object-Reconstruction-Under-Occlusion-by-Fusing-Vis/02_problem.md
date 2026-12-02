@@ -70,7 +70,7 @@ PDF body contribution framing (p. 1 (1. INTRODUCTION), p. 4 (IV. APPROACH), p. 4
 
 - **Evidence anchors reviewed:** problem p. 1 (1. INTRODUCTION), p. 1 (1. INTRODUCTION), interface p. 1 (1. INTRODUCTION), p. 2 (A. Vision-Based Geometry Reconstruction and Completion), p. 4 (IV. APPROACH), p. 2 (A. Vision-Based Geometry Reconstruction and Completion), objective p. 3 (C. Simultaneous Tracking and Shape Reconstruction).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

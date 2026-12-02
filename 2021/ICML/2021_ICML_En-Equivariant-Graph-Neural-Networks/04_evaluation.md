@@ -146,4 +146,4 @@ PDF body evaluation/result cue (p. 5 (5.1. Modelling a dynamical system - N-body
 
 - **Evidence anchors reviewed:** datasets p. 5 (5.1. Modelling a dynamical system - N-body system), p. 5 (5.1. Modelling a dynamical system - N-body system), metrics p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 5 (Figure/Table caption), p. 5 (5.1. Modelling a dynamical system - N-body system), p. 15 (Figure/Table caption), p. 6 (5.1. Modelling a dynamical system - N-body system), baselines p. 5 (5.1. Modelling a dynamical system - N-body system), p. 5 (5.1. Modelling a dynamical system - N-body system), p. 15 (Figure/Table caption), p. 4 (Figure/Table caption), results p. 5 (5.1. Modelling a dynamical system - N-body system), p. 15 (Figure/Table caption), p. 8 (Figure/Table caption), p. 1 (Figure/Table caption), p. 5 (5.1. Modelling a dynamical system - N-body system), p. 6 (5.1. Modelling a dynamical system - N-body system).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

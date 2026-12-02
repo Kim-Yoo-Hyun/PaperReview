@@ -157,7 +157,7 @@ PDF body evaluation/result cue (p. 15 (4.3. Experimental Results), p. 15 (4.3. E
 
 - **Evidence anchors reviewed:** datasets p. 9 (4.1. Overview of Experiments), p. 9 (4.1. Overview of Experiments), p. 13 (4.3. Experimental Results), p. 13 (4.3. Experimental Results), p. 14 (4.3. Experimental Results), p. 15 (4.3. Experimental Results), metrics p. 8 (Figure/Table caption), p. 17 (5. Result Analysis), p. 18 (5.1. Reliability of the Learned Policies), p. 13 (4.3. Experimental Results), p. 14 (4.3. Experimental Results), p. 14 (4.3. Experimental Results), baselines p. 9 (4.1. Overview of Experiments), p. 13 (4.3. Experimental Results), p. 13 (4.3. Experimental Results), p. 14 (4.3. Experimental Results), p. 14 (4.3. Experimental Results), p. 15 (4.3. Experimental Results), results p. 15 (4.3. Experimental Results), p. 15 (4.3. Experimental Results), p. 17 (5. Result Analysis), p. 18 (5.1. Reliability of the Learned Policies), p. 19 (5.1. Reliability of the Learned Policies), p. 18 (5.1. Reliability of the Learned Policies).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

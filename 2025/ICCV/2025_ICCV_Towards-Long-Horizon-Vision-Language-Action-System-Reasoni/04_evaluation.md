@@ -140,4 +140,4 @@ PDF body evaluation/result cue (p. 8 (5.3. Ablation Study), p. 7 (5.2.1. Perform
 
 - **Evidence anchors reviewed:** datasets p. 8 (5.3. Ablation Study), p. 3 (3. The System Dataset), p. 3 (3. The System Dataset), p. 6 (5.2.1. Performance on Real World Tasks), p. 8 (5.2.2. Performance of Different Components), p. 6 (5.2.1. Performance on Real World Tasks), metrics p. 8 (5.3. Ablation Study), p. 8 (5.3. Ablation Study), p. 6 (5.1. Implementation Details), p. 7 (5.2.1. Performance on Real World Tasks), p. 7 (5.2.1. Performance on Real World Tasks), p. 6 (Figure/Table caption), baselines p. 7 (5.2.1. Performance on Real World Tasks), p. 7 (5.2.1. Performance on Real World Tasks), p. 8 (5.3. Ablation Study), p. 8 (5.3. Ablation Study), p. 1 (Figure/Table caption), p. 6 (5.1. Implementation Details), results p. 8 (5.3. Ablation Study), p. 7 (5.2.1. Performance on Real World Tasks), p. 8 (5.2.2. Performance of Different Components), p. 7 (5.2.1. Performance on Real World Tasks), p. 6 (5.1. Implementation Details), p. 6 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

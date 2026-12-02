@@ -72,4 +72,4 @@ humanoid writing domain maps to observation -> state/world model -> task and mot
 
 - **Evidence anchors reviewed:** problem p. 1 (1 Introduction), p. 2 (1 Introduction), p. 2 (1 Introduction), p. 1 (1 Introduction), interface p. 4 (3 Methodology), p. 3 (3 Methodology), p. 8 (3 Methodology), p. 4 (3 Methodology), objective p. 3 (3 Methodology), p. 4 (3 Methodology), p. 4 (3 Methodology), p. 8 (3 Methodology), p. 5 (3 Methodology), p. 5 (3 Methodology).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

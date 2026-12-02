@@ -73,4 +73,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 4 (3.2. Problem formulation and overview), p. 4 (3.2. Problem formulation and overview), interface p. 4 (3.2. Problem formulation and overview), p. 5 (3.4. Geometry Diffusion Prior), p. 4 (3.4. Geometry Diffusion Prior), p. 3 (3.2. Problem formulation and overview), objective p. 5 (3.4. Geometry Diffusion Prior), p. 4 (3.2. Problem formulation and overview), p. 3 (3.1. Preliminary), p. 3 (3.1. Preliminary), p. 4 (3.3. Appearance Diffusion Prior), p. 5 (3.4. Geometry Diffusion Prior).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

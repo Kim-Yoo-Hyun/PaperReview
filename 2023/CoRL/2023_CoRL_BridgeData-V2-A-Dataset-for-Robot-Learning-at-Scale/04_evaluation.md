@@ -144,4 +144,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 3 (Dataset), p. 3 (Dataset), p. 4 (Dataset), p. 7 (5 Experiments), p. 7 (5 Experiments), p. 15 (B.4 Contrastive RL), metrics p. 8 (5 Experiments), p. 6 (5 Experiments), p. 6 (5 Experiments), p. 7 (5 Experiments), p. 7 (5 Experiments), p. 8 (5 Experiments), baselines p. 7 (5 Experiments), p. 6 (5 Experiments), p. 8 (5 Experiments), p. 7 (5 Experiments), p. 5 (Dataset), p. 6 (Dataset), results p. 8 (5 Experiments), p. 7 (5 Experiments), p. 8 (5 Experiments), p. 6 (5 Experiments), p. 6 (5 Experiments), p. 7 (5 Experiments).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

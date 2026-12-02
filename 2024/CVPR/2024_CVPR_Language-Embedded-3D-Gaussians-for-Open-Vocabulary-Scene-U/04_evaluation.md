@@ -135,4 +135,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.1. Basic Setups), p. 6 (5.2. Comparisons), p. 7 (5.3. Open-vocabulary Query), p. 7 (5.2. Comparisons), p. 8 (5.4. Ablation Study), p. 8 (5.4. Ablation Study), metrics p. 6 (5.1. Basic Setups), p. 8 (Figure/Table caption), p. 1 (Figure/Table caption), p. 6 (5.2. Comparisons), p. 7 (5.2. Comparisons), p. 7 (5.4. Ablation Study), baselines p. 6 (5.2. Comparisons), p. 7 (5.2. Comparisons), p. 8 (5.4. Ablation Study), p. 8 (5.4. Ablation Study), p. 6 (5.2. Comparisons), p. 7 (5.4. Ablation Study), results p. 8 (Figure/Table caption), p. 1 (Figure/Table caption), p. 6 (5.2. Comparisons), p. 7 (5.2. Comparisons), p. 4 (Figure/Table caption), p. 6 (5.2. Comparisons).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

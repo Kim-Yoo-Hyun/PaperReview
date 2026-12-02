@@ -143,4 +143,4 @@ PDF body evaluation/result cue (p. 1 (Figure/Table caption), p. 7 (4.2.1. SPATIA
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 7 (4.3. Evaluation on General Capabilities), p. 7 (4.3. Evaluation on General Capabilities), metrics p. 7 (4.2.2. SPATIAL UNDERSTANDING), p. 7 (4.2.1. SPATIAL PERCEPTION), p. 8 (Figure/Table caption), p. 19 (Figure/Table caption), p. 22 (Figure/Table caption), p. 6 (4.1. Experimental Setup), baselines p. 7 (4.2.1. SPATIAL PERCEPTION), p. 7 (4.2.1. SPATIAL PERCEPTION), p. 8 (Figure/Table caption), p. 1 (Figure/Table caption), p. 3 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 1 (Figure/Table caption), p. 7 (4.2.1. SPATIAL PERCEPTION), p. 7 (4.3. Evaluation on General Capabilities), p. 8 (Figure/Table caption), p. 19 (Figure/Table caption), p. 22 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

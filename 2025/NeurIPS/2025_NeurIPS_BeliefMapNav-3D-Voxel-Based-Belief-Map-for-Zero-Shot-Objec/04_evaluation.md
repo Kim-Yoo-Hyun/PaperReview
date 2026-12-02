@@ -152,4 +152,4 @@ PDF body evaluation/result cue (p. 8 (3 Method), p. 8 (3 Method), p. 9 (3 Method
 
 - **Evidence anchors reviewed:** datasets p. 7 (3 Method), p. 7 (3 Method), p. 8 (3 Method), p. 15 (A.3 Prompting), p. 8 (3 Method), p. 15 (A.3 Prompting), metrics p. 7 (3 Method), p. 8 (3 Method), p. 9 (3 Method), p. 2 (Figure/Table caption), p. 5 (Figure/Table caption), p. 6 (3 Method), baselines p. 8 (3 Method), p. 8 (3 Method), p. 18 (Figure/Table caption), p. 7 (3 Method), p. 7 (3 Method), p. 9 (3 Method), results p. 8 (3 Method), p. 8 (3 Method), p. 9 (3 Method), p. 9 (3 Method), p. 14 (A.2 Adaptive hierarchical feature selection), p. 7 (3 Method).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

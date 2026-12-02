@@ -148,4 +148,4 @@ PDF body evaluation/result cue (p. 5 (Figure/Table caption), p. 5 (III. EXPERIME
 
 - **Evidence anchors reviewed:** datasets p. 4 (III. EXPERIMENTS), p. 5 (III. EXPERIMENTS), p. 5 (III. EXPERIMENTS), p. 2 (3) A robustness and durability evaluation of the learned), p. 4 (III. EXPERIMENTS), p. 2 (3) A robustness and durability evaluation of the learned), metrics p. 4 (Figure/Table caption), p. 4 (III. EXPERIMENTS), p. 5 (III. EXPERIMENTS), p. 5 (III. EXPERIMENTS), p. 2 (3) A robustness and durability evaluation of the learned), p. 6 (Figure/Table caption), baselines p. 4 (III. EXPERIMENTS), p. 5 (III. EXPERIMENTS), p. 4 (III. EXPERIMENTS), p. 2 (3) A robustness and durability evaluation of the learned), p. 5 (III. EXPERIMENTS), results p. 5 (Figure/Table caption), p. 5 (III. EXPERIMENTS), p. 2 (3) A robustness and durability evaluation of the learned), p. 4 (III. EXPERIMENTS), p. 4 (III. EXPERIMENTS), p. 6 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

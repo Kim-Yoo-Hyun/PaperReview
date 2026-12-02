@@ -54,7 +54,7 @@ TIERS = ROOT / "research" / "READING_TIERS.csv"
 DEFAULT_PDF_DIR = ROOT / "tmp" / "pdfs" / "fulltext_remaining_2026-09-01"
 DEFAULT_REVIEW_MANIFEST = ROOT / "work" / "sources" / "fulltext_review_manifest.json"
 BT = chr(96)
-READING_CHECKS = "[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)"
+READING_CHECKS = "[공통 검토 기준](../../../research/README.md#note-checks)"
 
 LIGATURES = {
     "ﬁ": "fi", "ﬂ": "fl", "ﬀ": "ff", "ﬃ": "ffi", "ﬄ": "ffl",

@@ -153,7 +153,7 @@ PDF body evaluation/result cue (p. 7 (10 Ablations on Design), p. 9 (B. Adapting
 
 - **Evidence anchors reviewed:** datasets p. 4 (B. The Pre-training and Post-training Scheme), p. 5 (3) How well does SpatialVLA perform in scenarios that), p. 5 (3) How well does SpatialVLA perform in scenarios that), p. 7 (B. Adapting to New Robot Setups), p. 4 (B. The Pre-training and Post-training Scheme), p. 9 (B. Adapting to New Robot Setups), metrics p. 8 (B. Adapting to New Robot Setups), p. 9 (B. Adapting to New Robot Setups), p. 7 (10 Ablations on Design), p. 7 (10 Ablations on Design), p. 8 (B. Adapting to New Robot Setups), p. 9 (B. Adapting to New Robot Setups), baselines p. 7 (10 Ablations on Design), p. 5 (B. The Pre-training and Post-training Scheme), p. 7 (B. Adapting to New Robot Setups), p. 6 (10 Ablations on Design), p. 8 (B. Adapting to New Robot Setups), p. 9 (B. Adapting to New Robot Setups), results p. 7 (10 Ablations on Design), p. 9 (B. Adapting to New Robot Setups), p. 7 (10 Ablations on Design), p. 8 (B. Adapting to New Robot Setups), p. 6 (10 Ablations on Design), p. 8 (B. Adapting to New Robot Setups).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

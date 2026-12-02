@@ -117,7 +117,7 @@ PDF body method statement (p. 3 (2 PRELIMINARIES), p. 1 (ABSTRACT), p. 4 (2 PREL
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

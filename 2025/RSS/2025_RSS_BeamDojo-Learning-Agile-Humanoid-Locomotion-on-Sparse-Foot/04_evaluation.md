@@ -151,4 +151,4 @@ PDF body evaluation/result cue (p. 7 (B. Simulation Experiments), p. 7 (A. Exper
 
 - **Evidence anchors reviewed:** datasets p. 6 (evaluation), p. 7 (A. Experimental Setup), p. 5 (evaluation), p. 5 (evaluation), p. 6 (evaluation), p. 7 (A. Experimental Setup), metrics p. 7 (B. Simulation Experiments), p. 7 (A. Experimental Setup), p. 10 (Figure/Table caption), p. 6 (A. Experimental Setup), p. 8 (B. Simulation Experiments), p. 8 (B. Simulation Experiments), baselines p. 5 (evaluation), p. 6 (A. Experimental Setup), p. 7 (A. Experimental Setup), p. 7 (B. Simulation Experiments), p. 8 (B. Simulation Experiments), p. 5 (evaluation), results p. 7 (B. Simulation Experiments), p. 7 (A. Experimental Setup), p. 8 (B. Simulation Experiments), p. 8 (B. Simulation Experiments), p. 10 (Figure/Table caption), p. 6 (evaluation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

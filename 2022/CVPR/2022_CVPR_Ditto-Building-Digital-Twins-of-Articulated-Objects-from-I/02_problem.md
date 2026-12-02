@@ -73,7 +73,7 @@ PDF body contribution framing (p. 1 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), p. 3 (3. Problem Formulation), interface p. 3 (3. Problem Formulation), p. 3 (3. Problem Formulation), p. 4 (4.2. Implicit Decoders), p. 4 (4.2. Implicit Decoders), objective p. 3 (3. Problem Formulation), p. 3 (4. Method), p. 5 (4.3. Training), p. 5 (4.3. Training), p. 4 (4.1. Two-Stream Encoder), p. 4 (4.1. Two-Stream Encoder).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -72,4 +72,4 @@ PDF body contribution framing (p. 5 (Method), p. 2 (1. Introduction), p. 2 (1. I
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), interface p. 8 (Method), p. 6 (4.4. Fine-tuned to Semantic Segmentation), p. 1 (1. Introduction), p. 2 (1. Introduction), objective p. 5 (Method), p. 5 (Method), p. 6 (4.4. Fine-tuned to Semantic Segmentation), p. 7 (Method), p. 7 (Method).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

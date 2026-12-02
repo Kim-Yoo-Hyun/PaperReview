@@ -143,7 +143,7 @@ PDF body evaluation/result cue (p. 11 (Figure/Table caption), p. 15 (Figure/Tabl
 
 - **Evidence anchors reviewed:** datasets p. 7 (A. Quantitative Analysis), p. 8 (B. Qualitative Analysis), p. 7 (A. Quantitative Analysis), p. 8 (A. Quantitative Analysis), p. 10 (A. Experiment Setup), p. 10 (A. Experiment Setup), metrics p. 11 (Figure/Table caption), p. 15 (Figure/Table caption), p. 9 (B. Qualitative Analysis), p. 9 (B. Qualitative Analysis), p. 1 (Figure/Table caption), p. 6 (Figure/Table caption), baselines p. 9 (B. Qualitative Analysis), results p. 11 (Figure/Table caption), p. 15 (Figure/Table caption), p. 7 (A. Quantitative Analysis), p. 9 (B. Qualitative Analysis), p. 9 (B. Qualitative Analysis), p. 14 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

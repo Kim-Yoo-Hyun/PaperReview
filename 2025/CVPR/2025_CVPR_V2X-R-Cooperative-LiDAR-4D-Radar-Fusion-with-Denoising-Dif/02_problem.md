@@ -72,4 +72,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), p. 1 (1. Introduction), interface p. 5 (4.3. Multi-modal Denoising Diffusion (MDD)), p. 4 (4.2. Fusion Pipeline), p. 1 (1. Introduction), p. 1 (1. Introduction), objective p. 5 (A Finit ←FL), p. 5 (A Finit ←FL), p. 6 (4.4. Loss Function), p. 6 (A Finit ←FL).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

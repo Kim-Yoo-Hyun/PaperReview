@@ -70,4 +70,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 3 (3. Method), p. 2 (1
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 2 (1. Introduction), p. 4 (3.1. Hybrid Triplane-Gaussian), p. 4 (3.2. Reconstruction from Single-View Images), p. 5 (3.2. Reconstruction from Single-View Images), objective p. 4 (3.1. Hybrid Triplane-Gaussian), p. 5 (3.3. Training), p. 5 (3.3. Training).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -71,7 +71,7 @@ humanoid writing domain maps to observation -> state/world model -> task and mot
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 2 (1. Introduction), p. 3 (1. Introduction), p. 3 (2. GR00T N1 Foundation Model), p. 4 (2.1. Model Architecture), objective p. 8 (2.3. Training Details), p. 5 (2.2. Training Data Generation), p. 5 (2.2. Training Data Generation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

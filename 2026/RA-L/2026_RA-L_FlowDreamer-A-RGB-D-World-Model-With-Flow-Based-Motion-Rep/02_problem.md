@@ -72,7 +72,7 @@ safety writing domain maps to observation -> state/world model -> task and motio
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 1 (1. Introduction), p. 6 (4.2. Visual Planning), p. 6 (4.2. Visual Planning), p. 13 (A. Implementation Details), objective p. 7 (4.2. Visual Planning).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

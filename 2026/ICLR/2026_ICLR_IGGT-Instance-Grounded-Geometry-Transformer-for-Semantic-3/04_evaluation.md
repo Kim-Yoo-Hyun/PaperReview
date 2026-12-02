@@ -150,4 +150,4 @@ PDF body evaluation/result cue (p. 20 (A.8 CLASS-AGNOSTIC SEGMENTATION EXPERIMEN
 
 - **Evidence anchors reviewed:** datasets p. 9 (8.83 AP while avoiding its expensive mesh gen), p. 7 (4 EXPERIMENTS), p. 17 (A.6 ADDITION INFORMATION OF OUR INSSCENE-15K DATASET), p. 17 (A.6 ADDITION INFORMATION OF OUR INSSCENE-15K DATASET), p. 7 (4 EXPERIMENTS), p. 8 (4 EXPERIMENTS), metrics p. 7 (4 EXPERIMENTS), p. 20 (A.8 CLASS-AGNOSTIC SEGMENTATION EXPERIMENTS), p. 8 (4 EXPERIMENTS), p. 23 (Figure/Table caption), p. 7 (4 EXPERIMENTS), p. 8 (4 EXPERIMENTS), baselines p. 9 (Figure/Table caption), p. 7 (4 EXPERIMENTS), p. 7 (4 EXPERIMENTS), p. 8 (4 EXPERIMENTS), p. 8 (4 EXPERIMENTS), p. 9 (8.83 AP while avoiding its expensive mesh gen), results p. 20 (A.8 CLASS-AGNOSTIC SEGMENTATION EXPERIMENTS), p. 9 (8.83 AP while avoiding its expensive mesh gen), p. 7 (4 EXPERIMENTS), p. 7 (4 EXPERIMENTS), p. 8 (4 EXPERIMENTS), p. 8 (4 EXPERIMENTS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

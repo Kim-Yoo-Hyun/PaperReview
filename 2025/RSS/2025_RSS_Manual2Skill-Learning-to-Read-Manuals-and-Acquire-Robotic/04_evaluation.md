@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 9 (C. Overall Performance Evaluation), p. 8 (
 
 - **Evidence anchors reviewed:** datasets p. 9 (C. Overall Performance Evaluation), p. 8 (C. Overall Performance Evaluation), p. 8 (C. Overall Performance Evaluation), p. 9 (C. Overall Performance Evaluation), p. 17 (B. Pose Estimation Implementation), p. 17 (B. Pose Estimation Implementation), metrics p. 16 (B. Pose Estimation Implementation), p. 8 (C. Overall Performance Evaluation), p. 8 (C. Overall Performance Evaluation), p. 9 (C. Overall Performance Evaluation), p. 16 (B. Pose Estimation Implementation), p. 15 (B. Pose Estimation Implementation), baselines p. 9 (C. Overall Performance Evaluation), p. 16 (B. Pose Estimation Implementation), p. 8 (C. Overall Performance Evaluation), p. 8 (C. Overall Performance Evaluation), p. 9 (C. Overall Performance Evaluation), p. 16 (B. Pose Estimation Implementation), results p. 9 (C. Overall Performance Evaluation), p. 8 (C. Overall Performance Evaluation), p. 16 (B. Pose Estimation Implementation), p. 15 (B. Pose Estimation Implementation), p. 8 (C. Overall Performance Evaluation), p. 9 (C. Overall Performance Evaluation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

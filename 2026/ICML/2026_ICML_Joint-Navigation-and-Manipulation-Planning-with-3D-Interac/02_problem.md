@@ -71,4 +71,4 @@ mobile_manipulation writing domain maps to observation -> state/world model -> t
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), p. 1 (1. Introduction), p. 3 (3. Preliminaries of Mobile Manipulation), interface p. 3 (3. Preliminaries of Mobile Manipulation), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 3 (4.1. Unified Modeling of Multi-stage Interaction), objective p. 6 (4.3. Joint Planning with 3D-IC), p. 6 (4.3. Joint Planning with 3D-IC), p. 4 (4.2. 3D-IC Construction), p. 5 (4.2. 3D-IC Construction), p. 5 (4.2. 3D-IC Construction).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

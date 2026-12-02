@@ -66,4 +66,4 @@ PDF body contribution framing (p. 5 (4.4. Standard 3D Classification), p. 2 (1. 
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3.1. Creating Training Triplets for ULIP), p. 3 (3.1. Creating Training Triplets for ULIP), p. 2 (1. Introduction), p. 6 (Model), objective p. 5 (4.3. Implementation Details).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -70,4 +70,4 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), interface p. 2 (3. Methods), p. 3 (3. Methods), p. 4 (3.3. Training Residual VQ-VAE), p. 3 (3.2. Action Tokenizer via Residual VQ-VAE), objective p. 3 (3.2. Action Tokenizer via Residual VQ-VAE), p. 3 (3. Methods), p. 4 (3.4. Integrating Residual VQ-VAE as Action Tok), p. 4 (3.4. Integrating Residual VQ-VAE as Action Tok), p. 2 (3. Methods).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

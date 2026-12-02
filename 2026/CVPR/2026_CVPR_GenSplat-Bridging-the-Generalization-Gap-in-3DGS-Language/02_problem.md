@@ -72,4 +72,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 1 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 5 (3.1. Progressive Language Grounding Curriculum), p. 4 (3.1. Progressive Language Grounding Curriculum), p. 3 (3.1. Progressive Language Grounding Curriculum), p. 2 (1. Introduction), objective p. 5 (3.1. Progressive Language Grounding Curriculum), p. 3 (3. The GenSplat Method), p. 4 (3.1. Progressive Language Grounding Curriculum), p. 4 (3.1. Progressive Language Grounding Curriculum), p. 5 (3.1. Progressive Language Grounding Curriculum).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

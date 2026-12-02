@@ -10,7 +10,7 @@
 | 이동, 전신 제어와 휴머노이드 | [이동과 전신 제어](./06_mobility.md) |
 | 자세·형상·공간 인식 | [3D 인식](./07_perception.md) |
 
-비교표는 각 논문의 설정과 근거 수준을 따른다. 자동 생성된 읽기 목록의 순서와 상태는 [읽기 계획](../research/READING_PLAN.md)과 [읽기 기록](../research/READING_STATUS.csv)을 참조한다. 분야별 현행 질문은 [연구 후보](../work/research_topics/README.md), 과거 판단은 [종료·보류 결과](../work/research_topics/RESULTS.md)에 있다.
+비교표는 각 논문의 설정과 근거 수준을 따른다. 자동 생성된 읽기 목록의 순서와 근거는 [전체 등급](../research/READING_TIERS.csv)을 참조한다. 분야별 현행 질문은 [연구 후보](../work/research_topics/README.md), 과거 판단은 [종료·보류 결과](../work/research_topics/RESULTS.md)에 있다.
 
 <a id="공통-비교-규약과-질문-분류"></a>
 

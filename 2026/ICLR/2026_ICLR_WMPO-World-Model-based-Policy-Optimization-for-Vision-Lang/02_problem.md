@@ -72,7 +72,7 @@ safety writing domain maps to observation -> state/world model -> task and motio
 
 - **Evidence anchors reviewed:** problem p. 2 (1 Introduction), p. 1 (1 Introduction), p. 2 (1 Introduction), p. 3 (1 Introduction), interface p. 5 (1. Imagined Trajectory Generation), p. 4 (3. Policy Update), p. 5 (1. Imagined Trajectory Generation), p. 1 (1 Introduction), objective p. 4 (1. Imagined Trajectory Generation), p. 6 (1. Imagined Trajectory Generation), p. 5 (1. Imagined Trajectory Generation), p. 6 (1. Imagined Trajectory Generation), p. 3 (1 Introduction), p. 4 (3. Policy Update).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

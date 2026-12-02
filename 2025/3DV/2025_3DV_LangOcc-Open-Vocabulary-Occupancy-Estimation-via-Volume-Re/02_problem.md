@@ -68,4 +68,4 @@ PDF body contribution framing (p. 1 (1. Introduction), p. 1 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), interface p. 4 (3.3. Volume Rendering Supervision), p. 4 (3.3. Volume Rendering Supervision), p. 3 (3.2. Model Architecture), p. 3 (3.2. Model Architecture), objective p. 2 (3.1. Problem Definition), p. 3 (3.2. Model Architecture), p. 3 (3.3. Volume Rendering Supervision), p. 4 (3.3. Volume Rendering Supervision), p. 4 (3.3. Volume Rendering Supervision), p. 5 (3.4. Feature Subspace Learning).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

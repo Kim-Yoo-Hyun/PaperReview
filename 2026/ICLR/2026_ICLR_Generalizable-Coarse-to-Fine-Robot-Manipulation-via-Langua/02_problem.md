@@ -71,4 +71,4 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 2 (1 INTRODUCTION), p. 1 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), p. 3 (1 INTRODUCTION), p. 4 (3 BACKGROUND), interface p. 2 (1 INTRODUCTION), p. 5 (4 METHOD), p. 6 (4 METHOD), p. 4 (3 BACKGROUND), objective p. 6 (4 METHOD).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

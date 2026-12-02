@@ -148,4 +148,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.2. Main Results), p. 6 (4.1. Experimental Setups), metrics p. 6 (4.1. Experimental Setups), p. 15 (Figure/Table caption), p. 7 (4.2. Main Results), p. 6 (4.1. Experimental Setups), p. 8 (Figure/Table caption), p. 7 (Figure/Table caption), baselines p. 6 (4.2. Main Results), p. 6 (4.2. Main Results), p. 14 (Figure/Table caption), p. 15 (Figure/Table caption), p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), results p. 6 (4.2. Main Results), p. 6 (4.2. Main Results), p. 15 (Figure/Table caption), p. 7 (4.2. Main Results), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -132,7 +132,7 @@ PDF body evaluation/result cue (p. 7 (4.3. Analysis of IGL-Nav), p. 6 (4.2. Comp
 
 - **Evidence anchors reviewed:** datasets p. 8 (4.4. Real-world Deployment), p. 6 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 8 (4.4. Real-world Deployment), p. 7 (4.2. Comparison with State-of-the-art), metrics p. 7 (4.2. Comparison with State-of-the-art), p. 7 (4.3. Analysis of IGL-Nav), p. 6 (4.2. Comparison with State-of-the-art), p. 6 (4.1. Experimental Setup), p. 8 (4.3. Analysis of IGL-Nav), p. 8 (4.3. Analysis of IGL-Nav), baselines p. 6 (4.2. Comparison with State-of-the-art), p. 7 (4.2. Comparison with State-of-the-art), p. 6 (4. Experiment), p. 7 (4.3. Analysis of IGL-Nav), p. 8 (4.4. Real-world Deployment), results p. 7 (4.3. Analysis of IGL-Nav), p. 6 (4.2. Comparison with State-of-the-art), p. 7 (4.2. Comparison with State-of-the-art), p. 6 (4.1. Experimental Setup), p. 8 (4.3. Analysis of IGL-Nav), p. 8 (4.3. Analysis of IGL-Nav).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -73,7 +73,7 @@ control writing domain maps to observation -> state/world model -> task and moti
 
 - **Evidence anchors reviewed:** problem p. 1 (I. INTRODUCTION), p. 2 (II. MATHEMATICAL BACKGROUND), p. 3 (II. MATHEMATICAL BACKGROUND), p. 1 (I. INTRODUCTION), p. 3 (II. MATHEMATICAL BACKGROUND), interface p. 2 (I. INTRODUCTION), p. 1 (I. INTRODUCTION), p. 3 (II. MATHEMATICAL BACKGROUND), p. 3 (II. MATHEMATICAL BACKGROUND), objective p. 6 (III. GENERALIZED DIFFERENTIABLE OPTIMAL CONTROL), p. 5 (III. GENERALIZED DIFFERENTIABLE OPTIMAL CONTROL), p. 5 (III. GENERALIZED DIFFERENTIABLE OPTIMAL CONTROL), p. 6 (III. GENERALIZED DIFFERENTIABLE OPTIMAL CONTROL), p. 8 (IV. DIFFERENTIABLE TUBE-BASED MPC), p. 8 (IV. DIFFERENTIABLE TUBE-BASED MPC).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

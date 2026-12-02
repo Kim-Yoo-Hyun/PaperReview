@@ -115,7 +115,7 @@ PDF body method statement (p. 1 (2 Microsoft Mixed Reality & AI Lab), p. 2 (1 In
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

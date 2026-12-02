@@ -144,4 +144,4 @@ PDF body evaluation/result cue (p. 5 (4.2. Novel View Synthesis), p. 8 (Figure/T
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Experimental Settings), p. 5 (4.1. Experimental Settings), p. 6 (4.2. Novel View Synthesis), p. 6 (4.2. Novel View Synthesis), p. 7 (4.3. Single View Reconstruction), p. 7 (4.5. Ablation study), metrics p. 7 (4.5. Ablation study), p. 6 (4.2. Novel View Synthesis), p. 7 (4.4. Runtime Efficiency), p. 8 (4.5. Ablation study), p. 5 (4.1. Experimental Settings), p. 5 (4.1. Experimental Settings), baselines p. 5 (4.2. Novel View Synthesis), p. 5 (4.2. Novel View Synthesis), p. 6 (4.2. Novel View Synthesis), p. 6 (4.2. Novel View Synthesis), p. 7 (4.4. Runtime Efficiency), p. 7 (4.4. Runtime Efficiency), results p. 5 (4.2. Novel View Synthesis), p. 8 (Figure/Table caption), p. 7 (4.4. Runtime Efficiency), p. 6 (4.2. Novel View Synthesis), p. 6 (4.2. Novel View Synthesis), p. 7 (4.5. Ablation study).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

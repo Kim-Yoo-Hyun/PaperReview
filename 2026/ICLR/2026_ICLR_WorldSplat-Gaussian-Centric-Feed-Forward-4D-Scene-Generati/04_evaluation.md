@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 8 (Figure/Table caption), p. 8 (4 EXPERIMENTS
 
 - **Evidence anchors reviewed:** datasets p. 7 (4 EXPERIMENTS), p. 16 (A.3 GEOMETRIC CONSISTENCY AND MULTI-VIEW COHERENCE EVALUATION), p. 7 (4 EXPERIMENTS), p. 8 (4 EXPERIMENTS), p. 9 (4 EXPERIMENTS), p. 16 (A.2 TRAINING DETAILS), metrics p. 7 (4 EXPERIMENTS), p. 8 (4 EXPERIMENTS), p. 7 (4 EXPERIMENTS), p. 8 (4 EXPERIMENTS), p. 9 (4 EXPERIMENTS), p. 9 (4 EXPERIMENTS), baselines p. 8 (4 EXPERIMENTS), p. 8 (4 EXPERIMENTS), p. 16 (A.3 GEOMETRIC CONSISTENCY AND MULTI-VIEW COHERENCE EVALUATION), p. 9 (Figure/Table caption), p. 2 (Figure/Table caption), p. 7 (4 EXPERIMENTS), results p. 8 (Figure/Table caption), p. 8 (4 EXPERIMENTS), p. 9 (4 EXPERIMENTS), p. 7 (4 EXPERIMENTS), p. 9 (4 EXPERIMENTS), p. 16 (A.3 GEOMETRIC CONSISTENCY AND MULTI-VIEW COHERENCE EVALUATION).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

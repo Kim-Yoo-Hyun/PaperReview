@@ -68,7 +68,7 @@ benchmark writing domain maps to observation -> state/world model -> task and mo
 
 - **Evidence anchors reviewed:** problem p. 1 (Abstract), p. 1 (Abstract), interface p. 7 (1 Actions .ow-Level Action), p. 6 (A. End-to-End Policy Learning), p. 7 (1 Actions .ow-Level Action), p. 8 (B. Bi-level Planning), objective p. 7 (1 Actions .ow-Level Action), p. 7 (B. Bi-level Planning).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

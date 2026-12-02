@@ -149,4 +149,4 @@ PDF body evaluation/result cue (p. 5 (4.2. Quantitative Results), p. 5 (4.2. Qua
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Datasets and Metrics), p. 6 (4.2. Quantitative Results), p. 7 (4.3. Qualitative Comparison), p. 8 (4.4. Ablation Study), p. 5 (4.2. Quantitative Results), p. 6 (4.2. Quantitative Results), metrics p. 7 (4.4. Ablation Study), p. 5 (4.1. Datasets and Metrics), p. 5 (4.2. Quantitative Results), p. 6 (4.2. Quantitative Results), p. 8 (4.4. Ablation Study), p. 8 (4.4. Ablation Study), baselines p. 6 (4.2. Quantitative Results), p. 6 (4.3. Qualitative Comparison), p. 5 (4.2. Quantitative Results), p. 5 (4.2. Quantitative Results), p. 7 (4.4. Ablation Study), p. 7 (4.4. Ablation Study), results p. 5 (4.2. Quantitative Results), p. 5 (4.2. Quantitative Results), p. 8 (4.4. Ablation Study), p. 6 (4.2. Quantitative Results), p. 6 (4.2. Quantitative Results), p. 7 (4.4. Ablation Study).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

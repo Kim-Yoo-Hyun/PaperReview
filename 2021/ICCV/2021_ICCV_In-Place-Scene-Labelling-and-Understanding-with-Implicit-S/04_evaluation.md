@@ -149,4 +149,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 4 (4.1. Indoor Scene Datasets and Data Preparation), p. 4 (4.1. Indoor Scene Datasets and Data Preparation), p. 8 (4.4. Semantic Fusion), p. 7 (4.4. Semantic Fusion), p. 8 (4.4. Semantic Fusion), p. 5 (4.4. Semantic Fusion), metrics p. 5 (4.4. Semantic Fusion), p. 8 (4.4. Semantic Fusion), p. 4 (4.4. Semantic Fusion), p. 4 (4.3. Semantic View Synthesis with Sparse Labels), p. 6 (4.4. Semantic Fusion), p. 7 (4.4. Semantic Fusion), baselines p. 8 (4.4. Semantic Fusion), p. 5 (4.4. Semantic Fusion), p. 5 (4.4. Semantic Fusion), p. 7 (4.4. Semantic Fusion), p. 8 (4.4. Semantic Fusion), p. 4 (4.2. Semantic Neural Radiance Fields), results p. 8 (4.4. Semantic Fusion), p. 4 (4.2. Semantic Neural Radiance Fields), p. 7 (4.4. Semantic Fusion), p. 8 (4.4. Semantic Fusion), p. 5 (4.4. Semantic Fusion), p. 5 (4.4. Semantic Fusion).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

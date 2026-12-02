@@ -73,7 +73,7 @@ tactile writing domain maps to observation -> state/world model -> task and moti
 
 - **Evidence anchors reviewed:** problem p. 2 (I. Ivrropucrion), p. 3 (B. Robot Data Collection System), p. 4 (A. 3D Deformation Field Extraction), p. 1 (Abstract), p. 1 (Abstract), interface p. 3 (B. Robot Data Collection System), p. 1 (Body text (section boundary not confidently recovered)), p. 6 (B. Slow-Fast Policy Learning), p. 2 (I. Ivrropucrion), objective p. 6 (B. Slow-Fast Policy Learning), p. 6 (B. Slow-Fast Policy Learning).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

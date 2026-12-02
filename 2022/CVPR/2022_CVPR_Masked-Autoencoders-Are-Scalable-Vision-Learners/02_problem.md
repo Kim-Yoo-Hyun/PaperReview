@@ -72,4 +72,4 @@ upstream writing domain maps to observation -> state/world model -> task and mot
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 3 (1. Introduction), interface p. 4 (3. Approach), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 3 (3. Approach), objective p. 4 (3. Approach), p. 4 (3. Approach), p. 11 (A. Implementation Details), p. 11 (A. Implementation Details).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -69,7 +69,7 @@ PDF body contribution framing (p. 4 (3.2. Dataset Generation), p. 1 (1. Introduc
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), interface p. 4 (3.2. Dataset Generation), p. 4 (3.2. Dataset Generation), p. 1 (1. Introduction), p. 5 (3.2.3. Question-Answer Generation), objective p. 5 (3.2. Dataset Generation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -144,7 +144,7 @@ PDF body evaluation/result cue (p. 1 (Figure/Table caption), p. 2 (1 INTRODUCTIO
 
 - **Evidence anchors reviewed:** datasets p. 1 (Body text (section boundary not confidently recovered)), p. 1 (Body text (section boundary not confidently recovered)), p. 2 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), metrics p. 8 (Figure/Table caption), p. 9 (Figure/Table caption), p. 14 (Figure/Table caption), p. 14 (Figure/Table caption), p. 1 (Body text (section boundary not confidently recovered)), p. 1 (Body text (section boundary not confidently recovered)), baselines p. 1 (1 INTRODUCTION), p. 5 (Figure/Table caption), p. 1 (Body text (section boundary not confidently recovered)), p. 8 (Figure/Table caption), p. 11 (Figure/Table caption), p. 2 (1 INTRODUCTION), results p. 1 (Figure/Table caption), p. 2 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), p. 1 (1 INTRODUCTION), p. 5 (Figure/Table caption), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

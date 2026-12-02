@@ -152,4 +152,4 @@ PDF body evaluation/result cue (p. 14 (7 Appendix), p. 23 (7 Appendix), p. 24 (7
 
 - **Evidence anchors reviewed:** datasets p. 14 (7 Appendix), p. 14 (7 Appendix), p. 15 (7 Appendix), p. 19 (7 Appendix), p. 22 (7 Appendix), p. 15 (7 Appendix), metrics p. 14 (7 Appendix), p. 7 (Figure/Table caption), p. 19 (7 Appendix), p. 19 (7 Appendix), p. 14 (7 Appendix), p. 15 (7 Appendix), baselines p. 3 (Figure/Table caption), p. 14 (7 Appendix), p. 23 (7 Appendix), p. 8 (Figure/Table caption), p. 14 (7 Appendix), p. 21 (7 Appendix), results p. 14 (7 Appendix), p. 23 (7 Appendix), p. 24 (7 Appendix), p. 15 (7 Appendix), p. 7 (Figure/Table caption), p. 14 (7 Appendix).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

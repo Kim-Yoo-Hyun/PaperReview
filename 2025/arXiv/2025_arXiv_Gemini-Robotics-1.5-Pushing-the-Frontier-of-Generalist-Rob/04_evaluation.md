@@ -109,7 +109,7 @@ PDF body evaluation/result cue (p. 4 (2.3. Evaluation), p. 4 (2.3. Evaluation)):
 
 - **Evidence anchors reviewed:** datasets p. 4 (2.3. Evaluation), p. 4 (2.3. Evaluation), metrics p. 4 (2.3. Evaluation), p. 4 (2.3. Evaluation), baselines p. 4 (2.3. Evaluation), p. 4 (2.3. Evaluation), results p. 4 (2.3. Evaluation), p. 4 (2.3. Evaluation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

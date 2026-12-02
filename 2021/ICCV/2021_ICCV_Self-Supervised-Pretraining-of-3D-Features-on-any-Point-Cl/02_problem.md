@@ -70,4 +70,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (3. Approach), p. 3 
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), interface p. 4 (3.4. Data Augmentation for 3D), p. 3 (3.1. Instance Discrimination), p. 3 (3. Approach), p. 2 (3. Approach), objective p. 3 (3.2. Extension to Multiple 3D Input Formats), p. 3 (3.1. Instance Discrimination), p. 4 (3.3. Model Architecture).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

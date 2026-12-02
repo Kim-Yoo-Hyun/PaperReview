@@ -63,4 +63,4 @@ humanoid writing domain maps to observation -> state/world model -> task and mot
 
 - **Evidence anchors reviewed:** problem p. 2 (Discussion), p. 2 (Discussion), interface p. 1 (Model and Data Improvements), p. 1 (Model and Data Improvements), p. 2 (Discussion), p. 2 (Discussion), objective no optimization/equation sentence selected.
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

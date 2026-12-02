@@ -70,4 +70,4 @@ manipulation writing domain maps to observation -> state/world model -> task and
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), interface p. 3 (3.1. Diffusion Models), p. 4 (4. Hierarchical Diffusion Policy), p. 1 (1. Introduction), p. 1 (1. Introduction), objective p. 4 (4.2. High-Level Next-Best Pose Agent), p. 4 (4.2. High-Level Next-Best Pose Agent), p. 5 (4.3. Low-Level RK-Diffuser), p. 5 (4.3. Low-Level RK-Diffuser), p. 6 (4.3. Low-Level RK-Diffuser).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

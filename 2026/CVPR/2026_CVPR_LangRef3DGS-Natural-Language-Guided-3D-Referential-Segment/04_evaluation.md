@@ -144,4 +144,4 @@ PDF body evaluation/result cue (p. 6 (5.2.1. Quantitative Results), p. 6 (5.2.2.
 
 - **Evidence anchors reviewed:** datasets p. 8 (5.3. Ablation and Analysis), p. 6 (5.1. Experiment settings), p. 6 (5.1. Experiment settings), p. 7 (5.3. Ablation and Analysis), p. 7 (5.2.2. Qualitative Results), p. 8 (5.3. Ablation and Analysis), metrics p. 7 (5.3. Ablation and Analysis), p. 7 (5.3. Ablation and Analysis), p. 6 (5.1. Experiment settings), p. 6 (5.1. Experiment settings), p. 8 (5.3. Ablation and Analysis), p. 8 (5.3. Ablation and Analysis), baselines p. 6 (5.1. Experiment settings), p. 8 (5.3. Ablation and Analysis), p. 8 (Figure/Table caption), p. 6 (5.2.2. Qualitative Results), p. 7 (5.3. Ablation and Analysis), p. 7 (5.2.2. Qualitative Results), results p. 6 (5.2.1. Quantitative Results), p. 6 (5.2.2. Qualitative Results), p. 7 (5.3. Ablation and Analysis), p. 7 (5.3. Ablation and Analysis), p. 8 (5.3. Ablation and Analysis), p. 8 (5.3. Ablation and Analysis).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

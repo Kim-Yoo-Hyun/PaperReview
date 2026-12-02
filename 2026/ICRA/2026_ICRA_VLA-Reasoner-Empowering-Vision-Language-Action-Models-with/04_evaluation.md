@@ -151,4 +151,4 @@ PDF body evaluation/result cue (p. 5 (3) Robustness. Can VLA-Reasoner adapt to v
 
 - **Evidence anchors reviewed:** datasets p. 6 (3) Robustness. Can VLA-Reasoner adapt to varied set), p. 6 (2 Cups), p. 5 (3) Robustness. Can VLA-Reasoner adapt to varied set), p. 3 (III. METHOD), p. 2 (I. INTRODUCTION), p. 4 (IV. EXPERIMENTS), metrics p. 7 (2 Cups), p. 5 (3) Robustness. Can VLA-Reasoner adapt to varied set), p. 6 (3) Robustness. Can VLA-Reasoner adapt to varied set), p. 6 (2 Cups), p. 2 (I. INTRODUCTION), p. 5 (2) Real-world Applicability. How does VLA-Reasoner), baselines p. 5 (3) Robustness. Can VLA-Reasoner adapt to varied set), p. 5 (3) Robustness. Can VLA-Reasoner adapt to varied set), p. 1 (Figure/Table caption), p. 2 (I. INTRODUCTION), p. 2 (I. INTRODUCTION), p. 3 (III. METHOD), results p. 5 (3) Robustness. Can VLA-Reasoner adapt to varied set), p. 6 (3) Robustness. Can VLA-Reasoner adapt to varied set), p. 2 (I. INTRODUCTION), p. 6 (2 Cups), p. 2 (I. INTRODUCTION), p. 5 (3) Robustness. Can VLA-Reasoner adapt to varied set).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

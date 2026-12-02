@@ -142,7 +142,7 @@ PDF body evaluation/result cue (p. 8 (B. Individual Task Results), p. 8 (B. Indi
 
 - **Evidence anchors reviewed:** datasets p. 7 (VI. EXPERIMENT), p. 7 (VI. EXPERIMENT), p. 8 (VI. EXPERIMENT), p. 11 (C. Qualitative Results in Real-World), p. 8 (VI. EXPERIMENT), p. 10 (B. Individual Task Results), metrics p. 7 (VI. EXPERIMENT), p. 8 (B. Individual Task Results), p. 8 (B. Individual Task Results), p. 9 (B. Individual Task Results), p. 9 (B. Individual Task Results), p. 10 (C. Qualitative Results in Real-World), baselines p. 9 (B. Individual Task Results), p. 7 (VI. EXPERIMENT), p. 8 (B. Individual Task Results), p. 9 (B. Individual Task Results), p. 7 (VI. EXPERIMENT), p. 8 (B. Individual Task Results), results p. 8 (B. Individual Task Results), p. 8 (B. Individual Task Results), p. 11 (C. Qualitative Results in Real-World), p. 9 (B. Individual Task Results), p. 9 (B. Individual Task Results), p. 11 (C. Qualitative Results in Real-World).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

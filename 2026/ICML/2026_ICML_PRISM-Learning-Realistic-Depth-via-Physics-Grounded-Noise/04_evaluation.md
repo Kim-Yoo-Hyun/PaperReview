@@ -151,4 +151,4 @@ Franka Research 3와 Realman RM75에서 여섯 조작 과제를 평가했다. �
 
 - **Evidence anchors reviewed:** datasets p. 8 (5.3. Downstream Application Evaluation), p. 6 (5.1. Experimental Settings), p. 8 (5.3. Downstream Application Evaluation), p. 7 (5.2. Depth Fidelity Evaluation), p. 7 (5.2. Depth Fidelity Evaluation), p. 6 (5.1. Experimental Settings), metrics p. 8 (5.3. Downstream Application Evaluation), p. 24 (Figure/Table caption), p. 7 (5.1. Experimental Settings), p. 8 (5.2. Depth Fidelity Evaluation), p. 9 (Figure/Table caption), p. 24 (Figure/Table caption), baselines p. 7 (5.2. Depth Fidelity Evaluation), p. 8 (5.2. Depth Fidelity Evaluation), p. 8 (5.3. Downstream Application Evaluation), p. 6 (Figure/Table caption), p. 7 (5.1. Experimental Settings), p. 24 (Figure/Table caption), results p. 8 (5.3. Downstream Application Evaluation), p. 8 (Figure/Table caption), p. 7 (5.2. Depth Fidelity Evaluation), p. 9 (Figure/Table caption), p. 24 (Figure/Table caption), p. 24 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

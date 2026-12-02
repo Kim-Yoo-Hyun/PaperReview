@@ -69,4 +69,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 5 (4.2. Cross-Frame Co
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), interface p. 5 (4.1.1. Dynamic Score Calculation), p. 5 (4.2. Cross-Frame Consistency Loss), p. 1 (1. Introduction), p. 2 (1. Introduction), objective p. 4 (4. Method), p. 4 (4. Method), p. 5 (4.1.1. Dynamic Score Calculation), p. 5 (4.2. Cross-Frame Consistency Loss), p. 6 (4.2. Cross-Frame Consistency Loss).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

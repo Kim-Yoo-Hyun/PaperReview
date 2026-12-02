@@ -134,4 +134,4 @@ PDF body evaluation/result cue (p. 5 (5.2. Zero-Shot 3D Classification), p. 1 (F
 
 - **Evidence anchors reviewed:** datasets p. 5 (5.2. Zero-Shot 3D Classification), p. 5 (5.1. Multimodal Retrieval), metrics p. 5 (5.3. Few-Shot 3D Classification), p. 5 (5.2. Zero-Shot 3D Classification), p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 6 (5.3. Few-Shot 3D Classification), baselines p. 5 (5.1. Multimodal Retrieval), p. 1 (Figure/Table caption), p. 5 (5.1. Multimodal Retrieval), p. 6 (5.3. Few-Shot 3D Classification), p. 6 (5.3. Few-Shot 3D Classification), p. 7 (Figure/Table caption), results p. 5 (5.2. Zero-Shot 3D Classification), p. 1 (Figure/Table caption), p. 5 (5.1. Multimodal Retrieval), p. 6 (5.3. Few-Shot 3D Classification), p. 6 (Figure/Table caption), p. 7 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

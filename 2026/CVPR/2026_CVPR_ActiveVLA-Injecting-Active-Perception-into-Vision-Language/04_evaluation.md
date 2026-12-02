@@ -148,7 +148,7 @@ PDF body evaluation/result cue (p. 7 (4.1. Experimental Results), p. 7 (4.1. Exp
 
 - **Evidence anchors reviewed:** datasets p. 6 (4. Experiments), p. 7 (4.1. Experimental Results), p. 6 (4. Experiments), p. 8 (4.1. Experimental Results), p. 7 (4.1. Experimental Results), p. 8 (4.1. Experimental Results), metrics p. 8 (4.2. Ablation Study), p. 7 (4.1. Experimental Results), p. 7 (4.1. Experimental Results), p. 6 (4.1. Experimental Results), p. 8 (4.2. Ablation Study), p. 6 (4. Experiments), baselines p. 6 (4. Experiments), p. 7 (4.1. Experimental Results), p. 8 (4.2. Ablation Study), p. 8 (4.1. Experimental Results), p. 7 (4.1. Experimental Results), p. 1 (Figure/Table caption), results p. 7 (4.1. Experimental Results), p. 7 (4.1. Experimental Results), p. 8 (4.2. Ablation Study), p. 8 (4.2. Ablation Study), p. 1 (Figure/Table caption), p. 6 (4.1. Experimental Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

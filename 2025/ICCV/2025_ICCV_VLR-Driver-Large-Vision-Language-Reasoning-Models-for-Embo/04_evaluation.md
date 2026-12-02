@@ -133,4 +133,4 @@ CARLA 기반 Bench2Drive 표 1에서 VLR-Driver의 주행 점수는 75.01, 경�
 
 - **Evidence anchors reviewed:** datasets p. 6 (4. VLR-Driver Dataset), p. 6 (4.1. Data Collection), p. 8 (5.3. Comparisons with Existing Methods), p. 7 (5.1. Experimental Setup), p. 7 (4.2. Data Annotation), p. 8 (5.3. Comparisons with Existing Methods), metrics p. 7 (5.2. Metrics), p. 7 (Figure/Table caption), p. 8 (5.2. Metrics), p. 8 (5.3. Comparisons with Existing Methods), p. 3 (Figure/Table caption), p. 6 (4.1. Data Collection), baselines p. 8 (5.3. Comparisons with Existing Methods), p. 7 (4.1. Data Collection), p. 7 (4.1. Data Collection), p. 8 (5.3. Comparisons with Existing Methods), results p. 7 (5.2. Metrics), p. 8 (5.3. Comparisons with Existing Methods), p. 7 (Figure/Table caption), p. 8 (5.3. Comparisons with Existing Methods), p. 6 (4.1. Data Collection).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

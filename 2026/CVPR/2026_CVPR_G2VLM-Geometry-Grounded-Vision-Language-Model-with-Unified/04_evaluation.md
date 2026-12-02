@@ -135,4 +135,4 @@ PDF body evaluation/result cue (p. 8 (Figure/Table caption), p. 7 (4.1. Visual G
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Visual Geometry Results), p. 6 (4.1. Visual Geometry Results), p. 7 (4.1. Visual Geometry Results), p. 7 (4.2. Spatial Understanding & Reasoning Results), p. 5 (4. Experiments), metrics p. 7 (4.1. Visual Geometry Results), p. 6 (4.1. Visual Geometry Results), p. 7 (4.1. Visual Geometry Results), p. 5 (Figure/Table caption), p. 6 (4.1. Visual Geometry Results), p. 5 (4. Experiments), baselines p. 8 (Figure/Table caption), p. 7 (4.1. Visual Geometry Results), p. 7 (4.2. Spatial Understanding & Reasoning Results), p. 6 (4.1. Visual Geometry Results), p. 5 (Figure/Table caption), p. 6 (Figure/Table caption), results p. 8 (Figure/Table caption), p. 7 (4.1. Visual Geometry Results), p. 7 (4.1. Visual Geometry Results), p. 6 (4.1. Visual Geometry Results), p. 6 (4.1. Visual Geometry Results), p. 5 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

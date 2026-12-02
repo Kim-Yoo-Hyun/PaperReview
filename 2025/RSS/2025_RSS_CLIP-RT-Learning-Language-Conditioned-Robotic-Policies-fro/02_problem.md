@@ -69,7 +69,7 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 2 (A. Preliminaries), interface p. 2 (A. Preliminaries), p. 2 (A. Preliminaries), p. 7 (256 33%), p. 3 (B. CLIP-Based Robotics Transformer (CLIP-RT)), objective p. 3 (A. Preliminaries), p. 3 (A. Preliminaries), p. 2 (Abstract), p. 4 (B. CLIP-Based Robotics Transformer (CLIP-RT)).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

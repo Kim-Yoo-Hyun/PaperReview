@@ -147,4 +147,4 @@ PDF body evaluation/result cue (p. 10 (Figure/Table caption), p. 35 (Figure/Tabl
 
 - **Evidence anchors reviewed:** datasets p. 15 (A.1 OPEN-SOURCING PARTNR DATASET AND CODEBASE), p. 15 (A.1 OPEN-SOURCING PARTNR DATASET AND CODEBASE), p. 16 (A.1 OPEN-SOURCING PARTNR DATASET AND CODEBASE), p. 31 (A.8 IMPLEMENTATION DETAILS FOR REACT AGENTS), p. 31 (A.8 IMPLEMENTATION DETAILS FOR REACT AGENTS), metrics p. 35 (Figure/Table caption), p. 9 (Figure/Table caption), p. 37 (Figure/Table caption), p. 10 (Figure/Table caption), p. 39 (Figure/Table caption), p. 23 (Figure/Table caption), baselines p. 15 (A.1 OPEN-SOURCING PARTNR DATASET AND CODEBASE), p. 35 (Figure/Table caption), p. 9 (Figure/Table caption), p. 15 (A.1 OPEN-SOURCING PARTNR DATASET AND CODEBASE), p. 31 (A.8 IMPLEMENTATION DETAILS FOR REACT AGENTS), p. 31 (A.8 IMPLEMENTATION DETAILS FOR REACT AGENTS), results p. 10 (Figure/Table caption), p. 35 (Figure/Table caption), p. 9 (Figure/Table caption), p. 37 (Figure/Table caption), p. 39 (Figure/Table caption), p. 4 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

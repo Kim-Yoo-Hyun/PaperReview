@@ -73,4 +73,4 @@ PDF body contribution framing (p. 2 (2. The nightstand is closest to the wall), 
 
 - **Evidence anchors reviewed:** problem p. 1 (2. The nightstand is closest to the wall), p. 2 (2. The nightstand is closest to the wall), p. 1 (2. The nightstand is closest to the wall), p. 2 (2. The nightstand is closest to the wall), p. 3 (3. ViewSRD), interface p. 1 (Abstract), p. 2 (2. The nightstand is closest to the wall), p. 2 (2. The nightstand is closest to the wall), p. 3 (3. ViewSRD), objective p. 6 (3.5. Overall Loss Functions), p. 6 (3.5. Overall Loss Functions).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

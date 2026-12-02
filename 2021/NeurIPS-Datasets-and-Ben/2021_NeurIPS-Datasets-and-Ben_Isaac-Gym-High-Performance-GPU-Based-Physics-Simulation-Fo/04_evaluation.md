@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 31 (A.4.2 OpenAI Observations), p. 15 (Figure
 
 - **Evidence anchors reviewed:** datasets p. 12 (4. Robotic Hands), p. 16 (4. Robotic Hands), p. 16 (4. Robotic Hands), p. 20 (4. Robotic Hands), p. 31 (A.4.1 Randomizations), p. 10 (2 Background), metrics p. 19 (4. Robotic Hands), p. 11 (2 Background), p. 20 (4. Robotic Hands), p. 30 (A.2.3 Robotic Hands), p. 14 (4. Robotic Hands), p. 15 (Figure/Table caption), baselines p. 13 (4. Robotic Hands), p. 13 (4. Robotic Hands), p. 17 (4. Robotic Hands), p. 7 (Figure/Table caption), p. 10 (2 Background), p. 10 (2 Background), results p. 31 (A.4.2 OpenAI Observations), p. 15 (Figure/Table caption), p. 7 (Figure/Table caption), p. 19 (4. Robotic Hands), p. 20 (4. Robotic Hands), p. 4 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

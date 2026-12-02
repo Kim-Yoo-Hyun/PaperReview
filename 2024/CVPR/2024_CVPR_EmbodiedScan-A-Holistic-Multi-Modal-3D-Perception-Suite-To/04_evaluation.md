@@ -151,4 +151,4 @@ PDF body evaluation/result cue (p. 7 (5.1. Fundamental 3D Perception Benchmarks)
 
 - **Evidence anchors reviewed:** datasets p. 2 (Dataset), p. 2 (Dataset), p. 4 (3.3. Statistics), p. 6 (5. Benchmark), p. 6 (5. Benchmark), p. 7 (5. Benchmark), metrics p. 6 (5. Benchmark), p. 7 (5.1. Fundamental 3D Perception Benchmarks), p. 2 (Dataset), p. 8 (5.3. Analysis), p. 6 (5. Benchmark), p. 7 (5.1. Fundamental 3D Perception Benchmarks), baselines p. 8 (5.2. Language-Grounded Benchmark), p. 8 (5.1. Fundamental 3D Perception Benchmarks), p. 2 (Dataset), p. 2 (Dataset), p. 6 (5. Benchmark), p. 7 (5.1. Fundamental 3D Perception Benchmarks), results p. 7 (5.1. Fundamental 3D Perception Benchmarks), p. 3 (Figure/Table caption), p. 7 (5.1. Fundamental 3D Perception Benchmarks), p. 8 (5.2. Language-Grounded Benchmark), p. 8 (5.1. Fundamental 3D Perception Benchmarks), p. 2 (Dataset).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

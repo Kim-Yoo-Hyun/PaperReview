@@ -132,4 +132,4 @@ NeRF-on-the-go와 일인칭 상호작용 영상 등에서 방해 물체를 제�
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.2. Datasets), p. 7 (4.3. Results), p. 6 (4.3. Results), p. 5 (4.2. Datasets), p. 7 (4.3. Results), p. 8 (4.3. Results), metrics p. 7 (4.3. Results), p. 7 (4.3. Results), p. 5 (4.2. Datasets), p. 5 (4.1. Implementation Details), p. 6 (4.3. Results), p. 6 (4.3. Results), baselines p. 6 (4.3. Results), p. 7 (4.3. Results), p. 6 (4.3. Results), p. 5 (4.2. Datasets), p. 7 (4.3. Results), p. 5 (Figure/Table caption), results p. 7 (4.3. Results), p. 7 (4.3. Results), p. 5 (4.3. Results), p. 6 (4.3. Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -149,4 +149,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.2. Zero-Shot Relative Depth Estimation), p. 5 (4.2. Zero-Shot Relative Depth Estimation), p. 8 (4.6. Qualitative Results), p. 9 (9. More Qualitative Results), metrics p. 9 (9. More Qualitative Results), p. 5 (4.2. Zero-Shot Relative Depth Estimation), p. 5 (4.2. Zero-Shot Relative Depth Estimation), p. 8 (4.6. Qualitative Results), p. 8 (4.6. Qualitative Results), p. 10 (9. More Qualitative Results), baselines p. 5 (4.2. Zero-Shot Relative Depth Estimation), p. 8 (Figure/Table caption), p. 5 (4.1. Implementation Details), p. 4 (Figure/Table caption), p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), results p. 5 (4.2. Zero-Shot Relative Depth Estimation), p. 5 (4.2. Zero-Shot Relative Depth Estimation), p. 8 (Figure/Table caption), p. 8 (4.6. Qualitative Results), p. 9 (9. More Qualitative Results), p. 9 (9. More Qualitative Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

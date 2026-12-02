@@ -96,7 +96,7 @@ PDF body method statement (p. 3 (III. METHODOLOGY), p. 2 (III. METHODOLOGY)): EF
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

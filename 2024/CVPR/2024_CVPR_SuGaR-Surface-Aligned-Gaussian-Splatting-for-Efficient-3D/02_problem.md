@@ -69,4 +69,4 @@ PDF body contribution framing (p. 4 (4. Method), p. 2 (1. Introduction), p. 2 (1
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 5 (4.1. Aligning the Gaussians with the Surface), p. 5 (4.1. Aligning the Gaussians with the Surface), p. 6 (4.2. Efficient Mesh Extraction), p. 6 (4.2. Efficient Mesh Extraction), objective p. 4 (4. Method), p. 5 (4.1. Aligning the Gaussians with the Surface), p. 5 (4.1. Aligning the Gaussians with the Surface), p. 6 (4.2. Efficient Mesh Extraction), p. 4 (4.1. Aligning the Gaussians with the Surface).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

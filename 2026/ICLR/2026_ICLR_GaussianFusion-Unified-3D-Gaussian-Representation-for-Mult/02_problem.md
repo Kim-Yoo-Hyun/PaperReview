@@ -68,4 +68,4 @@ PDF body contribution framing (p. 2 (20560 M), p. 2 (20560 M), p. 1 (ABSTRACT), 
 
 - **Evidence anchors reviewed:** problem p. 1 (1 INTRODUCTION), p. 1 (1 INTRODUCTION), interface p. 1 (ABSTRACT), p. 2 (20560 M), p. 2 (20560 M), p. 4 (6 Cameras), objective p. 1 (ABSTRACT), p. 2 (20560 M), p. 2 (20560 M), p. 7 (6 Cameras), p. 1 (ABSTRACT), p. 5 (6 Cameras).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -155,7 +155,7 @@ PDF body evaluation/result cue (p. 8 (Figure/Table caption), p. 9 (6.5. Performa
 
 - **Evidence anchors reviewed:** datasets p. 7 (6.3. Language-Table Environment), p. 6 (6. Experiments), p. 7 (6.2. TAMP Environment), p. 6 (6. Experiments), p. 9 (7. Summary of Experiments & Discussion), p. 8 (6.4. Mobile Manipulation Environment), metrics p. 6 (6.2. TAMP Environment), p. 7 (6.3. Language-Table Environment), p. 8 (6.4. Mobile Manipulation Environment), p. 16 (Figure/Table caption), p. 9 (6.5. Performance on General Visual-Language Tasks), p. 18 (Figure/Table caption), baselines p. 6 (6. Experiments), p. 7 (6.2. TAMP Environment), p. 9 (6.5. Performance on General Visual-Language Tasks), p. 9 (Figure/Table caption), p. 16 (Figure/Table caption), p. 8 (6.4. Mobile Manipulation Environment), results p. 8 (Figure/Table caption), p. 9 (6.5. Performance on General Visual-Language Tasks), p. 6 (6. Experiments), p. 7 (6.2. TAMP Environment), p. 9 (7. Summary of Experiments & Discussion), p. 7 (6.3. Language-Table Environment).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

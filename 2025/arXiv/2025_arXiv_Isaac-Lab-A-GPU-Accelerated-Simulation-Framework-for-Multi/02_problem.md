@@ -71,4 +71,4 @@ benchmark writing domain maps to observation -> state/world model -> task and mo
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 3 (1. Introduction), interface p. 3 (1. Introduction), p. 14 (3.4. Controllers), p. 2 (1. Introduction), p. 2 (1. Introduction), objective p. 37 (6.7. Generalist Foundation Models).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

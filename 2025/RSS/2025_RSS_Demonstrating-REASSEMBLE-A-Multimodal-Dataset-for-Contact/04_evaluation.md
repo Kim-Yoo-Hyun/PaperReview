@@ -147,7 +147,7 @@ PDF body evaluation/result cue (p. 11 (V. BENCHMARKS), p. 11 (V. BENCHMARKS), p.
 
 - **Evidence anchors reviewed:** datasets p. 2 (2) A dataset with multi-task labels to support algorithm), p. 3 (2) A dataset with multi-task labels to support algorithm), p. 10 (V. BENCHMARKS), p. 2 (2) A dataset with multi-task labels to support algorithm), p. 3 (2) A dataset with multi-task labels to support algorithm), p. 10 (V. BENCHMARKS), metrics p. 10 (V. BENCHMARKS), p. 10 (V. BENCHMARKS), p. 11 (V. BENCHMARKS), p. 11 (V. BENCHMARKS), p. 3 (2) A dataset with multi-task labels to support algorithm), p. 9 (Figure/Table caption), baselines p. 10 (V. BENCHMARKS), p. 11 (V. BENCHMARKS), p. 11 (V. BENCHMARKS), results p. 11 (V. BENCHMARKS), p. 11 (V. BENCHMARKS), p. 3 (2) A dataset with multi-task labels to support algorithm), p. 3 (2) A dataset with multi-task labels to support algorithm), p. 9 (Figure/Table caption), p. 10 (V. BENCHMARKS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

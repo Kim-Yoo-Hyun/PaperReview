@@ -146,7 +146,7 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 6 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 14 (A. Implementation Details), p. 14 (A. Implementation Details), p. 13 (A. Implementation Details), p. 13 (A. Implementation Details), p. 2 (3. We perform comprehensive evaluations across several), p. 4 (4. Experiments), metrics p. 7 (Figure/Table caption), p. 8 (4.3. Additional Analysis on Flow Prediction), p. 8 (Figure/Table caption), p. 13 (A. Implementation Details), p. 13 (A. Implementation Details), p. 14 (A. Implementation Details), baselines p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 13 (A. Implementation Details), p. 13 (A. Implementation Details), p. 14 (A. Implementation Details), results p. 7 (Figure/Table caption), p. 6 (Figure/Table caption), p. 1 (Figure/Table caption), p. 8 (Figure/Table caption), p. 13 (A. Implementation Details), p. 14 (A. Implementation Details).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

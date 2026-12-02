@@ -73,4 +73,4 @@ locomotion writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1 Introduction), p. 6 (1 Introduction), p. 7 (1 Introduction), p. 1 (1 Introduction), p. 2 (1 Introduction), interface p. 5 (1 Introduction), p. 14 (A.3 Control Architecture), p. 3 (1 Introduction), p. 4 (1 Introduction), objective p. 13 (A.2 Reward Function and Termination Condition), p. 14 (A.2 Reward Function and Termination Condition), p. 13 (A.1 Observation and Action Spaces).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

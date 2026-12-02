@@ -145,4 +145,4 @@ PDF body evaluation/result cue (p. 7 (5.2. Overall Performance & Efficiency), p.
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.1. Experimental Setup), p. 7 (5.1. Experimental Setup), p. 7 (5.3. Ablation Studies), p. 6 (5.1. Experimental Setup), p. 8 (5.4. Qualitative Analysis), p. 8 (5.3. Ablation Studies), metrics p. 7 (5.1. Experimental Setup), p. 7 (5.2. Overall Performance & Efficiency), p. 8 (5.3. Ablation Studies), p. 8 (5.3. Ablation Studies), p. 6 (5.1. Experimental Setup), p. 6 (5.1. Experimental Setup), baselines p. 7 (5.2. Overall Performance & Efficiency), p. 6 (5.1. Experimental Setup), p. 6 (5.1. Experimental Setup), p. 7 (5.2. Overall Performance & Efficiency), p. 8 (5.3. Ablation Studies), p. 8 (5.4. Qualitative Analysis), results p. 7 (5.2. Overall Performance & Efficiency), p. 7 (5.2. Overall Performance & Efficiency), p. 8 (5.3. Ablation Studies), p. 8 (5.4. Qualitative Analysis), p. 3 (Figure/Table caption), p. 6 (5.1. Experimental Setup).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 2 (Figure/Table caption), p. 8 (Results), p. 
 
 - **Evidence anchors reviewed:** datasets p. 21 (A.11 TriFinger Hardware Experiment Setup), p. 5 (Results), p. 5 (Results), p. 6 (Results), p. 7 (Results), p. 9 (Results), metrics p. 4 (Results), p. 8 (Results), p. 2 (Figure/Table caption), p. 20 (Figure/Table caption), p. 23 (Figure/Table caption), p. 5 (Results), baselines p. 5 (Results), p. 8 (Figure/Table caption), p. 2 (Figure/Table caption), p. 7 (Results), p. 7 (Results), p. 9 (Results), results p. 2 (Figure/Table caption), p. 8 (Results), p. 8 (Results), p. 7 (Results), p. 9 (Results), p. 5 (Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

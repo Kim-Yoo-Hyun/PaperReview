@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 11 (C. Results on the Reinforcement Learning 
 
 - **Evidence anchors reviewed:** datasets p. 11 (dataset), p. 7 (IV. ROBOVERSE DATASET), p. 9 (C. Reinforcement Learning Benchmark), p. 5 (IV. ROBOVERSE DATASET), p. 3 (B. Large-Scale Roboties Dataset), p. 3 (B. Large-Scale Roboties Dataset), metrics p. 10 (B. Results on the Imitation Learning Benchmark), p. 11 (C. Results on the Reinforcement Learning Benchmark), p. 11 (C. Results on the Reinforcement Learning Benchmark), p. 12 (dataset), p. 3 (C. Benchmarking in Robotics), p. 4 (Dataset), baselines p. 9 (B. Results on the Imitation Learning Benchmark), p. 10 (C. Results on the Reinforcement Learning Benchmark), p. 10 (B. Results on the Imitation Learning Benchmark), p. 11 (C. Results on the Reinforcement Learning Benchmark), p. 3 (C. Benchmarking in Robotics), p. 8 (A. Benchmark Overview), results p. 11 (C. Results on the Reinforcement Learning Benchmark), p. 10 (B. Results on the Imitation Learning Benchmark), p. 11 (C. Results on the Reinforcement Learning Benchmark), p. 10 (B. Results on the Imitation Learning Benchmark), p. 12 (dataset), p. 6 (IV. ROBOVERSE DATASET).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

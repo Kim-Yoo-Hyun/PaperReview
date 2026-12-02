@@ -126,4 +126,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 5 (V. SIMULATION ANALYSIS), p. 6 (V. SIMULATION ANALYSIS), p. 5 (V. SIMULATION ANALYSIS), p. 6 (V. SIMULATION ANALYSIS), metrics p. 5 (V. SIMULATION ANALYSIS), p. 5 (Figure/Table caption), p. 7 (Figure/Table caption), p. 1 (Figure/Table caption), p. 6 (V. SIMULATION ANALYSIS), p. 6 (V. SIMULATION ANALYSIS), baselines p. 5 (V. SIMULATION ANALYSIS), p. 5 (V. SIMULATION ANALYSIS), p. 6 (V. SIMULATION ANALYSIS), results p. 6 (V. SIMULATION ANALYSIS), p. 5 (V. SIMULATION ANALYSIS), p. 5 (V. SIMULATION ANALYSIS), p. 6 (V. SIMULATION ANALYSIS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -127,4 +127,4 @@ PDF body evaluation/result cue (p. 5 (Figure/Table caption), p. 8 (4.5. Scaling 
 
 - **Evidence anchors reviewed:** datasets p. 4 (3.3. LLM-assisted 3D-language Data Generation), p. 4 (3. Datasets), p. 5 (3.3. LLM-assisted 3D-language Data Generation), p. 5 (3.3. LLM-assisted 3D-language Data Generation), p. 8 (4.5. Scaling Law Analysis), metrics p. 6 (Figure/Table caption), p. 4 (Figure/Table caption), p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), p. 4 (3. Datasets), baselines p. 4 (3.3. LLM-assisted 3D-language Data Generation), p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), results p. 5 (Figure/Table caption), p. 8 (4.5. Scaling Law Analysis), p. 8 (4.5. Scaling Law Analysis), p. 6 (Figure/Table caption), p. 4 (Figure/Table caption), p. 6 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

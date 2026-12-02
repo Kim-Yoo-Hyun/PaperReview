@@ -72,7 +72,7 @@ PDF body contribution framing (p. 3 (1 Introduction), p. 2 (1 Introduction), p. 
 
 - **Evidence anchors reviewed:** problem p. 2 (1 Introduction), p. 3 (1 Introduction), p. 3 (1 Introduction), p. 2 (1 Introduction), interface p. 49 (C Implementation Details and Samples of RefSpatial-Bench), p. 4 (3 Method), p. 4 (3 Method), p. 7 (3 Method), objective p. 4 (3 Method), p. 5 (3 Method), p. 48 (C Implementation Details and Samples of RefSpatial-Bench), p. 54 (C Implementation Details and Samples of RefSpatial-Bench), p. 57 (C Implementation Details and Samples of RefSpatial-Bench), p. 57 (C Implementation Details and Samples of RefSpatial-Bench).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

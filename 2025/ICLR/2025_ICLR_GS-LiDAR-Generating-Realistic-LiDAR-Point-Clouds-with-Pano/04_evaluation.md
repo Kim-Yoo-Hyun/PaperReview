@@ -137,4 +137,4 @@ PDF body evaluation/result cue (p. 10 (4 EXPERIMENT), p. 10 (4 EXPERIMENT), p. 9
 
 - **Evidence anchors reviewed:** datasets p. 8 (4 EXPERIMENT), p. 8 (4 EXPERIMENT), p. 9 (4 EXPERIMENT), p. 10 (4 EXPERIMENT), p. 10 (4 EXPERIMENT), p. 14 (A.2 EXPERIMENTS ON WAYMO DATASET), metrics p. 9 (Figure/Table caption), p. 15 (A.2 EXPERIMENTS ON WAYMO DATASET), p. 10 (4 EXPERIMENT), p. 10 (4 EXPERIMENT), p. 9 (4 EXPERIMENT), p. 15 (A.2 EXPERIMENTS ON WAYMO DATASET), baselines p. 8 (4 EXPERIMENT), p. 9 (4 EXPERIMENT), p. 10 (4 EXPERIMENT), p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 10 (4 EXPERIMENT), p. 10 (4 EXPERIMENT), p. 9 (4 EXPERIMENT), p. 1 (Figure/Table caption), p. 8 (4 EXPERIMENT), p. 8 (4 EXPERIMENT).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

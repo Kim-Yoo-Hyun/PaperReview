@@ -72,4 +72,4 @@ PDF body contribution framing (p. 1 (1. Introduction), p. 4 (3.2. Monocular feed
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 2 (1. Introduction), p. 5 (3.2. Monocular feed-forward multi-Gaussians), p. 4 (3.2. Monocular feed-forward multi-Gaussians), p. 4 (3.2. Monocular feed-forward multi-Gaussians), objective p. 4 (3. Method), p. 4 (3. Method).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

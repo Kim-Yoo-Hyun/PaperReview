@@ -70,4 +70,4 @@ PDF body contribution framing (p. 3 (1 Introduction), p. 1 (Body text (section n
 
 - **Evidence anchors reviewed:** problem p. 2 (1 Introduction), p. 2 (1 Introduction), p. 3 (1 Introduction), interface p. 3 (1 Introduction), p. 1 (Body text (section not recovered)), p. 4 (1 Introduction), p. 1 (Body text (section not recovered)), objective p. 1 (Body text (section not recovered)), p. 2 (1 Introduction), p. 3 (1 Introduction), p. 3 (1 Introduction).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

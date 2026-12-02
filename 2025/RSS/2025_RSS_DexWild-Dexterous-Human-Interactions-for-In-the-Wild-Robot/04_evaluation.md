@@ -124,7 +124,7 @@ PDF body evaluation/result cue (p. 6 (V. ANALYSIS AND RI), p. 8 (Figure/Table ca
 
 - **Evidence anchors reviewed:** datasets p. 6 (C. Evaluation Environments), p. 6 (B. Evaluation Tasks), metrics p. 6 (B. Evaluation Tasks), p. 5 (Figure/Table caption), p. 6 (V. ANALYSIS AND RI), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), baselines 본문 anchor 없음, results p. 6 (V. ANALYSIS AND RI), p. 8 (Figure/Table caption), p. 1 (Figure/Table caption), p. 8 (Figure/Table caption), p. 6 (B. Evaluation Tasks), p. 7 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

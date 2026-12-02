@@ -70,7 +70,7 @@ locomotion writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (I. INTRODUCTION), interface p. 2 (10 Hz), p. 5 (B. Adaptation Module), p. 2 (10 Hz), p. 5 (B. Adaptation Module), objective p. 4 (III. RAPID MOTOR ADAPTATION), p. 4 (III. RAPID MOTOR ADAPTATION).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

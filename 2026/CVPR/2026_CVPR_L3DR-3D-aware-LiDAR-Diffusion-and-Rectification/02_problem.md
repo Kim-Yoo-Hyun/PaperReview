@@ -70,4 +70,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 5 (4.3. Residual Regre
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), interface p. 4 (4.2. LiDAR Diffusion Training), p. 2 (1. Introduction), p. 5 (4.3. Residual Regression Training), p. 4 (4.2. LiDAR Diffusion Training), objective p. 4 (4.1. Range View Projection), p. 4 (4. Method), p. 5 (4.3. Residual Regression Training), p. 5 (4.3. Residual Regression Training).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

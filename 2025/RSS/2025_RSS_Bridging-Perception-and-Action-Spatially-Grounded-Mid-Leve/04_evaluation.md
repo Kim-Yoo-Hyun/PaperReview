@@ -114,7 +114,7 @@ PDF body evaluation/result cue (p. 1 (Figure/Table caption), p. 6 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 7 (C. Experiment Setup), metrics 본문 anchor 없음, baselines p. 7 (C. Experiment Setup), p. 7 (C. Experiment Setup), results p. 1 (Figure/Table caption), p. 6 (Figure/Table caption), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

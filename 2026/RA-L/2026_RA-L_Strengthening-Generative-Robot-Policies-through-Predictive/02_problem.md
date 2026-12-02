@@ -70,4 +70,4 @@ safety writing domain maps to observation -> state/world model -> task and motio
 
 - **Evidence anchors reviewed:** problem p. 3 (III. OVERVIEW OF GENERATIVE PREDICTIVE CONTROL), p. 1 (B EHAVIOR cloning (BC) with generative models has), p. 4 (IV. WORLD MODEL LEARNING), p. 1 (Abstract), p. 3 (III. OVERVIEW OF GENERATIVE PREDICTIVE CONTROL), interface p. 1 (B EHAVIOR cloning (BC) with generative models has), p. 3 (III. OVERVIEW OF GENERATIVE PREDICTIVE CONTROL), p. 3 (III. OVERVIEW OF GENERATIVE PREDICTIVE CONTROL), p. 4 (IV. WORLD MODEL LEARNING), objective p. 1 (B EHAVIOR cloning (BC) with generative models has), p. 1 (B EHAVIOR cloning (BC) with generative models has), p. 4 (IV. WORLD MODEL LEARNING), p. 4 (IV. WORLD MODEL LEARNING).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

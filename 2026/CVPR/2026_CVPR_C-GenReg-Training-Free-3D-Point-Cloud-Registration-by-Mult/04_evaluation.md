@@ -134,4 +134,4 @@ PDF body evaluation/result cue (p. 7 (4.2. Method Evaluation), p. 7 (4.2. Method
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Settings), p. 6 (4.1. Experimental Settings), p. 7 (4.2. Method Evaluation), p. 7 (4.2. Method Evaluation), p. 2 (4. We achieve SOTA zero-shot results across indoor RGB-D), metrics p. 6 (4.1. Experimental Settings), p. 7 (4.2. Method Evaluation), p. 8 (4.3. Ablation Studies), p. 7 (4.2. Method Evaluation), p. 4 (Figure/Table caption), p. 4 (Figure/Table caption), baselines p. 6 (4.2. Method Evaluation), p. 7 (4.2. Method Evaluation), p. 6 (4.2. Method Evaluation), p. 7 (4.2. Method Evaluation), p. 8 (Figure/Table caption), results p. 7 (4.2. Method Evaluation), p. 7 (4.2. Method Evaluation), p. 6 (4.2. Method Evaluation), p. 8 (Figure/Table caption), p. 2 (4. We achieve SOTA zero-shot results across indoor RGB-D), p. 6 (4.1. Experimental Settings).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

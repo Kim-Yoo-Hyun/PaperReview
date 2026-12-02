@@ -145,7 +145,7 @@ PDF body evaluation/result cue (p. 8 (4.4. Ablation Study), p. 6 (Figure/Table c
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experiments Setup), p. 6 (4.1. Experiments Setup), p. 7 (4.3. Results on Real-world Robot), p. 5 (4.1. Experiments Setup), p. 5 (4.1. Experiments Setup), p. 7 (4.2. Results on Simulation), metrics p. 6 (Figure/Table caption), p. 6 (4.2. Results on Simulation), p. 7 (4.3. Results on Real-world Robot), p. 8 (4.4. Ablation Study), p. 7 (4.2. Results on Simulation), p. 8 (4.3. Results on Real-world Robot), baselines p. 6 (4.2. Results on Simulation), p. 7 (4.3. Results on Real-world Robot), p. 7 (4.2. Results on Simulation), p. 8 (4.4. Ablation Study), p. 8 (4.3. Results on Real-world Robot), p. 6 (4.1. Experiments Setup), results p. 8 (4.4. Ablation Study), p. 6 (Figure/Table caption), p. 6 (4.2. Results on Simulation), p. 7 (4.2. Results on Simulation), p. 8 (4.3. Results on Real-world Robot), p. 7 (4.3. Results on Real-world Robot).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

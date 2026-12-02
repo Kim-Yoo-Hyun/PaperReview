@@ -73,7 +73,7 @@ safety writing domain maps to observation -> state/world model -> task and motio
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Iyrropucrion), p. 3 (1. Iyrropucrion), p. 1 (Abstract), p. 1 (Abstract), p. 3 (1. Iyrropucrion), interface p. 2 (1. Iyrropucrion), p. 3 (1. Iyrropucrion), p. 1 (Body text (section boundary not confidently recovered)), p. 2 (1. Iyrropucrion), objective p. 4 (C. Decoupled Video and Action Diffusions), p. 4 (C. Decoupled Video and Action Diffusions), p. 5 (C. Decoupled Video and Action Diffusions).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

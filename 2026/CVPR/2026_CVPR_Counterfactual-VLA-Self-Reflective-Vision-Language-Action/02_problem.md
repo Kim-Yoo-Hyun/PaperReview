@@ -72,7 +72,7 @@ safety writing domain maps to observation -> state/world model -> task and motio
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), interface p. 3 (3. Method), p. 1 (1. Introduction), p. 4 (3.3. Rollout-Filter-Label Counterfactual Pipeline), p. 2 (1. Introduction), objective p. 5 (3.4. Implementation Details), p. 5 (3.4. Implementation Details), p. 3 (3.1. Self-Reflective Counterfactual Reasoning).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

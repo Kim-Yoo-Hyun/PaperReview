@@ -823,7 +823,7 @@ def render(rows, meta):
                      f"| {len(group)} | {complete} | {pending} | {outstanding} |")
     lines += ["", "## 이전 감사", "",
               f"- 11월 19일의 파일 진단은 당시 1,227편의 태그 표기, 중복 의심, 발표일 해상도를 점검했다. 비슷한 제목으로 잡힌 GR00T N1.5와 N1.6은 별도 판본으로 유지했다. "
-              f"정식 발표일이 연도 단위인 항목에서 최근 6개월 비중을 확정할 수 없다. [당시 분모·검사 기준]({historic}/research/REGISTRY_AUDIT.md) · [현행 통계](./REGISTRY_STATS.md)",
+              f"정식 발표일이 연도 단위인 항목에서 최근 6개월 비중을 확정할 수 없다. [당시 분모·검사 기준]({historic}/research/REGISTRY_AUDIT.md) · [현행 원장](../work/sources/papers.json)",
               f"- 같은 날 집중 읽기 477편 중 CORE 30편·NEXT 20편의 층화표본에서는 10/50편에서 11개 오류를 고쳤다. "
               f"당시 두 등급 모집단의 가중 추정은 11.7%였다. [50편의 원문·추출법·판정]({historic}/research/SAMPLE_AUDIT.md)",
               f"- 11월 20일 첫 전수 감사의 **교정 전** 발견률은 {first_papers}/{n:,}편({pct(first_papers,n)}), {first_fields}개 필드였다. "

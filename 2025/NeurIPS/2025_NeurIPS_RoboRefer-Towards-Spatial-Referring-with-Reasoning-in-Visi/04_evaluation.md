@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 9 (4 Experiments), p. 8 (Figure/Table caption
 
 - **Evidence anchors reviewed:** datasets p. 8 (4 Experiments), p. 9 (4 Experiments), p. 48 (C Implementation Details and Samples of RefSpatial-Bench), p. 7 (4 Experiments), p. 8 (4 Experiments), p. 9 (4 Experiments), metrics p. 23 (B.1.1 Multi-Stage Image Filtering), p. 8 (4 Experiments), p. 9 (4 Experiments), p. 9 (4 Experiments), p. 23 (Figure/Table caption), p. 10 (4 Experiments), baselines p. 8 (4 Experiments), p. 10 (4 Experiments), p. 8 (Figure/Table caption), p. 9 (4 Experiments), p. 9 (4 Experiments), p. 26 (Figure/Table caption), results p. 9 (4 Experiments), p. 8 (Figure/Table caption), p. 9 (4 Experiments), p. 10 (4 Experiments), p. 8 (4 Experiments), p. 23 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

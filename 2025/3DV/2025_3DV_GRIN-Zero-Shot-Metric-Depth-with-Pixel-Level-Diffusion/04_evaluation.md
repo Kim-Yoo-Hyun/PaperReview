@@ -142,4 +142,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 5 (5.1. Training Datasets), p. 6 (5.1. Training Datasets), p. 6 (5.2. Implementation Details), p. 7 (5.3. Zero-Shot Metric Depth Estimation), p. 8 (5.4. Zero-Shot Relative Depth Estimation), p. 7 (5.3. Zero-Shot Metric Depth Estimation), metrics p. 7 (5.3. Zero-Shot Metric Depth Estimation), p. 8 (5.4. Zero-Shot Relative Depth Estimation), p. 8 (5.4. Zero-Shot Relative Depth Estimation), p. 6 (5.2. Implementation Details), p. 7 (5.2. Implementation Details), p. 3 (Figure/Table caption), baselines p. 7 (5.4. Zero-Shot Relative Depth Estimation), p. 6 (5.1. Training Datasets), p. 7 (5.3. Zero-Shot Metric Depth Estimation), p. 8 (5.5. Fine-Tuning Experiments), p. 8 (5.4. Zero-Shot Relative Depth Estimation), p. 1 (Figure/Table caption), results p. 7 (5.3. Zero-Shot Metric Depth Estimation), p. 7 (5.4. Zero-Shot Relative Depth Estimation), p. 8 (5.5. Fine-Tuning Experiments), p. 8 (5.5. Fine-Tuning Experiments), p. 6 (5.1. Training Datasets), p. 6 (5.1. Training Datasets).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

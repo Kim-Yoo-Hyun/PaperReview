@@ -68,4 +68,4 @@ PDF body contribution framing (p. 3 (5. Facing the mirror and dress), p. 1 (Abst
 
 - **Evidence anchors reviewed:** problem p. 1 (Abstract), p. 1 (Abstract), interface p. 2 (5. Facing the mirror and dress), p. 6 (5. Facing the mirror and dress), p. 6 (5. Facing the mirror and dress), p. 2 (5. Facing the mirror and dress), objective p. 6 (5. Facing the mirror and dress).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

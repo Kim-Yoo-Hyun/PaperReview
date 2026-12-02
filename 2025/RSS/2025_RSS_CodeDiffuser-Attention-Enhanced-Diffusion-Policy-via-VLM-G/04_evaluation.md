@@ -149,7 +149,7 @@ PDF body evaluation/result cue (p. 7 (B. Analysis of Existing Imitation Learning
 
 - **Evidence anchors reviewed:** datasets p. 2 (3) We conduct extensive evaluations of individual modules), p. 5 (IV. EXPERIMENTS), p. 7 (B. Analysis of Existing Imitation Learning Algorithm), p. 5 (IV. EXPERIMENTS), p. 9 (B. Analysis of Existing Imitation Learning Algorithm), p. 9 (B. Analysis of Existing Imitation Learning Algorithm), metrics p. 7 (B. Analysis of Existing Imitation Learning Algorithm), p. 6 (IV. EXPERIMENTS), p. 7 (B. Analysis of Existing Imitation Learning Algorithm), p. 6 (IV. EXPERIMENTS), p. 9 (B. Analysis of Existing Imitation Learning Algorithm), p. 9 (B. Analysis of Existing Imitation Learning Algorithm), baselines p. 9 (B. Analysis of Existing Imitation Learning Algorithm), p. 10 (Figure/Table caption), p. 6 (IV. EXPERIMENTS), p. 6 (IV. EXPERIMENTS), p. 8 (B. Analysis of Existing Imitation Learning Algorithm), p. 8 (B. Analysis of Existing Imitation Learning Algorithm), results p. 7 (B. Analysis of Existing Imitation Learning Algorithm), p. 9 (B. Analysis of Existing Imitation Learning Algorithm), p. 10 (Figure/Table caption), p. 6 (IV. EXPERIMENTS), p. 6 (IV. EXPERIMENTS), p. 7 (B. Analysis of Existing Imitation Learning Algorithm).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

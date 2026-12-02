@@ -146,4 +146,4 @@ PDF body evaluation/result cue (p. 9 (5.4. Visual-centric Ablation), p. 30 (Figu
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.2. Benchmark Results), p. 9 (5.5. Error Analysis), p. 6 (5.1. Experimental Setups), p. 7 (5.2. Benchmark Results), p. 8 (5.4. Visual-centric Ablation), p. 9 (5.5. Error Analysis), metrics p. 6 (5.1. Experimental Setups), p. 7 (5.3. Language-centric Ablation), p. 7 (5.2. Benchmark Results), p. 8 (5.4. Visual-centric Ablation), p. 26 (Figure/Table caption), p. 6 (5.2. Benchmark Results), baselines p. 9 (Figure/Table caption), p. 6 (5.2. Benchmark Results), p. 6 (5.2. Benchmark Results), p. 7 (5.3. Language-centric Ablation), p. 8 (5.4. Visual-centric Ablation), p. 29 (Figure/Table caption), results p. 9 (5.4. Visual-centric Ablation), p. 30 (Figure/Table caption), p. 26 (Figure/Table caption), p. 6 (5.2. Benchmark Results), p. 8 (5.4. Visual-centric Ablation), p. 9 (5.4. Visual-centric Ablation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

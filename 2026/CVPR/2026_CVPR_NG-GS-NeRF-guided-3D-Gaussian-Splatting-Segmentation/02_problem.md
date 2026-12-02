@@ -68,4 +68,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 1 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), interface p. 2 (1. Introduction), p. 5 (4.2. NeRF-GS Joint Optimization), p. 3 (3.1. NeRF), p. 3 (4. Method), objective p. 5 (4.2. NeRF-GS Joint Optimization), p. 6 (4.2. NeRF-GS Joint Optimization), p. 3 (4. Method), p. 5 (4.2. NeRF-GS Joint Optimization), p. 4 (4.1. Edge Gaussian Continuity), p. 4 (4.1. Edge Gaussian Continuity).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

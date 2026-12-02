@@ -139,4 +139,4 @@ PDF body evaluation/result cue (p. 6 (Figure/Table caption), p. 7 (4.4. Ablation
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.2. Dataset and Evaluation Metrics), p. 5 (4.2. Dataset and Evaluation Metrics), p. 6 (4.2. Dataset and Evaluation Metrics), p. 6 (4.3. Quantitative Comparison), p. 7 (4.3. Quantitative Comparison), p. 8 (4.4. Ablation Studies), metrics p. 6 (4.3. Quantitative Comparison), p. 5 (4.2. Dataset and Evaluation Metrics), p. 5 (4.2. Dataset and Evaluation Metrics), p. 7 (4.3. Quantitative Comparison), p. 7 (4.4. Ablation Studies), p. 6 (4.3. Quantitative Comparison), baselines p. 6 (4.3. Quantitative Comparison), p. 8 (4.5. Qualitative Analysis), p. 6 (4.3. Quantitative Comparison), p. 7 (4.4. Ablation Studies), p. 7 (4.4. Ablation Studies), p. 8 (4.4. Ablation Studies), results p. 6 (Figure/Table caption), p. 7 (4.4. Ablation Studies), p. 6 (4.3. Quantitative Comparison), p. 7 (4.4. Ablation Studies), p. 5 (4.2. Dataset and Evaluation Metrics), p. 5 (4.2. Dataset and Evaluation Metrics).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

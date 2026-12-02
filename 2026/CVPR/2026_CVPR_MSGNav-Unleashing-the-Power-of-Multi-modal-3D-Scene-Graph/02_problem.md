@@ -71,4 +71,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 3 (1. Introduction), p. 3 (3.1.1. Problem definition), interface p. 3 (3.1.1. Problem definition), p. 4 (3.1.2. Overview), p. 4 (3.1.2. Overview), p. 7 (4.3.2. Advantage of M3DSG), objective p. 5 (3.3.2. Adaptive Vocabulary Update (AVU)), p. 4 (3.2.2. Incremental Construction of M3DSG), p. 4 (3.2.2. Incremental Construction of M3DSG), p. 5 (3.3.2. Adaptive Vocabulary Update (AVU)), p. 8 (4.3.3. Decision-making for "Last-mile").
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

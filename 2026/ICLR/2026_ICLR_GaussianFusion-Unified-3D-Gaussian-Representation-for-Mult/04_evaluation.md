@@ -140,4 +140,4 @@ nuScenes와 Waymo에서 3D 물체 검출을 비교하고, 검출 지표와 별�
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.1 DATASET), p. 7 (4.1 DATASET), p. 9 (4.1 DATASET), p. 8 (4.1 DATASET), p. 9 (4.1 DATASET), p. 10 (4.1 DATASET), metrics p. 7 (4.1 DATASET), p. 8 (4.1 DATASET), p. 9 (4.1 DATASET), p. 10 (4.1 DATASET), p. 10 (4.1 DATASET), p. 7 (4.1 DATASET), baselines p. 7 (4.1 DATASET), p. 8 (4.1 DATASET), p. 7 (4.1 DATASET), p. 9 (4.1 DATASET), p. 10 (4.1 DATASET), p. 8 (4.1 DATASET), results p. 8 (4.1 DATASET), p. 9 (4.1 DATASET), p. 10 (4.1 DATASET), p. 9 (4.1 DATASET), p. 7 (4.1 DATASET), p. 7 (4.1 DATASET).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

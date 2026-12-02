@@ -122,7 +122,7 @@ PDF body method statement (p. 6 (3.1 BACKGROUND), p. 4 (3 METHOD), p. 4 (3.1 BAC
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

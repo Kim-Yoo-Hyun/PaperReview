@@ -69,4 +69,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 2 (1. Introduction), p. 2 (1. Introduction), p. 6 (4.4. Training & Inference), p. 5 (4.2. Action Tokens), objective p. 5 (4.4. Training & Inference), p. 5 (4.4. Training & Inference), p. 6 (4.4. Training & Inference), p. 6 (4.4. Training & Inference).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -134,4 +134,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Datasets and evaluation metrics), p. 7 (4.1. Datasets and evaluation metrics), p. 8 (4.2. Results), p. 6 (4.1. Datasets and evaluation metrics), p. 7 (4.1. Datasets and evaluation metrics), p. 8 (4.2. Results), metrics p. 6 (4.1. Datasets and evaluation metrics), p. 8 (4.2. Results), p. 7 (4.2. Results), p. 7 (4.2. Results), p. 8 (4.2. Results), p. 2 (Figure/Table caption), baselines p. 7 (4.2. Results), p. 6 (4.1. Datasets and evaluation metrics), p. 7 (4.2. Results), p. 8 (4.2. Results), p. 8 (4.2. Results), p. 2 (Figure/Table caption), results p. 2 (Figure/Table caption), p. 8 (4.2. Results), p. 7 (4.2. Results), p. 6 (Figure/Table caption), p. 6 (4.1. Datasets and evaluation metrics), p. 7 (4.1. Datasets and evaluation metrics).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

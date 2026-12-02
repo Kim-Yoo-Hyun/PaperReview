@@ -120,7 +120,7 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 9 (VII. REAL-WOR
 
 - **Evidence anchors reviewed:** datasets p. 9 (VII. REAL-WORLD IMPLEMENTATION), p. 9 (VII. REAL-WORLD IMPLEMENTATION), p. 7 (VI. SIMULATED EXPERIMENTS & ANALYSIS), metrics p. 7 (Figure/Table caption), p. 2 (Figure/Table caption), p. 7 (VI. SIMULATED EXPERIMENTS & ANALYSIS), p. 9 (VII. REAL-WORLD IMPLEMENTATION), p. 9 (VII. REAL-WORLD IMPLEMENTATION), p. 10 (Figure/Table caption), baselines p. 7 (Figure/Table caption), p. 9 (VII. REAL-WORLD IMPLEMENTATION), p. 9 (Figure/Table caption), results p. 7 (Figure/Table caption), p. 9 (VII. REAL-WORLD IMPLEMENTATION).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

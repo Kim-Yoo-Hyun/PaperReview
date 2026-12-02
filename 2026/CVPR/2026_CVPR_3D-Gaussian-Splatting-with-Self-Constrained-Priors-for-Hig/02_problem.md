@@ -72,4 +72,4 @@ PDF body contribution framing (p. 1 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3. Method), p. 4 (3.3. Loss Functions), p. 3 (3.1. Learning Self-Constrained Priors), p. 1 (1. Introduction), objective p. 3 (3.1. Learning Self-Constrained Priors), p. 4 (3.2. Constraints with a Self-Constrained Prior), p. 3 (3.1. Learning Self-Constrained Priors), p. 4 (3.2. Constraints with a Self-Constrained Prior).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

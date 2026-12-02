@@ -69,4 +69,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), interface p. 6 (4.3. Annotation-free Open World), p. 4 (3.4. Boost Synergy of Diverse 3D-language Sources), p. 6 (4.2. Base-annotated Open World), p. 5 (3.5. Region-aware Point-discriminative Contrastive), objective p. 5 (3.5. Region-aware Point-discriminative Contrastive), p. 4 (3.4. Boost Synergy of Diverse 3D-language Sources), p. 4 (3.3. Benchmark and Analysis on Regional 3D), p. 5 (3.5. Region-aware Point-discriminative Contrastive), p. 7 (4.4. Qualitative Studies).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -73,7 +73,7 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1 INTRODUCTION), p. 3 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), p. 3 (1 INTRODUCTION), p. 4 (1 INTRODUCTION), interface p. 6 (4 METHOD), p. 5 (4 METHOD), p. 5 (4 METHOD), p. 3 (1 INTRODUCTION), objective p. 5 (4 METHOD), p. 5 (4 METHOD), p. 6 (4 METHOD), p. 6 (4 METHOD).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

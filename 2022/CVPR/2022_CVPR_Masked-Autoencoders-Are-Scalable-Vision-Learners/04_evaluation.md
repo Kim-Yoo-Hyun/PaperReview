@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 8 (5. Transfer Learning Experiments), p. 5 (4
 
 - **Evidence anchors reviewed:** datasets p. 4 (4.1. Main Properties), p. 5 (4.1. Main Properties), p. 8 (5. Transfer Learning Experiments), p. 8 (5. Transfer Learning Experiments), p. 4 (4. ImageNet Experiments), p. 7 (4.2. Comparisons with Previous Results), metrics p. 12 (Figure/Table caption), p. 7 (4.2. Comparisons with Previous Results), p. 4 (4. ImageNet Experiments), p. 4 (4. ImageNet Experiments), p. 5 (4.1. Main Properties), p. 5 (4.1. Main Properties), baselines p. 4 (4. ImageNet Experiments), p. 11 (A. Implementation Details), p. 7 (4.2. Comparisons with Previous Results), p. 7 (4.2. Comparisons with Previous Results), p. 8 (5. Transfer Learning Experiments), p. 8 (5. Transfer Learning Experiments), results p. 8 (5. Transfer Learning Experiments), p. 5 (4.1. Main Properties), p. 5 (4.1. Main Properties), p. 6 (4.1. Main Properties), p. 6 (4.1. Main Properties), p. 7 (4.2. Comparisons with Previous Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

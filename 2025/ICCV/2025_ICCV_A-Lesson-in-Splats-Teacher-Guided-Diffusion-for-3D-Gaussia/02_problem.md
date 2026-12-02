@@ -70,4 +70,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 5 (3.3. Cycle Consistency Regularization), p. 2 (1. Introduction), p. 4 (3.1. Decoupling Noised Samples from Supervision), p. 6 (4.3. Image Conditioned Reconstruction), objective p. 5 (3.2. Noisy Teacher Bootstrapping), p. 3 (3. Method), p. 4 (3.1. Decoupling Noised Samples from Supervision), p. 4 (3.1. Decoupling Noised Samples from Supervision), p. 5 (3.3. Cycle Consistency Regularization).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

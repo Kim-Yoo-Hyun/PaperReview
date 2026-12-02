@@ -73,7 +73,7 @@ safety writing domain maps to observation -> state/world model -> task and motio
 
 - **Evidence anchors reviewed:** problem p. 1 (1. INTRODUCTION), p. 1 (1. INTRODUCTION), p. 3 (1. INTRODUCTION), p. 3 (III. PROBLEM FORMULATION), p. 2 (1. INTRODUCTION), interface p. 1 (1. INTRODUCTION), p. 3 (III. PROBLEM FORMULATION), p. 1 (1. INTRODUCTION), p. 3 (III. PROBLEM FORMULATION), objective no optimization/equation sentence selected.
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

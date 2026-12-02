@@ -148,4 +148,4 @@ PDF body evaluation/result cue (p. 16 (VII. REAL-WORLD EXPERIMENTS), p. 10 (VI. 
 
 - **Evidence anchors reviewed:** datasets p. 11 (VI. BENCHMARK RESULTS), p. 14 (VII. REAL-WORLD EXPERIMENTS), p. 14 (VII. REAL-WORLD EXPERIMENTS), p. 16 (VII. REAL-WORLD EXPERIMENTS), p. 10 (VI. BENCHMARK RESULTS), p. 10 (VI. BENCHMARK RESULTS), metrics p. 10 (VI. BENCHMARK RESULTS), p. 16 (VII. REAL-WORLD EXPERIMENTS), p. 10 (VI. BENCHMARK RESULTS), p. 14 (VII. REAL-WORLD EXPERIMENTS), p. 11 (VI. BENCHMARK RESULTS), p. 14 (VII. REAL-WORLD EXPERIMENTS), baselines p. 16 (VII. REAL-WORLD EXPERIMENTS), p. 12 (Figure/Table caption), results p. 16 (VII. REAL-WORLD EXPERIMENTS), p. 10 (VI. BENCHMARK RESULTS), p. 10 (VI. BENCHMARK RESULTS), p. 14 (VII. REAL-WORLD EXPERIMENTS), p. 16 (VII. REAL-WORLD EXPERIMENTS), p. 17 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

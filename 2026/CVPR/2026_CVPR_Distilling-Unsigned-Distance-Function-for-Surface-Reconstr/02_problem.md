@@ -69,4 +69,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), interface p. 2 (1. Introduction), p. 3 (3. Method), p. 3 (3. Method), p. 5 (3.5. Joint Optimization), objective p. 4 (3.3. Band-limited Knowledge Distillation), p. 3 (3. Method), p. 3 (3.2. Learning Patch-based UDF Priors), p. 4 (3.3. Band-limited Knowledge Distillation), p. 5 (3.5. Joint Optimization), p. 5 (3.5. Joint Optimization).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

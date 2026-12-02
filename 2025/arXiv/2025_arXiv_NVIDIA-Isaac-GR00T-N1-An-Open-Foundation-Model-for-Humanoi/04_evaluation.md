@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 15 (4.4. Quantitative Results), p. 15 (4.4. Q
 
 - **Evidence anchors reviewed:** datasets p. 12 (4.1. Simulation Benchmarks), p. 14 (4.2. Real-World Benchmarks), p. 10 (3.2. Synthetic Datasets), p. 17 (4.5. Qualitative Results), p. 9 (3. Pre-Training Datasets), p. 9 (3.1. Real-World Datasets), metrics p. 14 (4.3. Experiment Setup), p. 14 (4.3. Experiment Setup), p. 15 (4.4. Quantitative Results), p. 15 (4.4. Quantitative Results), p. 16 (4.5. Qualitative Results), p. 17 (4.5. Qualitative Results), baselines p. 15 (4.4. Quantitative Results), p. 15 (4.4. Quantitative Results), p. 16 (4.5. Qualitative Results), p. 12 (4.1. Simulation Benchmarks), p. 14 (4.3. Experiment Setup), p. 14 (4.3. Experiment Setup), results p. 15 (4.4. Quantitative Results), p. 15 (4.4. Quantitative Results), p. 14 (4.3. Experiment Setup), p. 16 (4.4. Quantitative Results), p. 14 (4.3. Experiment Setup), p. 16 (4.4. Quantitative Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

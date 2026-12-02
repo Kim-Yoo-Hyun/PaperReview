@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 11 (4 Experiment), p. 10 (4 Experiment), p. 1
 
 - **Evidence anchors reviewed:** datasets p. 40 (C.3 Additional Experimental Results), p. 14 (4 Experiment), p. 37 (C.2 Training Configurations), p. 41 (C.3 Additional Experimental Results), p. 13 (4 Experiment), p. 13 (4 Experiment), metrics p. 11 (4 Experiment), p. 10 (4 Experiment), p. 38 (C.3 Additional Experimental Results), p. 10 (4 Experiment), p. 11 (4 Experiment), p. 32 (C.1 Model Details), baselines p. 13 (4 Experiment), p. 10 (4 Experiment), p. 9 (4 Experiment), p. 10 (4 Experiment), p. 12 (4 Experiment), p. 13 (4 Experiment), results p. 11 (4 Experiment), p. 10 (4 Experiment), p. 12 (4 Experiment), p. 12 (4 Experiment), p. 13 (4 Experiment), p. 10 (4 Experiment).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

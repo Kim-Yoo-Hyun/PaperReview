@@ -138,7 +138,7 @@ PDF body evaluation/result cue (p. 7 (4.2. Evaluation on Robotic Planning), p. 8
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Evaluation on Video Generation), p. 6 (4.1. Evaluation on Video Generation), p. 5 (4. Experiments), p. 7 (4.2. Evaluation on Robotic Planning), p. 7 (4.2. Evaluation on Robotic Planning), p. 8 (4.2. Evaluation on Robotic Planning), metrics p. 7 (4.2. Evaluation on Robotic Planning), p. 8 (4.2. Evaluation on Robotic Planning), p. 8 (4.2. Evaluation on Robotic Planning), p. 6 (4.1. Evaluation on Video Generation), p. 7 (4.1. Evaluation on Video Generation), p. 6 (4.1. Evaluation on Video Generation), baselines p. 7 (4.2. Evaluation on Robotic Planning), p. 5 (Figure/Table caption), p. 6 (4.1. Evaluation on Video Generation), p. 7 (4.1. Evaluation on Video Generation), p. 6 (4.1. Evaluation on Video Generation), results p. 7 (4.2. Evaluation on Robotic Planning), p. 8 (4.2. Evaluation on Robotic Planning), p. 7 (4.1. Evaluation on Video Generation), p. 8 (4.2. Evaluation on Robotic Planning), p. 5 (4. Experiments), p. 5 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -72,7 +72,7 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (1. Introduction), p. 3 (1. Introduction), p. 5 (4.3.1. PRETRAINING EMBODIED DIFFUSION MODELS), p. 8 (5.3. Embodied Action Planning), objective p. 6 (4.3.2. BRIDGING LLM AND GOAL GENERATION).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

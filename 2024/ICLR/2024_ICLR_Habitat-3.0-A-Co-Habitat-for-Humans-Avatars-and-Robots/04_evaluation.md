@@ -152,4 +152,4 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 25 (Figure/Table
 
 - **Evidence anchors reviewed:** datasets p. 16 (A.1 SOCIAL NAVIGATION), p. 17 (A.1 SOCIAL NAVIGATION), p. 18 (A.2 SOCIAL REARRANGEMENT), p. 16 (A.1 SOCIAL NAVIGATION), p. 17 (A.1 SOCIAL NAVIGATION), p. 18 (A.2 SOCIAL REARRANGEMENT), metrics p. 25 (Figure/Table caption), p. 16 (A.1 SOCIAL NAVIGATION), p. 16 (A.1 SOCIAL NAVIGATION), p. 18 (A.2 SOCIAL REARRANGEMENT), p. 7 (Figure/Table caption), p. 17 (A.1 SOCIAL NAVIGATION), baselines p. 17 (Figure/Table caption), p. 18 (A.2 SOCIAL REARRANGEMENT), p. 18 (A.2 SOCIAL REARRANGEMENT), p. 7 (Figure/Table caption), p. 9 (Figure/Table caption), p. 16 (A.1 SOCIAL NAVIGATION), results p. 7 (Figure/Table caption), p. 25 (Figure/Table caption), p. 19 (A.2 SOCIAL REARRANGEMENT), p. 17 (A.1 SOCIAL NAVIGATION), p. 9 (Figure/Table caption), p. 18 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

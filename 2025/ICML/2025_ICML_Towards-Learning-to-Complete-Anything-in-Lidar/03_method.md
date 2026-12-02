@@ -109,7 +109,7 @@ PDF body method statement (p. 5 (3.2. Learning To Complete Objects), p. 4 (3.2. 
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

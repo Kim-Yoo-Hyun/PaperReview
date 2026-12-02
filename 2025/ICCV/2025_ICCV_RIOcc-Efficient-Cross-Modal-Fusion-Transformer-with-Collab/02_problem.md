@@ -70,4 +70,4 @@ PDF body contribution framing (p. 2 (C Vox), p. 2 (C Vox), p. 4 (3.4.2. Semantic
 
 - **Evidence anchors reviewed:** problem p. 2 (C Vox), p. 1 (Abstract), p. 1 (C Vox), p. 4 (3.3. Dual-branch Pooling), p. 4 (3.3. Dual-branch Pooling), interface p. 3 (3.2. Features Extraction), p. 4 (3.3. Dual-branch Pooling), p. 3 (3.1. Overall Architecture), p. 6 (3.7. Loss), objective p. 5 (3.4.2. Semantic Encoder), p. 6 (3.7. Loss), p. 6 (3.7. Loss), p. 4 (3.3. Dual-branch Pooling), p. 4 (3.3. Dual-branch Pooling), p. 5 (3.5. Deformable Dual-Attention).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

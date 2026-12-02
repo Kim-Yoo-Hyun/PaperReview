@@ -64,7 +64,7 @@ mobile_manipulation writing domain maps to observation -> state/world model -> t
 
 - **Evidence anchors reviewed:** problem p. 1 (Abstract), p. 1 (Abstract), interface p. 3 (IV. GOAT METHOD), p. 3 (IV. GOAT METHOD), p. 4 (IV. GOAT METHOD), p. 4 (IV. GOAT METHOD), objective p. 4 (IV. GOAT METHOD).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

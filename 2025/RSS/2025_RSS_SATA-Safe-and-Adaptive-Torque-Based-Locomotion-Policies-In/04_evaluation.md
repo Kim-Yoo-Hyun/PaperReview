@@ -137,4 +137,4 @@ PDF body evaluation/result cue (p. 7 (A. Simulation Experiments), p. 7 (A. Simul
 
 - **Evidence anchors reviewed:** datasets p. 7 (B. Lab Level Experiments), p. 6 (A. Implementation of the Growth Mechanism), p. 7 (A. Simulation Experiments), p. 6 (A. Implementation of the Growth Mechanism), p. 5 (A. Implementation of the Growth Mechanism), metrics p. 7 (A. Simulation Experiments), p. 7 (A. Simulation Experiments), p. 5 (A. Implementation of the Growth Mechanism), p. 6 (A. Implementation of the Growth Mechanism), p. 6 (A. Implementation of the Growth Mechanism), p. 5 (A. Implementation of the Growth Mechanism), baselines p. 7 (B. Lab Level Experiments), p. 7 (A. Simulation Experiments), p. 6 (A. Implementation of the Growth Mechanism), p. 6 (A. Simulation Experiments), results p. 7 (A. Simulation Experiments), p. 7 (A. Simulation Experiments), p. 6 (A. Implementation of the Growth Mechanism), p. 6 (A. Simulation Experiments).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

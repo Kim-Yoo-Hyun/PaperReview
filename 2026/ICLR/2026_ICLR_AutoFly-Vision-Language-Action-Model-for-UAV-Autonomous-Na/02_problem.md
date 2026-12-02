@@ -70,4 +70,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (ABSTRACT), p. 1 (ABSTRACT), interface p. 4 (3 METHOD), p. 17 (A.2.3 DATA COLLECTION ALGORITHM BASED ON RL), p. 1 (1 INTRODUCTION), p. 4 (3 METHOD), objective p. 4 (3 METHOD), p. 17 (A.2.3 DATA COLLECTION ALGORITHM BASED ON RL), p. 21 (A.4.1 BASELINE CONSTRUCTION DETAILS), p. 17 (A.2.3 DATA COLLECTION ALGORITHM BASED ON RL).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

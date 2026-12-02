@@ -67,4 +67,4 @@ PDF body contribution framing (p. 3 (6 Superquadrics), p. 2 (1 Introduction), p.
 
 - **Evidence anchors reviewed:** problem p. 2 (1 Introduction), p. 2 (1 Introduction), interface p. 5 (6 Superquadrics), p. 3 (6 Superquadrics), p. 4 (6 Superquadrics), p. 5 (6 Superquadrics), objective p. 3 (6 Superquadrics), p. 5 (6 Superquadrics), p. 6 (6 Superquadrics), p. 5 (6 Superquadrics), p. 6 (6 Superquadrics).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

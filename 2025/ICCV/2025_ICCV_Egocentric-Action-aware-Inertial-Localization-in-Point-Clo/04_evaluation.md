@@ -147,4 +147,4 @@ PDF body evaluation/result cue (p. 6 (Figure/Table caption), p. 8 (5.4. Ablation
 
 - **Evidence anchors reviewed:** datasets p. 5 (5.1. Experimental Setup), p. 5 (5.1. Experimental Setup), p. 7 (5.4. Ablation Studies), p. 6 (5.2. Inertial Localization Results), p. 8 (5.4. Ablation Studies), p. 7 (5.4. Ablation Studies), metrics p. 6 (5.2. Inertial Localization Results), p. 5 (5.1. Experimental Setup), p. 5 (5.1. Experimental Setup), p. 6 (5.2. Inertial Localization Results), p. 7 (5.3. Inertial Action Recognition Results), p. 7 (5.4. Ablation Studies), baselines p. 5 (5.2. Inertial Localization Results), p. 6 (5.2. Inertial Localization Results), p. 6 (5.3. Inertial Action Recognition Results), p. 1 (Figure/Table caption), p. 7 (5.4. Ablation Studies), p. 7 (5.4. Ablation Studies), results p. 6 (Figure/Table caption), p. 8 (5.4. Ablation Studies), p. 8 (5.4. Ablation Studies), p. 5 (5.1. Experimental Setup), p. 6 (5.2. Inertial Localization Results), p. 7 (5.4. Ablation Studies).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

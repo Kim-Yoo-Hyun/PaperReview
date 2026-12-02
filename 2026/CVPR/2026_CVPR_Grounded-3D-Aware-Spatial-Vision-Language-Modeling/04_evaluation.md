@@ -137,4 +137,4 @@ PDF body evaluation/result cue (p. 6 (3.2. 3D Object Detection), p. 6 (3.3. Visu
 
 - **Evidence anchors reviewed:** datasets p. 7 (3.5. Analysis and Ablation Study), p. 6 (3.2. 3D Object Detection), p. 7 (3.5. Analysis and Ablation Study), p. 6 (3. Experiments), p. 8 (3.5. Analysis and Ablation Study), p. 8 (3.5. Analysis and Ablation Study), metrics p. 6 (3.2. 3D Object Detection), p. 7 (3.4. Implicit Grounding CoT), p. 8 (3.5. Analysis and Ablation Study), p. 6 (3.2. 3D Object Detection), p. 7 (3.4. Implicit Grounding CoT), p. 8 (3.5. Analysis and Ablation Study), baselines p. 6 (3.2. 3D Object Detection), p. 6 (3.2. 3D Object Detection), p. 7 (3.5. Analysis and Ablation Study), p. 5 (Figure/Table caption), p. 7 (3.5. Analysis and Ablation Study), p. 8 (3.5. Analysis and Ablation Study), results p. 6 (3.2. 3D Object Detection), p. 6 (3.3. Visual Question Answering), p. 7 (3.4. Implicit Grounding CoT), p. 7 (3.4. Implicit Grounding CoT), p. 8 (3.5. Analysis and Ablation Study), p. 5 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

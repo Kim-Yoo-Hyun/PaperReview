@@ -70,4 +70,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), interface p. 4 (4.1. Structure-Enhanced Photorealistic Mapping), p. 2 (1. Introduction), p. 4 (2.1 Test on the right half of each), p. 5 (4.2. Appearance-from-Motion Embedding), objective p. 3 (3.2. Localization and Geometry Mapping), p. 4 (4. SEGS-SLAM), p. 5 (4.4. Losses Design), p. 5 (4.3. Frequency Pyramid Regularization).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -67,4 +67,4 @@ benchmark writing domain maps to observation -> state/world model -> task and mo
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), interface p. 4 (4. Embodied Perceptron), p. 1 (1. Introduction), p. 1 (Abstract), p. 4 (3.1. Data Collection & Processing), objective p. 6 (4.2. Sparse & Dense Decoder), p. 5 (4. Embodied Perceptron), p. 5 (4.1. Multi-Modal 3D Encoder), p. 6 (4.2. Sparse & Dense Decoder), p. 4 (3.2. Annotation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

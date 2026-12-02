@@ -71,4 +71,4 @@ PDF body contribution framing (p. 1 (1. Introduction), p. 3 (3. Preliminaries), 
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 3 (3. Preliminaries), p. 2 (1. Introduction), interface p. 3 (3. Preliminaries), p. 3 (3. Preliminaries), p. 4 (4. CenterPoint), p. 4 (4.1. Two-Stage CenterPoint), objective p. 4 (4. CenterPoint), p. 3 (3. Preliminaries), p. 4 (4. CenterPoint), p. 5 (4.1. Two-Stage CenterPoint), p. 3 (4. CenterPoint).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

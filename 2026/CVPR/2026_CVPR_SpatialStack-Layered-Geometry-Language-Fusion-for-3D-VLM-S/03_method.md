@@ -105,7 +105,7 @@ PDF body method statement (p. 8 (Model), p. 8 (Model)): 4, our two versions of S
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

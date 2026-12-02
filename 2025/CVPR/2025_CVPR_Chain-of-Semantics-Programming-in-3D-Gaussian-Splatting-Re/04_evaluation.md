@@ -139,4 +139,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Datasets), p. 7 (4.4. Ablation study), p. 7 (4.4. Ablation study), p. 5 (4.3. Comparison to Prior Works), p. 6 (4.4. Ablation study), p. 6 (4.4. Ablation study), metrics p. 7 (4.4. Ablation study), p. 6 (4.4. Ablation study), p. 7 (4.4. Ablation study), p. 5 (4.3. Comparison to Prior Works), p. 8 (4.4. Ablation study), p. 1 (Figure/Table caption), baselines p. 5 (4.3. Comparison to Prior Works), p. 5 (4.3. Comparison to Prior Works), p. 7 (4.4. Ablation study), p. 6 (4.4. Ablation study), p. 6 (4.4. Ablation study), p. 8 (4.5. Qualitative results), results p. 7 (4.4. Ablation study), p. 5 (4.3. Comparison to Prior Works), p. 5 (4.3. Comparison to Prior Works), p. 6 (4.4. Ablation study), p. 7 (4.4. Ablation study), p. 8 (4.4. Ablation study).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

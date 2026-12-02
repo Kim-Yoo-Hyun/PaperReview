@@ -153,7 +153,7 @@ PDF body evaluation/result cue (p. 9 (B. Implementation Details), p. 10 (B. Impl
 
 - **Evidence anchors reviewed:** datasets p. 2 (4) Rich real-world experiments demonstrated the versatility), p. 2 (4) Rich real-world experiments demonstrated the versatility), p. 10 (B. Implementation Details), p. 10 (B. Implementation Details), p. 9 (B. Implementation Details), p. 11 (B. Implementation Details), metrics p. 10 (B. Implementation Details), p. 11 (B. Implementation Details), p. 10 (B. Implementation Details), p. 8 (A. Experimental Setup), p. 9 (B. Implementation Details), p. 8 (A. Experimental Setup), baselines p. 8 (B. Implementation Details), p. 7 (A. Experimental Setup), p. 7 (A. Experimental Setup), p. 8 (B. Implementation Details), p. 9 (B. Implementation Details), p. 9 (B. Implementation Details), results p. 9 (B. Implementation Details), p. 10 (B. Implementation Details), p. 10 (B. Implementation Details), p. 2 (4) Rich real-world experiments demonstrated the versatility), p. 8 (B. Implementation Details), p. 8 (B. Implementation Details).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -137,4 +137,4 @@ PDF body evaluation/result cue (p. 7 (4.2. Results), p. 7 (4.2. Results), p. 6 (
 
 - **Evidence anchors reviewed:** datasets p. 4 (3.2.2. SpatialVQA for Evaluation), p. 4 (3.2.2. SpatialVQA for Evaluation), p. 7 (4.2. Results), p. 7 (4.1. Experimental setup), metrics p. 4 (3.2.2. SpatialVQA for Evaluation), p. 4 (3.2.2. SpatialVQA for Evaluation), p. 7 (4.2. Results), p. 7 (4.2. Results), p. 8 (Figure/Table caption), p. 8 (Figure/Table caption), baselines p. 7 (4.2. Results), p. 7 (4.2. Results), p. 5 (Figure/Table caption), p. 8 (Figure/Table caption), p. 6 (Figure/Table caption), p. 5 (Figure/Table caption), results p. 7 (4.2. Results), p. 7 (4.2. Results), p. 6 (Figure/Table caption), p. 6 (Figure/Table caption), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

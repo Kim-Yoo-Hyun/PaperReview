@@ -73,4 +73,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 3 (2.3. Equivariance), p. 2 (1. Introduction), interface p. 3 (2.3. Equivariance), p. 4 (3.1. Aligned Latent Space), p. 2 (2.2. Diffusion Models), p. 3 (2.2. Diffusion Models), objective p. 4 (3.1. Aligned Latent Space), p. 3 (2.2. Diffusion Models), p. 3 (2.2. Diffusion Models), p. 4 (3. Method), p. 5 (3.2. Non-Equivariant Latent Diffusion Model), p. 5 (3.1. Aligned Latent Space).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

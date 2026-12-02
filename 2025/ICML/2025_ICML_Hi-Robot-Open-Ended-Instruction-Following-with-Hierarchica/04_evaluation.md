@@ -138,4 +138,4 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 9 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 8 (5.2. Metrics and Evaluation Protocol), p. 8 (5.2. Metrics and Evaluation Protocol), p. 5 (5. Experiments), p. 7 (5.2. Metrics and Evaluation Protocol), p. 7 (5.2. Metrics and Evaluation Protocol), metrics p. 7 (5.2. Metrics and Evaluation Protocol), p. 8 (5.3. Core Results), p. 8 (5.2. Metrics and Evaluation Protocol), p. 9 (Figure/Table caption), p. 9 (Figure/Table caption), p. 7 (Figure/Table caption), baselines p. 8 (5.3. Core Results), p. 8 (Figure/Table caption), p. 7 (Figure/Table caption), p. 9 (Figure/Table caption), p. 2 (Figure/Table caption), p. 9 (Figure/Table caption), results p. 7 (Figure/Table caption), p. 9 (Figure/Table caption), p. 7 (5.2. Metrics and Evaluation Protocol), p. 8 (5.3. Core Results), p. 8 (5.3. Core Results), p. 9 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

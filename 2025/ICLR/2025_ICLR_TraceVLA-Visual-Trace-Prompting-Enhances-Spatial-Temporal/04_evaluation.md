@@ -156,4 +156,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 7 (4 EXPERIMENT), p. 5 (4 EXPERIMENT), p. 5 (4 EXPERIMENT), p. 6 (4 EXPERIMENT), p. 7 (4 EXPERIMENT), p. 9 (4 EXPERIMENT), metrics p. 6 (4 EXPERIMENT), p. 8 (4 EXPERIMENT), p. 17 (Figure/Table caption), p. 6 (4 EXPERIMENT), p. 8 (4 EXPERIMENT), p. 9 (4 EXPERIMENT), baselines p. 6 (4 EXPERIMENT), p. 7 (4 EXPERIMENT), p. 7 (Figure/Table caption), p. 5 (4 EXPERIMENT), p. 8 (4 EXPERIMENT), p. 8 (4 EXPERIMENT), results p. 6 (4 EXPERIMENT), p. 7 (4 EXPERIMENT), p. 9 (4 EXPERIMENT), p. 6 (4 EXPERIMENT), p. 8 (4 EXPERIMENT), p. 17 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

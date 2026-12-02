@@ -134,4 +134,4 @@ PDF body evaluation/result cue (p. 5 (3.3. Benchmark), p. 6 (3.3. Benchmark), p.
 
 - **Evidence anchors reviewed:** datasets p. 6 (3.4. Dataset Construction), p. 5 (3.3. Benchmark), p. 5 (3.3. Benchmark), p. 6 (3.4. Dataset Construction), metrics p. 6 (3.3. Benchmark), p. 5 (3.3. Benchmark), p. 6 (Figure/Table caption), p. 5 (3.3. Benchmark), p. 8 (Figure/Table caption), p. 4 (3.3. Benchmark), baselines p. 6 (3.3. Benchmark), p. 3 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 5 (3.3. Benchmark), p. 6 (3.3. Benchmark), p. 6 (3.4. Dataset Construction), p. 5 (3.3. Benchmark), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

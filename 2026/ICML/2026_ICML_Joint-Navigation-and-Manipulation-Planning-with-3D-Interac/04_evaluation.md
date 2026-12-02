@@ -145,4 +145,4 @@ PDF body evaluation/result cue (p. 7 (5.2. Evaluation Results), p. 9 (Figure/Tab
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.1. Experimental Setup), p. 7 (5.1. Experimental Setup), p. 8 (5.2. Evaluation Results), p. 8 (5.3. Real-world Evaluation), p. 9 (5.3. Real-world Evaluation), p. 9 (5.3. Real-world Evaluation), metrics p. 7 (5.2. Evaluation Results), p. 9 (5.3. Real-world Evaluation), p. 6 (5.1. Experimental Setup), p. 6 (5.1. Experimental Setup), p. 9 (5.4. Comparison with SOTA Methods), p. 8 (5.2. Evaluation Results), baselines p. 9 (5.3. Real-world Evaluation), p. 8 (5.2. Evaluation Results), p. 9 (5.4. Comparison with SOTA Methods), p. 7 (5.2. Evaluation Results), p. 6 (5.1. Experimental Setup), p. 7 (5.2. Evaluation Results), results p. 7 (5.2. Evaluation Results), p. 9 (Figure/Table caption), p. 9 (5.4. Comparison with SOTA Methods), p. 8 (5.3. Real-world Evaluation), p. 7 (5.2. Evaluation Results), p. 8 (5.2. Evaluation Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -140,7 +140,7 @@ PDF body evaluation/result cue (p. 5 (4.2. Contact-rich Task Evaluation), p. 6 (
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.2. Contact-rich Task Evaluation), p. 6 (4.2. Contact-rich Task Evaluation), p. 5 (4.1. Setup), p. 5 (4.1. Setup), metrics p. 6 (4.2. Contact-rich Task Evaluation), p. 6 (4.2. Contact-rich Task Evaluation), p. 5 (4.1. Setup), p. 4 (Figure/Table caption), p. 1 (Figure/Table caption), p. 3 (Figure/Table caption), baselines p. 6 (4.2. Contact-rich Task Evaluation), p. 6 (4.2. Contact-rich Task Evaluation), p. 5 (4.2. Contact-rich Task Evaluation), p. 5 (4.2. Contact-rich Task Evaluation), p. 4 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 5 (4.2. Contact-rich Task Evaluation), p. 6 (4.2. Contact-rich Task Evaluation), p. 6 (4.2. Contact-rich Task Evaluation), p. 1 (Figure/Table caption), p. 4 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

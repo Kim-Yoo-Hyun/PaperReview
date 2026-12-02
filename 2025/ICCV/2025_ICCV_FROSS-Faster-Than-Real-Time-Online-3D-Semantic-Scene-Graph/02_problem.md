@@ -66,4 +66,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (Body text (section not recovered)), p. 1 (6. Detailed Evaluation Metric), interface p. 1 (Body text (section not recovered)), p. 2 (8. Statistics of the ReplicaSSG Dataset), objective p. 3 (8. Statistics of the ReplicaSSG Dataset).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

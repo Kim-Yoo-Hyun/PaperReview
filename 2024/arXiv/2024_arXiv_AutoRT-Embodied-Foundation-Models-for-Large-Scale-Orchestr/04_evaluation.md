@@ -151,7 +151,7 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 9 (3. Place the 
 
 - **Evidence anchors reviewed:** datasets p. 9 (3. Place the napkin onto), p. 10 (3. Place the napkin onto), p. 10 (3. Place the napkin onto), p. 8 (3. Place the napkin onto), p. 8 (3. Place the napkin onto), p. 9 (3. Place the napkin onto), metrics p. 7 (Figure/Table caption), p. 9 (3. Place the napkin onto), p. 10 (3. Place the napkin onto), p. 8 (Figure/Table caption), p. 4 (Figure/Table caption), p. 8 (3. Place the napkin onto), baselines p. 26 (Figure/Table caption), p. 10 (3. Place the napkin onto), p. 8 (3. Place the napkin onto), p. 8 (Figure/Table caption), p. 9 (3. Place the napkin onto), p. 9 (3. Place the napkin onto), results p. 7 (Figure/Table caption), p. 9 (3. Place the napkin onto), p. 10 (3. Place the napkin onto), p. 8 (3. Place the napkin onto), p. 8 (3. Place the napkin onto), p. 9 (3. Place the napkin onto).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

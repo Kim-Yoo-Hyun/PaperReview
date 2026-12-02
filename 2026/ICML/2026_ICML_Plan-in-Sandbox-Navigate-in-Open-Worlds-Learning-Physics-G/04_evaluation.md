@@ -148,4 +148,4 @@ A-EQA는 탐색 후 에이전트가 작성한 답을 평가한다. 논문은 이
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Settings), p. 6 (4.1. Experimental Settings), p. 7 (4.3. Analysis on Sandbox Data), p. 7 (4.3. Analysis on Sandbox Data), p. 8 (4.5. Analysis and Ablation), p. 8 (4.5. Analysis and Ablation), metrics p. 6 (4.1. Experimental Settings), p. 6 (4.1. Experimental Settings), p. 7 (4.3. Analysis on Sandbox Data), p. 8 (4.4. Analysis on Evolution), p. 8 (4.4. Analysis on Evolution), p. 7 (4.4. Analysis on Evolution), baselines p. 6 (4.2. Main Navigation Results), p. 6 (4.2. Main Navigation Results), p. 8 (4.5. Analysis and Ablation), p. 7 (4.3. Analysis on Sandbox Data), p. 7 (4.2. Main Navigation Results), p. 8 (4.5. Analysis and Ablation), results p. 6 (4.2. Main Navigation Results), p. 8 (4.5. Analysis and Ablation), p. 6 (4.1. Experimental Settings), p. 7 (4.3. Analysis on Sandbox Data), p. 7 (4.3. Analysis on Sandbox Data), p. 8 (4.4. Analysis on Evolution).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

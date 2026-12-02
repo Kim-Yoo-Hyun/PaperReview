@@ -133,4 +133,4 @@ PDF body evaluation/result cue (p. 7 (4.3. Ablation and Analysis), p. 6 (4.1. Tr
 
 - **Evidence anchors reviewed:** datasets p. 8 (4.4. Real-world Evaluation), p. 6 (4.1. Training Details), p. 8 (4.4. Real-world Evaluation), p. 6 (4.1. Training Details), p. 7 (4.3. Ablation and Analysis), p. 7 (4.3. Ablation and Analysis), metrics p. 6 (4.1. Training Details), p. 7 (4.2. Quantitative Comparison), p. 7 (4.3. Ablation and Analysis), p. 6 (4.2. Quantitative Comparison), p. 1 (Figure/Table caption), p. 8 (4.4. Real-world Evaluation), baselines p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 6 (4.2. Quantitative Comparison), p. 6 (4.2. Quantitative Comparison), p. 7 (4.3. Ablation and Analysis), results p. 7 (4.3. Ablation and Analysis), p. 6 (4.1. Training Details), p. 6 (4.1. Training Details), p. 7 (4.2. Quantitative Comparison), p. 8 (4.4. Real-world Evaluation), p. 8 (4.4. Real-world Evaluation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -132,4 +132,4 @@
 
 - **Evidence anchors reviewed:** datasets 본문 anchor 없음, metrics p. 16 (Figure/Table caption), p. 18 (Figure/Table caption), p. 7 (Figure/Table caption), p. 14 (A.2 Reward Function and Termination Condition), p. 15 (Figure/Table caption), p. 13 (A.2 Reward Function and Termination Condition), baselines p. 7 (Figure/Table caption), p. 2 (Figure/Table caption), p. 7 (Figure/Table caption), p. 17 (Figure/Table caption), p. 19 (Figure/Table caption), results p. 18 (Figure/Table caption), p. 7 (Figure/Table caption), p. 2 (Figure/Table caption), p. 7 (Figure/Table caption), p. 16 (Figure/Table caption), p. 17 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

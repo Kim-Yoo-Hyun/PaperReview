@@ -148,7 +148,7 @@ PDF body evaluation/result cue (p. 24 (Figure/Table caption), p. 6 (5 Experiment
 
 - **Evidence anchors reviewed:** datasets p. 6 (5 Experiments), p. 7 (5 Experiments), p. 6 (5 Experiments), p. 7 (5 Experiments), metrics p. 6 (5 Experiments), p. 8 (Figure/Table caption), p. 19 (Figure/Table caption), p. 6 (5 Experiments), p. 19 (Figure/Table caption), p. 7 (5 Experiments), baselines p. 6 (5 Experiments), p. 6 (5 Experiments), p. 24 (Figure/Table caption), p. 7 (5 Experiments), p. 7 (5 Experiments), p. 8 (Figure/Table caption), results p. 24 (Figure/Table caption), p. 6 (5 Experiments), p. 6 (5 Experiments), p. 7 (5 Experiments), p. 8 (Figure/Table caption), p. 7 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

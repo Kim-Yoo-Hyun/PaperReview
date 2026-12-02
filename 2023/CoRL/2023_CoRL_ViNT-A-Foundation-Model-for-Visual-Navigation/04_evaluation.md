@@ -149,7 +149,7 @@ PDF body evaluation/result cue (p. 6 (Figure/Table caption), p. 9 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 20 (B.4 Fine-tuning ViNT), p. 21 (B.4 Fine-tuning ViNT), p. 20 (B.4 Fine-tuning ViNT), p. 18 (B.2 Subgoal Diffusion), p. 21 (B.4 Fine-tuning ViNT), metrics p. 8 (Figure/Table caption), p. 4 (Figure/Table caption), p. 11 (Figure/Table caption), p. 3 (Figure/Table caption), p. 6 (Figure/Table caption), p. 17 (Figure/Table caption), baselines p. 7 (Figure/Table caption), p. 25 (Figure/Table caption), p. 9 (Figure/Table caption), p. 8 (Figure/Table caption), p. 11 (Figure/Table caption), p. 20 (B.4 Fine-tuning ViNT), results p. 6 (Figure/Table caption), p. 9 (Figure/Table caption), p. 8 (Figure/Table caption), p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), p. 4 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

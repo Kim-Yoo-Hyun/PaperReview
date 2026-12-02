@@ -119,7 +119,7 @@ Octo는 Open X-Embodiment의 로봇 궤적 약 80만 개로 사전학습한 Tran
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

@@ -73,7 +73,7 @@ il writing domain maps to observation -> state/world model -> task and motion de
 
 - **Evidence anchors reviewed:** problem p. 2 (Abstract), p. 2 (Abstract), p. 1 (Abstract), p. 1 (Abstract), p. 3 (Abstract), interface p. 3 (Abstract), p. 3 (Abstract), p. 4 (Abstract), p. 4 (Abstract), objective p. 1 (Abstract), p. 4 (Abstract), p. 4 (Abstract), p. 1 (Abstract), p. 2 (Abstract), p. 2 (Abstract).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

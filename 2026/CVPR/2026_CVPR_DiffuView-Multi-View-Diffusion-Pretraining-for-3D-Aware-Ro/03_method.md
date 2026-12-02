@@ -110,7 +110,7 @@ PDF body method statement (p. 4 (3.2. Policy Learning), p. 5 (3.2. Policy Learni
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

@@ -141,4 +141,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 4 (4. Formulating 3D Gaussians as 2D Atlas), p. 3 (3. GaussianVerse), p. 3 (3. GaussianVerse), p. 4 (3. GaussianVerse), p. 5 (4. Formulating 3D Gaussians as 2D Atlas), p. 5 (4. Formulating 3D Gaussians as 2D Atlas), metrics p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 8 (Figure/Table caption), p. 3 (3. GaussianVerse), p. 5 (5. 2D Diffusion for 3D Gaussian Generation), baselines p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), p. 3 (3. GaussianVerse), p. 4 (3. GaussianVerse), p. 6 (Figure/Table caption), results p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 1 (Figure/Table caption), p. 4 (3. GaussianVerse), p. 5 (4. Formulating 3D Gaussians as 2D Atlas).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

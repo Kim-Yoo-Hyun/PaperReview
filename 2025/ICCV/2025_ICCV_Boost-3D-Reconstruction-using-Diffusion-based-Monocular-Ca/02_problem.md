@@ -70,4 +70,4 @@ PDF body contribution framing (p. 2 (6.3. More implementation details and discus
 
 - **Evidence anchors reviewed:** problem p. 2 (7.3. Metrologie), p. 1 (6.3. More implementation details and discussions), interface p. 2 (6.3. More implementation details and discussions), p. 1 (6.2. Metric depth prediction), p. 2 (6.3. More implementation details and discussions), p. 1 (6.2. Metric depth prediction), objective p. 2 (6.3. More implementation details and discussions).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

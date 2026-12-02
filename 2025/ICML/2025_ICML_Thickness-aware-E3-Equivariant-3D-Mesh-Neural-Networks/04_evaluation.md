@@ -142,4 +142,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.1. Dataset Description), p. 6 (5.1. Dataset Description), p. 7 (5.3. Evaluation Settings), p. 8 (5.4.3. EVALUATION UNDER DYNAMIC SETTING), p. 7 (5.4.1. MAIN RESULTS), p. 8 (5.4.2. IMPACT OF THICKNESS-AWARE FRAMEWORK), metrics p. 7 (5.4.1. MAIN RESULTS), p. 7 (5.4.1. MAIN RESULTS), p. 8 (5.4.1. MAIN RESULTS), p. 14 (Figure/Table caption), p. 8 (5.4.1. MAIN RESULTS), p. 12 (Figure/Table caption), baselines p. 8 (5.4.2. IMPACT OF THICKNESS-AWARE FRAMEWORK), p. 8 (5.4.1. MAIN RESULTS), p. 6 (5.2. Baselines), p. 7 (5.4.1. MAIN RESULTS), p. 7 (5.4.1. MAIN RESULTS), p. 13 (Figure/Table caption), results p. 7 (5.4.1. MAIN RESULTS), p. 7 (5.4.1. MAIN RESULTS), p. 8 (5.4.2. IMPACT OF THICKNESS-AWARE FRAMEWORK), p. 14 (Figure/Table caption), p. 13 (Figure/Table caption), p. 8 (5.4.2. IMPACT OF THICKNESS-AWARE FRAMEWORK).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

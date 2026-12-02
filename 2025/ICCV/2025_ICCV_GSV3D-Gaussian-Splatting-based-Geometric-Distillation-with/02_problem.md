@@ -72,4 +72,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 5 (3.4.1. Training Gaussian Splatting Decoder), p. 4 (3.2. Multi-view Diffusion Model for 3D Generation), p. 5 (3.4.1. Training Gaussian Splatting Decoder), p. 2 (1. Introduction), objective p. 3 (3.1. Overview), p. 3 (3.1. Overview), p. 4 (3.3. Gaussian Splatting Decoder), p. 5 (3.4.2. Geometric Distillation Process for GSV3D), p. 5 (3.4.2. Geometric Distillation Process for GSV3D), p. 6 (3.4.2. Geometric Distillation Process for GSV3D).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

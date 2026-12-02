@@ -72,7 +72,7 @@ tactile writing domain maps to observation -> state/world model -> task and moti
 
 - **Evidence anchors reviewed:** problem p. 4 (IV. PROBLEM STATEMENT), p. 4 (IV. PROBLEM STATEMENT), p. 5 (IV. PROBLEM STATEMENT), p. 5 (IV. PROBLEM STATEMENT), interface p. 5 (V. POLICY LEARNING FOR PAPER-PICKING), p. 9 (B. Depth Reconstruction of VBTS), p. 7 (A. Implementation Details), p. 6 (B. PP-Tac Policy), objective p. 7 (B. Depth Reconstruction of VBTS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

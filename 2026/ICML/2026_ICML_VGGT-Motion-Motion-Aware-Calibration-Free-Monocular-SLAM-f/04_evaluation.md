@@ -144,4 +144,4 @@ PDF body evaluation/result cue (p. 8 (4.5. Ablation Studies), p. 6 (4.3. Zero-Sh
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 7 (4.4. Efficiency), p. 7 (4.4. Efficiency), p. 8 (4.5. Ablation Studies), p. 8 (4.5. Ablation Studies), metrics p. 19 (Figure/Table caption), p. 8 (4.5. Ablation Studies), p. 16 (Figure/Table caption), p. 17 (Figure/Table caption), p. 6 (4.1. Experimental Setup), p. 7 (4.4. Efficiency), baselines p. 7 (4.4. Efficiency), p. 8 (4.5. Ablation Studies), p. 16 (Figure/Table caption), p. 6 (4.1. Experimental Setup), p. 8 (4.5. Ablation Studies), p. 6 (4.2. Comparison on Standard Benchmarks), results p. 8 (4.5. Ablation Studies), p. 6 (4.3. Zero-Shot Generalization & Scalability), p. 7 (4.4. Efficiency), p. 8 (4.5. Ablation Studies), p. 6 (4.2. Comparison on Standard Benchmarks), p. 7 (4.4. Efficiency).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

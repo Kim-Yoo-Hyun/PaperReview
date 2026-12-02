@@ -140,4 +140,4 @@ ScanObjectNN 등에서 분류 성능과 갱신 파라미터 수를 함께 비교
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Settings), p. 8 (4.3. Ablation Study), p. 6 (4.1. Experimental Settings), p. 8 (4.3. Ablation Study), p. 7 (4.1. Experimental Settings), p. 7 (4.1. Experimental Settings), metrics p. 7 (4.1. Experimental Settings), p. 7 (4.2. Quantitative Analysis), p. 8 (4.3. Ablation Study), p. 8 (4.3. Ablation Study), p. 13 (Figure/Table caption), p. 1 (Figure/Table caption), baselines p. 7 (4.2. Quantitative Analysis), p. 6 (4. Experiments), p. 6 (4. Experiments), p. 7 (4.1. Experimental Settings), p. 8 (4.3. Ablation Study), p. 8 (4.3. Ablation Study), results p. 7 (4.2. Quantitative Analysis), p. 7 (4.2. Quantitative Analysis), p. 8 (4.3. Ablation Study), p. 13 (Figure/Table caption), p. 6 (4. Experiments), p. 8 (4.3. Ablation Study).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

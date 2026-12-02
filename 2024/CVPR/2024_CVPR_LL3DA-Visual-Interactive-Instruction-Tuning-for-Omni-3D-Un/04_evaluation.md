@@ -137,4 +137,4 @@ PDF body evaluation/result cue (p. 5 (5.2. Comparison with SoTA Specialists), p.
 
 - **Evidence anchors reviewed:** datasets p. 5 (5. Experiments), p. 5 (5.2. Comparison with SoTA Specialists), p. 7 (5.3. Ablation Studies), p. 6 (5.3. Ablation Studies), p. 6 (5.3. Ablation Studies), p. 7 (5.3. Ablation Studies), metrics p. 5 (5.2. Comparison with SoTA Specialists), p. 17 (Figure/Table caption), p. 5 (5.2. Comparison with SoTA Specialists), p. 17 (Figure/Table caption), p. 6 (5.3. Ablation Studies), p. 6 (5.3. Ablation Studies), baselines p. 7 (5.3. Ablation Studies), p. 5 (5.2. Comparison with SoTA Specialists), p. 5 (5.2. Comparison with SoTA Specialists), p. 6 (5.3. Ablation Studies), p. 7 (5.3. Ablation Studies), p. 6 (5.3. Ablation Studies), results p. 5 (5.2. Comparison with SoTA Specialists), p. 7 (5.3. Ablation Studies), p. 6 (5.3. Ablation Studies), p. 7 (5.3. Ablation Studies), p. 3 (Figure/Table caption), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -68,4 +68,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 4 (3.2. Overall Framework), p. 4 (3.3. Gaussian Initialization with 3D Diffusion), p. 5 (3.3. Gaussian Initialization with 3D Diffusion), p. 3 (3.1. Preliminaries), objective p. 3 (3.1. Preliminaries), p. 3 (3.1. Preliminaries), p. 5 (3.4. Optimization with the 2D Diffusion Model), p. 5 (3.4. Optimization with the 2D Diffusion Model).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

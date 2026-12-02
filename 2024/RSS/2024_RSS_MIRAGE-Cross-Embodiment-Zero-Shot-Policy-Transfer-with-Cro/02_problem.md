@@ -72,7 +72,7 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 2 (I. INTRODUCTION), p. 4 (4) We assume that the background and lighting conditions), p. 3 (III. PROBLEM STATEMENT), p. 3 (III. PROBLEM STATEMENT), interface p. 4 (4) We assume that the background and lighting conditions), p. 4 (4) We assume that the background and lighting conditions), p. 3 (III. PROBLEM STATEMENT), p. 7 (2) Can Mirage successfully zero-shot transfer trained vision), objective no optimization/equation sentence selected.
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -154,4 +154,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 7 (5 EXPERIMENTS), p. 7 (5 EXPERIMENTS), p. 8 (5 EXPERIMENTS), p. 10 (5 EXPERIMENTS), p. 8 (5 EXPERIMENTS), p. 18 (A.3.2 REAL-WORLD ALOHA ROBOT EVALUATION DETAILS), metrics p. 18 (A.3.2 REAL-WORLD ALOHA ROBOT EVALUATION DETAILS), p. 9 (5 EXPERIMENTS), p. 19 (Figure/Table caption), p. 8 (5 EXPERIMENTS), p. 7 (5 EXPERIMENTS), p. 7 (5 EXPERIMENTS), baselines p. 8 (5 EXPERIMENTS), p. 8 (Figure/Table caption), p. 7 (5 EXPERIMENTS), p. 9 (5 EXPERIMENTS), p. 1 (Figure/Table caption), p. 7 (5 EXPERIMENTS), results p. 8 (Figure/Table caption), p. 8 (5 EXPERIMENTS), p. 19 (A.3.2 REAL-WORLD ALOHA ROBOT EVALUATION DETAILS), p. 10 (Figure/Table caption), p. 10 (5 EXPERIMENTS), p. 9 (5 EXPERIMENTS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

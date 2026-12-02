@@ -141,4 +141,4 @@ PDF body evaluation/result cue (p. 7 (4.3. Main Results), p. 7 (4.3. Main Result
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. EmbodiedOcc-ScanNet Benchmark), p. 6 (4.1. EmbodiedOcc-ScanNet Benchmark), p. 7 (4.3. Main Results), p. 7 (4.3. Main Results), p. 8 (4.4. Experimental Analysis), p. 5 (4.1. EmbodiedOcc-ScanNet Benchmark), metrics p. 6 (4.1. EmbodiedOcc-ScanNet Benchmark), p. 6 (4.1. EmbodiedOcc-ScanNet Benchmark), p. 7 (4.4. Experimental Analysis), p. 7 (4.4. Experimental Analysis), p. 8 (4.4. Experimental Analysis), p. 8 (4.4. Experimental Analysis), baselines p. 7 (4.3. Main Results), p. 5 (4.1. EmbodiedOcc-ScanNet Benchmark), p. 7 (4.3. Main Results), p. 8 (4.4. Experimental Analysis), p. 8 (4.4. Experimental Analysis), results p. 7 (4.3. Main Results), p. 7 (4.3. Main Results), p. 8 (4.4. Experimental Analysis), p. 8 (Figure/Table caption), p. 6 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

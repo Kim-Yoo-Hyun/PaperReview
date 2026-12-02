@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 7 (3 Method), p. 22 (A.5.2 Full Results on Si
 
 - **Evidence anchors reviewed:** datasets p. 7 (3 Method), p. 18 (A.1 Code Release), p. 20 (A.4 Real-World Environment Setup), p. 18 (A.2 Emergent Behavioral Capabilities), p. 7 (3 Method), p. 21 (A.5 Simulated Environment Setup), metrics p. 22 (A.5.2 Full Results on Simulated Environments), p. 7 (3 Method), p. 7 (3 Method), p. 8 (3 Method), p. 8 (3 Method), p. 5 (Figure/Table caption), baselines p. 7 (3 Method), p. 7 (3 Method), p. 20 (A.4 Real-World Environment Setup), p. 8 (3 Method), p. 1 (Figure/Table caption), p. 20 (A.4 Real-World Environment Setup), results p. 7 (3 Method), p. 22 (A.5.2 Full Results on Simulated Environments), p. 7 (3 Method), p. 8 (3 Method), p. 8 (3 Method).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

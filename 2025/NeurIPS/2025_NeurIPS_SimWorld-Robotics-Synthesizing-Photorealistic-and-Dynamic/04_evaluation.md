@@ -138,4 +138,4 @@ PDF body evaluation/result cue (p. 3 (1 Introduction), p. 3 (1 Introduction), p.
 
 - **Evidence anchors reviewed:** datasets p. 3 (1 Introduction), p. 2 (1 Introduction), p. 3 (1 Introduction), p. 2 (1 Introduction), p. 1 (Abstract), p. 1 (Abstract), metrics p. 3 (1 Introduction), p. 34 (Figure/Table caption), p. 3 (1 Introduction), p. 5 (Figure/Table caption), p. 28 (Figure/Table caption), p. 32 (Figure/Table caption), baselines p. 30 (Figure/Table caption), p. 3 (1 Introduction), p. 2 (1 Introduction), p. 2 (Figure/Table caption), p. 3 (1 Introduction), p. 4 (Figure/Table caption), results p. 3 (1 Introduction), p. 3 (1 Introduction), p. 2 (1 Introduction), p. 7 (Figure/Table caption), p. 9 (Figure/Table caption), p. 1 (Abstract).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

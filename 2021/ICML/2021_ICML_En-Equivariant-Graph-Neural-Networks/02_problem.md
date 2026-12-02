@@ -70,4 +70,4 @@ PDF body contribution framing (p. 2 (2. Background), p. 1 (1. Introduction), p. 
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), interface p. 6 (5.2. Graph Autoencoder), p. 2 (2.1. Equivariance), p. 1 (1. Introduction), p. 7 (5.2. Graph Autoencoder), objective p. 8 (5.2. Graph Autoencoder), p. 6 (5.2. Graph Autoencoder), p. 7 (5.2. Graph Autoencoder), p. 7 (5.2. Graph Autoencoder), p. 8 (5.2. Graph Autoencoder).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

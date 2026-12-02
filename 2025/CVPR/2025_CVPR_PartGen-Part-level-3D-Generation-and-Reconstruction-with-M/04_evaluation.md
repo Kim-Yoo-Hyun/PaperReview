@@ -142,4 +142,4 @@ PDF body evaluation/result cue (p. 4 (Figure/Table caption), p. 7 (4.1. Part Seg
 
 - **Evidence anchors reviewed:** datasets p. 6 (4. Experiments), p. 8 (4.4. Applications), p. 8 (4.4. Applications), p. 6 (4.1. Part Segmentation), p. 7 (4.1. Part Segmentation), p. 7 (4.2. Part completion and reconstruction), metrics p. 7 (4.1. Part Segmentation), p. 6 (4.1. Part Segmentation), p. 8 (4.2. Part completion and reconstruction), p. 6 (4. Experiments), p. 7 (4.1. Part Segmentation), p. 8 (4.4. Applications), baselines p. 6 (4.1. Part Segmentation), p. 7 (4.2. Part completion and reconstruction), p. 7 (4.1. Part Segmentation), p. 8 (4.2. Part completion and reconstruction), p. 8 (4.2. Part completion and reconstruction), results p. 4 (Figure/Table caption), p. 7 (4.1. Part Segmentation), p. 7 (4.1. Part Segmentation), p. 8 (4.2. Part completion and reconstruction), p. 8 (4.4. Applications), p. 6 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

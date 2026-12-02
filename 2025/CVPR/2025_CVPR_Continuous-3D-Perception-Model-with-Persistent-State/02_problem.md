@@ -71,4 +71,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3. Method), p. 3 (3.1. State-Input Interaction Mechanism), p. 4 (3.1. State-Input Interaction Mechanism), p. 4 (3.2. Querying the State with Unseen Views), objective p. 5 (3.3. Training Objective), p. 5 (3.3. Training Objective), p. 3 (3.1. State-Input Interaction Mechanism), p. 3 (3. Method), p. 4 (3.2. Querying the State with Unseen Views), p. 4 (3.1. State-Input Interaction Mechanism).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

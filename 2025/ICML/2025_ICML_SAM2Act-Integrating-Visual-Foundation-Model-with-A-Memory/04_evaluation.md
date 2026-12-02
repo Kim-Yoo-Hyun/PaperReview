@@ -150,4 +150,4 @@ PDF body evaluation/result cue (p. 8 (Figure/Table caption), p. 7 (5.2. Performa
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.1. Experimental Setup), p. 6 (5. Experiments), p. 7 (5.1. Experimental Setup), p. 7 (5.1. Experimental Setup), p. 8 (5.5. Real-robot Evaluations), p. 8 (5.3. Semantic Generalization across Tasks), metrics p. 8 (5.3. Semantic Generalization across Tasks), p. 7 (5.2. Performances Across 18 RLBench Tasks), p. 7 (5.1. Experimental Setup), p. 8 (5.4. Performance on MemoryBench), p. 15 (Figure/Table caption), p. 2 (Figure/Table caption), baselines p. 7 (5.1. Experimental Setup), p. 6 (5. Experiments), p. 8 (5.5. Real-robot Evaluations), p. 8 (5.3. Semantic Generalization across Tasks), p. 7 (5.1. Experimental Setup), p. 4 (Figure/Table caption), results p. 8 (Figure/Table caption), p. 7 (5.2. Performances Across 18 RLBench Tasks), p. 7 (Figure/Table caption), p. 15 (Figure/Table caption), p. 8 (5.5. Real-robot Evaluations), p. 14 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

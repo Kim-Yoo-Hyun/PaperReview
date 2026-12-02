@@ -139,4 +139,4 @@ PDF body evaluation/result cue (p. 6 (Figure/Table caption), p. 7 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 4 (4.2. Downstream Datasets), p. 4 (4.2. Downstream Datasets), p. 5 (4.3. Implementation Details), p. 5 (4.3. Implementation Details), metrics p. 7 (Figure/Table caption), p. 6 (Figure/Table caption), p. 4 (4. Experiments), p. 4 (Figure/Table caption), p. 5 (4.3. Implementation Details), p. 5 (4.3. Implementation Details), baselines p. 5 (Figure/Table caption), p. 7 (Figure/Table caption), p. 6 (Figure/Table caption), p. 8 (Figure/Table caption), p. 4 (4.1. 3D Backbone Networks), p. 6 (Figure/Table caption), results p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), p. 5 (Figure/Table caption), p. 6 (Figure/Table caption), p. 4 (4.1. 3D Backbone Networks), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 6 (4.1. Scene Synthesis From a Single Image),
 
 - **Evidence anchors reviewed:** datasets p. 5 (4. Experiments), p. 5 (4. Experiments), p. 6 (4.2. Scene Synthesis From Two Images), p. 6 (4.2. Scene Synthesis From Two Images), p. 8 (4.3. Autoregressive Scene Synthesis), p. 7 (4.3. Autoregressive Scene Synthesis), metrics p. 7 (4.2. Scene Synthesis From Two Images), p. 5 (4. Experiments), p. 5 (4. Experiments), p. 6 (4.2. Scene Synthesis From Two Images), p. 6 (4.2. Scene Synthesis From Two Images), p. 7 (4.3. Autoregressive Scene Synthesis), baselines p. 7 (4.2. Scene Synthesis From Two Images), p. 6 (4.2. Scene Synthesis From Two Images), p. 5 (4. Experiments), p. 5 (4. Experiments), p. 6 (4.1. Scene Synthesis From a Single Image), p. 8 (4.4. Ablation Studies), results p. 6 (4.1. Scene Synthesis From a Single Image), p. 8 (4.3. Autoregressive Scene Synthesis), p. 6 (4.2. Scene Synthesis From Two Images), p. 5 (4. Experiments), p. 8 (4.4. Ablation Studies), p. 5 (4. Experiments).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

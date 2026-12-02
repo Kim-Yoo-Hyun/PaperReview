@@ -127,4 +127,4 @@ PDF body evaluation/result cue (p. 31 (dataset), p. 32 (dataset), p. 32 (dataset
 
 - **Evidence anchors reviewed:** datasets p. 30 (dataset), p. 32 (dataset), p. 30 (dataset), p. 33 (dataset), p. 31 (dataset), p. 31 (dataset), metrics p. 30 (dataset), p. 31 (dataset), p. 32 (dataset), p. 32 (dataset), baselines p. 31 (dataset), p. 31 (dataset), results p. 31 (dataset), p. 32 (dataset), p. 32 (dataset).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

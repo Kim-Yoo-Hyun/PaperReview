@@ -143,7 +143,7 @@ PDF body evaluation/result cue (p. 8 (Figure/Table caption), p. 7 (5.1. 3D Reaso
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.1. 3D Reasoning and Localization), p. 4 (3.1. Dataset Collection), p. 6 (5.1. 3D Reasoning and Localization), p. 7 (5.1. 3D Reasoning and Localization), p. 3 (3. 3D Embodied Instruction Tuning Dataset), p. 4 (3.2. Visual Annotations), metrics p. 7 (5.1. 3D Reasoning and Localization), p. 6 (5. Experiments), p. 7 (5.1. 3D Reasoning and Localization), p. 3 (3. 3D Embodied Instruction Tuning Dataset), p. 3 (Figure/Table caption), p. 4 (3.1. Dataset Collection), baselines p. 3 (Figure/Table caption), p. 6 (5.1. 3D Reasoning and Localization), p. 7 (5.1. 3D Reasoning and Localization), p. 7 (5.1. 3D Reasoning and Localization), p. 8 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 8 (Figure/Table caption), p. 7 (5.1. 3D Reasoning and Localization), p. 3 (Figure/Table caption), p. 6 (5.1. 3D Reasoning and Localization), p. 7 (5.1. 3D Reasoning and Localization), p. 6 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

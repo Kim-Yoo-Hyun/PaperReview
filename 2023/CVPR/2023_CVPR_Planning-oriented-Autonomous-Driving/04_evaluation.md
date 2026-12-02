@@ -146,4 +146,4 @@ PDF body evaluation/result cue (p. 7 (3.3. Qualitative Results), p. 6 (Figure/Ta
 
 - **Evidence anchors reviewed:** datasets p. 6 (3. Experiments), p. 6 (3.2. Modular Results), p. 7 (3.3. Qualitative Results), p. 7 (3.3. Qualitative Results), metrics p. 7 (3.3. Qualitative Results), p. 7 (3.3. Qualitative Results), p. 6 (3.2. Modular Results), p. 6 (3.2. Modular Results), p. 21 (Figure/Table caption), p. 8 (Figure/Table caption), baselines p. 6 (3.1. Joint Results), p. 6 (3.2. Modular Results), p. 7 (3.3. Qualitative Results), p. 7 (Figure/Table caption), p. 1 (Figure/Table caption), p. 2 (Figure/Table caption), results p. 7 (3.3. Qualitative Results), p. 6 (Figure/Table caption), p. 6 (3.2. Modular Results), p. 7 (3.3. Qualitative Results), p. 21 (Figure/Table caption), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

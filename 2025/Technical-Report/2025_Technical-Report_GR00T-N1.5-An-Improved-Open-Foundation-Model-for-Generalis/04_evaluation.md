@@ -124,4 +124,4 @@ PDF body evaluation/result cue (p. 3 (Discussion), p. 2 (Architecture validation
 
 - **Evidence anchors reviewed:** datasets p. 1 (Introduction), p. 3 (Post-training on Unitree G1), p. 2 (Learning to manipulate novel objects from human ego videos), p. 2 (Learning to manipulate novel objects from human ego videos), p. 3 (Post-training on Unitree G1), p. 1 (Introduction), metrics p. 2 (Architecture validation), p. 2 (Real GR-1 language following), p. 3 (Generalization to novel behaviors using Neural Trajectories), p. 3 (Discussion), p. 1 (Architecture), p. 1 (Architecture), baselines p. 1 (Introduction), p. 1 (Introduction), results p. 3 (Discussion), p. 2 (Architecture validation), p. 2 (Real GR-1 language following), p. 3 (Generalization to novel behaviors using Neural Trajectories), p. 1 (Introduction), p. 1 (Architecture).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -73,4 +73,4 @@ tactile writing domain maps to observation -> state/world model -> task and moti
 
 - **Evidence anchors reviewed:** problem p. 2 (1 INTRODUCTION), p. 3 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), p. 1 (1 INTRODUCTION), p. 1 (1 INTRODUCTION), interface p. 4 (1 INTRODUCTION), p. 4 (1 INTRODUCTION), p. 14 (A.1.2 ARCHITECTURE), p. 14 (A.1.2 ARCHITECTURE), objective p. 14 (A.1.2 ARCHITECTURE), p. 14 (A.1.2 ARCHITECTURE), p. 15 (A.1.2 ARCHITECTURE), p. 24 (A.6.1 CONTRIBUTION OF LOSS TERMS), p. 24 (A.6.1 CONTRIBUTION OF LOSS TERMS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -140,4 +140,4 @@ PDF body evaluation/result cue (p. 6 (Figure/Table caption), p. 6 (4.3. Compared
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Datasets), p. 5 (4.1. Datasets), p. 6 (4.3. Compared Methods), p. 6 (4.2. Implementation Details), p. 7 (4.3. Compared Methods), p. 7 (4.3. Compared Methods), metrics p. 6 (4.2. Implementation Details), p. 6 (Figure/Table caption), p. 5 (4.2. Implementation Details), p. 5 (4.2. Implementation Details), p. 3 (Figure/Table caption), baselines p. 6 (4.2. Implementation Details), p. 5 (4.2. Implementation Details), p. 7 (4.3. Compared Methods), p. 8 (Figure/Table caption), p. 6 (4.3. Compared Methods), p. 7 (4.4. Quantitative Comparison), results p. 6 (Figure/Table caption), p. 6 (4.3. Compared Methods), p. 7 (4.3. Compared Methods), p. 8 (Figure/Table caption), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

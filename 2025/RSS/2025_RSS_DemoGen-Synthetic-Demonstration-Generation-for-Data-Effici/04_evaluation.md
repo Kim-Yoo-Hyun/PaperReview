@@ -138,7 +138,7 @@ PDF body evaluation/result cue (p. 4 (B. Benchmarking Spatial Generalization Cap
 
 - **Evidence anchors reviewed:** datasets p. 4 (B. Benchmarking Spatial Generalization Capability), p. 4 (B. Benchmarking Spatial Generalization Capability), p. 17 (A. Policy Training and Implementation Details), p. 17 (A. Policy Training and Implementation Details), metrics p. 4 (B. Benchmarking Spatial Generalization Capability), p. 18 (Figure/Table caption), p. 4 (B. Benchmarking Spatial Generalization Capability), p. 3 (Figure/Table caption), p. 7 (Figure/Table caption), p. 11 (Figure/Table caption), baselines p. 18 (Figure/Table caption), p. 17 (A. Policy Training and Implementation Details), p. 17 (A. Policy Training and Implementation Details), results p. 4 (B. Benchmarking Spatial Generalization Capability), p. 18 (Figure/Table caption), p. 4 (B. Benchmarking Spatial Generalization Capability), p. 3 (Figure/Table caption), p. 7 (Figure/Table caption), p. 17 (A. Policy Training and Implementation Details).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

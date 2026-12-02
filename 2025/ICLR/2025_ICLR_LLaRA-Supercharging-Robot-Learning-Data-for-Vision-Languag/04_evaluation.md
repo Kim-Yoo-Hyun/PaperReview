@@ -144,4 +144,4 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 7 (6 EXPERIMENTS
 
 - **Evidence anchors reviewed:** datasets p. 7 (6 EXPERIMENTS), p. 6 (6 EXPERIMENTS), p. 17 (A.1.1 BUILD inBC DATASET FROM EXPERT TRAJECTORIES), p. 17 (A.1.1 BUILD inBC DATASET FROM EXPERT TRAJECTORIES), p. 7 (6 EXPERIMENTS), p. 8 (6 EXPERIMENTS), metrics p. 7 (6 EXPERIMENTS), p. 7 (6 EXPERIMENTS), p. 8 (6 EXPERIMENTS), p. 8 (6 EXPERIMENTS), p. 16 (A.1.1 BUILD inBC DATASET FROM EXPERT TRAJECTORIES), p. 1 (Figure/Table caption), baselines p. 7 (6 EXPERIMENTS), p. 8 (6 EXPERIMENTS), p. 7 (6 EXPERIMENTS), p. 8 (6 EXPERIMENTS), p. 19 (Figure/Table caption), p. 20 (Figure/Table caption), results p. 7 (Figure/Table caption), p. 7 (6 EXPERIMENTS), p. 8 (6 EXPERIMENTS), p. 8 (6 EXPERIMENTS), p. 17 (A.1.2 BUILD D-inBC FROM inBC), p. 10 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

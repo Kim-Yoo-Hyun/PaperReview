@@ -130,7 +130,7 @@ PDF body evaluation/result cue (p. 1 (1. INTRODUCTION), p. 2 (1. INTRODUCTION), 
 
 - **Evidence anchors reviewed:** datasets p. 1 (Abstract), p. 2 (1. INTRODUCTION), p. 1 (Abstract), p. 2 (1. INTRODUCTION), metrics p. 1 (1. INTRODUCTION), p. 1 (Abstract), p. 2 (1. INTRODUCTION), p. 2 (1. INTRODUCTION), p. 5 (Figure/Table caption), p. 9 (Figure/Table caption), baselines p. 1 (Abstract), p. 1 (Abstract), p. 2 (1. INTRODUCTION), p. 2 (1. INTRODUCTION), p. 9 (Figure/Table caption), p. 12 (Figure/Table caption), results p. 1 (1. INTRODUCTION), p. 2 (1. INTRODUCTION), p. 2 (1. INTRODUCTION), p. 12 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -72,4 +72,4 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 3 (3.1. Preliminary), interface p. 3 (3.1. Preliminary), p. 3 (3.1. Preliminary), p. 1 (1. Introduction), p. 5 (3.3. VLA Knows Its Limits), objective p. 6 (3.4. AutoHorizon), p. 4 (3.2. Existence of Optimal Execution Horizon), p. 4 (3.2. Existence of Optimal Execution Horizon), p. 5 (3.3. VLA Knows Its Limits), p. 6 (3.4. AutoHorizon).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -149,4 +149,4 @@ PDF body evaluation/result cue (p. 33 (Figure/Table caption), p. 21 (Figure/Tabl
 
 - **Evidence anchors reviewed:** datasets p. 41 (7.2.2. Assembly Benchmark), p. 41 (7.2.2. Assembly Benchmark), p. 29 (5.5.2. SkillGen-based Dataset Augmentation), p. 29 (5.5.2. SkillGen-based Dataset Augmentation), p. 40 (7.1.3. Solver Implementations), p. 39 (7.1.3. Solver Implementations), metrics p. 29 (5.5.2. SkillGen-based Dataset Augmentation), p. 33 (Figure/Table caption), p. 26 (Figure/Table caption), p. 39 (7.1.3. Solver Implementations), p. 4 (Figure/Table caption), p. 30 (Figure/Table caption), baselines p. 19 (Figure/Table caption), p. 21 (Figure/Table caption), p. 8 (Figure/Table caption), p. 20 (Figure/Table caption), p. 21 (Figure/Table caption), p. 22 (Figure/Table caption), results p. 33 (Figure/Table caption), p. 21 (Figure/Table caption), p. 22 (Figure/Table caption), p. 26 (Figure/Table caption), p. 29 (5.5.2. SkillGen-based Dataset Augmentation), p. 39 (7.1.3. Solver Implementations).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

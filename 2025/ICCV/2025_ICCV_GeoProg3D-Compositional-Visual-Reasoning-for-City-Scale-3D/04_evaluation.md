@@ -131,4 +131,4 @@ PDF body evaluation/result cue (p. 7 (5.2. Experimental results), p. 7 (5.2. Exp
 
 - **Evidence anchors reviewed:** datasets p. 6 (4. GeoEval3D Dataset), p. 6 (4. GeoEval3D Dataset), p. 7 (5.1. Evaluation metrics), p. 7 (5.2. Experimental results), p. 8 (5.2. Experimental results), p. 8 (5.2. Experimental results), metrics p. 7 (5.1. Evaluation metrics), p. 7 (5.1. Evaluation metrics), p. 8 (5.2. Experimental results), p. 8 (5.2. Experimental results), p. 5 (Figure/Table caption), p. 5 (Figure/Table caption), baselines p. 7 (5.2. Experimental results), p. 7 (5.2. Experimental results), p. 8 (5.2. Experimental results), p. 6 (4.3. Dataset construction and statistics), p. 8 (5.2. Experimental results), results p. 7 (5.2. Experimental results), p. 7 (5.2. Experimental results), p. 5 (Figure/Table caption), p. 8 (5.2. Experimental results), p. 8 (5.2. Experimental results), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

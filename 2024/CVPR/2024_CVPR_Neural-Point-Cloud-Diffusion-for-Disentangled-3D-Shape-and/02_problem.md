@@ -67,4 +67,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), interface p. 4 (3.2. Autodecoding for diffusion), p. 5 (3.3. Neural point cloud diffusion), p. 5 (3.3. Neural point cloud diffusion), p. 4 (3.3. Neural point cloud diffusion), objective p. 4 (3.2. Autodecoding for diffusion), p. 4 (3.1. Category-Level Point-NeRF Autodecoder), p. 5 (3.4. Disentangled generation), p. 5 (3.4. Disentangled generation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

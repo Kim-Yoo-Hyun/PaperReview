@@ -147,4 +147,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 2 (1 Introduction), p. 2 (1 Introduction), p. 1 (Abstract), p. 3 (6. Clean a shower), p. 4 (C C), p. 3 (6. Clean a shower), metrics p. 7 (Method), p. 7 (Figure/Table caption), p. 8 (Method), p. 8 (Figure/Table caption), p. 5 (Figure/Table caption), p. 3 (Figure/Table caption), baselines p. 7 (Method), p. 1 (Abstract), p. 2 (1 Introduction), p. 2 (1 Introduction), p. 5 (C C), p. 6 (C C), results p. 7 (Figure/Table caption), p. 8 (Method), p. 8 (Figure/Table caption), p. 7 (Method), p. 4 (C C), p. 6 (C C).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

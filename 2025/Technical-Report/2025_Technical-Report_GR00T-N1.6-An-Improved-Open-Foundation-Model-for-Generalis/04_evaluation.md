@@ -112,4 +112,4 @@ PDF body evaluation/result cue (p. 1 (Discussion), p. 1 (Introduction), p. 2 (Di
 
 - **Evidence anchors reviewed:** datasets p. 1 (Experiments), p. 1 (Discussion), p. 2 (Discussion), p. 2 (Discussion), metrics p. 1 (Discussion), p. 1 (Discussion), p. 2 (Discussion), p. 2 (Discussion), baselines p. 1 (Introduction), p. 1 (Introduction), results p. 1 (Discussion), p. 1 (Introduction), p. 2 (Discussion), p. 2 (Discussion).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

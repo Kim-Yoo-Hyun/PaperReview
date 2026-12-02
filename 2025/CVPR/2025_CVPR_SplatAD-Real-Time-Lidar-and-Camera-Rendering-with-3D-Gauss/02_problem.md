@@ -71,4 +71,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 2 (1. Introduction), p. 3 (3. Method), p. 6 (3.4. Optimization and implementation), p. 4 (3.3. Lidar rendering), objective p. 5 (3.4. Optimization and implementation), p. 5 (3.4. Optimization and implementation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

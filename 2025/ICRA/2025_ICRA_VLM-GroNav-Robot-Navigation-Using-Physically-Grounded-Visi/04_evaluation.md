@@ -116,4 +116,4 @@ PDF body evaluation/result cue (p. 1 (Figure/Table caption)): Fig. 1: Overview o
 
 - **Evidence anchors reviewed:** datasets p. 5 (V. RESULTS AND ANALYSIS), metrics p. 5 (V. RESULTS AND ANALYSIS), p. 4 (Figure/Table caption), p. 5 (Figure/Table caption), baselines p. 5 (V. RESULTS AND ANALYSIS), p. 5 (Figure/Table caption), results p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

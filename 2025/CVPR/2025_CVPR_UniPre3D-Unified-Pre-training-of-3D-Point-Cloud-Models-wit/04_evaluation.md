@@ -152,4 +152,4 @@ PDF body evaluation/result cue (p. 6 (4.2.1. Object-level Fine-tuning), p. 7 (4.
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Pre-training), p. 6 (4.2.1. Object-level Fine-tuning), p. 7 (4.2.2. Scene-level Fine-tuning), p. 5 (4.1. Pre-training), p. 6 (4.2.2. Scene-level Fine-tuning), p. 7 (4.2.2. Scene-level Fine-tuning), metrics p. 6 (4.2.1. Object-level Fine-tuning), p. 6 (4.2.1. Object-level Fine-tuning), p. 7 (4.2.2. Scene-level Fine-tuning), p. 7 (4.2.2. Scene-level Fine-tuning), p. 8 (Figure/Table caption), p. 5 (4.1. Pre-training), baselines p. 5 (4.1. Pre-training), p. 6 (4.2.1. Object-level Fine-tuning), p. 7 (4.3. Ablation Studies), p. 7 (4.2.2. Scene-level Fine-tuning), p. 8 (4.3. Ablation Studies), p. 8 (4.4. Limitations), results p. 6 (4.2.1. Object-level Fine-tuning), p. 7 (4.2.2. Scene-level Fine-tuning), p. 7 (4.2.2. Scene-level Fine-tuning), p. 8 (4.3. Ablation Studies), p. 5 (4.1. Pre-training), p. 6 (4.2.1. Object-level Fine-tuning).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

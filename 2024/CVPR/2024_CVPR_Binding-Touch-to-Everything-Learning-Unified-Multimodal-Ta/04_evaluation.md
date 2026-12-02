@@ -147,7 +147,7 @@ PDF body evaluation/result cue (p. 7 (4.3. Cross-modal retrieval with touch), p.
 
 - **Evidence anchors reviewed:** datasets p. 5 (4. Experiments), p. 5 (4. Experiments), p. 6 (4.1. UniTouch representation), p. 6 (4.2. Zero-shot touch understanding), p. 7 (4.3. Cross-modal retrieval with touch), p. 7 (4.2. Zero-shot touch understanding), metrics p. 6 (4.1. UniTouch representation), p. 5 (4.1. UniTouch representation), p. 6 (4.2. Zero-shot touch understanding), p. 8 (4.4. Image synthesis with touch), p. 5 (Figure/Table caption), p. 8 (4.7. Ablation study), baselines p. 5 (4.1. UniTouch representation), p. 6 (4.1. UniTouch representation), p. 7 (4.3. Cross-modal retrieval with touch), p. 8 (4.4. Image synthesis with touch), p. 6 (4.1. UniTouch representation), p. 7 (4.3. Cross-modal retrieval with touch), results p. 7 (4.3. Cross-modal retrieval with touch), p. 9 (Figure/Table caption), p. 6 (4.1. UniTouch representation), p. 8 (4.7. Ablation study), p. 8 (4.6. X-to-touch generation), p. 5 (4.1. UniTouch representation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

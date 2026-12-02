@@ -117,7 +117,7 @@ PDF body method statement (p. 6 (3.3. Sim-to-real Transfer), p. 3 (3.1. Fine-tun
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

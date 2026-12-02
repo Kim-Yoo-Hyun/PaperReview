@@ -146,4 +146,4 @@ PDF body evaluation/result cue (p. 5 (Figure/Table caption), p. 4 (4. Experiment
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.3. Ablations), p. 5 (4.1. Monocular Depth Estimation), p. 4 (4. Experiments), p. 4 (4.1. Monocular Depth Estimation), p. 5 (4.1. Monocular Depth Estimation), p. 6 (4.2. Semantic Segmentation), metrics p. 4 (4. Experiments), p. 5 (4.1. Monocular Depth Estimation), p. 6 (4.2. Semantic Segmentation), p. 8 (4.3. Ablations), p. 4 (4.1. Monocular Depth Estimation), p. 8 (4.3. Ablations), baselines p. 8 (4.3. Ablations), p. 8 (4.3. Ablations), p. 6 (Figure/Table caption), p. 4 (4. Experiments), p. 5 (4.1. Monocular Depth Estimation), p. 5 (4.1. Monocular Depth Estimation), results p. 5 (Figure/Table caption), p. 4 (4. Experiments), p. 8 (4.3. Ablations), p. 6 (4.1. Monocular Depth Estimation), p. 7 (4.3. Ablations), p. 8 (4.3. Ablations).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

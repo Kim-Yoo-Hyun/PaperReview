@@ -133,4 +133,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 3 (Dataset), p. 3 (Dataset), p. 4 (IV. EXPERIMENTAL SETUP), p. 4 (IV. EXPERIMENTAL SETUP), metrics p. 7 (Figure/Table caption), p. 4 (IV. EXPERIMENTAL SETUP), p. 2 (Figure/Table caption), p. 3 (Dataset), p. 3 (Dataset), p. 4 (Dataset), baselines p. 4 (IV. EXPERIMENTAL SETUP), p. 4 (IV. EXPERIMENTAL SETUP), p. 3 (Dataset), results p. 7 (Figure/Table caption), p. 3 (Dataset), p. 3 (Dataset).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

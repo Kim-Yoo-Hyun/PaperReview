@@ -73,7 +73,7 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (B. Mechanical Search in Shelves and Piles), p. 1 (2. The proticted elit map is visualized), p. 1 (2. The proticted elit map is visualized), p. 2 (2. The proticted elit map is visualized), p. 3 (B. Mechanical Search in Shelves and Piles), interface p. 3 (A. Overview), p. 3 (B. Mechanical Search in Shelves and Piles), p. 4 (B. Neural Map Belief Dynamics), p. 13 (B. CNABU Implementation Details), objective p. 14 (B. CNABU Implementation Details), p. 14 (B. CNABU Implementation Details).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

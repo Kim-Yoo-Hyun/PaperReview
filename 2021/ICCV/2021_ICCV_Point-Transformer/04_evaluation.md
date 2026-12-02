@@ -119,4 +119,4 @@ PDF body evaluation/result cue (p. 5 (4.1. Semantic Segmentation), p. 5 (4.1. Se
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Semantic Segmentation), p. 5 (4. Experiments), metrics p. 5 (4.1. Semantic Segmentation), p. 5 (4. Experiments), baselines p. 5 (4.1. Semantic Segmentation), p. 5 (4.1. Semantic Segmentation), p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), results p. 5 (4.1. Semantic Segmentation), p. 5 (4.1. Semantic Segmentation), p. 6 (Figure/Table caption), p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

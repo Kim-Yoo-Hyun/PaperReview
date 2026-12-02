@@ -110,7 +110,7 @@ PDF body method statement (p. 13 (B IMPLEMENTATION DETAILS OF NGLOD), p. 13 (B I
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

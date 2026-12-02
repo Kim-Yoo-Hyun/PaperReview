@@ -73,7 +73,7 @@ manipulation writing domain maps to observation -> state/world model -> task and
 
 - **Evidence anchors reviewed:** problem p. 2 (Abstract), p. 1 (Abstract), p. 1 (Abstract), p. 2 (A. Rigid Body Multi-contact Models), p. 3 (C. Reinforcement Learning for Dexterous Manipulation), interface p. 4 (A. Optimization-based Quasi-Dynamic Contact Model), p. 4 (A. Optimization-based Quasi-Dynamic Contact Model), p. 3 (A. Optimization-based Quasi-Dynamic Contact Model), p. 2 (Abstract), objective p. 2 (A. Rigid Body Multi-contact Models), p. 2 (A. Rigid Body Multi-contact Models), p. 3 (A. Optimization-based Quasi-Dynamic Contact Model), p. 3 (B. Planning and Control with Contact Dynamics), p. 4 (A. Duality of Optimization-based Contact Model), p. 4 (A. Duality of Optimization-based Contact Model).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

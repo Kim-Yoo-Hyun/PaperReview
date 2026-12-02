@@ -146,4 +146,4 @@ PDF body evaluation/result cue (p. 6 (4.3. Generalization Ability and Geometric-
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Settings), p. 6 (4.1. Experimental Settings), p. 7 (4.4. Noise Resistance for Practical Robustness), p. 7 (4.3. Generalization Ability and Geometric-Wise), metrics p. 13 (Figure/Table caption), p. 7 (4.4. Noise Resistance for Practical Robustness), p. 7 (4.4. Noise Resistance for Practical Robustness), p. 6 (4.2. Benchmark Results), p. 1 (Figure/Table caption), p. 6 (4.1. Experimental Settings), baselines p. 6 (4.2. Benchmark Results), p. 8 (4.5. Multiplicate Queries Ablations), p. 6 (4.2. Benchmark Results), p. 7 (4.4. Noise Resistance for Practical Robustness), p. 8 (4.5. Multiplicate Queries Ablations), p. 14 (Figure/Table caption), results p. 6 (4.3. Generalization Ability and Geometric-Wise), p. 6 (4.2. Benchmark Results), p. 7 (4.5. Multiplicate Queries Ablations), p. 13 (Figure/Table caption), p. 7 (4.3. Generalization Ability and Geometric-Wise), p. 13 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -109,10 +109,19 @@ def venue_bucket(value: str) -> str:
     return value.strip(" -_/") or "venue"
 
 
+def year_bucket(year: int) -> str:
+    """Group older publications without changing their bibliographic year."""
+    if 1960 <= year <= 2010:
+        return "1960-2010"
+    if 2011 <= year <= 2020:
+        return "2011-2020"
+    return str(year)
+
+
 def folder_name(paper: dict) -> str:
     short = paper.get("short") or safe_slug(paper["title"])
     venue = safe_slug(venue_bucket(paper["venue"]), 24)
-    return f"{paper['year']}/{venue}/{paper['year']}_{venue}_{short}"
+    return f"{year_bucket(paper['year'])}/{venue}/{paper['year']}_{venue}_{short}"
 
 
 def venue_display(value: str) -> str:

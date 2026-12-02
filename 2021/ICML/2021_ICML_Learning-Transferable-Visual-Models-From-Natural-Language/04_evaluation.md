@@ -157,7 +157,7 @@ ImageNet을 포함한 이미지 분류 데이터셋에서 zero-shot 전이와 �
 
 - **Evidence anchors reviewed:** datasets p. 9 (3.1.5. ANALYSIS OF ZERO-SHOT CLIP PERFORMANCE), p. 6 (3.1.1. MOTIVATION), p. 11 (3.2. Representation Learning), p. 16 (3.3. Robustness to Natural Distribution Shift), p. 14 (3.3. Robustness to Natural Distribution Shift), p. 6 (3.1.1. MOTIVATION), metrics p. 7 (3.1.3. INITIAL COMPARISON TO VISUAL N-GRAMS), p. 13 (3.3. Robustness to Natural Distribution Shift), p. 14 (Figure/Table caption), p. 15 (Figure/Table caption), p. 6 (3.1.3. INITIAL COMPARISON TO VISUAL N-GRAMS), p. 10 (3.1.5. ANALYSIS OF ZERO-SHOT CLIP PERFORMANCE), baselines p. 7 (3.1.4. PROMPT ENGINEERING AND ENSEMBLING), p. 8 (3.1.5. ANALYSIS OF ZERO-SHOT CLIP PERFORMANCE), p. 8 (3.1.4. PROMPT ENGINEERING AND ENSEMBLING), p. 11 (3.2. Representation Learning), p. 47 (Figure/Table caption), p. 12 (3.2. Representation Learning), results p. 8 (3.1.4. PROMPT ENGINEERING AND ENSEMBLING), p. 6 (3.1.3. INITIAL COMPARISON TO VISUAL N-GRAMS), p. 13 (3.3. Robustness to Natural Distribution Shift), p. 14 (3.3. Robustness to Natural Distribution Shift), p. 8 (3.1.5. ANALYSIS OF ZERO-SHOT CLIP PERFORMANCE), p. 6 (3.1.1. MOTIVATION).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

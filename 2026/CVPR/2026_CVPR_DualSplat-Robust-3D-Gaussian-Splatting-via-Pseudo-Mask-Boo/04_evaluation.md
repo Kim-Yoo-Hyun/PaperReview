@@ -146,4 +146,4 @@ PDF body evaluation/result cue (p. 6 (4.2. Distractor-free 3D Reconstruction), p
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Setups), p. 7 (4.2. Distractor-free 3D Reconstruction), p. 2 (4. We conduct comprehensive experiments on Robust), p. 5 (4.1. Setups), p. 6 (4.1. Setups), p. 6 (4.1. Setups), metrics p. 8 (Figure/Table caption), p. 5 (Figure/Table caption), p. 2 (4. We conduct comprehensive experiments on Robust), p. 5 (4.1. Setups), p. 6 (4.2. Distractor-free 3D Reconstruction), p. 6 (4.1. Setups), baselines p. 5 (4.1. Setups), p. 6 (4.2. Distractor-free 3D Reconstruction), p. 6 (4.2. Distractor-free 3D Reconstruction), p. 7 (4.3. Ablation Study), p. 7 (4.2. Distractor-free 3D Reconstruction), p. 1 (Figure/Table caption), results p. 6 (4.2. Distractor-free 3D Reconstruction), p. 1 (Figure/Table caption), p. 7 (4.2. Distractor-free 3D Reconstruction), p. 2 (4. We conduct comprehensive experiments on Robust), p. 6 (4.1. Setups), p. 7 (4.2. Distractor-free 3D Reconstruction).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -70,4 +70,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3.1. 3D Geometry Prediction), p. 4 (3.1. 3D Geometry Prediction), p. 3 (3.1. 3D Geometry Prediction), p. 4 (3.3. Dual-field Architecture), objective p. 4 (3.2. Selective Gaussian Mechanism), p. 4 (3.2. Selective Gaussian Mechanism), p. 5 (3.3. Dual-field Architecture), p. 5 (3.3. Dual-field Architecture).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

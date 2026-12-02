@@ -73,4 +73,4 @@ safety writing domain maps to observation -> state/world model -> task and motio
 
 - **Evidence anchors reviewed:** problem p. 2 (1 INTRODUCTION), p. 6 (3 PRELIMINARIES), p. 6 (3 PRELIMINARIES), p. 2 (1 INTRODUCTION), p. 4 (3 PRELIMINARIES), interface p. 4 (3 PRELIMINARIES), p. 4 (3 PRELIMINARIES), p. 17 (A.2.2 LIBERO TRAINING DETAILS), p. 5 (3 PRELIMINARIES), objective p. 17 (A.2.4 ALOHA TRAINING DETAILS), p. 17 (A.2.2 LIBERO TRAINING DETAILS), p. 16 (A.2.1 COSMOS POLICY NOISE DISTRIBUTION), p. 22 (A.4.2 COSMOS POLICY INFERENCE LATENCY).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

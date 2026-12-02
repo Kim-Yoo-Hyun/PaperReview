@@ -134,4 +134,4 @@ PDF body evaluation/result cue (p. 7 (7.2. Results), p. 7 (7.1. Experiment Setup
 
 - **Evidence anchors reviewed:** datasets p. 7 (7.1. Experiment Setup), p. 7 (7.2. Results), p. 8 (7.2. Results), p. 8 (7.2. Results), metrics p. 7 (7.1. Experiment Setup), p. 7 (7.2. Results), p. 4 (Figure/Table caption), p. 1 (Figure/Table caption), p. 3 (Figure/Table caption), p. 3 (Figure/Table caption), baselines p. 7 (7.2. Results), p. 7 (7.1. Experiment Setup), p. 3 (Figure/Table caption), results p. 7 (7.2. Results), p. 7 (7.1. Experiment Setup), p. 8 (7.2. Results), p. 3 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

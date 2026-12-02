@@ -149,4 +149,4 @@ PDF body evaluation/result cue (p. 7 (4.2. Quantitative Evaluation), p. 10 (4.5.
 
 - **Evidence anchors reviewed:** datasets p. 8 (4.2. Quantitative Evaluation), p. 6 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 10 (4.5. Analysis of ThinkAct), p. 8 (4.2. Quantitative Evaluation), p. 7 (4.2. Quantitative Evaluation), metrics p. 6 (4.1. Experimental Setup), p. 7 (4.2. Quantitative Evaluation), p. 10 (4.5. Analysis of ThinkAct), p. 10 (4.4. Ablation Study), p. 7 (4.1. Experimental Setup), p. 9 (4.4. Ablation Study), baselines p. 7 (4.2. Quantitative Evaluation), p. 7 (4.2. Quantitative Evaluation), p. 10 (4.5. Analysis of ThinkAct), p. 9 (4.4. Ablation Study), p. 9 (4.3. Qualitative Results), p. 8 (4.2. Quantitative Evaluation), results p. 7 (4.2. Quantitative Evaluation), p. 10 (4.5. Analysis of ThinkAct), p. 10 (4.4. Ablation Study), p. 7 (4.2. Quantitative Evaluation), p. 9 (4.4. Ablation Study), p. 6 (4.1. Experimental Setup).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 15 (A.8 Unobservable States Illustration), p.
 
 - **Evidence anchors reviewed:** datasets p. 8 (3 Methodology), p. 8 (3 Methodology), p. 12 (A.2 Reward Formulations for RL Trainings), p. 5 (3 Methodology), p. 5 (3 Methodology), p. 6 (3 Methodology), metrics p. 5 (3 Methodology), p. 13 (A.6 Performance w/ Diff. History Length), p. 7 (3 Methodology), p. 13 (A.6 Performance w/ Diff. History Length), p. 7 (3 Methodology), p. 15 (A.8 Unobservable States Illustration), baselines p. 14 (Figure/Table caption), p. 7 (3 Methodology), p. 8 (3 Methodology), p. 8 (3 Methodology), p. 15 (A.8 Unobservable States Illustration), p. 7 (Figure/Table caption), results p. 15 (A.8 Unobservable States Illustration), p. 13 (A.6 Performance w/ Diff. History Length), p. 7 (3 Methodology), p. 13 (A.6 Performance w/ Diff. History Length), p. 14 (Figure/Table caption), p. 15 (A.8 Unobservable States Illustration).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

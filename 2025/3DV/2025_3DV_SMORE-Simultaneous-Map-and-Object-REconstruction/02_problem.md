@@ -73,4 +73,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 3 (1. Introduction), interface p. 3 (3. Problem Statement), p. 3 (3. Problem Statement), p. 5 (4.4. What is a LiDAR sweep?), p. 4 (3. Problem Statement), objective p. 4 (4. Objective), p. 4 (4.1. Decomposition), p. 5 (4.4. What is a LiDAR sweep?), p. 5 (4.4. What is a LiDAR sweep?).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -73,4 +73,4 @@ benchmark writing domain maps to observation -> state/world model -> task and mo
 
 - **Evidence anchors reviewed:** problem p. 1 (Abstract), p. 2 (Abstract), p. 2 (Abstract), p. 1 (Abstract), p. 3 (Abstract), interface p. 5 (Abstract), p. 4 (Abstract), p. 5 (Abstract), p. 1 (Abstract), objective p. 4 (Abstract), p. 5 (Abstract), p. 5 (Abstract), p. 8 (Abstract).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

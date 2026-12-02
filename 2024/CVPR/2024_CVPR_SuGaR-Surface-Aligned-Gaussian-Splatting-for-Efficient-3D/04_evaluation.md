@@ -137,4 +137,4 @@ PDF body evaluation/result cue (p. 7 (5.2. Real-Time Rendering of Real Scenes), 
 
 - **Evidence anchors reviewed:** datasets p. 7 (5.2. Real-Time Rendering of Real Scenes), p. 7 (5.2. Real-Time Rendering of Real Scenes), p. 8 (5.4. Mesh Rendering Ablation), p. 8 (5.4. Mesh Rendering Ablation), metrics p. 7 (5.1. Implementation details), p. 8 (5.4. Mesh Rendering Ablation), p. 5 (Figure/Table caption), p. 7 (5.2. Real-Time Rendering of Real Scenes), p. 8 (5.4. Mesh Rendering Ablation), p. 1 (Figure/Table caption), baselines p. 7 (5.2. Real-Time Rendering of Real Scenes), p. 7 (5.2. Real-Time Rendering of Real Scenes), p. 8 (5.4. Mesh Rendering Ablation), p. 8 (5.4. Mesh Rendering Ablation), p. 6 (Figure/Table caption), p. 2 (Figure/Table caption), results p. 7 (5.2. Real-Time Rendering of Real Scenes), p. 7 (5.2. Real-Time Rendering of Real Scenes), p. 8 (5.4. Mesh Rendering Ablation), p. 8 (5.4. Mesh Rendering Ablation), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -138,4 +138,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 5 (3.2.3. Benchmark statistics), p. 4 (3.2.3. Benchmark statistics), p. 5 (3.2.3. Benchmark statistics), p. 7 (5. Experiments), p. 4 (3.2. PLACEIT3D-benchmark), p. 7 (5.1. Quantitative results), metrics p. 4 (3.2.2. Benchmark metrics), p. 7 (5.1. Quantitative results), p. 7 (5.1. Quantitative results), p. 4 (3.2.2. Benchmark metrics), p. 5 (3.2.3. Benchmark statistics), p. 8 (5.1.1. Ablations), baselines p. 7 (5.1. Quantitative results), p. 7 (5.1. Quantitative results), results p. 8 (5.1.1. Ablations), p. 8 (Figure/Table caption), p. 7 (5.1. Quantitative results), p. 7 (Figure/Table caption), p. 4 (3.2.2. Benchmark metrics), p. 4 (3.2.2. Benchmark metrics).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

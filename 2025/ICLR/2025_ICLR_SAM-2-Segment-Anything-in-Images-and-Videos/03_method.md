@@ -109,7 +109,7 @@ PDF body method statement (p. 28 (Method), p. 27 (Method), p. 27 (Method), p. 28
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

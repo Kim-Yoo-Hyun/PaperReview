@@ -148,7 +148,7 @@ PDF body evaluation/result cue (p. 8 (B. Simulated Experiments), p. 8 (B. Simula
 
 - **Evidence anchors reviewed:** datasets p. 7 (B. Simulated Experiments), p. 5 (B. Large-Scale Behavior Dataset Generation), p. 5 (B. Large-Scale Behavior Dataset Generation), p. 8 (B. Simulated Experiments), p. 6 (IV. EXPERIMENTS), p. 6 (IV. EXPERIMENTS), metrics p. 6 (IV. EXPERIMENTS), p. 8 (B. Simulated Experiments), p. 8 (B. Simulated Experiments), p. 7 (IV. EXPERIMENTS), p. 7 (B. Simulated Experiments), p. 4 (Figure/Table caption), baselines p. 8 (B. Simulated Experiments), p. 7 (IV. EXPERIMENTS), p. 7 (IV. EXPERIMENTS), p. 8 (B. Simulated Experiments), results p. 8 (B. Simulated Experiments), p. 8 (B. Simulated Experiments), p. 7 (IV. EXPERIMENTS), p. 7 (IV. EXPERIMENTS), p. 6 (IV. EXPERIMENTS), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -108,7 +108,7 @@ PDF body method statement (p. 5 (1. Model Overall), p. 19 (A.1 Hyperparameters),
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

@@ -142,4 +142,4 @@ PDF body evaluation/result cue (p. 8 (4.2. Benchmark Results), p. 8 (4.2. Benchm
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Setting), p. 6 (4.1. Experimental Setting), p. 7 (4.2. Benchmark Results), p. 8 (4.3. Ablation Studies), p. 9 (4.5. Qualitative Results and Discussion), p. 7 (4.1. Experimental Setting), metrics p. 8 (4.2. Benchmark Results), p. 9 (4.5. Qualitative Results and Discussion), p. 5 (Figure/Table caption), p. 8 (4.2. Benchmark Results), p. 7 (4.1. Experimental Setting), p. 7 (4.1. Experimental Setting), baselines p. 8 (4.3. Ablation Studies), p. 8 (4.2. Benchmark Results), p. 9 (4.4. Augmentation Methods Comparison), p. 9 (4.5. Qualitative Results and Discussion), p. 7 (4.1. Experimental Setting), p. 7 (4.1. Experimental Setting), results p. 8 (4.2. Benchmark Results), p. 8 (4.2. Benchmark Results), p. 7 (4.2. Benchmark Results), p. 9 (4.5. Qualitative Results and Discussion), p. 9 (4.5. Qualitative Results and Discussion), p. 7 (4.2. Benchmark Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

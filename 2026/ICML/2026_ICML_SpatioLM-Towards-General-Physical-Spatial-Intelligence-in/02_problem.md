@@ -72,4 +72,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 3 (3. Method), p. 3 (3
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3.1. Problem definition and notation), p. 4 (3.2. Spatio-Vision Module), p. 2 (1. Introduction), p. 3 (3.1. Problem definition and notation), objective p. 5 (3.3. Loss Design), p. 5 (3.3. Loss Design), p. 6 (3.4. Unified Task Formulation), p. 6 (3.3. Loss Design).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

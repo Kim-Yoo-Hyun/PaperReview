@@ -144,7 +144,7 @@ PDF body evaluation/result cue (p. 22 (Figure/Table caption), p. 7 (Figure/Table
 
 - **Evidence anchors reviewed:** datasets p. 8 (1. Put cup 2. Pen 3. Apple), p. 8 (1. Put cup 2. Pen 3. Apple), metrics p. 8 (Figure/Table caption), p. 18 (Figure/Table caption), p. 22 (Figure/Table caption), p. 5 (Figure/Table caption), p. 8 (1. Put cup 2. Pen 3. Apple), p. 6 (Figure/Table caption), baselines p. 7 (Figure/Table caption), p. 8 (1. Put cup 2. Pen 3. Apple), p. 5 (Figure/Table caption), p. 7 (Figure/Table caption), p. 8 (1. Put cup 2. Pen 3. Apple), p. 22 (Figure/Table caption), results p. 22 (Figure/Table caption), p. 7 (Figure/Table caption), p. 6 (Figure/Table caption), p. 8 (1. Put cup 2. Pen 3. Apple), p. 22 (Figure/Table caption), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -125,4 +125,4 @@ PDF body evaluation/result cue (p. 7 (5.2. Evaluation on Simulation), p. 7 (5.2.
 
 - **Evidence anchors reviewed:** datasets p. 7 (5.2. Evaluation on Simulation), p. 7 (5. Experiments), p. 8 (5.3. More Experiments), p. 8 (5.3. More Experiments), metrics p. 8 (5.3. More Experiments), p. 7 (5.2. Evaluation on Simulation), p. 8 (5.3. More Experiments), p. 7 (5.1. Evaluation on Real Robot), p. 1 (Figure/Table caption), p. 6 (Figure/Table caption), baselines p. 7 (5.1. Evaluation on Real Robot), p. 7 (5. Experiments), p. 8 (5.3. More Experiments), results p. 7 (5.2. Evaluation on Simulation), p. 7 (5.2. Evaluation on Simulation), p. 6 (Figure/Table caption), p. 8 (5.3. More Experiments), p. 8 (5.3. More Experiments), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

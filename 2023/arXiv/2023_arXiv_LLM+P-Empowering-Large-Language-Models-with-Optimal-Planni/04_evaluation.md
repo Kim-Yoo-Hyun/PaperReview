@@ -132,4 +132,4 @@ PDF body evaluation/result cue (p. 5 (1) How well does LLM-AS-P work? To what ex
 
 - **Evidence anchors reviewed:** datasets p. 5 (1) How well does LLM-AS-P work? To what extent), p. 5 (1) How well does LLM-AS-P work? To what extent), p. 6 (1) We observe that though LLM-AS-P provides a plan), p. 3 (III. METHOD), p. 3 (III. METHOD), p. 2 (3. Move b4 from b2 to the table), metrics p. 5 (1) How well does LLM-AS-P work? To what extent), p. 5 (1) How well does LLM-AS-P work? To what extent), p. 6 (1) We observe that though LLM-AS-P provides a plan), p. 2 (II. BACKGROUND), p. 2 (3. Move b4 from b2 to the table), p. 3 (III. METHOD), baselines p. 5 (1) How well does LLM-AS-P work? To what extent), p. 5 (1) How well does LLM-AS-P work? To what extent), p. 3 (III. METHOD), p. 3 (III. METHOD), p. 6 (1) We observe that though LLM-AS-P provides a plan), p. 6 (1) We observe that though LLM-AS-P provides a plan), results p. 5 (1) How well does LLM-AS-P work? To what extent), p. 5 (1) How well does LLM-AS-P work? To what extent), p. 2 (II. BACKGROUND).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

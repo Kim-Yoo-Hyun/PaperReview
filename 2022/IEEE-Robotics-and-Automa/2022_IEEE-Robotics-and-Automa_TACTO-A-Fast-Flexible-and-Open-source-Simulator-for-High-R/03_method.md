@@ -97,7 +97,7 @@ PDF body method statement (p. 3 (1. Phong's model for RGB rendering from Depth (
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

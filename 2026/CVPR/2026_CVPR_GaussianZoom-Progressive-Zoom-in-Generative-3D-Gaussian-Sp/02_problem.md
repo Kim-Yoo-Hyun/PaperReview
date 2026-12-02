@@ -72,4 +72,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), p. 1 (1. Introduction), interface p. 4 (4.1. Multi-View Consistent SR Module), p. 2 (1. Introduction), p. 4 (4.1. Multi-View Consistent SR Module), p. 5 (4.3. Training Objective), objective p. 5 (4.3. Training Objective), p. 8 (Method), p. 4 (4.1. Multi-View Consistent SR Module), p. 4 (4.1. Multi-View Consistent SR Module), p. 5 (4.2. Continuous LoD Representation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

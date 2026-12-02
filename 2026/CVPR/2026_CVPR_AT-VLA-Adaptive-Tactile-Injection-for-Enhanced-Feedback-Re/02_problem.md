@@ -70,7 +70,7 @@ tactile writing domain maps to observation -> state/world model -> task and moti
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3.1. Framework of AT-VLA), p. 4 (3.2. Adaptive Tactile Injection), p. 2 (1. Introduction), p. 2 (1. Introduction), objective p. 5 (3.4. Training Objectives and Inference Pipeline), p. 4 (3.1. Framework of AT-VLA), p. 4 (3.2. Adaptive Tactile Injection), p. 5 (3.3. Effective Tactile Reaction Dual-Stream).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

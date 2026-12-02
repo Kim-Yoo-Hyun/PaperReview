@@ -73,4 +73,4 @@ humanoid writing domain maps to observation -> state/world model -> task and mot
 
 - **Evidence anchors reviewed:** problem p. 1 (1. IyrRopUCTION), p. 3 (B. Ouputs and Relative Degree), p. 4 (A. Direct Assignment), p. 4 (A. Direct Assignment), p. 1 (Abstract), interface p. 6 (B. Indirect Assignment - Variational Approach), p. 1 (1. IyrRopUCTION), p. 2 (1. IyrRopUCTION), p. 3 (B. Ouputs and Relative Degree), objective p. 4 (IV. FORCING FUNCTION CONSTRUCTION), p. 5 (B. Indirect Assignment - Variational Approach), p. 5 (B. Indirect Assignment - Variational Approach), p. 6 (B. Indirect Assignment - Variational Approach), p. 6 (B. Indirect Assignment - Variational Approach).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

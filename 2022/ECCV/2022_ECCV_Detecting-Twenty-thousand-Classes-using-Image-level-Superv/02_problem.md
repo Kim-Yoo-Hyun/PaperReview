@@ -73,4 +73,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 5 (3 Preliminaries), p. 1 (1 Introduction), p. 1 (1 Introduction), p. 4 (3 Preliminaries), p. 4 (3 Preliminaries), interface p. 2 (X. Zhou et al), p. 5 (3 Preliminaries), p. 4 (3 Preliminaries), p. 5 (3 Preliminaries), objective p. 6 (X. Zhou et al), p. 4 (X. Zhou et al), p. 6 (X. Zhou et al), p. 2 (X. Zhou et al), p. 3 (X. Zhou et al), p. 3 (X. Zhou et al).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

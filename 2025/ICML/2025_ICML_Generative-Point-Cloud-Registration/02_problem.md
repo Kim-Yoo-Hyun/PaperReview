@@ -71,4 +71,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), interface p. 4 (3.2. Zero-Shot Geometric Consistency Generation), p. 5 (3.5. Geometric-Color Fused Point Descriptor), p. 4 (3.2. Zero-Shot Geometric Consistency Generation), p. 2 (1. Introduction), objective p. 4 (3.2. Zero-Shot Geometric Consistency Generation), p. 5 (3.4. Few-Shot Consistency Fine-tuning), p. 3 (3. Approach).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

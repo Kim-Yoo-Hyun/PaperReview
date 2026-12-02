@@ -105,7 +105,7 @@ PDF body method statement (p. 2 (3. Our Method), p. 3 (3. Our Method), p. 8 (1. 
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

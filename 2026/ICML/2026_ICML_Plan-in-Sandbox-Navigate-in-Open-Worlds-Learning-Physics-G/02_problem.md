@@ -73,4 +73,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), p. 3 (2. Problem Formulation), interface p. 3 (2.1. Physics-Grounded Interaction Sandbox), p. 3 (2.3. Navigation Task), p. 2 (1. Introduction), p. 2 (1. Introduction), objective p. 3 (2.3. Navigation Task), p. 3 (2. Problem Formulation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

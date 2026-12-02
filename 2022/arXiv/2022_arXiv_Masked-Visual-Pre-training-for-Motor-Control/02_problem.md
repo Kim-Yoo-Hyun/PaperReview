@@ -72,4 +72,4 @@ il writing domain maps to observation -> state/world model -> task and motion de
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 4 (3.1. Motivation), interface p. 2 (1. Introduction), p. 3 (2.2. Learning Motor Control from Pixels), p. 2 (1. Introduction), p. 4 (3.4. Observations and Actions), objective p. 3 (2.1. Masked Visual Pre-training), p. 3 (2.2. Learning Motor Control from Pixels), p. 4 (3.6. Distributed Training).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

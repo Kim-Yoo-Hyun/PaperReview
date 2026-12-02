@@ -73,7 +73,7 @@ manipulation writing domain maps to observation -> state/world model -> task and
 
 - **Evidence anchors reviewed:** problem p. 2 (4) We achieve high success rates in zero-shot hardware), p. 1 (1. IyTRODUCTION), p. 1 (1. IyTRODUCTION), p. 2 (B. Data Augmentation), p. 3 (C. Trajectory Optimization for Contact-Rich Tasks), interface p. 14 (B. Policy Implementation Details), p. 3 (C. Trajectory Optimization for Contact-Rich Tasks), p. 5 (B. Demonstration-Guided Trajectory Optimization), p. 5 (B. Demonstration-Guided Trajectory Optimization), objective p. 3 (C. Trajectory Optimization for Contact-Rich Tasks), p. 3 (C. Trajectory Optimization for Contact-Rich Tasks), p. 5 (B. Demonstration-Guided Trajectory Optimization), p. 5 (B. Demonstration-Guided Trajectory Optimization), p. 7 (B. Demonstration-Guided Trajectory Optimization), p. 7 (B. Demonstration-Guided Trajectory Optimization).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

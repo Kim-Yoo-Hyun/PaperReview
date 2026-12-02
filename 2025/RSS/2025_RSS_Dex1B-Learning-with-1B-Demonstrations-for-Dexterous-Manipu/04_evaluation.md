@@ -146,7 +146,7 @@ PDF body evaluation/result cue (p. 8 (B. Dataset Analysis), p. 6 (A. Grasping Sy
 
 - **Evidence anchors reviewed:** datasets p. 7 (B. Dataset Analysis), p. 7 (B. Dataset Analysis), p. 6 (A. Grasping Synthesis Evaluation), p. 8 (B. Dataset Analysis), p. 6 (V. EXPERIMENTS), p. 8 (B. Dataset Analysis), metrics p. 6 (A. Grasping Synthesis Evaluation), p. 8 (B. Dataset Analysis), p. 8 (B. Dataset Analysis), p. 6 (A. Grasping Synthesis Evaluation), p. 7 (B. Dataset Analysis), p. 1 (Figure/Table caption), baselines p. 6 (A. Grasping Synthesis Evaluation), p. 6 (A. Grasping Synthesis Evaluation), p. 7 (B. Dataset Analysis), p. 8 (B. Dataset Analysis), p. 7 (B. Dataset Analysis), p. 8 (B. Dataset Analysis), results p. 8 (B. Dataset Analysis), p. 6 (A. Grasping Synthesis Evaluation), p. 6 (A. Grasping Synthesis Evaluation), p. 8 (B. Dataset Analysis), p. 7 (B. Dataset Analysis), p. 7 (B. Dataset Analysis).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

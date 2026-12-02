@@ -141,7 +141,7 @@ PDF body evaluation/result cue (p. 7 (Problem Formulation), p. 7 (Problem Formul
 
 - **Evidence anchors reviewed:** datasets p. 7 (Problem Formulation), p. 3 (Problem Formulation), p. 7 (Problem Formulation), p. 5 (Problem Formulation), p. 5 (Problem Formulation), p. 6 (Problem Formulation), metrics p. 7 (Problem Formulation), p. 7 (Problem Formulation), p. 3 (Problem Formulation), p. 5 (Problem Formulation), p. 3 (Problem Formulation), p. 4 (Problem Formulation), baselines p. 7 (Figure/Table caption), p. 3 (Problem Formulation), p. 7 (Problem Formulation), p. 3 (Problem Formulation), results p. 7 (Problem Formulation), p. 7 (Problem Formulation), p. 3 (Problem Formulation), p. 3 (Problem Formulation), p. 5 (Problem Formulation), p. 5 (Problem Formulation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

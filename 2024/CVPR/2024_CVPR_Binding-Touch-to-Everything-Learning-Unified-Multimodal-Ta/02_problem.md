@@ -68,7 +68,7 @@ tactile writing domain maps to observation -> state/world model -> task and moti
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3. Method), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 3 (3. Method), objective p. 3 (3.1. Binding touch with images), p. 3 (3. Method).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

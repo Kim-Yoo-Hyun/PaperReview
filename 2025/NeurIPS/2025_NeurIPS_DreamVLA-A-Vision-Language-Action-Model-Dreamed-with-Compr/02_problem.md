@@ -73,4 +73,4 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 3 (1 Introduction), p. 2 (1 Introduction), p. 3 (1 Introduction), p. 1 (1 Introduction), p. 2 (1 Introduction), interface p. 2 (1 Introduction), p. 4 (3 Methodology), p. 4 (3 Methodology), p. 3 (1 Introduction), objective p. 6 (3 Methodology), p. 6 (3 Methodology), p. 7 (3 Methodology), p. 23 (A.1 DreamVLA Architecture), p. 24 (A.3 Training Detail), p. 24 (A.2 Feature Extraction).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

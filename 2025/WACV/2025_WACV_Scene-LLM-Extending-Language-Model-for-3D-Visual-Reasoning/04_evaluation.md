@@ -142,4 +142,4 @@ PDF body evaluation/result cue (p. 8 (Figure/Table caption), p. 7 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 5 (5.1. Results and Benchmark Evaluation), p. 5 (5.1. Results and Benchmark Evaluation), p. 6 (5.1. Results and Benchmark Evaluation), p. 6 (5.1. Results and Benchmark Evaluation), p. 7 (5.1. Results and Benchmark Evaluation), p. 7 (5.1. Results and Benchmark Evaluation), metrics p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 5 (5. Experiments), p. 5 (5. Experiments), p. 6 (5.1. Results and Benchmark Evaluation), p. 6 (5.1. Results and Benchmark Evaluation), baselines p. 6 (5.1. Results and Benchmark Evaluation), p. 8 (Figure/Table caption), p. 5 (5. Experiments), p. 6 (5.1. Results and Benchmark Evaluation), p. 8 (Figure/Table caption), results p. 8 (Figure/Table caption), p. 7 (Figure/Table caption), p. 5 (5. Experiments), p. 5 (5. Experiments), p. 6 (5.1. Results and Benchmark Evaluation), p. 6 (5.1. Results and Benchmark Evaluation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -138,4 +138,4 @@ SemanticKITTI 표 1에서 정제 단계를 포함한 프레임당 샘플링 시�
 
 - **Evidence anchors reviewed:** datasets p. 6 (5. Experiment), p. 7 (5.2. Ablation study), p. 8 (5.3. Qualitative analysis), p. 6 (5.1. Scene completion), p. 7 (5.3. Qualitative analysis), p. 8 (5.3. Qualitative analysis), metrics p. 7 (5.2. Ablation study), p. 7 (5.3. Qualitative analysis), p. 2 (Figure/Table caption), p. 6 (5. Experiment), p. 8 (5.3. Qualitative analysis), p. 8 (Figure/Table caption), baselines p. 6 (5.1. Scene completion), p. 7 (5.2. Ablation study), p. 6 (5.1. Scene completion), p. 7 (5.3. Qualitative analysis), p. 1 (Figure/Table caption), p. 8 (5.3. Qualitative analysis), results p. 7 (5.2. Ablation study), p. 7 (5.1. Scene completion), p. 6 (5.1. Scene completion), p. 6 (5.1. Scene completion), p. 2 (Figure/Table caption), p. 8 (5.3. Qualitative analysis).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

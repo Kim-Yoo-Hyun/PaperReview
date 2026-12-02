@@ -70,4 +70,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 3 (3.1. IterFlow), p. 
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 4 (3.1. IterFlow), p. 6 (3.3. Rigid Static Loss), p. 2 (1. Introduction), p. 3 (3. Method), objective p. 5 (3.2. Instance-aware Loss Functions), p. 3 (3. Method), p. 3 (3. Method), p. 4 (3.1. IterFlow), p. 4 (3.1. IterFlow), p. 5 (3.2. Instance-aware Loss Functions).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

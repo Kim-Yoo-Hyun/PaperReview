@@ -149,7 +149,7 @@ PDF body evaluation/result cue (p. 8 (4.4. Ablation and Comparison of VTLA), p. 
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Cross-Platform Data Validation), p. 6 (4.1. Cross-Platform Data Validation), p. 7 (4.2. Tactile Data Diversity Analysis), p. 7 (4.2. Tactile Data Diversity Analysis), p. 8 (4.4. Ablation and Comparison of VTLA), p. 8 (4.3. Effectiveness of Hybrid Controller), metrics p. 6 (4.1. Cross-Platform Data Validation), p. 6 (4.1. Cross-Platform Data Validation), p. 7 (4.2. Tactile Data Diversity Analysis), p. 8 (4.5. Semantic Force Generalization), p. 8 (4.4. Ablation and Comparison of VTLA), p. 7 (4.2. Tactile Data Diversity Analysis), baselines p. 6 (4.2. Tactile Data Diversity Analysis), p. 6 (4.1. Cross-Platform Data Validation), p. 7 (4.3. Effectiveness of Hybrid Controller), p. 7 (4.2. Tactile Data Diversity Analysis), p. 8 (4.4. Ablation and Comparison of VTLA), p. 8 (4.4. Ablation and Comparison of VTLA), results p. 8 (4.4. Ablation and Comparison of VTLA), p. 8 (4.4. Ablation and Comparison of VTLA), p. 6 (4.1. Cross-Platform Data Validation), p. 6 (4.1. Cross-Platform Data Validation), p. 7 (4.2. Tactile Data Diversity Analysis), p. 5 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

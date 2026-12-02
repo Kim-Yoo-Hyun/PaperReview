@@ -70,4 +70,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (I. INTRODUCTION), p. 1 (I. INTRODUCTION), interface p. 4 (III. OPENGS-FUSION), p. 1 (1) Rigid Offline Pipeline. These methods rely on essen), p. 1 (Abstract), p. 2 (III. OPENGS-FUSION), objective p. 1 (2) Limited 3D Object-Level Understanding. Most exist), p. 1 (Abstract), p. 4 (III. OPENGS-FUSION), p. 4 (III. OPENGS-FUSION), p. 2 (2) Limited 3D Object-Level Understanding. Most exist), p. 2 (III. OPENGS-FUSION).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

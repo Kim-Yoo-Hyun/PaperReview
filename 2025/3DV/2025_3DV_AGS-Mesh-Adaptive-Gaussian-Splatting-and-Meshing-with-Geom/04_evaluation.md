@@ -134,4 +134,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 6 (5. Experiments), p. 6 (5. Experiments), p. 7 (5.2. Novel View Synthesis), p. 7 (5.2. Novel View Synthesis), p. 8 (5.3. Ablation Studies), p. 8 (5.3. Ablation Studies), metrics p. 6 (5. Experiments), p. 7 (Figure/Table caption), p. 7 (5.3. Ablation Studies), p. 8 (5.3. Ablation Studies), p. 3 (Figure/Table caption), p. 8 (5.3. Ablation Studies), baselines p. 6 (5. Experiments), p. 8 (Figure/Table caption), p. 6 (5. Experiments), p. 7 (5.3. Ablation Studies), p. 8 (5.3. Ablation Studies), p. 17 (Figure/Table caption), results p. 7 (5.3. Ablation Studies), p. 6 (5.1. 3D Reconstruction Evaluation), p. 6 (5.1. 3D Reconstruction Evaluation), p. 7 (Figure/Table caption), p. 8 (5.3. Ablation Studies).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

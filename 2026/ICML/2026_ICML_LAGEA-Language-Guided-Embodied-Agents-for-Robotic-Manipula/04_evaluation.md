@@ -149,4 +149,4 @@ PDF body evaluation/result cue (p. 15 (Figure/Table caption), p. 6 (4. Experimen
 
 - **Evidence anchors reviewed:** datasets p. 5 (4. Experiments), p. 5 (4. Experiments), p. 7 (4.1.2. RESULTS ON FETCH TASKS), p. 8 (4.3.1. SYNERGY OF DELTA REWARDS AND ADAPTIVE), p. 6 (4. Experiments), p. 6 (4.1.2. RESULTS ON FETCH TASKS), metrics p. 15 (Figure/Table caption), p. 7 (4.1.2. RESULTS ON FETCH TASKS), p. 6 (4. Experiments), p. 8 (4.3.1. SYNERGY OF DELTA REWARDS AND ADAPTIVE), p. 6 (4.1.2. RESULTS ON FETCH TASKS), p. 7 (4.1.2. RESULTS ON FETCH TASKS), baselines p. 6 (4.1.2. RESULTS ON FETCH TASKS), p. 7 (4.3.1. SYNERGY OF DELTA REWARDS AND ADAPTIVE), p. 8 (4.3.3. IMPACT OF STRUCTURED FEEDBACK), p. 5 (4. Experiments), p. 5 (4. Experiments), p. 6 (4. Experiments), results p. 15 (Figure/Table caption), p. 6 (4. Experiments), p. 6 (4. Experiments), p. 7 (4.3.1. SYNERGY OF DELTA REWARDS AND ADAPTIVE), p. 5 (4. Experiments), p. 7 (4.3.1. SYNERGY OF DELTA REWARDS AND ADAPTIVE).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

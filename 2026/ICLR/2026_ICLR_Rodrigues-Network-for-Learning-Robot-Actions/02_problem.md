@@ -70,4 +70,4 @@ il writing domain maps to observation -> state/world model -> task and motion de
 
 - **Evidence anchors reviewed:** problem p. 2 (1 INTRODUCTION), p. 1 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), p. 3 (1 INTRODUCTION), p. 3 (1 INTRODUCTION), interface p. 2 (1 INTRODUCTION), p. 4 (3.1 BACKGROUND), p. 5 (3.1 BACKGROUND), p. 5 (3.1 BACKGROUND), objective p. 3 (3.1 BACKGROUND), p. 3 (1 INTRODUCTION), p. 4 (3.1 BACKGROUND), p. 4 (3.1 BACKGROUND), p. 5 (3.1 BACKGROUND), p. 5 (3.1 BACKGROUND).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -146,7 +146,7 @@ PDF body evaluation/result cue (p. 7 (A. Evaluations in Simulation), p. 8 (A. Ev
 
 - **Evidence anchors reviewed:** datasets p. 7 (A. Evaluations in Simulation), p. 8 (B. Evaluations in Real-World), p. 6 (IV. RESULTS AND EVALUATIONS), p. 6 (IV. RESULTS AND EVALUATIONS), p. 8 (B. Evaluations in Real-World), p. 14 (A. Implementation Details for Baselines), metrics p. 14 (A. Implementation Details for Baselines), p. 7 (A. Evaluations in Simulation), p. 7 (A. Evaluations in Simulation), p. 6 (IV. RESULTS AND EVALUATIONS), p. 8 (A. Evaluations in Simulation), p. 8 (A. Evaluations in Simulation), baselines p. 7 (A. Evaluations in Simulation), p. 8 (A. Evaluations in Simulation), p. 6 (IV. RESULTS AND EVALUATIONS), p. 6 (IV. RESULTS AND EVALUATIONS), p. 7 (A. Evaluations in Simulation), p. 8 (A. Evaluations in Simulation), results p. 7 (A. Evaluations in Simulation), p. 8 (A. Evaluations in Simulation), p. 8 (A. Evaluations in Simulation), p. 7 (A. Evaluations in Simulation), p. 6 (IV. RESULTS AND EVALUATIONS), p. 6 (IV. RESULTS AND EVALUATIONS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

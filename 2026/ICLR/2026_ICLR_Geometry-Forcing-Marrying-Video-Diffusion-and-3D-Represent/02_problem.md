@@ -73,4 +73,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 4 (3 PRELIMINARIES), p. 2 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), p. 4 (3 PRELIMINARIES), p. 5 (3 PRELIMINARIES), interface p. 2 (1 INTRODUCTION), p. 21 (C.4 METRICS), p. 21 (C.4 METRICS), p. 4 (3 PRELIMINARIES), objective p. 18 (C.2 TRAINING), p. 18 (C.4 METRICS), p. 24 (C.4 METRICS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

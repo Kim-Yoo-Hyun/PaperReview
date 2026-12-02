@@ -135,4 +135,4 @@ RealVLG-11B의 약 110억은 실제 장면 영상에 연결한 파지 예시의 
 
 - **Evidence anchors reviewed:** datasets p. 4 (3.1. Overview), p. 4 (3.2. Data Source), p. 3 (3.1. Overview), p. 3 (3.1. Overview), p. 5 (3.4. Evaluation), p. 5 (3.4. Evaluation), metrics p. 7 (5.2. RealVLG Benchmark), p. 7 (5.1. Data Quality Evaluation), p. 8 (Figure/Table caption), p. 4 (3.3. Unified Data Annotation), p. 4 (3.3. Unified Data Annotation), p. 6 (Figure/Table caption), baselines p. 7 (5.1. Data Quality Evaluation), p. 7 (5.1. Data Quality Evaluation), p. 3 (Figure/Table caption), results p. 7 (5.2. RealVLG Benchmark), p. 7 (5.1. Data Quality Evaluation), p. 8 (Figure/Table caption), p. 6 (Figure/Table caption), p. 4 (3.3. Unified Data Annotation), p. 4 (3.3. Unified Data Annotation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

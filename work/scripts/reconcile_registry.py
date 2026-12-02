@@ -2,8 +2,8 @@
 """Reconcile registry evidence, curation facets, identities, and relations.
 
 This is deliberately a small migration layer.  The JSON manifest remains the
-canonical paper entity store; review manifests and the reading tracker are
-inputs, while the generated index/resource view is built separately.
+canonical paper entity store; review manifests are inputs, while the combined
+resource view is built separately.
 """
 
 from __future__ import annotations
@@ -42,7 +42,6 @@ ROOT = Path(__file__).resolve().parents[2]
 MANIFEST = ROOT / "work" / "sources" / "papers.json"
 META = ROOT / "work" / "sources" / "registry_meta.json"
 TIERS = ROOT / "research" / "READING_TIERS.csv"
-STATUS = ROOT / "research" / "READING_STATUS.csv"
 REVIEW_MANIFESTS = [
     (ROOT / "work" / "sources" / "fulltext_review_manifest.json", "historical"),
     (ROOT / "work" / "sources" / "fulltext_reference_reinforcement_2026-09-02_review_manifest.json", "reference"),
@@ -509,13 +508,6 @@ def read_tier_maps() -> tuple[dict[str, str], dict[str, str], dict[str, str]]:
     return tiers, tracks, sequences
 
 
-def read_status() -> dict[str, dict[str, str]]:
-    if not STATUS.exists():
-        return {}
-    with STATUS.open(newline="", encoding="utf-8") as handle:
-        return {row.get("paper_id", ""): row for row in csv.DictReader(handle)}
-
-
 def read_reviews() -> tuple[dict[str, dict], dict[str, dict], dict[str, dict]]:
     """Return review records, note metadata, and top-level manifest metadata."""
 
@@ -891,7 +883,6 @@ def reconcile(
     papers = load_json(MANIFEST)
     original_manifest_hash = sha256(MANIFEST)
     tiers, tracks, sequences = read_tier_maps()
-    status_rows = read_status()
     reviews, review_scopes, review_manifests = read_reviews()
     note_reviews, note_review_manifests = read_note_reviews()
     papers_by_id = {paper["paper_id"]: paper for paper in papers}
@@ -1106,18 +1097,6 @@ def reconcile(
 
     profile_updates = enrich_profiles(papers, ROOT, reviewed_on=str(date.today()))
 
-    # Evidence in the intensive tracker reflects source verification, not the
-    # user's reading status.  Historical review records remain valid evidence
-    # when a later tier reassignment places the paper in CORE/NEXT.  Keep
-    # status and all personal fields untouched.
-    tracker_updates = 0
-    for paper_id, row in status_rows.items():
-        review = reviews.get(paper_id)
-        level = review_evidence(review)
-        if level and row.get("evidence_level") != level:
-            row["evidence_level"] = level
-            tracker_updates += 1
-
     # Add snapshot metadata to review manifests without rewriting their record
     # evidence.  The old 666-paper manifest is explicitly historical because
     # its tier scope predates the current registry.  The intensive manifest is
@@ -1203,7 +1182,6 @@ def reconcile(
         "metadata_profiles": profile_updates,
         "source_index_records": source_index_count,
         "papers_without_public_identifier": no_identifier,
-        "tracker_evidence_updates": tracker_updates,
         "review_manifests": [str(path.relative_to(ROOT)) for path in changed_review_manifests],
         "note_review_manifests": [str(path.relative_to(ROOT)) for path in changed_note_review_manifests],
         "note_review_papers": sum(len(entries) for entries in note_reviews.values()),
@@ -1214,12 +1192,6 @@ def reconcile(
         return result
 
     MANIFEST.write_text(json.dumps(papers, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    if STATUS.exists():
-        fieldnames = list(next(iter(status_rows.values())).keys()) if status_rows else []
-        with STATUS.open("w", newline="", encoding="utf-8") as handle:
-            writer = csv.DictWriter(handle, fieldnames=fieldnames, lineterminator="\n")
-            writer.writeheader()
-            writer.writerows(status_rows.values())
     for path, document in changed_review_manifests.items():
         path.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for path, document in changed_note_review_manifests.items():
@@ -1230,7 +1202,7 @@ def reconcile(
     meta["generated_on"] = str(date.today())
     meta["manifest_sha256"] = sha256(MANIFEST)
     meta["last_reconciled_on"] = str(date.today())
-    meta["reconciliation_policy"] = "review manifest evidence is paper-level; per-note evidence is retained under provenance.note_evidence; note-scoped review manifests are retained under provenance.note_review without changing paper-level review precedence; tracker status remains user-controlled."
+    meta["reconciliation_policy"] = "review manifest evidence is paper-level; per-note evidence is retained under provenance.note_evidence; note-scoped review manifests are retained under provenance.note_review without changing paper-level review precedence; personal reading progress is outside generated registry views."
     meta["relation_count"] = sum(len(paper.get("relations", [])) for paper in papers)
     meta["relation_policy"] = "Directed curated edges in papers.json are not a full citation graph; each managed edge records type, target paper_id, confidence, basis, source, evidence_scope, and reviewed_on."
     meta["metadata_profile_version"] = "1.0"
@@ -1297,7 +1269,7 @@ def reconcile_priorities(apply: bool) -> dict:
         if tier in {"CORE", "NEXT"}:
             paper["primary_track"] = row["primary_track"]
         # Only metadata headers change. Body analysis, source evidence, and
-        # tracker inputs remain untouched by this operation.
+        # manually written analysis remain untouched by this operation.
         for name in ("01_overview.md", "02_problem.md", "03_method.md", "04_evaluation.md", "05_insights.md"):
             path = ROOT / paper["folder"] / name
             original = path.read_text(encoding="utf-8")
@@ -1319,13 +1291,13 @@ def reconcile_priorities(apply: bool) -> dict:
     return {
         "mode": "apply" if apply else "dry-run", "scope": "priorities_only",
         "papers_changed": len(changed_papers), "note_headers_changed": len(note_updates),
-        "reading_status_changed": False, "source_evidence_changed": False,
+        "source_evidence_changed": False,
     }
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--apply", action="store_true", help="write reconciled manifest, tracker evidence, and review metadata")
+    parser.add_argument("--apply", action="store_true", help="write reconciled manifest and review metadata")
     parser.add_argument("--priorities-only", action="store_true", help="sync priority rationale, primary track, and note metadata without changing reading/source evidence")
     parser.add_argument(
         "--backfill-priority-rationales",

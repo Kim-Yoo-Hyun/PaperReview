@@ -148,4 +148,4 @@ PDF body evaluation/result cue (p. 7 (4.2. Ablation Studies), p. 6 (4.1. Experim
 
 - **Evidence anchors reviewed:** datasets p. 5 (4. Experiments), p. 5 (4. Experiments), p. 6 (4.1. Experimental Results), p. 6 (4. Experiments), p. 7 (4.2. Ablation Studies), p. 7 (4.2. Ablation Studies), metrics p. 6 (4. Experiments), p. 6 (4. Experiments), p. 7 (4.2. Ablation Studies), p. 8 (4.2. Ablation Studies), p. 5 (4. Experiments), p. 7 (4.1. Experimental Results), baselines p. 6 (4.1. Experimental Results), p. 6 (4.1. Experimental Results), p. 7 (4.2. Ablation Studies), p. 8 (4.2. Ablation Studies), p. 7 (4.1. Experimental Results), p. 8 (4.2. Ablation Studies), results p. 7 (4.2. Ablation Studies), p. 6 (4.1. Experimental Results), p. 6 (4.1. Experimental Results), p. 8 (4.2. Ablation Studies), p. 8 (4.2. Ablation Studies), p. 7 (4.2. Ablation Studies).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

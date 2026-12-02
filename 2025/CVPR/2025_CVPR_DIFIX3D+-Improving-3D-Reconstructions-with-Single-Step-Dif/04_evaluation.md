@@ -147,4 +147,4 @@ PDF body evaluation/result cue (p. 8 (5.3. Diagnostics), p. 8 (5.3. Diagnostics)
 
 - **Evidence anchors reviewed:** datasets p. 7 (5.1. In-the-Wild Artifact Removal), p. 7 (5.1. In-the-Wild Artifact Removal), p. 6 (5. Experiments), p. 6 (5. Experiments), p. 8 (5.3. Diagnostics), p. 8 (5.2. Automotive Scene Enhancement), metrics p. 7 (5.1. In-the-Wild Artifact Removal), p. 8 (5.2. Automotive Scene Enhancement), p. 8 (5.3. Diagnostics), p. 7 (5.1. In-the-Wild Artifact Removal), p. 1 (Figure/Table caption), p. 2 (Figure/Table caption), baselines p. 8 (5.2. Automotive Scene Enhancement), p. 7 (5.1. In-the-Wild Artifact Removal), p. 8 (5.2. Automotive Scene Enhancement), p. 6 (5. Experiments), p. 7 (5.1. In-the-Wild Artifact Removal), p. 6 (Figure/Table caption), results p. 8 (5.3. Diagnostics), p. 8 (5.3. Diagnostics), p. 6 (Figure/Table caption), p. 2 (Figure/Table caption), p. 7 (5.1. In-the-Wild Artifact Removal), p. 7 (5.1. In-the-Wild Artifact Removal).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

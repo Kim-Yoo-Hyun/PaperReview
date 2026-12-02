@@ -73,4 +73,4 @@ PDF body contribution framing (p. 1 (Abstract), p. 1 (Abstract), p. 6 (4. Regula
 
 - **Evidence anchors reviewed:** problem p. 1 (Abstract), p. 2 (3. Ambiguity. The content of unbounded scenes may lie), p. 2 (3. Ambiguity. The content of unbounded scenes may lie), p. 1 (Abstract), p. 3 (3. Ambiguity. The content of unbounded scenes may lie), interface p. 3 (3. Ambiguity. The content of unbounded scenes may lie), p. 2 (3. Ambiguity. The content of unbounded scenes may lie), p. 2 (3. Ambiguity. The content of unbounded scenes may lie), p. 3 (3. Ambiguity. The content of unbounded scenes may lie), objective p. 6 (4. Regularization for Interval-Based Models), p. 6 (4. Regularization for Interval-Based Models), p. 7 (5. Optimization), p. 7 (5. Optimization).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

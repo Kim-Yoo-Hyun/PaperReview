@@ -71,7 +71,7 @@ PDF body contribution framing (p. 3 (1 Introduction), p. 2 (1 Introduction), p. 
 
 - **Evidence anchors reviewed:** problem p. 2 (1 Introduction), p. 2 (1 Introduction), p. 3 (1 Introduction), interface p. 5 (3 Approach), p. 5 (3 Approach), p. 8 (3 Approach), p. 8 (3 Approach), objective p. 8 (3 Approach), p. 9 (3 Approach), p. 6 (3 Approach), p. 8 (3 Approach), p. 9 (3 Approach).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -68,4 +68,4 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3.1. World State Encoding), p. 3 (3.1. World State Encoding), p. 6 (4.2. GWM-based Imitation Learning), p. 2 (1. Introduction), objective p. 4 (3.2. Diffusion-based Dynamics Modeling), p. 4 (3.1. World State Encoding), p. 5 (3.2. Diffusion-based Dynamics Modeling).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

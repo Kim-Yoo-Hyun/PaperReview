@@ -144,4 +144,4 @@ PDF body evaluation/result cue (p. 10 (Figure/Table caption), p. 8 (1. I have a 
 
 - **Evidence anchors reviewed:** datasets p. 8 (1. I have a blue), p. 8 (1. I have a blue), p. 6 (1. I have a blue), p. 6 (1. I have a blue), p. 7 (1. I have a blue), p. 7 (1. I have a blue), metrics p. 10 (Figure/Table caption), p. 8 (1. I have a blue), p. 8 (1. I have a blue), p. 16 (Figure/Table caption), p. 2 (Figure/Table caption), p. 10 (Figure/Table caption), baselines p. 7 (1. I have a blue), p. 7 (1. I have a blue), p. 10 (Figure/Table caption), p. 8 (1. I have a blue), p. 9 (1. I have a blue), p. 9 (1. I have a blue), results p. 10 (Figure/Table caption), p. 8 (1. I have a blue), p. 9 (1. I have a blue), p. 8 (1. I have a blue), p. 7 (1. I have a blue), p. 7 (1. I have a blue).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

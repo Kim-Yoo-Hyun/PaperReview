@@ -151,4 +151,4 @@ PDF body evaluation/result cue (p. 12 (Dataset), p. 1 (Figure/Table caption), p.
 
 - **Evidence anchors reviewed:** datasets p. 8 (7 Experiment), p. 8 (7 Experiment), p. 16 (C.1 Per-scenario accuracy), p. 22 (C.4 Visualization), p. 11 (B.9 Harm of real labeled images to fine-grained predictions), p. 12 (B.2 Transferring performance of each labeled dataset), metrics p. 1 (Figure/Table caption), p. 16 (C.1 Per-scenario accuracy), p. 16 (C.1 Per-scenario accuracy), p. 7 (Figure/Table caption), p. 9 (Figure/Table caption), p. 3 (Figure/Table caption), baselines p. 1 (Figure/Table caption), p. 12 (Dataset), p. 16 (C.2 Comparison with the DIW dataset), p. 9 (Figure/Table caption), p. 13 (B.5 Performance on transparent or reflective surfaces), p. 11 (B.9 Harm of real labeled images to fine-grained predictions), results p. 12 (Dataset), p. 1 (Figure/Table caption), p. 9 (Figure/Table caption), p. 13 (Figure/Table caption), p. 8 (7 Experiment), p. 4 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

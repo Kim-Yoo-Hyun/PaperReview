@@ -146,7 +146,7 @@ PDF body evaluation/result cue (p. 6 (5.2. Main Experiment Results), p. 7 (5.2. 
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.1. Experiment Setting), p. 5 (4. ForceVLA2-Dataset), p. 5 (4. ForceVLA2-Dataset), p. 6 (4. ForceVLA2-Dataset), p. 7 (5.2. Main Experiment Results), p. 8 (5.2. Main Experiment Results), metrics p. 6 (5.2. Main Experiment Results), p. 6 (5.1. Experiment Setting), p. 7 (5.2. Main Experiment Results), p. 7 (5.2. Main Experiment Results), p. 8 (5.2. Main Experiment Results), p. 8 (5.2. Main Experiment Results), baselines p. 6 (5.2. Main Experiment Results), p. 8 (5.2. Main Experiment Results), p. 6 (5.2. Main Experiment Results), p. 7 (5.2. Main Experiment Results), p. 7 (5.2. Main Experiment Results), p. 8 (5.2. Main Experiment Results), results p. 6 (5.2. Main Experiment Results), p. 7 (5.2. Main Experiment Results), p. 6 (5. Experiments), p. 8 (5.2. Main Experiment Results), p. 8 (5.3. Ablation Study), p. 7 (5.2. Main Experiment Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

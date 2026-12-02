@@ -118,7 +118,7 @@ PDF body method statement (p. 2 (10 Hz), p. 2 (10 Hz), p. 1 (Abstract), p. 1 (I.
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

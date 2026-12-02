@@ -151,4 +151,4 @@ PDF body evaluation/result cue (p. 8 (5. Real Robot Experiments), p. 6 (4.3. Abl
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Experiment Settings), p. 5 (4.1. Experiment Settings), p. 6 (4.3. Ablation Study), p. 7 (4.3. Ablation Study), p. 8 (5. Real Robot Experiments), p. 6 (4.3. Ablation Study), metrics p. 7 (4.3. Ablation Study), p. 8 (5. Real Robot Experiments), p. 8 (5. Real Robot Experiments), p. 5 (4.2. Numerical and Visual Comparisons), p. 5 (4.2. Numerical and Visual Comparisons), p. 6 (4.3. Ablation Study), baselines p. 5 (4.2. Numerical and Visual Comparisons), p. 6 (4.2. Numerical and Visual Comparisons), p. 8 (5. Real Robot Experiments), p. 5 (4.2. Numerical and Visual Comparisons), p. 7 (4.3. Ablation Study), p. 6 (4.2. Numerical and Visual Comparisons), results p. 8 (5. Real Robot Experiments), p. 6 (4.3. Ablation Study), p. 6 (Figure/Table caption), p. 8 (Figure/Table caption), p. 7 (4.3. Ablation Study), p. 5 (4.2. Numerical and Visual Comparisons).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

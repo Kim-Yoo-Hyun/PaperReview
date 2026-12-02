@@ -144,7 +144,7 @@ PDF body evaluation/result cue (p. 6 (5. Experiments and Results), p. 6 (5. Expe
 
 - **Evidence anchors reviewed:** datasets p. 6 (5. Experiments and Results), p. 6 (5. Experiments and Results), p. 7 (5. Experiments and Results), p. 7 (5. Experiments and Results), p. 5 (4.1. Diffusion Origin Selection Mechanism), p. 5 (4.2. Architecture of Equivariant Descriptor Fields), metrics p. 6 (5. Experiments and Results), p. 6 (5. Experiments and Results), p. 7 (5. Experiments and Results), p. 2 (Figure/Table caption), p. 7 (5. Experiments and Results), p. 5 (4.2. Architecture of Equivariant Descriptor Fields), baselines p. 6 (5. Experiments and Results), p. 6 (5. Experiments and Results), p. 7 (5. Experiments and Results), p. 5 (4.1. Diffusion Origin Selection Mechanism), p. 5 (4.2. Architecture of Equivariant Descriptor Fields), results p. 6 (5. Experiments and Results), p. 6 (5. Experiments and Results), p. 7 (5. Experiments and Results), p. 7 (5. Experiments and Results), p. 2 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

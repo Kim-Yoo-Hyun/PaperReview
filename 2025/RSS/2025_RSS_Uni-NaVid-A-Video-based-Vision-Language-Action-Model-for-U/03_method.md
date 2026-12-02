@@ -107,7 +107,7 @@ PDF body method statement (p. 7 (B. Training Strategy of Uni-NaVid), p. 7 (B. Tr
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

@@ -137,4 +137,4 @@ PDF body evaluation/result cue (p. 7 (4.4. 3D diffusion comparison), p. 7 (4.3. 
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Datasets and experimental setup), p. 7 (4.3. Disentangled generation), p. 5 (4.1. Datasets and experimental setup), p. 7 (4.4. 3D diffusion comparison), p. 6 (4.2. Metrics), p. 6 (4.2. Metrics), metrics p. 6 (4.2. Metrics), p. 7 (4.4. 3D diffusion comparison), p. 6 (4.2. Metrics), p. 7 (4.6. Analysis), p. 8 (4.6. Analysis), p. 8 (4.6. Analysis), baselines p. 7 (4.3. Disentangled generation), p. 5 (4. Experiments), p. 5 (4. Experiments), p. 7 (4.3. Disentangled generation), p. 8 (4.6. Analysis), results p. 7 (4.4. 3D diffusion comparison), p. 7 (4.3. Disentangled generation), p. 8 (Figure/Table caption), p. 5 (4. Experiments), p. 6 (4.2. Metrics), p. 8 (4.6. Analysis).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

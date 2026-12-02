@@ -143,4 +143,4 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 7 (4.1. Image re
 
 - **Evidence anchors reviewed:** datasets p. 6 (4. Experiments), p. 7 (4. Experiments), p. 6 (4. Experiments), p. 7 (4. Experiments), p. 8 (4.3. Ablations), p. 8 (4.2. Lidar rendering), metrics p. 7 (4.2. Lidar rendering), p. 8 (4.2. Lidar rendering), p. 8 (4.3. Ablations), p. 6 (3.4. Optimization and implementation), p. 1 (Figure/Table caption), p. 6 (4. Experiments), baselines p. 6 (3.4. Optimization and implementation), p. 7 (4. Experiments), p. 7 (4.1. Image rendering), p. 8 (4.2. Lidar rendering), p. 8 (4.2. Lidar rendering), p. 6 (3.4. Optimization and implementation), results p. 7 (Figure/Table caption), p. 7 (4.1. Image rendering), p. 8 (4.3. Ablations), p. 8 (4.2. Lidar rendering), p. 6 (3.4. Optimization and implementation), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

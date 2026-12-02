@@ -42,7 +42,6 @@ def path_has_exact_case(relative: str) -> bool:
 
 
 NOTE_NAMES = ["01_overview.md", "02_problem.md", "03_method.md", "04_evaluation.md", "05_insights.md"]
-STATUSES = {"UNREAD", "SKIMMED", "READ", "SYNTHESIZED", "REPRODUCED"}
 EVIDENCE = {"CURATION_ONLY", "ABSTRACT_CHECKED", "FULL_TEXT_CHECKED", "EXPERIMENT_CHECKED"}
 RELATION_TYPES = {
     "version_of",
@@ -67,40 +66,6 @@ RELATION_EVIDENCE_SCOPES = {
     "official_source",
 }
 DATE_PATTERN = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-TRACKER_REQUIRED_FIELDS = {
-    "SKIMMED": ("problem_and_assumptions", "next_action"),
-    "READ": (
-        "problem_and_assumptions",
-        "observation_state_action_control",
-        "embodiment_task_data_metrics",
-        "failure_modes",
-        "research_relevance",
-        "next_action",
-    ),
-    "SYNTHESIZED": (
-        "problem_and_assumptions",
-        "observation_state_action_control",
-        "embodiment_task_data_metrics",
-        "failure_modes",
-        "research_relevance",
-        "next_action",
-    ),
-    "REPRODUCED": (
-        "problem_and_assumptions",
-        "observation_state_action_control",
-        "embodiment_task_data_metrics",
-        "failure_modes",
-        "research_relevance",
-        "next_action",
-        "personal_notes",
-    ),
-}
-MINIMUM_EVIDENCE_BY_STATUS = {
-    "SKIMMED": "ABSTRACT_CHECKED",
-    "READ": "FULL_TEXT_CHECKED",
-    "SYNTHESIZED": "FULL_TEXT_CHECKED",
-    "REPRODUCED": "EXPERIMENT_CHECKED",
-}
 SYNTHESIS_BY_TRACK = {
     "Planning and control": "01_control.md",
     "RL, IL, offline learning, and robot data": "02_learning.md",
@@ -115,8 +80,6 @@ CATALOGS = {
     "metric": ROOT / "work" / "sources" / "metric_catalog.json",
 }
 RESOURCES = ROOT / "work" / "sources" / "resources.json"
-REGISTRY_INDEX = ROOT / "research" / "REGISTRY_INDEX.csv"
-REGISTRY_STATS = ROOT / "research" / "REGISTRY_STATS.md"
 NOTE_REVIEW_MANIFEST_SPECS = [
     {
         "path": ROOT / "work" / "sources" / "fulltext_insights_review_manifest_2026-09-03.json",
@@ -204,124 +167,6 @@ def audit_resources(path: Path, paper_ids: set[str], errors: list[str]) -> int:
     if duplicates:
         errors.append(f"duplicate combined resource ids: {duplicates}")
     return len(entries)
-
-
-def audit_registry_index(path: Path, papers_by_id: dict[str, dict], errors: list[str]) -> int:
-    if not path.exists():
-        errors.append(f"missing generated registry index: {path.relative_to(ROOT)}")
-        return 0
-    try:
-        with path.open(newline="", encoding="utf-8") as handle:
-            rows = list(csv.DictReader(handle))
-    except (OSError, csv.Error) as exc:
-        errors.append(f"invalid generated registry index: {exc}")
-        return 0
-    required = {
-        "paper_id", "title", "year", "venue", "category", "tier", "roles",
-        "facets", "tags", "aliases", "evidence_level", "reading_status", "primary_source",
-        "identifier_status", "primary_source_scope",
-        "overview_path", "outgoing_relations", "incoming_relation_count",
-        "evaluation_type", "evaluation_settings", "evaluation_protocol",
-        "benchmark_cues", "metric_cues", "reproducibility_status",
-        "checkpoint_status", "configuration_status", "environment_status",
-        "run_conditions_status", "lineage_status", "lineage_outgoing_count",
-        "lineage_incoming_count", "lineage_candidate_count",
-    }
-    fields = set(rows[0]) if rows else set()
-    missing = sorted(required - fields)
-    if missing:
-        errors.append(f"generated registry index missing fields: {missing}")
-    ids = [row.get("paper_id", "") for row in rows]
-    if len(rows) != len(papers_by_id):
-        errors.append(f"generated registry index rows {len(rows)} != papers {len(papers_by_id)}")
-    if len(set(ids)) != len(ids):
-        errors.append("generated registry index has duplicate paper_id")
-    for row in rows:
-        item = papers_by_id.get(row.get("paper_id"))
-        if not item:
-            errors.append(f"generated registry index points to unknown paper_id: {row.get('paper_id')}")
-            continue
-        if row.get("title") != item.get("title") or row.get("year") != str(item.get("year")):
-            errors.append(f"generated registry index identity mismatch: {row.get('paper_id')}")
-        for field in ("tags", "aliases"):
-            if row.get(field) != ";".join(item.get(field, [])):
-                errors.append(f"generated registry index {field} mismatch: {row.get('paper_id')}")
-        expected_identifier = "identified" if any(item.get("identifiers", {}).values()) else "source_only"
-        if row.get("identifier_status") != expected_identifier:
-            errors.append(f"generated registry index identifier status mismatch: {row.get('paper_id')}")
-        primary = (item.get("sources") or {}).get("primary") or {}
-        expected_scope = primary.get("scope") or (item.get("provenance") or {}).get("primary_source_scope", "")
-        if row.get("primary_source_scope") != expected_scope:
-            errors.append(f"generated registry index source scope mismatch: {row.get('paper_id')}")
-        try:
-            facets = json.loads(row.get("facets", "{}"))
-        except json.JSONDecodeError:
-            errors.append(f"generated registry index has invalid facets JSON: {row.get('paper_id')}")
-            facets = {}
-        if not isinstance(facets, dict) or any(key not in FACET_KEYS for key in facets):
-            errors.append(f"generated registry index has invalid facets: {row.get('paper_id')}")
-        try:
-            indexed_relations = json.loads(row.get("outgoing_relations", "[]"))
-        except json.JSONDecodeError:
-            errors.append(f"generated registry index has invalid outgoing_relations: {row.get('paper_id')}")
-            indexed_relations = []
-        expected_relations = [
-            {
-                "type": relation.get("type"),
-                "paper_id": relation.get("paper_id"),
-                "confidence": relation.get("confidence"),
-            }
-            for relation in item.get("relations", [])
-        ]
-        if indexed_relations != expected_relations:
-            errors.append(f"generated registry index relation mismatch: {row.get('paper_id')}")
-        incoming = sum(
-            1
-            for candidate in papers_by_id.values()
-            for relation in candidate.get("relations", [])
-            if relation.get("paper_id") == row.get("paper_id")
-        )
-        if row.get("incoming_relation_count") != str(incoming):
-            errors.append(f"generated registry index incoming relation mismatch: {row.get('paper_id')}")
-        evaluation = item.get("evaluation_profile") or {}
-        if row.get("evaluation_type") != evaluation.get("type", ""):
-            errors.append(f"generated registry index evaluation type mismatch: {row.get('paper_id')}")
-        if row.get("evaluation_settings") != ";".join(evaluation.get("settings", [])):
-            errors.append(f"generated registry index evaluation setting mismatch: {row.get('paper_id')}")
-        try:
-            indexed_protocol = json.loads(row.get("evaluation_protocol", "{}"))
-        except json.JSONDecodeError:
-            errors.append(f"generated registry index evaluation protocol is invalid: {row.get('paper_id')}")
-            indexed_protocol = {}
-        if indexed_protocol != (evaluation.get("protocol") or {}):
-            errors.append(f"generated registry index evaluation protocol mismatch: {row.get('paper_id')}")
-        reproducibility = item.get("reproducibility") or {}
-        if row.get("reproducibility_status") != reproducibility.get("status", ""):
-            errors.append(f"generated registry index reproducibility mismatch: {row.get('paper_id')}")
-        expected_repro_statuses = {
-            "checkpoint_status": (reproducibility.get("checkpoint") or {}).get("status", ""),
-            "configuration_status": (reproducibility.get("configuration") or {}).get("status", ""),
-            "environment_status": (reproducibility.get("environment") or {}).get("status", ""),
-            "run_conditions_status": (reproducibility.get("run_conditions") or {}).get("status", ""),
-        }
-        for field, expected in expected_repro_statuses.items():
-            if row.get(field) != expected:
-                errors.append(f"generated registry index {field} mismatch: {row.get('paper_id')}")
-        lineage = item.get("lineage_profile") or {}
-        if row.get("lineage_status") != lineage.get("status", ""):
-            errors.append(f"generated registry index lineage status mismatch: {row.get('paper_id')}")
-        expected_lineage_counts = {
-            "lineage_outgoing_count": len(lineage.get("outgoing_paper_ids", [])),
-            "lineage_incoming_count": len(lineage.get("incoming_paper_ids", [])),
-            "lineage_candidate_count": len(
-                set(lineage.get("queue_adjacency_paper_ids", []))
-                | set(lineage.get("legacy_summary_candidate_paper_ids", []))
-            ),
-        }
-        for field, expected in expected_lineage_counts.items():
-            if row.get(field) != str(expected):
-                errors.append(f"generated registry index {field} mismatch: {row.get('paper_id')}")
-    return len(rows)
 
 
 def note_evidence_for(path: Path) -> str:
@@ -1006,59 +851,15 @@ def main() -> None:
         errors.append(f"missing standard notes: {len(missing_notes)}")
     with (ROOT / "research" / "READING_TIERS.csv").open(newline="", encoding="utf-8") as handle:
         tiers = list(csv.DictReader(handle))
-    with (ROOT / "research" / "READING_STATUS.csv").open(newline="", encoding="utf-8") as handle:
-        status = list(csv.DictReader(handle))
-    history_path = ROOT / "research" / "READING_STATUS_HISTORY.csv"
-    history = []
-    if history_path.exists():
-        with history_path.open(newline="", encoding="utf-8") as handle:
-            history = list(csv.DictReader(handle))
-    all_reading = status + history
-    reading_ids = [row.get("paper_id", "") for row in all_reading]
-    if len(reading_ids) != len(set(reading_ids)):
-        errors.append("duplicate paper across active tracker/history")
     counts = Counter(row["tier"] for row in tiers)
-    if len(tiers) != len(papers):
-        errors.append(f"tier rows {len(tiers)} != papers {len(papers)}")
-    if any(row["status"] not in STATUSES for row in all_reading):
-        errors.append("invalid reading status")
-    if any(row.get("evidence_level") not in EVIDENCE for row in all_reading):
-        errors.append("invalid evidence level")
-    if len(status) != counts["CORE"] + counts["NEXT"]:
-        errors.append("intensive tracker size mismatch")
-    tier_by_paper_id = {row.get("paper_id", ""): row for row in tiers}
-    status_by_paper_id = {row.get("paper_id", ""): row for row in status}
-    expected_active_ids = {row["paper_id"] for row in tiers if row["tier"] in {"CORE", "NEXT"}}
-    if set(status_by_paper_id) != expected_active_ids:
-        errors.append("intensive tracker membership mismatch")
-    for row in all_reading:
-        tier_row = tier_by_paper_id.get(row.get("paper_id"))
-        if not tier_row or row.get("tier") != tier_row["tier"]:
-            errors.append(f"reading tier mismatch: {row.get('paper_id')}")
-    for row in history:
-        if row.get("tier") not in {"REFERENCE", "ARCHIVE"} or row.get("sequence"):
-            errors.append(f"invalid inactive reading history: {row.get('paper_id')}")
-    for tier in ("CORE", "NEXT"):
-        sequence = [row.get("sequence") for row in status if row["tier"] == tier]
-        if sequence != [str(index) for index in range(1, len(sequence) + 1)]:
-            errors.append(f"non-contiguous reading sequence: {tier}")
-    evidence_rank = {value: index for index, value in enumerate(["CURATION_ONLY", "ABSTRACT_CHECKED", "FULL_TEXT_CHECKED", "EXPERIMENT_CHECKED"])}
-    for row in all_reading:
-        paper_id = row.get("paper_id", "")
-        current_status = row.get("status", "")
-        required_fields = TRACKER_REQUIRED_FIELDS.get(current_status, ())
-        missing_fields = [field for field in required_fields if not row.get(field, "").strip()]
-        if missing_fields:
-            errors.append(
-                f"reading status analysis incomplete: {paper_id} {current_status}; "
-                f"missing {', '.join(missing_fields)}"
-            )
-        minimum_evidence = MINIMUM_EVIDENCE_BY_STATUS.get(current_status)
-        if minimum_evidence and row.get("evidence_level") in evidence_rank:
-            if evidence_rank[row["evidence_level"]] < evidence_rank[minimum_evidence]:
-                errors.append(
-                    f"reading status/evidence mismatch: {paper_id} {current_status} requires {minimum_evidence}"
-                )
+    tier_ids = [row.get("paper_id", "") for row in tiers]
+    if len(tiers) != len(papers) or set(tier_ids) != paper_ids or len(tier_ids) != len(set(tier_ids)):
+        errors.append("tier membership differs from the canonical manifest")
+    if set(counts) - {"CORE", "NEXT", "REFERENCE", "ARCHIVE"}:
+        errors.append("invalid reading tier")
+    intensive = [row for row in tiers if row["tier"] in {"CORE", "NEXT"}]
+    evidence_rank = {value: index for index, value in enumerate(
+        ["CURATION_ONLY", "ABSTRACT_CHECKED", "FULL_TEXT_CHECKED", "EXPERIMENT_CHECKED"])}
 
     matrix_paths_by_track: dict[str, list[str]] = {}
     matrix_path_owner: dict[str, str] = {}
@@ -1084,21 +885,6 @@ def main() -> None:
                 )
             matrix_path_owner[overview_path] = filename
 
-    completed_matrix_rows = 0
-    for row in all_reading:
-        if row.get("status") not in {"READ", "SYNTHESIZED", "REPRODUCED"}:
-            continue
-        paper_id = row.get("paper_id", "")
-        overview_path = row.get("overview_path", "")
-        item = paper_for_path(overview_path)
-        track = item.get("primary_track", "") if item else row.get("primary_track", "")
-        expected_matrix = matrix_paths_by_track.get(track, [])
-        if overview_path not in expected_matrix:
-            errors.append(
-                f"completed reading paper missing from comparison matrix: {paper_id} ({track})"
-            )
-        else:
-            completed_matrix_rows += 1
     for item in papers:
         provenance = item.get("provenance") or {}
         urls = {(item["sources"].get(key) or {}).get("url") for key in ("project", "code")} - {None}
@@ -1179,20 +965,11 @@ def main() -> None:
                 continue
             if attached.get("manifest") != expected.get("manifest") or attached.get("note_name") != note_name:
                 errors.append(f"note review provenance mismatch: {item.get('paper_id')} {note_name}")
-        if item.get("paper_id") in status_by_paper_id:
-            tracker_evidence = status_by_paper_id[item["paper_id"]].get("evidence_level")
-            if tracker_evidence != paper_evidence:
-                errors.append(f"tracker/manifest evidence mismatch: {item.get('paper_id')}")
     tier_fields = set(tiers[0]) if tiers else set()
-    status_fields = set(status[0]) if status else set()
     if "primary_track" not in tier_fields:
         errors.append("READING_TIERS.csv missing primary_track")
-    if "primary_track" not in status_fields:
-        errors.append("READING_STATUS.csv missing primary_track")
     if "paper_id" not in tier_fields:
         errors.append("READING_TIERS.csv missing paper_id")
-    if "paper_id" not in status_fields:
-        errors.append("READING_STATUS.csv missing paper_id")
     for row in tiers:
         item = paper_for_path(row.get("overview_path", ""))
         if not item:
@@ -1209,30 +986,18 @@ def main() -> None:
             errors.append(f"paper_id mismatch in tiers: {row.get('overview_path')}")
         if row.get("tier") in {"CORE", "NEXT"} and expected_track not in PRIMARY_TRACKS:
             errors.append(f"intensive paper missing canonical primary_track: {item.get('paper_id')}")
-    for row in all_reading:
-        item = paper_for_path(row.get("overview_path", ""))
-        if not item:
-            errors.append(f"status row points to unknown overview_path: {row.get('overview_path')}")
-            continue
-        if row.get("primary_track", "") != (item.get("primary_track") or ""):
-            errors.append(f"primary_track mismatch in status: {row.get('overview_path')}")
-        if row.get("paper_id", "") != item.get("paper_id", ""):
-            errors.append(f"paper_id mismatch in status: {row.get('overview_path')}")
     catalog_counts = {
         kind: audit_catalog(path, kind, paper_ids, errors)
         for kind, path in CATALOGS.items()
     }
     resource_count = audit_resources(RESOURCES, paper_ids, errors)
-    index_count = audit_registry_index(REGISTRY_INDEX, paper_by_id, errors)
     markdown_audit = audit_markdown_documents(errors)
-    if not REGISTRY_STATS.exists():
-        errors.append(f"missing generated registry statistics: {REGISTRY_STATS.relative_to(ROOT)}")
     queue_paths: list[str] = []
     for path in sorted((ROOT / "synthesis").glob("0*.md")):
         text = path.read_text(encoding="utf-8")
         block = text.split("<!-- READING_QUEUE:START -->", 1)[1].split("<!-- READING_QUEUE:END -->", 1)[0]
         queue_paths += re.findall(r"\]\((\.\./[^)]+/01_overview\.md)\)", block)
-    expected = {".." + row["overview_path"][1:] for row in status}
+    expected = {".." + row["overview_path"][1:] for row in intensive}
     if len(queue_paths) != len(expected) or set(queue_paths) != expected:
         errors.append(f"synthesis queue mismatch: rows={len(queue_paths)}, unique={len(set(queue_paths))}, expected={len(expected)}")
     variants: dict[str, set[str]] = defaultdict(set)
@@ -1243,7 +1008,7 @@ def main() -> None:
     if case_variants:
         errors.append(f"tag case variants: {case_variants}")
     generic = 0
-    for row in status:
+    for row in intensive:
         if row["tier"] != "CORE":
             continue
         folder = (ROOT / urllib.parse.unquote(row["overview_path"].removeprefix("./"))).parent
@@ -1254,17 +1019,14 @@ def main() -> None:
     matrix_count = sum(len(set(paths)) for paths in matrix_paths_by_track.values())
     print({
         "papers": len(papers), "categories": len({p['category'] for p in papers}),
-        "tier_counts": dict(counts), "intensive": len(status),
-        "inactive_reading_history": len(history),
+        "tier_counts": dict(counts), "intensive": len(intensive),
         "standard_note_files": len(papers) * len(NOTE_NAMES),
         "catalog_entries": catalog_counts,
         "combined_resources": resource_count,
-        "registry_index_rows": index_count,
         "normalized_taxonomy_records": taxonomy_record_count,
         "markdown_files_checked": markdown_audit["files"],
         "markdown_links_checked": markdown_audit["links"],
         "comparison_matrix_rows": matrix_count,
-        "completed_matrix_rows": completed_matrix_rows,
         "errors": errors, "warnings": warnings,
     })
     if errors:

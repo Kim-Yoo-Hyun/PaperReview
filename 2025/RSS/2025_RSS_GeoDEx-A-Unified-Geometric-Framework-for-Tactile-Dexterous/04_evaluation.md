@@ -149,7 +149,7 @@ PDF body evaluation/result cue (p. 7 (B. Simulation Results), p. 8 (C. Hardware 
 
 - **Evidence anchors reviewed:** datasets p. 9 (C. Hardware Results), p. 6 (B. Simulation Results), p. 6 (B. Simulation Results), p. 7 (C. Hardware Results), p. 9 (C. Hardware Results), p. 7 (B. Simulation Results), metrics p. 8 (C. Hardware Results), p. 8 (C. Hardware Results), p. 9 (C. Hardware Results), p. 9 (C. Hardware Results), p. 10 (C. Hardware Results), p. 6 (B. Simulation Results), baselines p. 6 (B. Simulation Results), p. 7 (B. Simulation Results), p. 8 (C. Hardware Results), p. 7 (C. Hardware Results), p. 8 (C. Hardware Results), results p. 7 (B. Simulation Results), p. 8 (C. Hardware Results), p. 8 (C. Hardware Results), p. 9 (C. Hardware Results), p. 6 (B. Simulation Results), p. 7 (C. Hardware Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

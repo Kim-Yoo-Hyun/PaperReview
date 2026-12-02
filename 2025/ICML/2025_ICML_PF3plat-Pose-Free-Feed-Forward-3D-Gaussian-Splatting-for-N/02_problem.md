@@ -73,4 +73,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 1 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), p. 3 (3.1. Problem Formulation), interface p. 3 (3.2.1. COARSE ALIGNMENT OF 3D GAUSSIANS), p. 3 (3.1. Problem Formulation), p. 5 (3.2.4. 3D GAUSSIAN PARAMTER PREDICTIONS), p. 4 (3.2.3. CAMERA POSE REFINEMENT), objective p. 5 (3.3. Loss Function), p. 5 (3.3. Loss Function), p. 3 (3.2.1. COARSE ALIGNMENT OF 3D GAUSSIANS), p. 3 (3.1. Problem Formulation), p. 4 (3.2.2. MULTI-VIEW CONSISTENT DEPTH ESTIMATION), p. 4 (3.2.4. 3D GAUSSIAN PARAMTER PREDICTIONS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

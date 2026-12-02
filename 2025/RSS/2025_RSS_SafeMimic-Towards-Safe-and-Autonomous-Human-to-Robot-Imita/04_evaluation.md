@@ -146,7 +146,7 @@ PDF body evaluation/result cue (p. 7 (C. Learning from Previous Successful Explo
 
 - **Evidence anchors reviewed:** datasets p. 6 (C. Learning from Previous Successful Exploration), p. 8 (C. Learning from Previous Successful Exploration), p. 6 (C. Learning from Previous Successful Exploration), p. 7 (C. Learning from Previous Successful Exploration), p. 8 (C. Learning from Previous Successful Exploration), p. 5 (B. Safe and Autonomous Real-World Adaptation), metrics p. 6 (Figure/Table caption), p. 7 (C. Learning from Previous Successful Exploration), p. 7 (C. Learning from Previous Successful Exploration), p. 5 (C. Learning from Previous Successful Exploration), p. 5 (C. Learning from Previous Successful Exploration), p. 6 (C. Learning from Previous Successful Exploration), baselines p. 6 (C. Learning from Previous Successful Exploration), p. 7 (C. Learning from Previous Successful Exploration), p. 6 (C. Learning from Previous Successful Exploration), p. 7 (C. Learning from Previous Successful Exploration), p. 8 (C. Learning from Previous Successful Exploration), p. 8 (C. Learning from Previous Successful Exploration), results p. 7 (C. Learning from Previous Successful Exploration), p. 7 (C. Learning from Previous Successful Exploration), p. 6 (C. Learning from Previous Successful Exploration), p. 6 (Figure/Table caption), p. 3 (Figure/Table caption), p. 8 (C. Learning from Previous Successful Exploration).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

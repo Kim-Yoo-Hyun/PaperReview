@@ -150,4 +150,4 @@ PDF body evaluation/result cue (p. 6 (Figure/Table caption), p. 19 (A.6.5 DETAIL
 
 - **Evidence anchors reviewed:** datasets p. 16 (A.4 LIBERO-LONG EXPERIMENT DETAILS), p. 19 (A.6.4 ACROSS EMBODIMENTS EXPERIMENTS), p. 19 (A.6.4 ACROSS EMBODIMENTS EXPERIMENTS), p. 16 (A.5 CALVIN ABC-D EXPERIMENT DETAILS), p. 17 (A.5 CALVIN ABC-D EXPERIMENT DETAILS), p. 17 (A.5 CALVIN ABC-D EXPERIMENT DETAILS), metrics p. 9 (Figure/Table caption), p. 19 (A.6.5 DETAILED REAL-WORLD RESULTS), p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), p. 19 (A.6.4 ACROSS EMBODIMENTS EXPERIMENTS), p. 16 (A.3 BASELINE IMPLEMENTATION), baselines p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), p. 9 (Figure/Table caption), p. 19 (A.6.3 REAL-WORLD IMPLEMENTATION DETAILS), p. 19 (A.6.3 REAL-WORLD IMPLEMENTATION DETAILS), p. 1 (Figure/Table caption), results p. 6 (Figure/Table caption), p. 19 (A.6.5 DETAILED REAL-WORLD RESULTS), p. 9 (Figure/Table caption), p. 9 (Figure/Table caption), p. 7 (Figure/Table caption), p. 19 (A.6.4 ACROSS EMBODIMENTS EXPERIMENTS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

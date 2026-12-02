@@ -64,4 +64,4 @@ PDF body contribution framing (p. 2 (2.2. Training Strategy Analysis), p. 1 (1.1
 
 - **Evidence anchors reviewed:** problem p. 1 (1.2. Metric Details), p. 1 (2.1. Shape Novelty Analysis), interface p. 1 (1.1. Construction of Primitive-Mesh), p. 1 (1.1. Construction of Primitive-Mesh), objective p. 1 (1.1. Construction of Primitive-Mesh), p. 1 (1.2. Metric Details).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

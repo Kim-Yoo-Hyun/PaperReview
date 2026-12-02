@@ -151,4 +151,4 @@ PDF body evaluation/result cue (p. 6 (5. Results & Discussion), p. 6 (5. Results
 
 - **Evidence anchors reviewed:** datasets p. 5 (4. Experimental Setup), p. 6 (5. Results & Discussion), p. 5 (5. Results & Discussion), p. 6 (5. Results & Discussion), p. 7 (5. Results & Discussion), p. 7 (5. Results & Discussion), metrics p. 7 (5. Results & Discussion), p. 8 (5. Results & Discussion), p. 6 (5. Results & Discussion), p. 7 (5. Results & Discussion), p. 5 (4. Experimental Setup), p. 6 (5. Results & Discussion), baselines p. 5 (4. Experimental Setup), p. 6 (5. Results & Discussion), p. 6 (5. Results & Discussion), p. 7 (5. Results & Discussion), p. 5 (4. Experimental Setup), p. 1 (Figure/Table caption), results p. 6 (5. Results & Discussion), p. 6 (5. Results & Discussion), p. 7 (5. Results & Discussion), p. 7 (5. Results & Discussion), p. 8 (5. Results & Discussion), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

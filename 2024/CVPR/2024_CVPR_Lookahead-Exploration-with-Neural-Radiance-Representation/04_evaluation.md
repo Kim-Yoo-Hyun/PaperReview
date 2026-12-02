@@ -147,7 +147,7 @@ PDF body evaluation/result cue (p. 6 (4.2. Comparison to State-of-the-Art Method
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.2. Comparison to State-of-the-Art Methods), p. 7 (4.3. Ablation Study), p. 8 (4.3. Ablation Study), p. 8 (4.3. Ablation Study), p. 6 (4.1. Datasets and Evaluation Metrics), p. 7 (4.3. Ablation Study), metrics p. 6 (4.1. Datasets and Evaluation Metrics), p. 6 (4.2. Comparison to State-of-the-Art Methods), p. 7 (4.3. Ablation Study), p. 8 (4.3. Ablation Study), p. 8 (4.3. Ablation Study), p. 7 (4.3. Ablation Study), baselines p. 6 (4.2. Comparison to State-of-the-Art Methods), p. 6 (4.2. Comparison to State-of-the-Art Methods), p. 1 (Figure/Table caption), p. 7 (4.3. Ablation Study), p. 7 (4.3. Ablation Study), p. 8 (23.1 Hz (42.3 ms)), results p. 6 (4.2. Comparison to State-of-the-Art Methods), p. 6 (4.2. Comparison to State-of-the-Art Methods), p. 8 (4.3. Ablation Study), p. 7 (4.3. Ablation Study), p. 8 (4.3. Ablation Study), p. 7 (4.3. Ablation Study).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

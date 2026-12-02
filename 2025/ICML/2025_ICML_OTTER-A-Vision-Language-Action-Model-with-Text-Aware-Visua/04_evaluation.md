@@ -153,4 +153,4 @@ PDF body evaluation/result cue (p. 6 (4.2. Baselines), p. 7 (Figure/Table captio
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Environment Setup), p. 6 (5.1. Real-world Experiments), p. 7 (5.1. Real-world Experiments), p. 2 (3. Empirical results suggest that OTTER's performance), p. 5 (4.1. Environment Setup), p. 6 (5.1. Real-world Experiments), metrics p. 5 (4.1. Environment Setup), p. 7 (5.1. Real-world Experiments), p. 6 (5.1. Real-world Experiments), p. 6 (5.1. Real-world Experiments), p. 7 (5.1. Real-world Experiments), p. 1 (Figure/Table caption), baselines p. 8 (Figure/Table caption), p. 5 (4.2. Baselines), p. 6 (4.2. Baselines), p. 7 (5.1. Real-world Experiments), p. 7 (5.2. Simulation Experiments), p. 5 (4. Experiments), results p. 6 (4.2. Baselines), p. 7 (Figure/Table caption), p. 6 (5.1. Real-world Experiments), p. 7 (5.1. Real-world Experiments), p. 5 (4.1. Environment Setup), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

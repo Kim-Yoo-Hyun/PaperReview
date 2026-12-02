@@ -119,7 +119,7 @@ PDF body method statement (p. 5 (Method), p. 5 (Method), p. 6 (4.3. Fine-tuned t
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

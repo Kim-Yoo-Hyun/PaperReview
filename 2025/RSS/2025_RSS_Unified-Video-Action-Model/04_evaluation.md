@@ -152,7 +152,7 @@ PDF body evaluation/result cue (p. 8 (B. Real-world Benchmarks), p. 8 (B. Real-w
 
 - **Evidence anchors reviewed:** datasets p. 6 (B. Real-world Benchmarks), p. 5 (B. Real-world Benchmarks), p. 6 (B. Real-world Benchmarks), p. 5 (B. Real-world Benchmarks), p. 7 (B. Real-world Benchmarks), p. 8 (B. Real-world Benchmarks), metrics p. 5 (A. Simulation Benchmarks), p. 5 (B. Real-world Benchmarks), p. 7 (B. Real-world Benchmarks), p. 7 (B. Real-world Benchmarks), p. 8 (B. Real-world Benchmarks), p. 8 (B. Real-world Benchmarks), baselines p. 7 (B. Real-world Benchmarks), p. 6 (B. Real-world Benchmarks), p. 7 (B. Real-world Benchmarks), p. 5 (A. Simulation Benchmarks), p. 5 (A. Simulation Benchmarks), p. 6 (B. Real-world Benchmarks), results p. 8 (B. Real-world Benchmarks), p. 8 (B. Real-world Benchmarks), p. 7 (B. Real-world Benchmarks), p. 5 (A. Simulation Benchmarks), p. 5 (B. Real-world Benchmarks), p. 7 (B. Real-world Benchmarks).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

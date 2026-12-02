@@ -73,4 +73,4 @@ locomotion writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (Body text (section not recovered)), p. 1 (1. Iyrropucrion), p. 2 (1. Iyrropucrion), p. 2 (1. Iyrropucrion), p. 3 (A. Unsupervised Actuator Net), interface p. 3 (B. Whole-body Controller Pre-training), p. 3 (B. Whole-body Controller Pre-training), p. 2 (1. Iyrropucrion), p. 4 (B. Whole-body Controller Pre-training), objective p. 4 (B. Whole-body Controller Pre-training), p. 4 (B. Whole-body Controller Pre-training).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -73,4 +73,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 4 (3.1. Preliminary), p. 2 (1. Introduction), interface p. 5 (3.3. Geometry-Aware VLN Framework), p. 1 (1. Introduction), p. 4 (3.1. Preliminary), p. 4 (3.1. Preliminary), objective p. 4 (3.2. Geometry-Aware BEV Representation), p. 7 (4.4. Design Analysis of GA-BEV), p. 5 (3.3. Geometry-Aware VLN Framework), p. 5 (3.3. Geometry-Aware VLN Framework).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

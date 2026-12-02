@@ -151,4 +151,4 @@ PDF body evaluation/result cue (p. 7 (5.2.1. Open-loop Evaluation), p. 7 (5.2.1.
 
 - **Evidence anchors reviewed:** datasets p. 7 (5.2.1. Open-loop Evaluation), p. 6 (4. Unified Datasets), p. 7 (5.2.1. Open-loop Evaluation), p. 8 (5.2.2. Closed-loop Evaluation), p. 6 (5.1. Experiment Setups), p. 8 (5.2.2. Closed-loop Evaluation), metrics p. 7 (5.1. Experiment Setups), p. 7 (5.2.2. Closed-loop Evaluation), p. 8 (5.2.2. Closed-loop Evaluation), p. 14 (Figure/Table caption), p. 2 (Figure/Table caption), p. 6 (5. Experiments), baselines p. 7 (5.2.1. Open-loop Evaluation), p. 7 (5.2.2. Closed-loop Evaluation), p. 8 (5.2.2. Closed-loop Evaluation), p. 14 (Figure/Table caption), results p. 7 (5.2.1. Open-loop Evaluation), p. 7 (5.2.1. Open-loop Evaluation), p. 6 (4. Unified Datasets), p. 6 (5. Experiments), p. 8 (5.2.2. Closed-loop Evaluation), p. 8 (5.2.2. Closed-loop Evaluation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

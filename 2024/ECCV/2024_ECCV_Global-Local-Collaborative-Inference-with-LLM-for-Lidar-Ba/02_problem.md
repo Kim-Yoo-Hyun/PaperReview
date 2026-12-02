@@ -71,4 +71,4 @@ PDF body contribution framing (p. 3 (X. Peng et al), p. 1 (body section not reco
 
 - **Evidence anchors reviewed:** problem p. 1 (1 Introduction), p. 2 (X. Peng et al), p. 2 (X. Peng et al), p. 3 (X. Peng et al), interface p. 7 (X. Peng et al), p. 3 (X. Peng et al), p. 2 (X. Peng et al), p. 2 (X. Peng et al), objective p. 2 (X. Peng et al), p. 6 (X. Peng et al), p. 8 (X. Peng et al).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

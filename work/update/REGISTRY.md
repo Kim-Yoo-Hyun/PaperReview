@@ -1,6 +1,22 @@
 # 레지스트리 변경
 
-논문별 출처와 판정은 원장에 남기고, 여기에는 같은 검색어를 서로 다른 뜻으로 쓰기 쉬운 사례와 등록 기준을 모았다. [논문 목록](../../PAPER.md) · [전체 통계](../../research/REGISTRY_STATS.md) · [원문 감사](../../research/SOURCE_AUDIT.md)
+논문별 출처와 판정은 원장에 남기고, 여기에는 같은 검색어를 서로 다른 뜻으로 쓰기 쉬운 사례와 등록 기준을 모았다. [논문 목록](../../PAPER.md) · [원문 감사](../../research/SOURCE_AUDIT.md)
+
+<a id="layout-2026-12-02"></a>
+
+## 2026-12-02 연도 통합과 관리 기능 정리
+
+원장 1,260편 중 27편을 `1960-2010`, 121편을 `2011-2020`으로 옮겼다. 2021년 이후 1,112편의 폴더는 유지한다. 원장의 실제 연도·안정 ID·등급·원문 근거는 변경하지 않았고, 행사/말단 폴더 구조와 표준 노트 6,300개를 보존했다. 현재 경로를 참조하는 목록·합성·감사 자료·등록 생성기를 함께 갱신했다. 과거 고정 커밋 URL은 당시 경로를 유지한다.
+
+사용자가 삭제 유지로 지정한 6개 파일은 `READING_PLAN.md`, `READING_STATUS.md`, `READING_STATUS.csv`, `READING_STATUS_HISTORY.csv`, `REGISTRY_INDEX.csv`, `REGISTRY_STATS.md`다. 생성·감사 코드에서 해당 기능을 제거했다. 등급 CSV·분야별 CORE/NEXT 목록·논문 원장·자원 목록은 유지한다. 공통 노트 기준은 [연구 안내](../../research/README.md#note-checks)로 통합했다. 개인 분석의 내용을 새 상태로 변환하거나 정독 완료를 추정하지 않았다.
+
+이전 읽기 기록과 삭제 문서의 최종 저장본은 [고정 커밋 `d14219a`](https://github.com/Kim-Yoo-Hyun/PaperReview/tree/d14219a626d53708589be3cebb4e3b0f33178060/research)에 있다. 예를 들어 `git show d14219a626d53708589be3cebb4e3b0f33178060:research/READING_STATUS_HISTORY.csv`로 당시 기록을 읽을 수 있다. 그 파일의 경로는 통합 전 경로다.
+
+제공된 VLA 행동 공간·효율화 문서를 현재 원장에 연결했다. 문서의 1,289편 주장과 존재하지 않는 등록 ID·노트 링크를 교정했으며, 외부 문헌을 임의로 등록하지 않았다. [다음 연구 후보의 문헌·실행 범위](../research_topics/bimanual_compression/내용/README.md)
+
+지정한 Docker 이미지 `paper-feedback-p0:6013881b0df1d40e`(`08b7618262f5`), `paper-revision-p0:7329c159`(`9ca0e14cfe43`)를 삭제했다. 전용 볼륨 `paper-revision-p0-data`(모델·다운로드 캐시), `paper-revision-p0-runs`(초기 I/O 확인·실패 로그)도 삭제했다. 볼륨 사용량은 Docker 집계 약 12.44GB였다. 최종 실험 자료는 저장소의 25개 파일로 별도 보존하고 이미지 삭제 직전에 세 보고서 검산을 통과했다.
+
+빌드 이력의 feedback/revision 경로와 부모·자식 관계로 29개 캐시 ID를 한정해 모두 정리했다. 두 차례 BuildKit 보고량은 8.549GB와 10.14GB다. 공유 레이어가 다른 이미지에 남을 수 있으므로 이를 실제 디스크 회수량으로 합산하지 않는다. 그 밖의 125개 캐시, 다른 이미지·실행 중 컨테이너·호스트의 PSI용 캐시는 유지했다. 이미지 전체 prune은 실행하지 않았다. 검산 환경이 다시 필요하면 [고정 Dockerfile 복원](../research_topics/instruction_revision/재현%20방법/README.md)을 따른다.
 
 ## 2026-12-02 종료 연구 정리
 
@@ -12,7 +28,7 @@
 
 ## 서랍 연구 브랜치의 문헌 통합
 
-기존 원장 1,252편과 로컬 연구에서 확인한 8편의 제목·공식 식별자를 대조했다. 겹치는 논문은 없었다. 기존 원격 안정 ID를 유지하고 접촉 조작·장시간 과제·양팔·시각 피드백 연구 등 여덟 편을 `pr-1253`–`pr-1260`에 배정했다. 각 논문의 표준 노트와 기존 근거 날짜를 옮겼다. CORE 50, NEXT 454, REFERENCE 514, ARCHIVE 242편이다. 11월 원문 감사의 1,252편은 당시 표본이다. [전체 색인](../../research/REGISTRY_INDEX.csv) · [서랍 실험과 비교할 시각 피드백 연구](../../2026/arXiv/2026_arXiv_IMPACT-VLA-Interaction-aware-Multimodal-Propagation-Attrib/01_overview.md)
+기존 원장 1,252편과 로컬 연구에서 확인한 8편의 제목·공식 식별자를 대조했다. 겹치는 논문은 없었다. 기존 원격 안정 ID를 유지하고 접촉 조작·장시간 과제·양팔·시각 피드백 연구 등 여덟 편을 `pr-1253`–`pr-1260`에 배정했다. 각 논문의 표준 노트와 기존 근거 날짜를 옮겼다. CORE 50, NEXT 454, REFERENCE 514, ARCHIVE 242편이다. 11월 원문 감사의 1,252편은 당시 표본이다. [전체 등급](../../research/READING_TIERS.csv) · [서랍 실험과 비교할 시각 피드백 연구](../../2026/arXiv/2026_arXiv_IMPACT-VLA-Interaction-aware-Multimodal-Propagation-Attrib/01_overview.md)
 
 Tune to Learn은 11월 19일의 원문·공개 평가 자료 확인 기록과 11월 23일의 RSS 쪽수별 요약을 한 노트에 통합했다. 읽기 상태는 기존 `UNREAD`를 유지한다. [논문 개요](../../2026/RSS/2026_RSS_Tune-to-Learn-How-Controller-Gains-Shape-Robot-Policy-Lear/01_overview.md) · [평가 범위](../../2026/RSS/2026_RSS_Tune-to-Learn-How-Controller-Gains-Shape-Robot-Policy-Lear/04_evaluation.md)
 

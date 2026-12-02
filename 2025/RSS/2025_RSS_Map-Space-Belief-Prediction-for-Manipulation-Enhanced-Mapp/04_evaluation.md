@@ -150,7 +150,7 @@ PDF body evaluation/result cue (p. 14 (B. CNABU Implementation Details), p. 8 (B
 
 - **Evidence anchors reviewed:** datasets p. 14 (B. CNABU Implementation Details), p. 14 (B. CNABU Implementation Details), p. 7 (A. Experimental Setup), p. 7 (B. Simulation Experiments), p. 13 (B. CNABU Implementation Details), p. 15 (B. CNABU Implementation Details), metrics p. 6 (V. EXPERIMENTS), p. 7 (V. EXPERIMENTS), p. 7 (B. Simulation Experiments), p. 14 (B. CNABU Implementation Details), p. 8 (B. Simulation Experiments), p. 14 (B. CNABU Implementation Details), baselines p. 6 (V. EXPERIMENTS), p. 6 (V. EXPERIMENTS), p. 7 (V. EXPERIMENTS), p. 7 (B. Simulation Experiments), p. 14 (B. CNABU Implementation Details), p. 14 (B. CNABU Implementation Details), results p. 14 (B. CNABU Implementation Details), p. 8 (B. Simulation Experiments), p. 6 (V. EXPERIMENTS), p. 7 (V. EXPERIMENTS), p. 8 (B. Simulation Experiments), p. 7 (V. EXPERIMENTS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

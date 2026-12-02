@@ -116,7 +116,7 @@ PDF body method statement (p. 31 (B.1 Unsupervised pre-training), p. 31 (B.2 Hig
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

@@ -140,4 +140,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental setup), p. 6 (4.1. Experimental setup), p. 7 (4.1. Experimental setup), p. 7 (4.2. Performance on multi-variety synthetic dataset), p. 8 (4.4. Performance on BReTS dataset), p. 8 (4.4. Performance on BReTS dataset), metrics p. 6 (4.1. Experimental setup), p. 6 (4.1. Experimental setup), p. 7 (4.3. Performance on synthetic apple tree dataset), p. 7 (4.1. Experimental setup), p. 8 (4.4. Performance on BReTS dataset), p. 8 (4.4. Performance on BReTS dataset), baselines p. 6 (4.1. Experimental setup), p. 7 (4.3. Performance on synthetic apple tree dataset), p. 7 (4.2. Performance on multi-variety synthetic dataset), p. 8 (4.4. Performance on BReTS dataset), p. 8 (4.4. Performance on BReTS dataset), results p. 7 (4.2. Performance on multi-variety synthetic dataset), p. 7 (4.2. Performance on multi-variety synthetic dataset), p. 6 (4.1. Experimental setup), p. 6 (4.1. Experimental setup), p. 8 (4.4. Performance on BReTS dataset), p. 8 (4.4. Performance on BReTS dataset).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

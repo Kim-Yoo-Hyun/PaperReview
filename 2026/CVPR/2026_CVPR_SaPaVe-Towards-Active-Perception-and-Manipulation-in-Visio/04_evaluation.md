@@ -149,4 +149,4 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 1 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 8 (4.4. Comparison with existing VLA models), p. 8 (4.6. Ablation Studies), p. 7 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), metrics p. 7 (4.1. Experimental Setup), p. 7 (4.3. Fixed and Dynamic Cameras Evaluation), p. 8 (4.6. Ablation Studies), p. 8 (4.6. Ablation Studies), p. 1 (Figure/Table caption), p. 6 (4.1. Experimental Setup), baselines p. 1 (Figure/Table caption), p. 7 (4.1. Experimental Setup), p. 6 (4. Experiments), p. 7 (4.1. Experimental Setup), p. 8 (4.6. Ablation Studies), p. 8 (4.4. Comparison with existing VLA models), results p. 7 (Figure/Table caption), p. 1 (Figure/Table caption), p. 7 (4.2. Semantic Active Perception Evaluation), p. 8 (4.4. Comparison with existing VLA models), p. 8 (4.6. Ablation Studies), p. 6 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

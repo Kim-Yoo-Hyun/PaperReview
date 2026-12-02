@@ -145,7 +145,7 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 7 (2) Navigation
 
 - **Evidence anchors reviewed:** datasets p. 7 (2) Navigation Benchmark on Room2Room), p. 6 (1) Manipulation Benchmark on LIBERO), p. 7 (2) Navigation Benchmark on Room2Room), p. 5 (IV. EVALUATIONS), p. 6 (1) Manipulation Benchmark on LIBERO), p. 8 (2) Navigation Benchmark on Room2Room), metrics p. 7 (Figure/Table caption), p. 7 (2) Navigation Benchmark on Room2Room), p. 10 (Figure/Table caption), p. 8 (2) Navigation Benchmark on Room2Room), p. 8 (2) Navigation Benchmark on Room2Room), p. 5 (IV. EVALUATIONS), baselines p. 6 (Figure/Table caption), p. 7 (2) Navigation Benchmark on Room2Room), p. 7 (Figure/Table caption), p. 1 (Figure/Table caption), p. 10 (Figure/Table caption), p. 5 (IV. EVALUATIONS), results p. 7 (Figure/Table caption), p. 7 (2) Navigation Benchmark on Room2Room), p. 10 (Figure/Table caption), p. 6 (Figure/Table caption), p. 9 (Figure/Table caption), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -134,4 +134,4 @@ PDF body evaluation/result cue (p. 6 (4. Experiment), p. 6 (4.1. Instructed Zero
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Instructed Zero-shot Image-to-Text Generation), p. 6 (4.1. Instructed Zero-shot Image-to-Text Generation), p. 7 (4.1. Instructed Zero-shot Image-to-Text Generation), metrics p. 6 (4.1. Instructed Zero-shot Image-to-Text Generation), p. 6 (4. Experiment), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 3 (Figure/Table caption), p. 7 (Figure/Table caption), baselines p. 6 (4. Experiment), p. 6 (4.1. Instructed Zero-shot Image-to-Text Generation), p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 6 (4. Experiment), p. 6 (4.1. Instructed Zero-shot Image-to-Text Generation), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 7 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

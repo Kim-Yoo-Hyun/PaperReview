@@ -144,7 +144,7 @@ PDF body evaluation/result cue (p. 18 (Figure/Table caption), p. 8 (Figure/Table
 
 - **Evidence anchors reviewed:** datasets p. 3 (5) Scalable Dataset Generation Pipeline from Few), p. 2 (5) Scalable Dataset Generation Pipeline from Few), p. 2 (5) Scalable Dataset Generation Pipeline from Few), p. 3 (5) Scalable Dataset Generation Pipeline from Few), p. 7 (IV. BASELINES AND RESULTS), metrics p. 18 (Figure/Table caption), p. 9 (Figure/Table caption), p. 8 (Figure/Table caption), p. 22 (Figure/Table caption), p. 3 (5) Scalable Dataset Generation Pipeline from Few), p. 2 (5) Scalable Dataset Generation Pipeline from Few), baselines p. 7 (IV. BASELINES AND RESULTS), p. 3 (5) Scalable Dataset Generation Pipeline from Few), p. 2 (5) Scalable Dataset Generation Pipeline from Few), p. 2 (Figure/Table caption), p. 3 (5) Scalable Dataset Generation Pipeline from Few), p. 7 (Figure/Table caption), results p. 18 (Figure/Table caption), p. 8 (Figure/Table caption), p. 9 (Figure/Table caption), p. 22 (Figure/Table caption), p. 4 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

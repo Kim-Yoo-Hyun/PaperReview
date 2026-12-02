@@ -144,4 +144,4 @@ PDF body evaluation/result cue (p. 6 (4.3. Comparison on SG3D Benchmark), p. 6 (
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Dataset and Evaluation Metrics), p. 6 (4.2. Implementation Details), p. 6 (4.3. Comparison on SG3D Benchmark), p. 5 (4.2. Implementation Details), p. 7 (4.4. Ablation Study), p. 7 (4.4. Ablation Study), metrics p. 7 (4.4. Ablation Study), p. 5 (4.1. Dataset and Evaluation Metrics), p. 6 (4.3. Comparison on SG3D Benchmark), p. 6 (4.3. Comparison on SG3D Benchmark), p. 7 (4.4. Ablation Study), p. 5 (4.1. Dataset and Evaluation Metrics), baselines p. 6 (4.3. Comparison on SG3D Benchmark), p. 5 (4.2. Implementation Details), p. 6 (4.4. Ablation Study), p. 7 (4.4. Ablation Study), p. 7 (4.4. Ablation Study), p. 3 (Figure/Table caption), results p. 6 (4.3. Comparison on SG3D Benchmark), p. 6 (4.3. Comparison on SG3D Benchmark), p. 7 (4.4. Ablation Study), p. 7 (4.4. Ablation Study), p. 5 (4.1. Dataset and Evaluation Metrics), p. 5 (4.1. Dataset and Evaluation Metrics).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

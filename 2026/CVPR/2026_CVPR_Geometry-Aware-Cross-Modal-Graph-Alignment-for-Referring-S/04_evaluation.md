@@ -137,4 +137,4 @@ PDF body evaluation/result cue (p. 7 (6.2. Comparisons with State-of-the-Arts), 
 
 - **Evidence anchors reviewed:** datasets p. 7 (6.2. Comparisons with State-of-the-Arts), p. 8 (6.3. Ablation Study), p. 6 (6. Experiments), p. 6 (6.1. Experimental Setting), p. 7 (6.1. Experimental Setting), p. 8 (6.4. Visualizations), metrics p. 6 (6.1. Experimental Setting), p. 7 (6.1. Experimental Setting), p. 7 (6.2. Comparisons with State-of-the-Arts), p. 8 (6.3. Ablation Study), p. 8 (Figure/Table caption), p. 6 (6. Experiments), baselines p. 7 (6.2. Comparisons with State-of-the-Arts), p. 7 (6.2. Comparisons with State-of-the-Arts), p. 8 (6.3. Ablation Study), p. 8 (6.3. Ablation Study), p. 6 (6.1. Experimental Setting), p. 1 (Figure/Table caption), results p. 7 (6.2. Comparisons with State-of-the-Arts), p. 7 (6.2. Comparisons with State-of-the-Arts), p. 8 (6.3. Ablation Study), p. 8 (6.3. Ablation Study), p. 6 (Figure/Table caption), p. 6 (6. Experiments).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

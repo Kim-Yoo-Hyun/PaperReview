@@ -120,4 +120,4 @@ PDF body evaluation/result cue (p. 3 (III. METHODOLOGY), p. 3 (III. METHODOLOGY)
 
 - **Evidence anchors reviewed:** datasets p. 3 (III. METHODOLOGY), p. 3 (III. METHODOLOGY), metrics p. 3 (III. METHODOLOGY), p. 3 (III. METHODOLOGY), p. 5 (Figure/Table caption), p. 6 (Figure/Table caption), baselines p. 7 (Figure/Table caption), p. 5 (Figure/Table caption), p. 6 (Figure/Table caption), results p. 3 (III. METHODOLOGY), p. 3 (III. METHODOLOGY).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

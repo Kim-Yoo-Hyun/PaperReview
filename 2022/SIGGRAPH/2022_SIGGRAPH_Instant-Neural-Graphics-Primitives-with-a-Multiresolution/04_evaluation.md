@@ -156,4 +156,4 @@ PDF body evaluation/result cue (p. 10 (24.2 M), p. 9 (24.2 M), p. 3 (Figure/Tabl
 
 - **Evidence anchors reviewed:** datasets p. 9 (24.2 M), p. 7 (5 EXPERIMENTS), p. 9 (24.2 M), p. 10 (24.2 M), p. 10 (24.2 M), p. 7 (5 EXPERIMENTS), metrics p. 5 (Figure/Table caption), p. 5 (Figure/Table caption), p. 8 (Figure/Table caption), p. 7 (5 EXPERIMENTS), p. 7 (5 EXPERIMENTS), p. 9 (24.2 M), baselines p. 7 (5 EXPERIMENTS), p. 7 (5 EXPERIMENTS), p. 10 (24.2 M), p. 10 (24.2 M), p. 6 (Figure/Table caption), p. 13 (B IMPLEMENTATION DETAILS OF NGLOD), results p. 10 (24.2 M), p. 9 (24.2 M), p. 3 (Figure/Table caption), p. 7 (5 EXPERIMENTS), p. 8 (24.2 M), p. 5 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

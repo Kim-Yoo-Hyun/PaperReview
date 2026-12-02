@@ -142,4 +142,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1.2. Datasets), p. 6 (4.1.3. Evaluation Metrics), p. 8 (4.3. Ablation Study), p. 7 (4.2.2. Deblurring Metrics), p. 7 (4.2.2. Deblurring Metrics), p. 8 (4.3. Ablation Study), metrics p. 6 (4.1.3. Evaluation Metrics), p. 7 (4.2.1. Tracking Accuracy), p. 7 (4.2.1. Tracking Accuracy), p. 8 (4.3. Ablation Study), p. 8 (4.2.3. Performance Analysis), p. 6 (4.1.3. Evaluation Metrics), baselines p. 7 (4.2.2. Deblurring Metrics), p. 7 (4.2.1. Tracking Accuracy), p. 8 (4.2.3. Performance Analysis), p. 8 (4.2.3. Performance Analysis), p. 3 (Figure/Table caption), results p. 7 (4.2.1. Tracking Accuracy), p. 8 (4.3. Ablation Study), p. 7 (4.2.1. Tracking Accuracy), p. 8 (4.2.3. Performance Analysis), p. 6 (4.1.3. Evaluation Metrics), p. 6 (4.1. Experiment Setup).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

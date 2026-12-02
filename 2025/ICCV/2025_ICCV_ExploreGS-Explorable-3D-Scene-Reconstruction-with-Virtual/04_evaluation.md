@@ -133,4 +133,4 @@ PDF body evaluation/result cue (p. 6 (5.2. Results), p. 7 (5.2. Results), p. 7 (
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. WildExplore), p. 6 (4.2. Curated Nerfbusters), p. 7 (5.2. Results), p. 8 (5.3. Ablation study), p. 8 (5.3. Ablation study), metrics p. 8 (5.3. Ablation study), p. 8 (5.3. Ablation study), p. 6 (4.2. Curated Nerfbusters), p. 6 (4.2. Curated Nerfbusters), p. 7 (5.2. Results), p. 7 (5.3. Ablation study), baselines p. 7 (5.2. Results), p. 6 (5.2. Results), p. 7 (5.2. Results), p. 6 (5.1. Experimental Setup), p. 8 (5.3. Ablation study), p. 8 (5.3. Ablation study), results p. 6 (5.2. Results), p. 7 (5.2. Results), p. 7 (5.2. Results), p. 8 (5.3. Ablation study), p. 8 (5.3. Ablation study), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

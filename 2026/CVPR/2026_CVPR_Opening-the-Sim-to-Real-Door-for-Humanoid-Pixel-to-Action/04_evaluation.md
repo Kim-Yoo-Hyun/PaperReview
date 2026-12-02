@@ -138,4 +138,4 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 7 (3.2. Effect o
 
 - **Evidence anchors reviewed:** datasets p. 6 (3.1. Surpassing Human-Teleop Baseline), p. 6 (3. Experiment), p. 7 (3.1. Surpassing Human-Teleop Baseline), p. 7 (3.4. Effect of Staged Reset Exploration), metrics p. 6 (3.1. Surpassing Human-Teleop Baseline), p. 6 (3.1. Surpassing Human-Teleop Baseline), p. 7 (3.3. Performance Boost in GRPO Fine-Tuning), p. 7 (3.3. Performance Boost in GRPO Fine-Tuning), p. 5 (Figure/Table caption), p. 3 (Figure/Table caption), baselines p. 6 (3. Experiment), p. 6 (3.1. Surpassing Human-Teleop Baseline), p. 7 (3.1. Surpassing Human-Teleop Baseline), p. 7 (3.2. Effect of Photorealistic Visual Randomization), p. 5 (Figure/Table caption), results p. 7 (Figure/Table caption), p. 7 (3.2. Effect of Photorealistic Visual Randomization), p. 6 (3.1. Surpassing Human-Teleop Baseline), p. 6 (3.1. Surpassing Human-Teleop Baseline), p. 3 (Figure/Table caption), p. 5 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

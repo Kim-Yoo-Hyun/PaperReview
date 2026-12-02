@@ -152,4 +152,4 @@ PDF body evaluation/result cue (p. 5 (Figure/Table caption), p. 7 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 4 (3.4. Observations and Actions), p. 4 (3.1. Motivation), p. 6 (5.1. Sample Complexity), p. 6 (5.2. Generalization), p. 5 (4. Experimental Setup), p. 5 (4. Experimental Setup), metrics p. 5 (3.6. Distributed Training), p. 6 (4. Experimental Setup), p. 6 (5.2. Generalization), p. 7 (5.3. Ablations), p. 7 (5.3. Ablations), p. 4 (3.4. Observations and Actions), baselines p. 5 (3.6. Distributed Training), p. 6 (5.1. Sample Complexity), p. 8 (5.4. Additional Comparisons), p. 6 (5.3. Ablations), p. 7 (5.3. Ablations), p. 7 (5.3. Ablations), results p. 5 (Figure/Table caption), p. 7 (Figure/Table caption), p. 6 (5.1. Sample Complexity), p. 8 (5.3. Ablations), p. 8 (5.4. Additional Comparisons), p. 6 (4. Experimental Setup).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

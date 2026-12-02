@@ -143,4 +143,4 @@ View-of-Delft의 검증 분할에서 레이더 장면 흐름 오차를 전체·�
 
 - **Evidence anchors reviewed:** datasets p. 6 (4. Experiments), p. 6 (4. Experiments), p. 7 (4.1. Main Results), p. 7 (4.1. Main Results), p. 8 (4.1. Main Results), p. 8 (4.1. Main Results), metrics p. 8 (4.2. Ablation Studies), p. 7 (4.1. Main Results), p. 6 (4. Experiments), p. 7 (4.1. Main Results), p. 8 (4.1. Main Results), p. 6 (4. Experiments), baselines p. 6 (4. Experiments), p. 6 (4.1. Main Results), p. 7 (4.1. Main Results), p. 7 (4.1. Main Results), p. 8 (4.1. Main Results), p. 8 (4.1. Main Results), results p. 8 (4.2. Ablation Studies), p. 7 (4.1. Main Results), p. 7 (4.1. Main Results), p. 8 (4.1. Main Results), p. 6 (4. Experiments), p. 13 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

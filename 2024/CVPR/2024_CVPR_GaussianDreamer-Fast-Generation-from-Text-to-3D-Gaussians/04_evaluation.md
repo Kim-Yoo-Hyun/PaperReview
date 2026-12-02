@@ -136,4 +136,4 @@ PDF body evaluation/result cue (p. 6 (4.3. Visualization Results), p. 6 (4.3. Vi
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.2. Quantitative Evaluation), p. 6 (4.3. Visualization Results), metrics p. 5 (4.1. Implementation Details), p. 5 (4.1. Implementation Details), p. 6 (4.3. Visualization Results), p. 6 (4.3. Visualization Results), p. 3 (Figure/Table caption), p. 4 (Figure/Table caption), baselines p. 6 (Figure/Table caption), p. 6 (4.3. Visualization Results), p. 7 (4.4. Ablation Study and Analysis), p. 8 (Figure/Table caption), p. 7 (4.4. Ablation Study and Analysis), p. 5 (4. Experiments), results p. 6 (4.3. Visualization Results), p. 6 (4.3. Visualization Results), p. 1 (Figure/Table caption), p. 7 (4.4. Ablation Study and Analysis), p. 7 (4.4. Ablation Study and Analysis), p. 5 (4. Experiments).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

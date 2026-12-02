@@ -72,4 +72,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 4 (3. Background and Notation), p. 1 (1. Introduction), p. 4 (3. Background and Notation), p. 3 (3. Background and Notation), interface p. 6 (4.2. Unsupervised Loss), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), objective p. 5 (4.2. Unsupervised Loss), p. 5 (4.2. Unsupervised Loss), p. 6 (4.2. Unsupervised Loss).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

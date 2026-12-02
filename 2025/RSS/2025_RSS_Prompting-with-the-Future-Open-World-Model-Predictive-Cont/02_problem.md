@@ -70,7 +70,7 @@ safety writing domain maps to observation -> state/world model -> task and motio
 
 - **Evidence anchors reviewed:** problem p. 3 (III. PROBLEM FORMULATION), interface p. 3 (III. PROBLEM FORMULATION), p. 4 (A. Construction of Interactive Digital Twins), p. 4 (A. Construction of Interactive Digital Twins), p. 5 (C. Motion Planning via Simulation-Informed Prompting), objective p. 4 (C. Motion Planning via Simulation-Informed Prompting), p. 5 (C. Motion Planning via Simulation-Informed Prompting), p. 5 (C. Motion Planning via Simulation-Informed Prompting).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -71,4 +71,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 5 (3.4. Language-drive
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 2 (1. Introduction), p. 1 (1. Introduction), p. 5 (3.4. Language-driven Open-vocabulary Segmentation), p. 2 (1. Introduction), objective p. 3 (3.2. Causal Transformer for 3D Gaussian Regression), p. 3 (3.2. Causal Transformer for 3D Gaussian Regression), p. 4 (3.3. Online Instance Tracking and Semantic), p. 5 (3.4. Language-driven Open-vocabulary Segmentation), p. 4 (3.2. Causal Transformer for 3D Gaussian Regression), p. 5 (3.4. Language-driven Open-vocabulary Segmentation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

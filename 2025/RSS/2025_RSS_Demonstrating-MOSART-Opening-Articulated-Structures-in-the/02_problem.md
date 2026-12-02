@@ -73,7 +73,7 @@ mobile_manipulation writing domain maps to observation -> state/world model -> t
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Iyrropucrion), p. 3 (1. Iyrropucrion), p. 3 (1. Iyrropucrion), p. 2 (1. Iyrropucrion), p. 1 (Abstract), interface p. 4 (A. Predicting Articulation Parameters), p. 3 (A. Predicting Articulation Parameters), p. 2 (1. Iyrropucrion), p. 3 (1. Iyrropucrion), objective no optimization/equation sentence selected.
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

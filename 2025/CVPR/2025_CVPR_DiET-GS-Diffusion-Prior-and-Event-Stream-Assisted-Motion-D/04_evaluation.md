@@ -138,4 +138,4 @@ PDF body evaluation/result cue (p. 7 (5.4. Quantitative Comparisons), p. 7 (5.4.
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.2. Datasets), p. 6 (5.2. Datasets), p. 7 (5.3. Experiment Settings), p. 7 (5.4. Quantitative Comparisons), metrics p. 6 (Figure/Table caption), p. 6 (5.1. Implementation Details), p. 7 (5.3. Experiment Settings), p. 3 (Figure/Table caption), p. 8 (Figure/Table caption), baselines p. 7 (5.4. Quantitative Comparisons), p. 7 (5.3. Experiment Settings), p. 8 (Figure/Table caption), p. 6 (5.3. Experiment Settings), p. 6 (5.3. Experiment Settings), p. 8 (Figure/Table caption), results p. 7 (5.4. Quantitative Comparisons), p. 7 (5.4. Quantitative Comparisons), p. 8 (Figure/Table caption), p. 6 (Dataset), p. 6 (Dataset).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

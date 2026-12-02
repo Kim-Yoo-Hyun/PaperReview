@@ -68,7 +68,7 @@ PDF body contribution framing (p. 3 (3. Method), p. 2 (1. Introduction), p. 2 (1
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 4 (3.1. Overview), p. 5 (3.2. Training Objective), p. 2 (1. Introduction), p. 4 (3.1. Overview), objective p. 5 (3.2. Training Objective), p. 4 (3. Method), p. 4 (3.2. Training Objective), p. 5 (3.2. Training Objective), p. 6 (3.4. Global Alignment), p. 6 (3.4. Global Alignment).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -144,4 +144,4 @@ PDF body evaluation/result cue (p. 6 (Figure/Table caption), p. 5 (5.2. Overview
 
 - **Evidence anchors reviewed:** datasets p. 2 (Dataset), p. 2 (Dataset), p. 7 (5.5. SpatialRGPT-Bench Results), p. 5 (5.1. Model Variants), p. 7 (5.4. CV-Bench Results), p. 5 (5.1. Model Variants), metrics p. 7 (Figure/Table caption), p. 5 (5.1. Model Variants), p. 7 (5.4. CV-Bench Results), p. 2 (2. We release a new spatial understanding benchmark de), p. 2 (3. We run extensive experiments illustrating the benefits), p. 5 (5.2. Overview of Benchmark Category Results), baselines p. 7 (5.4. CV-Bench Results), p. 6 (Figure/Table caption), p. 5 (5.2. Overview of Benchmark Category Results), p. 5 (5.3. Results on our CA-VQA Benchmark), p. 7 (5.4. CV-Bench Results), p. 2 (2. We release a new spatial understanding benchmark de), results p. 6 (Figure/Table caption), p. 5 (5.2. Overview of Benchmark Category Results), p. 7 (5.4. CV-Bench Results), p. 2 (3. We run extensive experiments illustrating the benefits), p. 5 (5.1. Model Variants), p. 7 (5.4. CV-Bench Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

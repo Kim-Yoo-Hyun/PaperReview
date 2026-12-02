@@ -67,4 +67,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3.1. Overview of LangScene-X), p. 3 (3.1. Overview of LangScene-X), p. 4 (3.2. Building the TriMap Video Diffusion), p. 4 (3.2. Building the TriMap Video Diffusion), objective p. 4 (3.2. Building the TriMap Video Diffusion), p. 5 (3.3. Language Quantized Compressor), p. 5 (3.4. Language-Embeded Surface Fields).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

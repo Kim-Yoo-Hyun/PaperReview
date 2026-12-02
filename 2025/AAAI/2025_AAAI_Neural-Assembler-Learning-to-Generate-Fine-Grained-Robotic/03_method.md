@@ -109,7 +109,7 @@ PDF body method statement (p. 13 (A.2 Implementation Details), p. 12 (A.2 Implem
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

@@ -151,7 +151,7 @@ PDF body evaluation/result cue (p. 10 (6.1.2 RESULTS), p. 7 (6.1.2 RESULTS), p. 
 
 - **Evidence anchors reviewed:** datasets p. 7 (6.1.2 RESULTS), p. 8 (6.1.2 RESULTS), p. 8 (6.1.2 RESULTS), p. 7 (6 EXPERIMENTS), p. 9 (6.1.2 RESULTS), p. 9 (6.1.2 RESULTS), metrics p. 9 (6.1.2 RESULTS), p. 9 (6.1.2 RESULTS), p. 7 (6.1.2 RESULTS), p. 10 (6.1.2 RESULTS), p. 10 (6.1.2 RESULTS), p. 7 (6 EXPERIMENTS), baselines p. 7 (6.1.2 RESULTS), p. 10 (6.1.2 RESULTS), p. 7 (6 EXPERIMENTS), p. 9 (Figure/Table caption), p. 10 (6.1.2 RESULTS), p. 19 (Figure/Table caption), results p. 10 (6.1.2 RESULTS), p. 7 (6.1.2 RESULTS), p. 9 (6.1.2 RESULTS), p. 9 (6.1.2 RESULTS), p. 7 (6.1.2 RESULTS), p. 8 (6.1.2 RESULTS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

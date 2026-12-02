@@ -67,4 +67,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (I. INTRODUCTION), p. 1 (I. INTRODUCTION), interface p. 3 (III. GRAPH2NAV), p. 3 (III. GRAPH2NAV), p. 1 (I. INTRODUCTION), p. 1 (Abstract), objective p. 1 (Abstract), p. 3 (III. GRAPH2NAV), p. 3 (III. GRAPH2NAV), p. 4 (III. GRAPH2NAV).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

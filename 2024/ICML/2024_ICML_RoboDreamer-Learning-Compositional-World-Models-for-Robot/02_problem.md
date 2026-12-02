@@ -73,7 +73,7 @@ safety writing domain maps to observation -> state/world model -> task and motio
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), p. 1 (1. Introduction), p. 3 (2.1. Planning with Text-Conditioned Video Generation), interface p. 3 (2.2. Executing Videos Plans), p. 3 (2.1. Planning with Text-Conditioned Video Generation), p. 2 (1. Introduction), p. 2 (1. Introduction), objective no optimization/equation sentence selected.
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

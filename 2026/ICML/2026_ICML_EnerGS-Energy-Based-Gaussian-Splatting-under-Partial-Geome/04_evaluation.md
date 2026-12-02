@@ -142,4 +142,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.1. Experimental Setup), p. 6 (5.3. Qualitative Results), p. 7 (5.3. Qualitative Results), p. 7 (5.3. Qualitative Results), p. 8 (5.3. Qualitative Results), p. 8 (5.3. Qualitative Results), metrics p. 6 (5.2. Quantitative Analysis), p. 6 (5.2. Quantitative Analysis), p. 7 (5.3. Qualitative Results), p. 8 (5.4. Ablation Studies), p. 8 (5.4. Ablation Studies), p. 19 (Figure/Table caption), baselines p. 7 (5.3. Qualitative Results), p. 8 (5.3. Qualitative Results), p. 6 (5.3. Qualitative Results), p. 8 (5.5. Training Generalization Comparison), p. 6 (5.1. Experimental Setup), p. 7 (5.3. Qualitative Results), results p. 6 (5.2. Quantitative Analysis), p. 6 (5.1. Experimental Setup), p. 8 (5.5. Training Generalization Comparison), p. 1 (Figure/Table caption), p. 7 (Figure/Table caption), p. 19 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

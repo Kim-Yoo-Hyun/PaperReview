@@ -117,7 +117,7 @@ PDF body method statement (p. 3 (1 Introduction), p. 4 (X. Zhu et al), p. 1 (4 H
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

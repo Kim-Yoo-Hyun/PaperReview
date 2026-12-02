@@ -72,4 +72,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), interface p. 2 (1. Introduction), p. 4 (3.1. Overview), p. 1 (1. Introduction), p. 4 (3.3.2. PRE-TRAINING THE MAP MODULE), objective p. 5 (3.4. Reinforcement Fine-tuning), p. 4 (3.3. Supervised Pre-training), p. 4 (3.4. Reinforcement Fine-tuning).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

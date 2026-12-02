@@ -150,7 +150,7 @@ PDF body evaluation/result cue (p. 6 (4.1. Experimental Setup), p. 7 (4.2. Resul
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 7 (4.2. Results), p. 5 (4. Experiments), p. 7 (4.2. Results), p. 8 (4.5. Limitations), metrics p. 8 (4.3. Ablation study), p. 6 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 7 (4.2. Results), p. 8 (4.3. Ablation study), p. 7 (4.2. Results), baselines p. 7 (4.2. Results), p. 8 (4.3. Ablation study), p. 7 (4.1. Experimental Setup), p. 5 (4. Experiments), p. 6 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), results p. 6 (4.1. Experimental Setup), p. 7 (4.2. Results), p. 8 (4.3. Ablation study), p. 6 (4.1. Experimental Setup), p. 7 (4.2. Results), p. 8 (4.3. Ablation study).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

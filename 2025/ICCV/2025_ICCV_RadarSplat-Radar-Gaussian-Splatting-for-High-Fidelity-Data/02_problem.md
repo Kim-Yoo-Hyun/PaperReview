@@ -71,4 +71,4 @@ PDF body contribution framing (p. 3 (3. Methods), p. 3 (3. Methods), p. 5 (3.4. 
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), interface p. 6 (3.6. Training Losses), p. 6 (3.5.2. Rendering with Azimuth Projection), p. 4 (3.2. Multipath and Saturation Noise Detection), p. 4 (3.2. Multipath and Saturation Noise Detection), objective p. 5 (3.5.1. Rendering with Elevation Projection), p. 3 (3. Methods), p. 3 (3. Methods), p. 4 (3.2. Multipath and Saturation Noise Detection), p. 5 (3.5. Radar Gaussian Splatting), p. 6 (3.6. Training Losses).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

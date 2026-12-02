@@ -147,4 +147,4 @@ PDF body evaluation/result cue (p. 8 (4.5. Real-World Results), p. 6 (4. Experim
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.1. Experiment Settings), p. 7 (4.2. Simulation Results), p. 6 (4. Experiments), p. 8 (4.5. Real-World Results), p. 16 (C. Training Implementation), p. 16 (C. Training Implementation), metrics p. 8 (4.5. Real-World Results), p. 7 (4.2. Simulation Results), p. 7 (4.2. Simulation Results), p. 6 (Figure/Table caption), p. 9 (Figure/Table caption), p. 8 (4.3. Ablation Study), baselines p. 7 (4.2. Simulation Results), p. 7 (4.2. Simulation Results), p. 8 (4.5. Real-World Results), p. 6 (4. Experiments), p. 8 (4.5. Real-World Results), results p. 8 (4.5. Real-World Results), p. 6 (4. Experiments), p. 7 (4.2. Simulation Results), p. 7 (4.2. Simulation Results), p. 8 (4.3. Ablation Study), p. 6 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

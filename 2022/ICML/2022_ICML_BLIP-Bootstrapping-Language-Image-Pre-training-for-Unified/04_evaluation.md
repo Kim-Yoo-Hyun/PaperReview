@@ -132,4 +132,4 @@ PDF body evaluation/result cue (p. 8 (Figure/Table caption), p. 4 (4.2. Effect o
 
 - **Evidence anchors reviewed:** datasets p. 4 (4.2. Effect of CapFilt), p. 4 (4.1. Pre-training Details), p. 5 (4.2. Effect of CapFilt), metrics p. 8 (Figure/Table caption), p. 1 (Figure/Table caption), p. 2 (Figure/Table caption), p. 4 (4.1. Pre-training Details), p. 4 (4.2. Effect of CapFilt), p. 7 (Figure/Table caption), baselines p. 8 (Figure/Table caption), p. 4 (4.2. Effect of CapFilt), p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 8 (Figure/Table caption), p. 4 (4.2. Effect of CapFilt), p. 4 (4.2. Effect of CapFilt), p. 6 (Figure/Table caption), p. 9 (Figure/Table caption), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

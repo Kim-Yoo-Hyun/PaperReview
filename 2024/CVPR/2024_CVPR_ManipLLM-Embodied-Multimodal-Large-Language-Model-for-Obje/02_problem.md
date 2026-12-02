@@ -66,4 +66,4 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), interface p. 5 (3.2. Active Impedance Adaptation Policy), p. 5 (3.2. Active Impedance Adaptation Policy), p. 1 (1. Introduction), p. 4 (3.1. Fine-tuning Strategy), objective p. 4 (3.1. Fine-tuning Strategy), p. 4 (3.1. Fine-tuning Strategy), p. 5 (3.1. Fine-tuning Strategy), p. 5 (3.1. Fine-tuning Strategy), p. 6 (3.3. Sim-to-real Transfer).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

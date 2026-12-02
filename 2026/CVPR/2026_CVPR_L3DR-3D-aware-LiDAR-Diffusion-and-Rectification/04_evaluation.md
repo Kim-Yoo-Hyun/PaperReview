@@ -145,4 +145,4 @@ PDF body evaluation/result cue (p. 7 (5.2. Experiment Setup), p. 7 (5.2. Experim
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.2. Experiment Setup), p. 6 (5.2. Experiment Setup), p. 7 (5.2. Experiment Setup), p. 7 (5.2. Experiment Setup), p. 3 (3.2. Theoretical Analysis), p. 4 (3.3. Empirical Analysis), metrics p. 5 (Figure/Table caption), p. 7 (5.3. Other Results), p. 7 (5.3. Other Results), p. 8 (5.3. Other Results), p. 6 (Figure/Table caption), p. 1 (Figure/Table caption), baselines p. 7 (5.2. Experiment Setup), p. 7 (5.3. Other Results), p. 8 (Figure/Table caption), p. 8 (5.3. Other Results), p. 6 (Figure/Table caption), p. 4 (3.3. Empirical Analysis), results p. 7 (5.2. Experiment Setup), p. 7 (5.2. Experiment Setup), p. 8 (5.3. Other Results), p. 8 (5.3. Other Results), p. 4 (3.2. Theoretical Analysis), p. 4 (3.3. Empirical Analysis).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

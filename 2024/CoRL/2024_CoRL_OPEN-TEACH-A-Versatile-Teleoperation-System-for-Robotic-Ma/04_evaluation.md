@@ -138,7 +138,7 @@ PDF body evaluation/result cue (p. 6 (4) How intuitive is the system for new use
 
 - **Evidence anchors reviewed:** datasets p. 6 (4) How intuitive is the system for new users?), p. 6 (V. EXPERIMENTAL EVALUATION), p. 8 (4) How intuitive is the system for new users?), p. 8 (4) How intuitive is the system for new users?), p. 7 (4) How intuitive is the system for new users?), metrics p. 8 (4) How intuitive is the system for new users?), p. 8 (4) How intuitive is the system for new users?), p. 6 (4) How intuitive is the system for new users?), p. 6 (4) How intuitive is the system for new users?), p. 13 (Figure/Table caption), p. 1 (Figure/Table caption), baselines p. 8 (4) How intuitive is the system for new users?), p. 5 (Figure/Table caption), p. 8 (4) How intuitive is the system for new users?), p. 6 (4) How intuitive is the system for new users?), p. 6 (4) How intuitive is the system for new users?), results p. 6 (4) How intuitive is the system for new users?), p. 6 (4) How intuitive is the system for new users?), p. 8 (4) How intuitive is the system for new users?), p. 8 (4) How intuitive is the system for new users?), p. 13 (Figure/Table caption), p. 5 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

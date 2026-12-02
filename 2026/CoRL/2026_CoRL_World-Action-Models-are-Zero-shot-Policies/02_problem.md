@@ -72,4 +72,4 @@ safety writing domain maps to observation -> state/world model -> task and motio
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 3 (1. Introduction), p. 3 (1. Introduction), interface p. 6 (3.1. Model Architecture), p. 2 (1. Introduction), p. 7 (3.1. Model Architecture), p. 2 (1. Introduction), objective p. 7 (3.1. Model Architecture), p. 7 (3.1. Model Architecture), p. 8 (3.2.3. System-level Optimizations), p. 9 (3.2.4. Implementation-level Optimizations), p. 8 (3.1. Model Architecture).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

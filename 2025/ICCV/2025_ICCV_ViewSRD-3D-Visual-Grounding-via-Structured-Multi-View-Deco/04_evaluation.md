@@ -137,4 +137,4 @@ PDF body evaluation/result cue (p. 7 (4.2. 3D Visual Grounding Results), p. 7 (4
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experiment Settings), p. 6 (4.1. Experiment Settings), p. 7 (4.3. Analysis of Anchors), p. 8 (4.5. Ablation Study), p. 8 (4.5. Ablation Study), metrics p. 8 (4.5. Ablation Study), p. 7 (4.3. Analysis of Anchors), p. 7 (4.3. Analysis of Anchors), p. 6 (4.1. Experiment Settings), p. 8 (4.5. Ablation Study), p. 1 (Figure/Table caption), baselines p. 6 (4.2. 3D Visual Grounding Results), p. 7 (4.2. 3D Visual Grounding Results), p. 7 (4.3. Analysis of Anchors), p. 8 (4.4. SRD Enhances Other 3DVG Methods), p. 8 (4.5. Ablation Study), results p. 7 (4.2. 3D Visual Grounding Results), p. 7 (4.3. Analysis of Anchors), p. 8 (4.5. Ablation Study), p. 8 (4.5. Ablation Study), p. 6 (4.1. Experiment Settings), p. 6 (4.1. Experiment Settings).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -68,4 +68,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), interface p. 3 (4.1. Feature Extraction), p. 7 (Method), p. 8 (Method), p. 4 (4.2. Multi-model Alignment), objective p. 3 (4. Methodology), p. 4 (4.2. Multi-model Alignment), p. 4 (4.2. Multi-model Alignment), p. 7 (Method), p. 7 (Method), p. 8 (Method).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

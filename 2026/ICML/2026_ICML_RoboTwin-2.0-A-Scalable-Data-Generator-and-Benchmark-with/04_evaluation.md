@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 8 (4 Experiment), p. 9 (4 Experiment), p. 9 (
 
 - **Evidence anchors reviewed:** datasets p. 7 (4 Experiment), p. 10 (4 Experiment), p. 10 (4 Experiment), p. 7 (50 Tasks for Data Generation and Benchmarking), p. 9 (4 Experiment), p. 8 (4 Experiment), metrics p. 8 (4 Experiment), p. 8 (4 Experiment), p. 9 (4 Experiment), p. 9 (4 Experiment), p. 18 (Figure/Table caption), p. 19 (Figure/Table caption), baselines p. 9 (4 Experiment), p. 8 (4 Experiment), p. 8 (4 Experiment), p. 9 (4 Experiment), p. 10 (4 Experiment), p. 17 (Figure/Table caption), results p. 8 (4 Experiment), p. 9 (4 Experiment), p. 9 (4 Experiment), p. 8 (4 Experiment), p. 18 (Figure/Table caption), p. 10 (4 Experiment).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

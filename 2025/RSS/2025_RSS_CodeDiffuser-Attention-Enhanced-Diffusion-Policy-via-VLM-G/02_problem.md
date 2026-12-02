@@ -70,7 +70,7 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 3 (A. Problem Statement), p. 3 (A. Problem Statement), interface p. 3 (A. Problem Statement), p. 4 (A. Problem Statement), p. 3 (A. Problem Statement), p. 6 (B. Analysis of Existing Imitation Learning Algorithm), objective no optimization/equation sentence selected.
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

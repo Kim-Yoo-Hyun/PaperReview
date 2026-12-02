@@ -73,7 +73,7 @@ mobile_manipulation writing domain maps to observation -> state/world model -> t
 
 - **Evidence anchors reviewed:** problem p. 2 (I. INrRopucTION), p. 3 (I. INrRopucTION), p. 1 (I. INrRopucTION), p. 2 (I. INrRopucTION), p. 3 (I. INrRopucTION), interface p. 6 (C. Learning from Previous Successful Exploration), p. 4 (B. Safe and Autonomous Real-World Adaptation), p. 5 (C. Learning from Previous Successful Exploration), p. 2 (I. INrRopucTION), objective p. 2 (I. INrRopucTION), p. 2 (I. INrRopucTION), p. 3 (I. INrRopucTION), p. 3 (I. INrRopucTION), p. 4 (B. Safe and Autonomous Real-World Adaptation), p. 4 (B. Safe and Autonomous Real-World Adaptation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

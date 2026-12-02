@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 9 (C. ALOHA Task Performance Results), p. 5 (
 
 - **Evidence anchors reviewed:** datasets p. 5 (A. LIBERO Experimental Setup), p. 15 (C. Feature-wise Linear Modulation (FILM) Implementation), p. 9 (C. ALOHA Task Performance Results), p. 5 (A. LIBERO Experimental Setup), p. 8 (C. ALOHA Task Performance Results), p. 10 (C. ALOHA Task Performance Results), metrics p. 9 (C. ALOHA Task Performance Results), p. 8 (C. ALOHA Task Performance Results), p. 9 (C. ALOHA Task Performance Results), p. 5 (A. LIBERO Experimental Setup), p. 5 (A. LIBERO Experimental Setup), p. 8 (C. ALOHA Task Performance Results), baselines p. 8 (C. ALOHA Task Performance Results), p. 5 (A. LIBERO Experimental Setup), p. 5 (A. LIBERO Experimental Setup), p. 8 (C. ALOHA Task Performance Results), p. 9 (C. ALOHA Task Performance Results), p. 9 (C. ALOHA Task Performance Results), results p. 9 (C. ALOHA Task Performance Results), p. 5 (A. LIBERO Experimental Setup), p. 8 (C. ALOHA Task Performance Results), p. 9 (C. ALOHA Task Performance Results), p. 15 (C. Feature-wise Linear Modulation (FILM) Implementation), p. 8 (C. ALOHA Task Performance Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

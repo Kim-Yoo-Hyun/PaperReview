@@ -134,4 +134,4 @@ PDF body evaluation/result cue (p. 8 (Figure/Table caption), p. 7 (6.3. Quantita
 
 - **Evidence anchors reviewed:** datasets p. 6 (6.1. Setup and Dataset), p. 6 (6.1. Setup and Dataset), p. 7 (6.3. Quantitative and Qualitative Analysis), p. 8 (6.3. Quantitative and Qualitative Analysis), metrics p. 6 (6.1. Setup and Dataset), p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), p. 7 (6.3. Quantitative and Qualitative Analysis), p. 8 (6.3. Quantitative and Qualitative Analysis), p. 1 (Figure/Table caption), baselines p. 1 (Figure/Table caption), p. 7 (6.3. Quantitative and Qualitative Analysis), p. 7 (6.3. Quantitative and Qualitative Analysis), p. 8 (6.3. Quantitative and Qualitative Analysis), p. 8 (6.3. Quantitative and Qualitative Analysis), results p. 8 (Figure/Table caption), p. 7 (6.3. Quantitative and Qualitative Analysis), p. 1 (Figure/Table caption), p. 7 (6.3. Quantitative and Qualitative Analysis), p. 6 (Figure/Table caption), p. 3 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

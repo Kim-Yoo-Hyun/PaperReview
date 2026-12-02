@@ -70,7 +70,7 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1 Introduction), p. 2 (1 Introduction), p. 2 (1 Introduction), interface p. 18 (B.2 Subgoal Diffusion), p. 20 (B.3 Long-Horizon Physical Search via Topological Graphs), p. 18 (B.2 Subgoal Diffusion), p. 19 (B.3 Long-Horizon Physical Search via Topological Graphs), objective p. 18 (B.2 Subgoal Diffusion), p. 20 (B.3 Long-Horizon Physical Search via Topological Graphs), p. 21 (B.4 Fine-tuning ViNT), p. 19 (B.2 Subgoal Diffusion).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

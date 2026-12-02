@@ -146,4 +146,4 @@ PDF body evaluation/result cue (p. 10 (Figure/Table caption), p. 11 (Figure/Tabl
 
 - **Evidence anchors reviewed:** datasets p. 7 (4 Experiments), p. 7 (4 Experiments), p. 17 (A.4 Spatial Cross-Attention), p. 16 (A.2 VPN and Lift-Splat), p. 16 (A.3 Task Heads), metrics p. 7 (4 Experiments), p. 10 (Figure/Table caption), p. 7 (4 Experiments), p. 16 (A.3 Task Heads), p. 9 (Figure/Table caption), p. 8 (4 Experiments), baselines p. 7 (4 Experiments), p. 7 (4 Experiments), p. 10 (Figure/Table caption), p. 11 (Figure/Table caption), p. 11 (Figure/Table caption), p. 16 (A.2 VPN and Lift-Splat), results p. 10 (Figure/Table caption), p. 11 (Figure/Table caption), p. 7 (4 Experiments), p. 7 (4 Experiments), p. 11 (Figure/Table caption), p. 9 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

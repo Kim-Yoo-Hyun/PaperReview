@@ -136,4 +136,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.2. Comparison), p. 6 (4.1. Experimental Settings), p. 7 (4.2. Comparison), p. 6 (4.1. Experimental Settings), p. 8 (4.3. Ablation Studies), p. 8 (4.3. Ablation Studies), metrics p. 3 (Figure/Table caption), p. 7 (4.2. Comparison), p. 7 (4.2. Comparison), p. 6 (4.1. Experimental Settings), p. 6 (4.1. Experimental Settings), p. 8 (4.3. Ablation Studies), baselines p. 7 (4.2. Comparison), p. 7 (4.3. Ablation Studies), p. 8 (4.3. Ablation Studies), p. 8 (Figure/Table caption), results p. 7 (4.2. Comparison), p. 3 (Figure/Table caption), p. 1 (Figure/Table caption), p. 7 (4.3. Ablation Studies).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

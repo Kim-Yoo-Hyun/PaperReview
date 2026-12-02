@@ -127,4 +127,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 1 (Body text (section not recovered)), p. 1 (1 Introduction), p. 2 (1 Introduction), p. 2 (1 Introduction), p. 4 (1 Introduction), p. 3 (1 Introduction), metrics p. 13 (Figure/Table caption), p. 2 (1 Introduction), p. 2 (Figure/Table caption), p. 3 (1 Introduction), p. 5 (Figure/Table caption), p. 11 (Figure/Table caption), baselines p. 4 (1 Introduction), p. 9 (Figure/Table caption), p. 11 (Figure/Table caption), p. 12 (Figure/Table caption), p. 1 (Body text (section not recovered)), p. 2 (1 Introduction), results p. 13 (Figure/Table caption), p. 1 (Body text (section not recovered)), p. 11 (Figure/Table caption), p. 2 (1 Introduction), p. 2 (1 Introduction), p. 4 (1 Introduction).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

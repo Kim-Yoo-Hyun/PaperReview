@@ -123,4 +123,4 @@ PDF body evaluation/result cue (p. 6 (A. Zero-Shot Scaling Laws Analysis), p. 6 
 
 - **Evidence anchors reviewed:** datasets p. 6 (A. Zero-Shot Scaling Laws Analysis), p. 12 (IX. IMPLEMENTATION DETAILS), p. 6 (A. Zero-Shot Scaling Laws Analysis), p. 12 (IX. IMPLEMENTATION DETAILS), metrics p. 6 (A. Zero-Shot Scaling Laws Analysis), p. 6 (A. Zero-Shot Scaling Laws Analysis), p. 12 (IX. IMPLEMENTATION DETAILS), p. 12 (IX. IMPLEMENTATION DETAILS), p. 14 (Figure/Table caption), baselines p. 6 (A. Zero-Shot Scaling Laws Analysis), p. 12 (IX. IMPLEMENTATION DETAILS), p. 6 (A. Zero-Shot Scaling Laws Analysis), results p. 6 (A. Zero-Shot Scaling Laws Analysis), p. 6 (A. Zero-Shot Scaling Laws Analysis).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -132,4 +132,4 @@ PDF body evaluation/result cue (p. 7 (4.2. DF3D Dataset), p. 8 (4.2. DF3D Datase
 
 - **Evidence anchors reviewed:** datasets p. 8 (4.3. DTU Dataset), p. 5 (4.1. Experiment Settings), p. 6 (4.1. Experiment Settings), p. 7 (4.2. DF3D Dataset), p. 7 (4.2. DF3D Dataset), p. 8 (4.3. DTU Dataset), metrics p. 6 (4.1. Experiment Settings), p. 8 (4.3. DTU Dataset), p. 4 (Figure/Table caption), p. 8 (4.3. DTU Dataset), p. 5 (4.1. Experiment Settings), p. 5 (4.1. Experiment Settings), baselines p. 8 (4.3. DTU Dataset), p. 7 (4.2. DF3D Dataset), p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 6 (4.1. Experiment Settings), results p. 7 (4.2. DF3D Dataset), p. 8 (4.2. DF3D Dataset), p. 8 (4.3. DTU Dataset), p. 6 (4.1. Experiment Settings).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -151,7 +151,7 @@ PDF body evaluation/result cue (p. 1 (Figure/Table caption), p. 6 (4.2. Main Exp
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Experimental Setup), p. 5 (4.1. Experimental Setup), p. 6 (4.2. Main Experiments), p. 6 (4.2. Main Experiments), p. 7 (4.2. Main Experiments), p. 7 (4.2. Main Experiments), metrics p. 5 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 6 (4.2. Main Experiments), p. 7 (4.2. Main Experiments), p. 1 (Figure/Table caption), p. 5 (4.1. Experimental Setup), baselines p. 6 (4.2. Main Experiments), p. 6 (4.2. Main Experiments), p. 7 (4.2. Main Experiments), p. 7 (4.2. Main Experiments), p. 3 (Figure/Table caption), results p. 1 (Figure/Table caption), p. 6 (4.2. Main Experiments), p. 6 (4.2. Main Experiments), p. 7 (4.2. Main Experiments), p. 8 (4.4. Qualitative Results), p. 4 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

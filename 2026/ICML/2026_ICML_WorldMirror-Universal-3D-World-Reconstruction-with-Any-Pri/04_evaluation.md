@@ -135,4 +135,4 @@ PDF body evaluation/result cue (p. 8 (5.1. Evaluation on Different Tasks), p. 7 
 
 - **Evidence anchors reviewed:** datasets p. 7 (5.1. Evaluation on Different Tasks), p. 7 (5. Experiments), p. 8 (5.1. Evaluation on Different Tasks), p. 8 (5.1. Evaluation on Different Tasks), p. 6 (5. Experiments), metrics p. 7 (5.1. Evaluation on Different Tasks), p. 7 (5.1. Evaluation on Different Tasks), p. 17 (Figure/Table caption), p. 17 (Figure/Table caption), p. 6 (5. Experiments), p. 8 (5.3. Comparison with Prior-guided Methods), baselines p. 7 (5.1. Evaluation on Different Tasks), p. 8 (5.3. Comparison with Prior-guided Methods), p. 8 (5.3. Comparison with Prior-guided Methods), p. 6 (Figure/Table caption), p. 6 (Figure/Table caption), p. 22 (Figure/Table caption), results p. 8 (5.1. Evaluation on Different Tasks), p. 7 (5.1. Evaluation on Different Tasks), p. 7 (5.1. Evaluation on Different Tasks), p. 8 (5.4. Ablation Study), p. 15 (Figure/Table caption), p. 17 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -145,4 +145,4 @@ PDF body evaluation/result cue (p. 7 (5.2. Simulation Experiments), p. 8 (Figure
 
 - **Evidence anchors reviewed:** datasets p. 4 (4.1. Dataset Preparation), p. 6 (5. Experiments), p. 8 (5.4. Real Robot Experiment), p. 8 (5.3. Ablation Studies), p. 6 (5. Experiments), p. 4 (4.1. Dataset Preparation), metrics p. 8 (5.3. Ablation Studies), p. 6 (5.2. Simulation Experiments), p. 7 (5.2. Simulation Experiments), p. 8 (5.4. Real Robot Experiment), p. 6 (5. Experiments), p. 7 (5.3. Ablation Studies), baselines p. 6 (5.2. Simulation Experiments), p. 7 (5.2. Simulation Experiments), p. 8 (Figure/Table caption), p. 6 (5.2. Simulation Experiments), p. 7 (5.2. Simulation Experiments), p. 8 (5.3. Ablation Studies), results p. 7 (5.2. Simulation Experiments), p. 8 (Figure/Table caption), p. 6 (5.2. Simulation Experiments), p. 7 (5.2. Simulation Experiments), p. 8 (5.4. Real Robot Experiment), p. 6 (5.1. Trajectory Visualisations).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

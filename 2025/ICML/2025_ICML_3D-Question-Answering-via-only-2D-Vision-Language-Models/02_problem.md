@@ -70,4 +70,4 @@ PDF body contribution framing (p. 1 (Abstract), p. 1 (1. Introduction), p. 2 (1.
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 5 (3. Preliminaries), p. 5 (3. Preliminaries), p. 4 (3. Preliminaries), interface p. 6 (3. Preliminaries), p. 3 (3. Preliminaries), p. 1 (1. Introduction), p. 4 (3. Preliminaries), objective p. 2 (1. Introduction), p. 6 (3. Preliminaries), p. 6 (3. Preliminaries).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

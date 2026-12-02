@@ -115,7 +115,7 @@ PDF body method statement (p. 4 (IV. VISUAL NAVIGATION WITH 3DGS), p. 3 (IV. VIS
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

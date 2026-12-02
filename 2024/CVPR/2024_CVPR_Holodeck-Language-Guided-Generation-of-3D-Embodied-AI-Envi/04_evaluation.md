@@ -132,4 +132,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.2. HOLODECK on Diverse Scenes), p. 7 (4.2. HOLODECK on Diverse Scenes), p. 7 (4.3. Ablation Study on Layout Design), p. 8 (4.3. Ablation Study on Layout Design), p. 8 (4.3. Ablation Study on Layout Design), p. 6 (4.1. Comparative Analysis on Residential Scenes), metrics p. 7 (4.3. Ablation Study on Layout Design), p. 6 (4.1. Comparative Analysis on Residential Scenes), p. 7 (4.2. HOLODECK on Diverse Scenes), p. 8 (4.3. Ablation Study on Layout Design), p. 8 (4.3. Ablation Study on Layout Design), p. 6 (4.2. HOLODECK on Diverse Scenes), baselines p. 6 (4. Human Evaluation), p. 6 (4.1. Comparative Analysis on Residential Scenes), p. 7 (4.3. Ablation Study on Layout Design), p. 7 (4.2. HOLODECK on Diverse Scenes), results p. 7 (4.2. HOLODECK on Diverse Scenes), p. 7 (4.3. Ablation Study on Layout Design), p. 8 (4.3. Ablation Study on Layout Design), p. 6 (4.2. HOLODECK on Diverse Scenes), p. 6 (4.1. Comparative Analysis on Residential Scenes), p. 8 (4.3. Ablation Study on Layout Design).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

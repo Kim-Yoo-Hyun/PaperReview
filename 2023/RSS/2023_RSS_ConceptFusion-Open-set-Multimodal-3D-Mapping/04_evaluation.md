@@ -152,7 +152,7 @@ PDF body evaluation/result cue (p. 6 (IV. THE ConceptFusion APPROACH), p. 10 (4)
 
 - **Evidence anchors reviewed:** datasets p. 7 (4) What previously infeasible downstream use-cases can), p. 8 (4) What previously infeasible downstream use-cases can), p. 6 (4) What previously infeasible downstream use-cases can), p. 6 (4) What previously infeasible downstream use-cases can), p. 7 (4) What previously infeasible downstream use-cases can), p. 10 (VI. OUTLOOK), metrics p. 6 (IV. THE ConceptFusion APPROACH), p. 10 (VI. OUTLOOK), p. 6 (IV. THE ConceptFusion APPROACH), p. 9 (Figure/Table caption), p. 10 (VI. OUTLOOK), p. 4 (Figure/Table caption), baselines p. 7 (Figure/Table caption), p. 8 (4) What previously infeasible downstream use-cases can), p. 10 (VI. OUTLOOK), p. 6 (4) What previously infeasible downstream use-cases can), p. 7 (4) What previously infeasible downstream use-cases can), p. 8 (4) What previously infeasible downstream use-cases can), results p. 6 (IV. THE ConceptFusion APPROACH), p. 10 (4) What previously infeasible downstream use-cases can), p. 8 (4) What previously infeasible downstream use-cases can), p. 9 (Figure/Table caption), p. 10 (4) What previously infeasible downstream use-cases can), p. 8 (4) What previously infeasible downstream use-cases can).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

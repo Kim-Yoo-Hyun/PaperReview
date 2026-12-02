@@ -69,7 +69,7 @@ manipulation writing domain maps to observation -> state/world model -> task and
 
 - **Evidence anchors reviewed:** problem p. 1 (I. INTRODUCTION), p. 1 (I. INTRODUCTION), interface p. 4 (III. METHOD), p. 3 (III. METHOD), p. 1 (I. INTRODUCTION), p. 6 (2) Learning efficiency. While we train all the algorithms), objective p. 4 (III. METHOD), p. 3 (III. METHOD), p. 4 (III. METHOD).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

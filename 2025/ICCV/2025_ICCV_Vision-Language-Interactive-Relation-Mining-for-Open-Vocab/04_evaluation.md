@@ -131,4 +131,4 @@ PDF body evaluation/result cue (p. 8 (Figure/Table caption), p. 6 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Datasets and Experimental Settings), p. 5 (4.1. Datasets and Experimental Settings), p. 8 (4.4. Qualitative Results), p. 8 (4.4. Qualitative Results), metrics p. 8 (4.4. Qualitative Results), p. 8 (4.4. Qualitative Results), p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), p. 3 (Figure/Table caption), p. 5 (Figure/Table caption), baselines p. 8 (4.4. Qualitative Results), p. 7 (Figure/Table caption), p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 8 (Figure/Table caption), p. 6 (Figure/Table caption), p. 7 (Figure/Table caption), p. 8 (4.4. Qualitative Results), p. 2 (Figure/Table caption), p. 3 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

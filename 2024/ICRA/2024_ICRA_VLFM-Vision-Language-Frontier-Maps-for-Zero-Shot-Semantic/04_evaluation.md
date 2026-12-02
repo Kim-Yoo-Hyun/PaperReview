@@ -117,7 +117,7 @@ PDF body evaluation/result cue (p. 5 (V. EXPERIMENTAL SETUP), p. 1 (Figure/Table
 
 - **Evidence anchors reviewed:** datasets p. 5 (V. EXPERIMENTAL SETUP), p. 5 (V. EXPERIMENTAL SETUP), metrics p. 5 (V. EXPERIMENTAL SETUP), p. 5 (V. EXPERIMENTAL SETUP), p. 3 (Figure/Table caption), p. 4 (Figure/Table caption), p. 1 (Figure/Table caption), p. 3 (Figure/Table caption), baselines p. 5 (V. EXPERIMENTAL SETUP), p. 1 (Figure/Table caption), p. 5 (V. EXPERIMENTAL SETUP), results p. 5 (V. EXPERIMENTAL SETUP), p. 1 (Figure/Table caption), p. 5 (V. EXPERIMENTAL SETUP), p. 3 (Figure/Table caption), p. 4 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

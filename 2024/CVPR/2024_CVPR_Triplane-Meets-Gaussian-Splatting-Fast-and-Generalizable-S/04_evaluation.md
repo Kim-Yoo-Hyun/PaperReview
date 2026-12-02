@@ -141,4 +141,4 @@ PDF body evaluation/result cue (p. 7 (4.5. Runtime Efficiency), p. 7 (4.6. Ablat
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Implementation Details), p. 6 (4.1. Implementation Details), p. 8 (4.6. Ablation Study), p. 5 (4.1. Implementation Details), p. 7 (4.3. Single View Reconstruction), p. 7 (4.3. Single View Reconstruction), metrics p. 7 (4.3. Single View Reconstruction), p. 7 (4.6. Ablation Study), p. 8 (4.6. Ablation Study), p. 5 (4.1. Implementation Details), p. 5 (4.1. Implementation Details), p. 6 (4.1. Implementation Details), baselines p. 7 (4.5. Runtime Efficiency), p. 6 (4.1. Implementation Details), p. 6 (4.1. Implementation Details), p. 7 (4.5. Runtime Efficiency), p. 5 (4.1. Implementation Details), p. 5 (4.1. Implementation Details), results p. 7 (4.5. Runtime Efficiency), p. 7 (4.6. Ablation Study), p. 6 (4.1. Implementation Details), p. 8 (4.6. Ablation Study), p. 8 (4.6. Ablation Study), p. 3 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

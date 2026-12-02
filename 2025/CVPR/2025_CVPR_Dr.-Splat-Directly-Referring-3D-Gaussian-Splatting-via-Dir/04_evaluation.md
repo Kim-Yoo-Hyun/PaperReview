@@ -142,4 +142,4 @@ PDF body evaluation/result cue (p. 8 (4.2. 3D object localization), p. 8 (4.4. A
 
 - **Evidence anchors reviewed:** datasets p. 6 (4. Experiments), p. 7 (4. Experiments), p. 6 (4. Experiments), p. 7 (4.1. 3D object selection), p. 8 (4.2. 3D object localization), p. 8 (4.4. Ablation study), metrics p. 5 (Figure/Table caption), p. 7 (4.2. 3D object localization), p. 7 (4.2. 3D object localization), p. 8 (4.2. 3D object localization), p. 8 (4.2. 3D object localization), p. 5 (Figure/Table caption), baselines p. 7 (4.1. 3D object selection), p. 7 (4. Experiments), p. 8 (4.3. 3D semantic segmentation), p. 8 (4.4. Ablation study), p. 1 (Figure/Table caption), p. 6 (Figure/Table caption), results p. 8 (4.2. 3D object localization), p. 8 (4.4. Ablation study), p. 7 (4. Experiments), p. 7 (4.1. 3D object selection), p. 5 (Figure/Table caption), p. 5 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -113,7 +113,7 @@ PDF body method statement (p. 12 (11 Method), p. 14 (11 Method), p. 11 (11 Metho
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

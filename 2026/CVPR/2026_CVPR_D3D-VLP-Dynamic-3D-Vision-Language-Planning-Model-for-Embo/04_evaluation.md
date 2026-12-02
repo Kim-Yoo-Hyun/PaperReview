@@ -116,4 +116,4 @@ PDF body evaluation/result cue (Evaluation/Results): evaluation statement was no
 
 - **Evidence anchors reviewed:** datasets p. 8 (4.5. Real-World Mobile Manipulation Experiments), p. 6 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 8 (4.5. Real-World Mobile Manipulation Experiments), metrics p. 7 (Figure/Table caption), p. 1 (Figure/Table caption), p. 3 (Figure/Table caption), p. 4 (Figure/Table caption), baselines p. 1 (Figure/Table caption), p. 7 (Figure/Table caption), results 본문 anchor 없음.
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

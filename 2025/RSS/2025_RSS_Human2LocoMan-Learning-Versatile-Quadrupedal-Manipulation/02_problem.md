@@ -71,4 +71,4 @@ locomotion writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (I. INTRODUCTION), p. 1 (I. INTRODUCTION), p. 2 (I. INTRODUCTION), interface p. 6 (III. METHODOLOGY), p. 6 (III. METHODOLOGY), p. 5 (III. METHODOLOGY), p. 7 (III. METHODOLOGY), objective p. 6 (III. METHODOLOGY), p. 6 (III. METHODOLOGY), p. 7 (III. METHODOLOGY).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -71,4 +71,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), interface p. 4 (3.2. Adaptive Local-Global Masking), p. 5 (3.2. Adaptive Local-Global Masking), p. 7 (Method), p. 8 (Method), objective p. 3 (3.2. Adaptive Local-Global Masking), p. 3 (3.2. Adaptive Local-Global Masking), p. 5 (3.3. Voxel-guided Gaussian Splatting), p. 6 (3.3. Voxel-guided Gaussian Splatting), p. 6 (3.3. Voxel-guided Gaussian Splatting), p. 8 (Method).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

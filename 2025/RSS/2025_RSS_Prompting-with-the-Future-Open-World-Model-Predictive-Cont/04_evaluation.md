@@ -142,7 +142,7 @@ PDF body evaluation/result cue (p. 6 (B. Quantitative results), p. 8 (B. Quantit
 
 - **Evidence anchors reviewed:** datasets p. 5 (A. Experimental setup), p. 6 (B. Quantitative results), p. 5 (A. Experimental setup), p. 6 (B. Quantitative results), p. 8 (B. Quantitative results), p. 8 (B. Quantitative results), metrics p. 5 (A. Experimental setup), p. 5 (B. Quantitative results), p. 8 (B. Quantitative results), p. 8 (B. Quantitative results), p. 6 (B. Quantitative results), p. 6 (B. Quantitative results), baselines p. 5 (A. Experimental setup), p. 5 (B. Quantitative results), p. 6 (B. Quantitative results), p. 8 (B. Quantitative results), results p. 6 (B. Quantitative results), p. 8 (B. Quantitative results), p. 6 (B. Quantitative results), p. 8 (B. Quantitative results), p. 5 (A. Experimental setup), p. 5 (B. Quantitative results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

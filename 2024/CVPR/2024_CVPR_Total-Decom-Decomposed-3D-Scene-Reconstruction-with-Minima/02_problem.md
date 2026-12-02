@@ -72,4 +72,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), p. 1 (1. Introduction), interface p. 1 (Abstract), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 4 (5. Neural Implicit Feature Distillation and Sur), objective p. 4 (4. Overview), p. 5 (5. Neural Implicit Feature Distillation and Sur), p. 5 (5. Neural Implicit Feature Distillation and Sur), p. 6 (5. Neural Implicit Feature Distillation and Sur), p. 6 (5. Neural Implicit Feature Distillation and Sur).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

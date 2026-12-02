@@ -71,7 +71,7 @@ manipulation writing domain maps to observation -> state/world model -> task and
 
 - **Evidence anchors reviewed:** problem p. 1 (I. INTRODUCTION), p. 2 (I. INTRODUCTION), p. 1 (I. INTRODUCTION), p. 2 (I. INTRODUCTION), interface p. 5 (II. LOCAL THEORY OF SMOOTHING), p. 2 (I. INTRODUCTION), p. 7 (III. CONVEX QUASI-DYNAMIC DIFFERENTIABLE), p. 8 (IV. SMOOTHING OF CONTACT DYNAMICS), objective p. 7 (III. CONVEX QUASI-DYNAMIC DIFFERENTIABLE), p. 4 (II. LOCAL THEORY OF SMOOTHING), p. 5 (II. LOCAL THEORY OF SMOOTHING), p. 8 (IV. SMOOTHING OF CONTACT DYNAMICS), p. 8 (IV. SMOOTHING OF CONTACT DYNAMICS), p. 1 (I. INTRODUCTION).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

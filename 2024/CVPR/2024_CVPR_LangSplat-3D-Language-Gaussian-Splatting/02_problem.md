@@ -69,4 +69,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3.1. Revisiting the Challenges of Language Fields), p. 2 (1. Introduction), p. 3 (3.1. Revisiting the Challenges of Language Fields), p. 4 (3.1. Revisiting the Challenges of Language Fields), objective p. 5 (3.3. 3D Gaussian Splatting for Language Fields), p. 5 (3.3. 3D Gaussian Splatting for Language Fields).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 19 (Figure/Table caption), p. 4 (Figure/Table
 
 - **Evidence anchors reviewed:** datasets p. 13 (3.1. Humanoid Motion Dataset), p. 3 (2.1. Motion Tracking), p. 5 (2.1. Motion Tracking), p. 3 (2.1. Motion Tracking), p. 12 (2.6. Discussion), p. 13 (3.1. Humanoid Motion Dataset), metrics p. 4 (2.1. Motion Tracking), p. 4 (2.1. Motion Tracking), p. 11 (2.5. Foundation-Model-Driven Loco-manipulation), p. 3 (2.1. Motion Tracking), p. 5 (2.1. Motion Tracking), p. 5 (2.1. Motion Tracking), baselines p. 5 (2.1. Motion Tracking), p. 5 (2.1. Motion Tracking), p. 3 (2.1. Motion Tracking), p. 4 (2.1. Motion Tracking), p. 4 (2.1. Motion Tracking), p. 19 (3.7. Statistical Analysis), results p. 19 (Figure/Table caption), p. 4 (Figure/Table caption), p. 5 (2.1. Motion Tracking), p. 5 (2.1. Motion Tracking), p. 9 (2.5. Foundation-Model-Driven Loco-manipulation), p. 11 (2.5. Foundation-Model-Driven Loco-manipulation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

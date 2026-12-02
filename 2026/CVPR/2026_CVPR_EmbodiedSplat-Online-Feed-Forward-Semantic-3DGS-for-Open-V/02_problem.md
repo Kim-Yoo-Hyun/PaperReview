@@ -71,4 +71,4 @@ PDF body contribution framing (p. 2 (1) They require per-scene optimization that
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 3 (3. Preliminaries), interface p. 1 (1. Introduction), p. 3 (3. Preliminaries), p. 3 (3. Preliminaries), p. 4 (4.1. EmbodiedSplat), objective p. 2 (1) They require per-scene optimization that cannot be gen), p. 4 (4.1. EmbodiedSplat), p. 4 (4.1. EmbodiedSplat), p. 5 (4.1. EmbodiedSplat), p. 6 (Method), p. 6 (Method).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -70,7 +70,7 @@ PDF body contribution framing (p. 3 (3. Language-Guided Manipulation), p. 1 (Abs
 
 - **Evidence anchors reviewed:** problem p. 1 (1 Introduction), p. 1 (1 Introduction), interface p. 1 (1 Introduction), p. 1 (Body text (section boundary not confidently recovered)), p. 3 (3. Language-Guided Manipulation), p. 3 (3. Language-Guided Manipulation), objective p. 6 (6 DOF Gripper Pose), p. 3 (3. Language-Guided Manipulation), p. 3 (3. Language-Guided Manipulation), p. 5 (6 DOF Gripper Pose).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

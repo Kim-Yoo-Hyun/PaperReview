@@ -73,4 +73,4 @@ il writing domain maps to observation -> state/world model -> task and motion de
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Iyrropucrion), p. 3 (B. Demonstration Curation), p. 3 (B. Demonstration Curation), p. 4 (V. MetHop), p. 4 (I N\), interface p. 1 (1. Iyrropucrion), p. 2 (A. Imitation Learning), p. 3 (B. Demonstration Curation), p. 4 (B. Maximizing Marginal Action Entropy), objective p. 3 (A. Minimizing Conditional Action Entropy), p. 3 (A. Minimizing Conditional Action Entropy), p. 18 (C. Implementation Derails).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

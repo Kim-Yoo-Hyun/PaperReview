@@ -136,4 +136,4 @@ PDF body evaluation/result cue (p. 6 (A. Experimental Setup), p. 6 (A. Experimen
 
 - **Evidence anchors reviewed:** datasets p. 6 (A. Experimental Setup), p. 6 (A. Experimental Setup), p. 7 (A. Experimental Setup), p. 7 (A. Experimental Setup), p. 19 (C. Implementation Derails), metrics p. 6 (A. Experimental Setup), p. 6 (A. Experimental Setup), p. 7 (A. Experimental Setup), p. 7 (A. Experimental Setup), p. 15 (Figure/Table caption), p. 15 (Figure/Table caption), baselines p. 6 (A. Experimental Setup), p. 7 (A. Experimental Setup), p. 6 (A. Experimental Setup), results p. 6 (A. Experimental Setup), p. 6 (A. Experimental Setup), p. 7 (A. Experimental Setup), p. 15 (Figure/Table caption), p. 15 (Figure/Table caption), p. 16 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

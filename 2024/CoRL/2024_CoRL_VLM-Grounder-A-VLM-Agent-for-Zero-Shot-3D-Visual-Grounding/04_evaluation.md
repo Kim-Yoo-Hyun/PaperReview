@@ -136,4 +136,4 @@ PDF body evaluation/result cue (p. 6 (Figure/Table caption), p. 8 (3 Methodology
 
 - **Evidence anchors reviewed:** datasets p. 8 (3 Methodology), p. 8 (3 Methodology), metrics p. 19 (Figure/Table caption), p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 8 (3 Methodology), p. 2 (Figure/Table caption), p. 3 (Figure/Table caption), baselines p. 6 (Figure/Table caption), p. 8 (Figure/Table caption), p. 8 (3 Methodology), p. 18 (Figure/Table caption), p. 7 (Figure/Table caption), p. 2 (Figure/Table caption), results p. 6 (Figure/Table caption), p. 8 (3 Methodology), p. 8 (3 Methodology), p. 19 (Figure/Table caption), p. 2 (Figure/Table caption), p. 7 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -153,7 +153,7 @@ PDF body evaluation/result cue (p. 7 (4 Experiments), p. 7 (4 Experiments), p. 8
 
 - **Evidence anchors reviewed:** datasets p. 8 (4 Experiments), p. 8 (4 Experiments), p. 7 (4 Experiments), p. 7 (4 Experiments), p. 25 (A.8 Implementation Details of Sub-Goal Solver), p. 26 (A.9 Implementation Details of Path Solver), metrics p. 7 (4 Experiments), p. 7 (4 Experiments), p. 8 (4 Experiments), p. 27 (A.12 Simulation Experiments), p. 8 (Figure/Table caption), p. 24 (A.8 Implementation Details of Sub-Goal Solver), baselines p. 7 (4 Experiments), p. 27 (A.12 Simulation Experiments), p. 7 (4 Experiments), p. 8 (4 Experiments), p. 27 (A.12 Simulation Experiments), p. 26 (A.9 Implementation Details of Path Solver), results p. 7 (4 Experiments), p. 7 (4 Experiments), p. 8 (4 Experiments), p. 27 (A.12 Simulation Experiments), p. 8 (Figure/Table caption), p. 22 (A.5 Implementation Details of Keypoint Proposal).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

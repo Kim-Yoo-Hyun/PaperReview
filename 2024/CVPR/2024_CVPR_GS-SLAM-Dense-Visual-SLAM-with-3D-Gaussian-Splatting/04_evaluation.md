@@ -143,4 +143,4 @@ PDF body evaluation/result cue (p. 6 (4.2. Evaluation of Localization and Mappin
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Experimental Setup), p. 6 (4.3. Rendering Evaluation), p. 5 (4.1. Experimental Setup), p. 6 (4.2. Evaluation of Localization and Mapping), p. 7 (4.3. Rendering Evaluation), p. 7 (4.5. Ablation Study), metrics p. 5 (4.1. Experimental Setup), p. 5 (4.1. Experimental Setup), p. 6 (4.2. Evaluation of Localization and Mapping), p. 8 (Figure/Table caption), p. 8 (Figure/Table caption), p. 6 (4.2. Evaluation of Localization and Mapping), baselines p. 6 (4.2. Evaluation of Localization and Mapping), p. 6 (4.2. Evaluation of Localization and Mapping), p. 7 (4.4. Runtime Analysis), p. 7 (4.4. Runtime Analysis), p. 8 (Figure/Table caption), p. 5 (4.1. Experimental Setup), results p. 6 (4.2. Evaluation of Localization and Mapping), p. 7 (4.5. Ablation Study), p. 8 (Figure/Table caption), p. 6 (4.3. Rendering Evaluation), p. 1 (Figure/Table caption), p. 7 (4.4. Runtime Analysis).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

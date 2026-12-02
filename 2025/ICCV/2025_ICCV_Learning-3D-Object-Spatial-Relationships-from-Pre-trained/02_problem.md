@@ -70,4 +70,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3.2. 3D OOR Samples Generation), p. 3 (3.2. 3D OOR Samples Generation), p. 4 (3.2. 3D OOR Samples Generation), p. 4 (3.2. 3D OOR Samples Generation), objective p. 3 (3.1. Formulating Object-Object Relationship), p. 3 (3.2. 3D OOR Samples Generation), p. 5 (3.3. OOR Diffusion), p. 5 (3.3. OOR Diffusion).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

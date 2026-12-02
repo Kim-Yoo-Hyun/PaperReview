@@ -128,4 +128,4 @@ PDF body evaluation/result cue (p. 6 (VI. EXPERIMENTS), p. 5 (VI. EXPERIMENTS), 
 
 - **Evidence anchors reviewed:** datasets p. 6 (VI. EXPERIMENTS), p. 6 (VI. EXPERIMENTS), p. 5 (VI. EXPERIMENTS), p. 5 (VI. EXPERIMENTS), metrics p. 6 (VI. EXPERIMENTS), p. 6 (VI. EXPERIMENTS), p. 5 (VI. EXPERIMENTS), p. 5 (VI. EXPERIMENTS), p. 1 (Figure/Table caption), p. 3 (Figure/Table caption), baselines p. 5 (VI. EXPERIMENTS), p. 5 (VI. EXPERIMENTS), p. 6 (VI. EXPERIMENTS), p. 6 (VI. EXPERIMENTS), p. 4 (Figure/Table caption), results p. 6 (VI. EXPERIMENTS), p. 5 (VI. EXPERIMENTS), p. 6 (VI. EXPERIMENTS), p. 5 (VI. EXPERIMENTS), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -71,4 +71,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 6 (4. Proposed Method)
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 3 (3. Preliminary), interface p. 4 (4. Proposed Method), p. 4 (3. Preliminary), p. 3 (3. Preliminary), p. 5 (4. Proposed Method), objective p. 5 (4. Proposed Method), p. 6 (4. Proposed Method), p. 6 (4. Proposed Method).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

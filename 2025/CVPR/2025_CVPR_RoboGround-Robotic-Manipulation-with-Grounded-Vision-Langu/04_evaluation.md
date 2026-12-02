@@ -141,4 +141,4 @@ PDF body evaluation/result cue (p. 7 (5.3. Zero-shot Evaluation), p. 8 (5.4. Abl
 
 - **Evidence anchors reviewed:** datasets p. 8 (5.4. Ablation Study), p. 7 (5.2. Main Results), p. 6 (5.1. Simulation Setting), p. 6 (5.2. Main Results), p. 7 (5.2. Main Results), p. 8 (5.4. Ablation Study), metrics p. 6 (5.2. Main Results), p. 6 (5.2. Main Results), p. 7 (5.2. Main Results), p. 7 (5.2. Main Results), p. 8 (5.4. Ablation Study), p. 8 (5.4. Ablation Study), baselines p. 7 (5.2. Main Results), p. 6 (5.2. Main Results), p. 6 (5.2. Main Results), p. 7 (5.3. Zero-shot Evaluation), p. 8 (5.4. Ablation Study), p. 8 (5.4. Ablation Study), results p. 7 (5.3. Zero-shot Evaluation), p. 8 (5.4. Ablation Study), p. 7 (5.2. Main Results), p. 8 (5.4. Ablation Study), p. 6 (5.2. Main Results), p. 6 (5.2. Main Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

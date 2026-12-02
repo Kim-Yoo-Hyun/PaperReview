@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 12 (Figure/Table caption), p. 8 (Figure/Table
 
 - **Evidence anchors reviewed:** datasets p. 8 (4.4. Image Matching), p. 6 (4.1. Camera Pose Estimation), p. 7 (4.1. Camera Pose Estimation), p. 7 (4.1. Camera Pose Estimation), p. 8 (4.3. Point Map Estimation), p. 9 (4.6. Finetuning for Downstream Tasks), metrics p. 7 (4.1. Camera Pose Estimation), p. 6 (4.1. Camera Pose Estimation), p. 8 (4.3. Point Map Estimation), p. 9 (4.5. Ablation Studies), p. 9 (4.5. Ablation Studies), p. 7 (4.1. Camera Pose Estimation), baselines p. 7 (4.1. Camera Pose Estimation), p. 9 (4.5. Ablation Studies), p. 12 (Figure/Table caption), p. 1 (Figure/Table caption), p. 6 (4. Experiments), p. 7 (4.1. Camera Pose Estimation), results p. 12 (Figure/Table caption), p. 8 (Figure/Table caption), p. 7 (4.1. Camera Pose Estimation), p. 8 (4.3. Point Map Estimation), p. 7 (4.1. Camera Pose Estimation), p. 9 (4.5. Ablation Studies).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

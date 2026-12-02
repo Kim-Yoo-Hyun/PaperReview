@@ -141,4 +141,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 5 (5.1. Implementation Details), p. 5 (5.1. Implementation Details), p. 6 (5.2. Comparison), p. 6 (5.2. Comparison), p. 7 (5.2. Comparison), p. 7 (5.2. Comparison), metrics p. 7 (5.3. Qualitative Analysis of NeRF-GS), p. 8 (5.4. Ablation Studies), p. 5 (5.1. Implementation Details), p. 5 (5.2. Comparison), p. 6 (5.2. Comparison), p. 6 (5.2. Comparison), baselines p. 5 (5.2. Comparison), p. 5 (5.2. Comparison), p. 6 (5.2. Comparison), p. 8 (5.4. Ablation Studies), p. 6 (5.2. Comparison), p. 7 (5.2. Comparison), results p. 5 (5.2. Comparison), p. 5 (5.2. Comparison), p. 8 (5.4. Ablation Studies), p. 1 (Figure/Table caption), p. 6 (5.2. Comparison), p. 8 (5.4. Ablation Studies).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

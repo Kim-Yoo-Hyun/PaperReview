@@ -71,4 +71,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3. Approach), p. 4 (3.2. Architecture), p. 4 (3.1. Point Map Generation with Flow Matching), p. 5 (3.4. Inference), objective p. 5 (3.3. Training), p. 3 (3.1. Point Map Generation with Flow Matching), p. 4 (3.1. Point Map Generation with Flow Matching), p. 4 (3.1. Point Map Generation with Flow Matching), p. 5 (3.3. Training).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

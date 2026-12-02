@@ -139,4 +139,4 @@ PDF body evaluation/result cue (p. 6 (VI. SYSTEM EVALUATION), p. 7 (VI. SYSTEM E
 
 - **Evidence anchors reviewed:** datasets p. 6 (VI. SYSTEM EVALUATION), p. 7 (VI. SYSTEM EVALUATION), p. 7 (VI. SYSTEM EVALUATION), metrics p. 7 (VI. SYSTEM EVALUATION), p. 7 (VI. SYSTEM EVALUATION), p. 6 (VI. SYSTEM EVALUATION), p. 6 (VI. SYSTEM EVALUATION), p. 3 (Figure/Table caption), p. 5 (Figure/Table caption), baselines p. 7 (VI. SYSTEM EVALUATION), p. 7 (VI. SYSTEM EVALUATION), results p. 6 (VI. SYSTEM EVALUATION), p. 7 (VI. SYSTEM EVALUATION), p. 7 (VI. SYSTEM EVALUATION), p. 6 (VI. SYSTEM EVALUATION), p. 3 (Figure/Table caption), p. 5 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

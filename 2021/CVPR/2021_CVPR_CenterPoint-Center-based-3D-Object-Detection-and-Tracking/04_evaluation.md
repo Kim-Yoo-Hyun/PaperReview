@@ -146,4 +146,4 @@ nuScenes에서 65.5 NDS는 3D 검출 점수이고 63.8 AMOTA는 여러 재현율
 
 - **Evidence anchors reviewed:** datasets p. 5 (5. Experiments), p. 5 (5. Experiments), p. 7 (5.2. Ablation studies), p. 7 (5.2. Ablation studies), p. 6 (5.1. Main Results), p. 6 (5.1. Main Results), metrics p. 4 (Figure/Table caption), p. 5 (5. Experiments), p. 5 (5. Experiments), p. 8 (5.2. Ablation studies), p. 6 (5.2. Ablation studies), p. 7 (5.2. Ablation studies), baselines p. 6 (5.1. Main Results), p. 6 (5.1. Main Results), p. 8 (5.2. Ablation studies), p. 5 (5.1. Main Results), p. 7 (5.2. Ablation studies), p. 7 (5.2. Ablation studies), results p. 6 (5.1. Main Results), p. 6 (5.1. Main Results), p. 12 (Figure/Table caption), p. 7 (5.2. Ablation studies), p. 7 (5.2. Ablation studies), p. 5 (5.1. Main Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

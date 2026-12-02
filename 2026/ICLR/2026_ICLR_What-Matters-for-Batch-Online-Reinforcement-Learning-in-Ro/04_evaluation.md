@@ -151,4 +151,4 @@ PDF body evaluation/result cue (p. 5 (Figure/Table caption), p. 7 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 5 (3 Preliminaries), p. 8 (3 Preliminaries), p. 7 (3 Preliminaries), p. 7 (3 Preliminaries), p. 8 (3 Preliminaries), p. 9 (6 Discussion), metrics p. 9 (6 Discussion), p. 15 (Figure/Table caption), p. 5 (Figure/Table caption), p. 6 (3 Preliminaries), p. 7 (3 Preliminaries), p. 7 (Figure/Table caption), baselines p. 13 (Figure/Table caption), p. 5 (3 Preliminaries), p. 5 (3 Preliminaries), p. 6 (3 Preliminaries), p. 6 (3 Preliminaries), p. 7 (3 Preliminaries), results p. 5 (Figure/Table caption), p. 7 (Figure/Table caption), p. 8 (3 Preliminaries), p. 5 (3 Preliminaries), p. 6 (3 Preliminaries), p. 7 (3 Preliminaries).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

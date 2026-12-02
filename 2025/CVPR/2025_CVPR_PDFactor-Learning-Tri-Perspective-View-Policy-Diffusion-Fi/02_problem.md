@@ -72,4 +72,4 @@ manipulation writing domain maps to observation -> state/world model -> task and
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), p. 1 (1. Introduction), interface p. 3 (3. Method), p. 2 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), objective p. 3 (3. Method), p. 5 (3. We aim to model their joint dis), p. 5 (3. We aim to model their joint dis), p. 4 (3.3. Tri-Perspective View Transformer), p. 4 (3.2. Tri-Perspective View Projection).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

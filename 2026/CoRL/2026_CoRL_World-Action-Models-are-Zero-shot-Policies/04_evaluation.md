@@ -154,4 +154,4 @@ PDF body evaluation/result cue (p. 15 (Figure/Table caption), p. 16 (Figure/Tabl
 
 - **Evidence anchors reviewed:** datasets p. 10 (4.1. Pretraining), p. 11 (4.1. Pretraining), p. 12 (4.1. Pretraining), p. 11 (4.1. Pretraining), p. 13 (5.1. Main Results), p. 10 (4.1. Pretraining), metrics p. 16 (Figure/Table caption), p. 13 (5.1. Main Results), p. 12 (4.1. Pretraining), p. 14 (Figure/Table caption), p. 13 (5.1. Main Results), p. 6 (Figure/Table caption), baselines p. 3 (Figure/Table caption), p. 13 (Figure/Table caption), p. 13 (5.1. Main Results), p. 10 (4. Experimental Setup), p. 15 (Figure/Table caption), p. 10 (4. Experimental Setup), results p. 15 (Figure/Table caption), p. 16 (Figure/Table caption), p. 3 (Figure/Table caption), p. 13 (Figure/Table caption), p. 14 (Figure/Table caption), p. 12 (4.2. Post-training).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

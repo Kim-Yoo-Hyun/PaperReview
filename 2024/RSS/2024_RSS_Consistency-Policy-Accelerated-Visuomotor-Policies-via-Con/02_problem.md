@@ -67,7 +67,7 @@ robot_data writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (I. INTRODUCTION), interface p. 1 (I. INTRODUCTION), p. 4 (2) Student Model (Consistency Policy)), p. 3 (III. CONSISTENCY POLICY), p. 1 (I. INTRODUCTION), objective p. 3 (1) Teacher Model (EDM)), p. 4 (2) Student Model (Consistency Policy)), p. 4 (2) Student Model (Consistency Policy)), p. 3 (III. CONSISTENCY POLICY).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

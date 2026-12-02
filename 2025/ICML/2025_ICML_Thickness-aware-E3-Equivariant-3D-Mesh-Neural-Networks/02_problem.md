@@ -73,4 +73,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 1 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 3 (3.3. Thickness in the Mesh), p. 1 (1. Introduction), interface p. 4 (4. Methodology), p. 4 (4.2.1. ENCODER), p. 3 (3.1. Notations), p. 2 (1. Introduction), objective p. 5 (4.2.2. SURFACE PROCESSOR), p. 5 (4.2.2. SURFACE PROCESSOR), p. 6 (4.2.3. THICKNESS PROCESSOR), p. 6 (4.2.3. THICKNESS PROCESSOR).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

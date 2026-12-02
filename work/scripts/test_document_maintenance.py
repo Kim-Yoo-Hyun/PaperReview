@@ -9,10 +9,10 @@ from pathlib import Path
 from unittest.mock import patch
 
 import audit_repository as audit
-import build_registry_views as views
 import audit_note_artifacts as artifacts
 import build_lit_survey as survey
 import build_reading_tiers as reading
+import build_registry_views as views
 from normalize_taxonomy import registry
 import registry_profiles as profiles
 from reconcile_registry import build_facets
@@ -21,6 +21,67 @@ from registry_schema import enrich_record, validate_record_shape
 
 
 class DocumentMaintenanceTest(unittest.TestCase):
+    def test_tier_generation_uses_manifest_evidence_without_retired_tracker(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            research = root / "research"
+            synthesis = root / "synthesis"
+            research.mkdir()
+            synthesis.mkdir()
+            manifest = root / "papers.json"
+            manifest.write_text(json.dumps([{"paper_id": "p1", "provenance": {"content_evidence": "FULL_TEXT_CHECKED"}}]))
+            document = synthesis / "04_vla.md"
+            document.write_text("Manual question\n<!-- READING_QUEUE:START -->\nold\n<!-- READING_QUEUE:END -->\nManual answer\n")
+            path = "./2011-2020/RSS/2020_RSS_Paper/01_overview.md"
+            rows = [{"path": path, "title": "Paper", "year": "2020", "venue": "RSS", "tags": "robot"}]
+            with patch.multiple(reading, INDEX=research / "READING_TIERS.csv", SYNTHESIS=synthesis,
+                                WORK_MANIFEST=manifest, CORE_GROUPS={"VLA": ["=Paper"]}, NEXT_GROUPS={},
+                                SYNTHESIS_FILES={"04_vla.md": ["VLA"]}):
+                reading.write_index(rows, {path: "CORE"}, {path: "VLA"}, {path: "VLA"}, {path: "p1"})
+                reading.write_synthesis_queues()
+                first = document.read_text()
+                reading.write_synthesis_queues()
+            self.assertEqual(document.read_text(), first)
+            self.assertTrue(first.startswith("Manual question\n"))
+            self.assertTrue(first.endswith("\nManual answer\n"))
+            self.assertIn("FULL_TEXT_CHECKED", first)
+            self.assertNotIn("UNREAD", first)
+            self.assertEqual({p.name for p in research.iterdir()}, {"READING_TIERS.csv"})
+
+    def test_missing_tier_identity_fails_before_overwriting_existing_csv(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "tiers.csv"
+            path.write_text("preserve\n")
+            with patch.object(reading, "INDEX", path), self.assertRaises(RuntimeError):
+                reading.write_index([{"path": "./old/path"}], {}, {}, {}, {})
+            self.assertEqual(path.read_text(), "preserve\n")
+
+    def test_resource_refresh_does_not_recreate_retired_index_or_stats(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            manifest = root / "papers.json"
+            manifest.write_text("[]")
+            resource = root / "resources.json"
+            with patch.multiple(views, MANIFEST=manifest, RESOURCES=resource), patch.object(
+                    views, "build_resources", return_value={"entries": []}):
+                views.build(True)
+            self.assertEqual({p.name for p in root.iterdir()}, {"papers.json", "resources.json"})
+
+    def test_registration_groups_older_years_without_colliding_across_years(self):
+        paper = {"title": "Same title", "short": "Same-title", "venue": "ICRA"}
+        cases = {1959: "1959", 1960: "1960-2010", 2010: "1960-2010",
+                 2011: "2011-2020", 2020: "2011-2020", 2021: "2021", 2026: "2026"}
+        folders = []
+        for year, bucket in cases.items():
+            with self.subTest(year=year):
+                item = dict(paper, year=year)
+                folder = survey.folder_name(item)
+                self.assertEqual(folder, f"{bucket}/ICRA/{year}_ICRA_Same-title")
+                self.assertEqual(item["year"], year)
+                self.assertEqual(len(Path(folder).parts), 3)
+                folders.append(folder)
+        self.assertEqual(len(set(folders)), len(cases))
+
     def test_every_tag_match_survives_alias_rendering_and_tier_parsing(self):
         papers = [
             {"category": "Control", "title": f"Paper {i:02d}", "folder": f"2025/RSS/p{i}",
@@ -334,30 +395,6 @@ class DocumentMaintenanceTest(unittest.TestCase):
             self.assertTrue(any("table column mismatch" in value for value in errors))
             self.assertTrue(any("code fence unclosed" in value for value in errors))
 
-    def test_new_records_use_nested_source_and_actual_identifiers(self):
-        paper = {
-            "paper_id": "new", "title": "New paper", "year": 2026,
-            "folder": "2026/RSS/New", "identifiers": {"arxiv": "2601.00001"},
-            "sources": {"primary": {"url": "https://example.org/paper", "scope": "paper_specific"}},
-            "provenance": {"content_evidence": "ABSTRACT_CHECKED"},
-        }
-        with patch.object(views, "read_tiers", return_value={}), patch.object(views, "read_status", return_value={}):
-            _, rows = views.build_index([paper], {"entries": []})
-        self.assertEqual(rows[0]["identifier_status"], "identified")
-        self.assertEqual(rows[0]["primary_source_scope"], "paper_specific")
-        self.assertEqual(rows[0]["evidence_level"], "ABSTRACT_CHECKED")
-        self.assertEqual(rows[0]["reading_status"], "N/A")
-
-    def test_stale_derived_identifier_flag_does_not_override_manifest(self):
-        paper = {
-            "paper_id": "old", "title": "Old paper", "year": 2025,
-            "folder": "2025/ICML/Old", "identifiers": {},
-            "provenance": {"identifier_status": "identified", "primary_source_scope": "venue_index"},
-        }
-        with patch.object(views, "read_tiers", return_value={}), patch.object(views, "read_status", return_value={}):
-            _, rows = views.build_index([paper], {"entries": []})
-        self.assertEqual(rows[0]["identifier_status"], "source_only")
-        self.assertEqual(rows[0]["primary_source_scope"], "venue_index")
 
 
 if __name__ == "__main__":

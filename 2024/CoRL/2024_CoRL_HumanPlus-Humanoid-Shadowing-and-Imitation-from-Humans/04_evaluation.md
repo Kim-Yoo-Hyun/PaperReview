@@ -143,7 +143,7 @@ PDF body evaluation/result cue (p. 10 (9. Experiments on Imitation), p. 9 (Figur
 
 - **Evidence anchors reviewed:** datasets p. 10 (9. Experiments on Imitation), p. 10 (8.1. Comparisons with Other Teleoperation), p. 9 (8.1. Comparisons with Other Teleoperation), p. 9 (8.1. Comparisons with Other Teleoperation), metrics p. 10 (8.1. Comparisons with Other Teleoperation), p. 9 (8.1. Comparisons with Other Teleoperation), p. 9 (8. Experiments on Shadowing), p. 10 (9. Experiments on Imitation), p. 5 (Figure/Table caption), p. 7 (Figure/Table caption), baselines p. 9 (8. Experiments on Shadowing), p. 9 (8.1. Comparisons with Other Teleoperation), p. 10 (9. Experiments on Imitation), p. 10 (9. Experiments on Imitation), p. 8 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 10 (9. Experiments on Imitation), p. 9 (Figure/Table caption), p. 9 (8.1. Comparisons with Other Teleoperation), p. 10 (9. Experiments on Imitation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

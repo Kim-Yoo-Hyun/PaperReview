@@ -72,4 +72,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3. Method), p. 3 (3. Method), p. 4 (3.2. Mapping), p. 4 (3.2. Mapping), objective p. 5 (3.2. Mapping), p. 5 (3.3. Downstream Pose Estimation), p. 4 (3.2. Mapping), p. 4 (3.2. Mapping), p. 3 (3. Method).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

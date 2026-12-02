@@ -145,4 +145,4 @@ PDF body evaluation/result cue (p. 6 (4. Experiments), p. 6 (4.1. 3D Object Dete
 
 - **Evidence anchors reviewed:** datasets p. 5 (4. Experiments), p. 6 (4.1. 3D Object Detection on Omni3D-ARKitscenes), p. 6 (4.2. Cross-dataset Generalization), p. 7 (4.2. Cross-dataset Generalization), p. 7 (4.2. Cross-dataset Generalization), p. 5 (4. Experiments), metrics p. 5 (4. Experiments), p. 5 (4. Experiments), p. 7 (4.2. Cross-dataset Generalization), p. 7 (4.3. Label Efficiency), p. 8 (4.4. Analysis and Ablation), p. 1 (Figure/Table caption), baselines p. 6 (4.1. 3D Object Detection on Omni3D-ARKitscenes), p. 6 (4. Experiments), p. 7 (4.2. Cross-dataset Generalization), p. 7 (4.2. Cross-dataset Generalization), p. 8 (4.4. Analysis and Ablation), p. 8 (4.4. Analysis and Ablation), results p. 6 (4. Experiments), p. 6 (4.1. 3D Object Detection on Omni3D-ARKitscenes), p. 4 (Figure/Table caption), p. 7 (4.2. Cross-dataset Generalization), p. 7 (4.3. Label Efficiency), p. 8 (4.4. Analysis and Ablation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

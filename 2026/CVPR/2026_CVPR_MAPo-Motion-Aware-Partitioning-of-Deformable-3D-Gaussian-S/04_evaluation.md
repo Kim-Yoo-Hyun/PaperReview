@@ -131,4 +131,4 @@ PDF body evaluation/result cue (p. 1 (Figure/Table caption), p. 7 (5.3.1. Quanti
 
 - **Evidence anchors reviewed:** datasets p. 6 (5.1. Dataset and Metrics), p. 6 (5.1. Dataset and Metrics), p. 7 (5.3.1. Quantitative Comparisons), metrics p. 4 (Figure/Table caption), p. 7 (Figure/Table caption), p. 5 (Figure/Table caption), p. 7 (5.3.2. Qualitative Comparisons), p. 8 (Figure/Table caption), baselines p. 7 (5.3.1. Quantitative Comparisons), p. 7 (5.3.2. Qualitative Comparisons), p. 6 (5.1. Dataset and Metrics), p. 6 (Figure/Table caption), p. 8 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 1 (Figure/Table caption), p. 7 (5.3.1. Quantitative Comparisons), p. 8 (Figure/Table caption), p. 6 (5.1. Dataset and Metrics), p. 2 (Figure/Table caption), p. 4 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

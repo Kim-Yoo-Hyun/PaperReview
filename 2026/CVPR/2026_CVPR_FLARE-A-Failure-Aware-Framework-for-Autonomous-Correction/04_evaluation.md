@@ -146,7 +146,7 @@ PDF body evaluation/result cue (p. 6 (Figure/Table caption), p. 6 (4. Experiment
 
 - **Evidence anchors reviewed:** datasets p. 7 (4. Experiment), p. 6 (4. Experiment), p. 7 (4. Experiment), p. 6 (4. Experiment), p. 8 (5.2. Ablations and Analysis for Reset skills learning), p. 8 (5.2. Ablations and Analysis for Reset skills learning), metrics p. 6 (Figure/Table caption), p. 8 (5.2. Ablations and Analysis for Reset skills learning), p. 8 (Figure/Table caption), p. 6 (4. Experiment), p. 7 (4. Experiment), p. 7 (5.1. Analysis of Perturbation & Bridging), baselines p. 6 (4. Experiment), p. 7 (4. Experiment), p. 6 (Figure/Table caption), p. 7 (5.1. Analysis of Perturbation & Bridging), p. 8 (5.2. Ablations and Analysis for Reset skills learning), p. 8 (5.2. Ablations and Analysis for Reset skills learning), results p. 6 (Figure/Table caption), p. 6 (4. Experiment), p. 7 (5.1. Analysis of Perturbation & Bridging), p. 7 (Figure/Table caption), p. 8 (5.2. Ablations and Analysis for Reset skills learning), p. 8 (5.2. Ablations and Analysis for Reset skills learning).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

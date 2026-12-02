@@ -145,7 +145,7 @@ PDF body evaluation/result cue (p. 8 (4.1. Motion Imitation), p. 7 (4.1. Motion 
 
 - **Evidence anchors reviewed:** datasets p. 7 (4. Experiments), p. 7 (4.1. Motion Imitation), p. 8 (4.1. Motion Imitation), p. 8 (4.1. Motion Imitation), metrics p. 7 (4.1. Motion Imitation), p. 7 (4.1. Motion Imitation), p. 8 (4.2. Fail-state Recovery), p. 8 (4.1. Motion Imitation), p. 6 (Figure/Table caption), p. 4 (Figure/Table caption), baselines p. 7 (4.1. Motion Imitation), p. 7 (4.1. Motion Imitation), p. 8 (4.1. Motion Imitation), p. 8 (4.1. Motion Imitation), p. 1 (Figure/Table caption), results p. 8 (4.1. Motion Imitation), p. 7 (4.1. Motion Imitation), p. 7 (4.1. Motion Imitation), p. 8 (4.2. Fail-state Recovery).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -71,4 +71,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 3 (3.1. Group equivari
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3.1. Group equivariant convolution), p. 3 (3.1. Group equivariant convolution), p. 5 (3.2. Efficient group convolution), p. 1 (1. Introduction), objective p. 3 (3.1. Group equivariant convolution), p. 4 (3.2. Efficient group convolution).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -145,4 +145,4 @@
 
 - **Evidence anchors reviewed:** datasets p. 7 (4 Experiments), p. 7 (4 Experiments), p. 15 (A.1.2 Comparison with prior benchmark), p. 8 (4 Experiments), p. 8 (4 Experiments), p. 9 (4 Experiments), metrics p. 8 (4 Experiments), p. 7 (4 Experiments), p. 8 (4 Experiments), p. 9 (4 Experiments), p. 19 (A.6 In-the-wild evaluation), p. 21 (A.6.2 Evaluation metrics), baselines p. 9 (4 Experiments), p. 8 (4 Experiments), p. 17 (A.3 Implementation details), p. 16 (Figure/Table caption), p. 18 (Figure/Table caption), p. 7 (4 Experiments), results p. 9 (4 Experiments), p. 8 (4 Experiments), p. 8 (4 Experiments), p. 16 (Figure/Table caption), p. 18 (Figure/Table caption), p. 7 (4 Experiments).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

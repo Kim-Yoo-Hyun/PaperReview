@@ -152,4 +152,4 @@ PDF body evaluation/result cue (p. 7 (4.3. Real Robot Experiments), p. 7 (4.4. A
 
 - **Evidence anchors reviewed:** datasets p. 5 (4. Experiment), p. 6 (4.2. Evaluation on SimplerEnv), p. 5 (4.1. Evaluation on Calvin), p. 7 (4.3. Real Robot Experiments), p. 7 (4.2. Evaluation on SimplerEnv), p. 6 (4.1. Evaluation on Calvin), metrics p. 8 (4.4. Ablation Study), p. 7 (4.3. Real Robot Experiments), p. 7 (4.2. Evaluation on SimplerEnv), p. 8 (4.4. Ablation Study), p. 5 (4.1. Evaluation on Calvin), p. 6 (4.1. Evaluation on Calvin), baselines p. 8 (Figure/Table caption), p. 6 (4.2. Evaluation on SimplerEnv), p. 7 (4.2. Evaluation on SimplerEnv), p. 7 (4.3. Real Robot Experiments), p. 5 (4. Experiment), p. 6 (4.1. Evaluation on Calvin), results p. 7 (4.3. Real Robot Experiments), p. 7 (4.4. Ablation Study), p. 8 (Figure/Table caption), p. 6 (4.2. Evaluation on SimplerEnv), p. 8 (4.4. Ablation Study), p. 6 (4.1. Evaluation on Calvin).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

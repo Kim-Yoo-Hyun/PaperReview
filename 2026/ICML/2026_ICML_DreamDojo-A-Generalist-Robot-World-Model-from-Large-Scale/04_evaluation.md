@@ -154,7 +154,7 @@ PDF body evaluation/result cue (p. 13 (Figure/Table caption), p. 14 (Figure/Tabl
 
 - **Evidence anchors reviewed:** datasets p. 5 (3.2. DreamDojo-HV Dataset), p. 9 (4. Experiments), p. 5 (3.2. DreamDojo-HV Dataset), p. 10 (0.219 Method), p. 9 (4.1. Experimental Setup), p. 10 (0.219 Method), metrics p. 13 (4.7. Downstream Applications), p. 13 (4.7. Downstream Applications), p. 14 (4.7. Downstream Applications), p. 10 (0.219 Method), p. 12 (4.3. Effects of Different Data Mixtures), p. 12 (4.5. Ablations of Our Design Choices), baselines p. 13 (Figure/Table caption), p. 8 (4. Experiments), p. 10 (0.219 Method), p. 11 (4.2. Effects of Different Action Conditions), p. 11 (4.2. Effects of Different Action Conditions), p. 12 (4.3. Effects of Different Data Mixtures), results p. 13 (Figure/Table caption), p. 14 (Figure/Table caption), p. 12 (4.5. Ablations of Our Design Choices), p. 11 (0.219 Method), p. 12 (4.5. Ablations of Our Design Choices), p. 13 (4.7. Downstream Applications).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -71,4 +71,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (3. Method), p. 3 (3
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), interface p. 2 (3. Method), p. 5 (3.2. Effective Depth Alignment), p. 5 (3.3. Progressive Segmented Initialization), p. 2 (1. Introduction), objective p. 6 (3.3. Progressive Segmented Initialization), p. 3 (3. Method), p. 4 (3.2. Effective Depth Alignment), p. 5 (3.2. Effective Depth Alignment), p. 5 (3.3. Progressive Segmented Initialization).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

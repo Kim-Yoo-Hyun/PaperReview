@@ -148,4 +148,4 @@ PDF body evaluation/result cue (p. 7 (4.3. 3D Reconstruction), p. 6 (4.1. Monocu
 
 - **Evidence anchors reviewed:** datasets p. 8 (4.4. Analysis), p. 5 (4.1. Monocular and Video Depth Estimation), p. 5 (4. Experiments), p. 6 (4.3. 3D Reconstruction), p. 7 (4.3. 3D Reconstruction), p. 8 (4.4. Analysis), metrics p. 6 (4.3. 3D Reconstruction), p. 8 (4.4. Analysis), p. 5 (4.1. Monocular and Video Depth Estimation), p. 6 (4.1. Monocular and Video Depth Estimation), p. 7 (4.3. 3D Reconstruction), p. 8 (4.4. Analysis), baselines p. 6 (4.1. Monocular and Video Depth Estimation), p. 5 (4.1. Monocular and Video Depth Estimation), p. 5 (4.1. Monocular and Video Depth Estimation), p. 6 (4.2. Camera Pose Estimation), p. 7 (4.3. 3D Reconstruction), p. 8 (4.4. Analysis), results p. 7 (4.3. 3D Reconstruction), p. 6 (4.1. Monocular and Video Depth Estimation), p. 8 (4.4. Analysis), p. 6 (4.1. Monocular and Video Depth Estimation), p. 5 (4.1. Monocular and Video Depth Estimation), p. 7 (4.3. 3D Reconstruction).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

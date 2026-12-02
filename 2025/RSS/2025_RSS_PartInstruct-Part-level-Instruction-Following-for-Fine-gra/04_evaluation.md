@@ -135,7 +135,7 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 6 (C. Dataset), 
 
 - **Evidence anchors reviewed:** datasets p. 2 (A. Instruction Following Benchmarks for Table-Top Robot), p. 5 (C. Dataset), p. 2 (A. Instruction Following Benchmarks for Table-Top Robot), p. 6 (C. Dataset), p. 5 (C. Dataset), p. 6 (C. Dataset), metrics p. 7 (Figure/Table caption), p. 2 (A. Instruction Following Benchmarks for Table-Top Robot), p. 2 (A. Instruction Following Benchmarks for Table-Top Robot), p. 6 (C. Dataset), p. 1 (Figure/Table caption), p. 5 (C. Dataset), baselines p. 6 (C. Dataset), p. 7 (Figure/Table caption), p. 2 (A. Instruction Following Benchmarks for Table-Top Robot), results p. 7 (Figure/Table caption), p. 6 (C. Dataset), p. 6 (C. Dataset), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

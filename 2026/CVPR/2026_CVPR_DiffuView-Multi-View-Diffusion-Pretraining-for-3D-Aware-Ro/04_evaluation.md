@@ -150,4 +150,4 @@ PDF body evaluation/result cue (p. 7 (4.4. Real World Experiments), p. 7 (4.3. V
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Pretraining Setups), p. 5 (4.1. Pretraining Setups), p. 6 (4.2. Simulation Experiments), p. 7 (4.4. Real World Experiments), p. 6 (4.3. View Generalization Experiments), p. 8 (4.5. Ablation Studies), metrics p. 7 (4.4. Real World Experiments), p. 7 (4.3. View Generalization Experiments), p. 8 (4.5. Ablation Studies), p. 8 (4.5. Ablation Studies), p. 5 (4.1. Pretraining Setups), p. 5 (4.1. Pretraining Setups), baselines p. 6 (4.3. View Generalization Experiments), p. 7 (4.4. Real World Experiments), p. 6 (4.2. Simulation Experiments), p. 7 (4.3. View Generalization Experiments), p. 8 (4.5. Ablation Studies), p. 1 (Figure/Table caption), results p. 7 (4.4. Real World Experiments), p. 7 (4.3. View Generalization Experiments), p. 8 (4.5. Ablation Studies), p. 5 (4.1. Pretraining Setups), p. 8 (4.5. Ablation Studies), p. 6 (4.2. Simulation Experiments).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

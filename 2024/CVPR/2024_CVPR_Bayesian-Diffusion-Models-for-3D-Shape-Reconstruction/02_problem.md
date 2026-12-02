@@ -70,4 +70,4 @@ generative writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 3 (3.1. Bayesian Inference with Stochastic Gradient), p. 4 (3.4. Point Cloud Prior Integration), p. 4 (3.4. Point Cloud Prior Integration), p. 1 (1. Introduction), objective p. 3 (3.1. Bayesian Inference with Stochastic Gradient), p. 3 (3.1. Bayesian Inference with Stochastic Gradient), p. 4 (3.3. Bayesian Diffusion Model), p. 4 (3.2. Denoising Diffusion Probabilistic Models).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

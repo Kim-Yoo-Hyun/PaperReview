@@ -151,7 +151,7 @@ PDF body evaluation/result cue (p. 9 (C. Platform-aware Predictions), p. 10 (C. 
 
 - **Evidence anchors reviewed:** datasets p. 10 (C. Platform-aware Predictions), p. 10 (C. Platform-aware Predictions), p. 8 (B. Baseline Comparison), p. 6 (B. Model Architecture), p. 6 (B. Model Architecture), p. 7 (B. Model Architecture), metrics p. 10 (C. Platform-aware Predictions), p. 7 (A. FDM Percepriveness), p. 8 (B. Baseline Comparison), p. 8 (C. Platform-aware Predictions), p. 16 (Figure/Table caption), p. 9 (C. Platform-aware Predictions), baselines p. 7 (B. Baseline Comparison), p. 7 (B. Baseline Comparison), p. 8 (B. Baseline Comparison), p. 9 (C. Platform-aware Predictions), p. 10 (C. Platform-aware Predictions), p. 8 (B. Baseline Comparison), results p. 9 (C. Platform-aware Predictions), p. 10 (C. Platform-aware Predictions), p. 6 (B. Model Architecture), p. 8 (C. Platform-aware Predictions), p. 8 (B. Baseline Comparison), p. 9 (C. Platform-aware Predictions).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

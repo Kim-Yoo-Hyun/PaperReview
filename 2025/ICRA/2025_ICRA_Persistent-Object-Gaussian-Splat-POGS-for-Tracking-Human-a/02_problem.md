@@ -73,7 +73,7 @@ PDF body contribution framing (p. 2 (Abstract), p. 1 (Abstract), p. 1 (Abstract)
 
 - **Evidence anchors reviewed:** problem p. 1 (Abstract), p. 1 (Abstract), p. 3 (6) Object surfaces exhibit low specularity for more robust), p. 3 (6) Object surfaces exhibit low specularity for more robust), p. 4 (3) Persistent Object Tracking phase for online tracking), interface p. 2 (Abstract), p. 3 (3) Persistent Object Tracking phase for online tracking), p. 4 (3) Persistent Object Tracking phase for online tracking), p. 1 (Abstract), objective p. 3 (Abstract), p. 3 (3) Persistent Object Tracking phase for online tracking), p. 4 (3) Persistent Object Tracking phase for online tracking), p. 4 (3) Persistent Object Tracking phase for online tracking), p. 1 (Abstract), p. 1 (Abstract).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

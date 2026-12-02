@@ -144,4 +144,4 @@ PDF body evaluation/result cue (p. 8 (5 Experiment), p. 7 (5 Experiment), p. 8 (
 
 - **Evidence anchors reviewed:** datasets p. 13 (A.1 Simulator Experiment), p. 13 (A.2 Real World Experiment), p. 8 (5 Experiment), p. 7 (5 Experiment), p. 7 (5 Experiment), p. 8 (5 Experiment), metrics p. 8 (5 Experiment), p. 8 (5 Experiment), p. 7 (5 Experiment), p. 7 (5 Experiment), p. 2 (Figure/Table caption), p. 4 (Figure/Table caption), baselines p. 7 (5 Experiment), p. 7 (5 Experiment), p. 8 (5 Experiment), p. 8 (5 Experiment), p. 13 (A.1 Simulator Experiment), p. 13 (A.3 Training Details), results p. 8 (5 Experiment), p. 7 (5 Experiment), p. 8 (5 Experiment), p. 7 (5 Experiment), p. 13 (A.3 Training Details), p. 2 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

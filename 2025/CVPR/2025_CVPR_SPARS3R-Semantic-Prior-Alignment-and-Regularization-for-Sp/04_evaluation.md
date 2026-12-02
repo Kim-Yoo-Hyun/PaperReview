@@ -140,4 +140,4 @@ PDF body evaluation/result cue (p. 5 (4.1. Sparse NVS Evaluation), p. 6 (4.2. Ab
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.3. Quantitative and Visual Evaluation), p. 5 (4. Experiments), p. 5 (4. Experiments), p. 6 (4.2. Ablation Studies), p. 6 (4.2. Ablation Studies), metrics p. 6 (4.2. Ablation Studies), p. 3 (Figure/Table caption), p. 6 (4.2. Ablation Studies), p. 5 (4.1. Sparse NVS Evaluation), p. 5 (4.1. Sparse NVS Evaluation), p. 8 (Figure/Table caption), baselines p. 8 (Figure/Table caption), p. 6 (4.1. Sparse NVS Evaluation), p. 5 (4.1. Sparse NVS Evaluation), p. 6 (4.1. Sparse NVS Evaluation), p. 1 (Figure/Table caption), p. 3 (Figure/Table caption), results p. 5 (4.1. Sparse NVS Evaluation), p. 6 (4.2. Ablation Studies), p. 5 (4.1. Sparse NVS Evaluation), p. 6 (4.2. Ablation Studies), p. 3 (Figure/Table caption), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

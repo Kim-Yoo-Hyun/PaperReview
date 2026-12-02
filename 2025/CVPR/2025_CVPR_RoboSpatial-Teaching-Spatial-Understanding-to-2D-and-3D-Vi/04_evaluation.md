@@ -143,7 +143,7 @@ PDF body evaluation/result cue (p. 2 (Dataset), p. 8 (4.3. Real Robot Experiment
 
 - **Evidence anchors reviewed:** datasets p. 3 (Dataset), p. 2 (Dataset), p. 2 (Dataset), p. 5 (4.1. Setup), p. 3 (Dataset), p. 6 (4.1.4. Out-of-Domain Evaluation), metrics p. 8 (4.3. Real Robot Experiments), p. 5 (4.1.2. Spatial Understanding Evaluation), p. 8 (4.3. Real Robot Experiments), p. 4 (3.2. Dataset Generation), p. 5 (4.1. Setup), p. 6 (4.1.4. Out-of-Domain Evaluation), baselines p. 8 (4.3. Real Robot Experiments), p. 3 (Dataset), p. 2 (Dataset), p. 2 (Dataset), p. 5 (4.1. Setup), p. 8 (4.2. Results), results p. 2 (Dataset), p. 8 (4.3. Real Robot Experiments), p. 6 (4.1.3. Cross-Dataset Generalization Evaluation), p. 8 (4.2. Results), p. 6 (Figure/Table caption), p. 2 (Dataset).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

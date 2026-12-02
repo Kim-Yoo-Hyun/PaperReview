@@ -71,4 +71,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 3 (3.1. CLIP3R), p. 2 
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), interface p. 2 (1. Introduction), p. 1 (1. Introduction), p. 5 (3.2. 2D-3D OVS), p. 7 (Method), objective p. 4 (3.1. CLIP3R), p. 4 (3.1. CLIP3R), p. 6 (Method), p. 8 (4.5. Runtime Analysis).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

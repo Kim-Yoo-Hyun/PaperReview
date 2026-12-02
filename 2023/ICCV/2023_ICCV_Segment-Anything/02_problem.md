@@ -70,4 +70,4 @@ upstream writing domain maps to observation -> state/world model -> task and mot
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), interface p. 5 (3. Segment Anything Model), p. 5 (3. Segment Anything Model), p. 2 (3. What data can power this task and model?), p. 2 (3. What data can power this task and model?), objective p. 2 (3. What data can power this task and model?), p. 2 (3. What data can power this task and model?), p. 5 (3. Segment Anything Model), p. 5 (3. Segment Anything Model).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -70,4 +70,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 5 (4.3. Inference), p. 5 (4.3. Inference), p. 7 (C VoteNet+MCAN [78]), p. 4 (3.1. Frame Data Generation), objective p. 5 (4.3. Inference), p. 1 (Abstract), p. 2 (1. Introduction), p. 2 (1. Introduction), p. 4 (4.1. 3D Visual Feature), p. 5 (4.3. Inference).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

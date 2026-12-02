@@ -140,4 +140,4 @@ PDF body evaluation/result cue (p. 6 (4.1. Experimental Setup), p. 8 (4.4. Ablat
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Experimental Setup), p. 7 (4.3.1. Object Removal), p. 7 (4.3.2. Object Re-Texturing), p. 5 (4.1. Experimental Setup), p. 8 (4.3.3. Object Replacement), p. 8 (4.3.3. Object Replacement), metrics p. 7 (4.3.3. Object Replacement), p. 5 (4.1. Experimental Setup), p. 5 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 7 (4.3.2. Object Re-Texturing), p. 8 (4.4. Ablation Study), baselines p. 6 (4.1. Experimental Setup), p. 7 (4.3.1. Object Removal), p. 6 (4.1. Experimental Setup), p. 7 (4.3.2. Object Re-Texturing), p. 8 (4.4. Ablation Study), p. 8 (4.4. Ablation Study), results p. 6 (4.1. Experimental Setup), p. 8 (4.4. Ablation Study), p. 7 (4.3.1. Object Removal), p. 8 (4.4. Ablation Study), p. 7 (4.3.3. Object Replacement), p. 4 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -72,4 +72,4 @@ vla writing domain maps to observation -> state/world model -> task and motion d
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), p. 3 (3. Preliminary & Problem Definition), interface p. 1 (Abstract), p. 1 (1. Introduction), p. 4 (4.1. Proposed Framework), p. 3 (3. Preliminary & Problem Definition), objective p. 3 (3. Preliminary & Problem Definition), p. 3 (3. Preliminary & Problem Definition), p. 5 (4.4. Cross-Scene Spatiotemporal Consistency), p. 6 (4.4. Cross-Scene Spatiotemporal Consistency), p. 6 (4.4. Cross-Scene Spatiotemporal Consistency).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

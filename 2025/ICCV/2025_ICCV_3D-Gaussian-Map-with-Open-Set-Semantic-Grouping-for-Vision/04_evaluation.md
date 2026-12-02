@@ -140,4 +140,4 @@ PDF body evaluation/result cue (p. 6 (4.2. Comparison to State-of-the-Arts), p. 
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 7 (4.2. Comparison to State-of-the-Arts), p. 7 (4.2. Comparison to State-of-the-Arts), p. 8 (4.3. Diagnostic Experiment), p. 8 (4.3. Diagnostic Experiment), metrics p. 6 (4.1. Experimental Setup), p. 6 (Figure/Table caption), p. 7 (4.2. Comparison to State-of-the-Arts), p. 8 (4.3. Diagnostic Experiment), p. 7 (4.2. Comparison to State-of-the-Arts), p. 8 (4.3. Diagnostic Experiment), baselines p. 6 (4.2. Comparison to State-of-the-Arts), p. 6 (4.2. Comparison to State-of-the-Arts), p. 8 (4.3. Diagnostic Experiment), p. 8 (4.3. Diagnostic Experiment), p. 5 (3.5. Implementation Details), results p. 6 (4.2. Comparison to State-of-the-Arts), p. 6 (4.2. Comparison to State-of-the-Arts), p. 8 (4.3. Diagnostic Experiment), p. 7 (4.2. Comparison to State-of-the-Arts), p. 7 (4.2. Comparison to State-of-the-Arts), p. 8 (4.3. Diagnostic Experiment).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

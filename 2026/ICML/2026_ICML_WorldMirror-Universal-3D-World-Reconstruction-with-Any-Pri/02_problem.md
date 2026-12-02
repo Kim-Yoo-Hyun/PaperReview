@@ -70,4 +70,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), interface p. 2 (1. Introduction), p. 3 (3. Method), p. 3 (3. Method), p. 5 (3.2. Unified Spatial Prediction), objective p. 5 (4. Model Training), p. 5 (3.2. Unified Spatial Prediction), p. 6 (4. Model Training), p. 6 (4. Model Training).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -66,4 +66,4 @@ PDF body contribution framing (p. 7 (4.3. Embodied Action in 3D World), p. 1 (1.
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 1 (1. Introduction), interface p. 3 (2. Model), p. 4 (2.3. Training & Inference), p. 6 (4.2. Scene-grounded Dialogue and Planning), p. 3 (2.1. Tokenization), objective p. 3 (2. Model), p. 3 (2.3. Training & Inference), p. 7 (4.3. Embodied Action in 3D World), p. 7 (4.3. Embodied Action in 3D World).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

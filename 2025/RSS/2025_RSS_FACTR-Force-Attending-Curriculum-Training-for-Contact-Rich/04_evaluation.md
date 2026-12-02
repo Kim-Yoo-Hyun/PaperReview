@@ -146,7 +146,7 @@ PDF body evaluation/result cue (p. 8 (C. Policy Evaluation), p. 8 (C. Policy Eva
 
 - **Evidence anchors reviewed:** datasets p. 7 (B. Teleoperation Evaluation), p. 8 (C. Policy Evaluation), p. 7 (B. Teleoperation Evaluation), p. 6 (A. Experimental Setup), p. 6 (A. Experimental Setup), p. 8 (C. Policy Evaluation), metrics p. 7 (C. Policy Evaluation), p. 8 (C. Policy Evaluation), p. 8 (C. Policy Evaluation), p. 7 (B. Teleoperation Evaluation), p. 6 (A. Experimental Setup), p. 6 (A. Experimental Setup), baselines p. 7 (C. Policy Evaluation), p. 7 (B. Teleoperation Evaluation), p. 8 (C. Policy Evaluation), p. 8 (C. Policy Evaluation), p. 9 (C. Policy Evaluation), p. 9 (C. Policy Evaluation), results p. 8 (C. Policy Evaluation), p. 8 (C. Policy Evaluation), p. 7 (C. Policy Evaluation), p. 7 (B. Teleoperation Evaluation), p. 6 (A. Experimental Setup), p. 9 (C. Policy Evaluation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

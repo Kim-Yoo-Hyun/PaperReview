@@ -144,4 +144,4 @@ PDF body evaluation/result cue (p. 8 (4.3. Method Analysis), p. 8 (4.3. Method A
 
 - **Evidence anchors reviewed:** datasets p. 6 (4. Experiments), p. 5 (4. Experiments), p. 6 (4. Experiments), p. 7 (4.1. VIP Effectiveness), p. 7 (4. Experiments), p. 8 (4.3. Method Analysis), metrics p. 7 (4.1. VIP Effectiveness), p. 7 (4.1. VIP Effectiveness), p. 8 (4.3. Method Analysis), p. 8 (4.3. Method Analysis), p. 6 (4. Experiments), p. 6 (4. Experiments), baselines p. 7 (4.1. VIP Effectiveness), p. 4 (Figure/Table caption), p. 7 (4.1. VIP Effectiveness), p. 8 (4.3. Method Analysis), p. 1 (Figure/Table caption), p. 8 (Figure/Table caption), results p. 8 (4.3. Method Analysis), p. 8 (4.3. Method Analysis), p. 7 (4.1. VIP Effectiveness), p. 7 (4.1. VIP Effectiveness).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

@@ -147,4 +147,4 @@ PDF body evaluation/result cue (p. 7 (4.4. Evaluation on Human Shapes), p. 7 (4.
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Datasets and Benchmarks), p. 6 (4.1. Datasets and Benchmarks), p. 7 (4.4. Evaluation on Human Shapes), p. 7 (4.4. Evaluation on Human Shapes), metrics p. 8 (4.6. Ablations), p. 6 (4.2. Evaluation Metrics), p. 6 (4.2. Evaluation Metrics), p. 7 (4.4. Evaluation on Human Shapes), p. 7 (4.6. Ablations), p. 8 (4.6. Ablations), baselines p. 7 (4.5. Evaluation on Animal Shapes), p. 7 (4.4. Evaluation on Human Shapes), p. 6 (4.3. Baseline Methods), p. 6 (4.1. Datasets and Benchmarks), p. 8 (4.6. Ablations), p. 1 (Figure/Table caption), results p. 7 (4.4. Evaluation on Human Shapes), p. 7 (4.4. Evaluation on Human Shapes), p. 6 (4.1. Datasets and Benchmarks), p. 1 (Figure/Table caption), p. 8 (4.6. Ablations), p. 5 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

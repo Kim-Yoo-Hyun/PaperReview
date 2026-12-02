@@ -145,4 +145,4 @@ PDF body evaluation/result cue (p. 8 (4.3. Localization), p. 8 (4.4. Ablations),
 
 - **Evidence anchors reviewed:** datasets p. 7 (4. Experiments), p. 7 (4. Experiments), p. 8 (4.3. Localization), p. 8 (4.1. Qualitative Results), metrics p. 8 (4.2. Existence Determination), p. 8 (4.3. Localization), p. 3 (Figure/Table caption), p. 7 (4.1. Qualitative Results), p. 7 (4. Experiments), p. 12 (Figure/Table caption), baselines p. 8 (4.3. Localization), p. 8 (4.3. Localization), p. 7 (4. Experiments), p. 7 (4.1. Qualitative Results), p. 6 (Figure/Table caption), p. 13 (Figure/Table caption), results p. 8 (4.3. Localization), p. 8 (4.4. Ablations), p. 7 (4. Experiments), p. 7 (4.1. Qualitative Results), p. 4 (Figure/Table caption), p. 12 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

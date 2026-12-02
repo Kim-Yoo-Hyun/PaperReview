@@ -140,4 +140,4 @@ PDF body evaluation/result cue (p. 7 (4.2. Text-to-3D Generation), p. 7 (4.2. Te
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.3. Point to Gaussian Generation), p. 7 (4.2. Text-to-3D Generation), p. 6 (4. Experiments), p. 6 (4.1. Text-Guided Visual Synthesis), p. 8 (4.3. Point to Gaussian Generation), p. 8 (4.3. Point to Gaussian Generation), metrics p. 6 (4.1. Text-Guided Visual Synthesis), p. 7 (4.2. Text-to-3D Generation), p. 7 (4.1. Text-Guided Visual Synthesis), p. 8 (4.4. Ablation Study), p. 6 (4.1. Text-Guided Visual Synthesis), p. 8 (4.4. Ablation Study), baselines p. 7 (4.2. Text-to-3D Generation), p. 7 (4.1. Text-Guided Visual Synthesis), p. 8 (4.3. Point to Gaussian Generation), p. 6 (4.1. Text-Guided Visual Synthesis), p. 8 (4.3. Point to Gaussian Generation), p. 6 (4. Experiments), results p. 7 (4.2. Text-to-3D Generation), p. 7 (4.2. Text-to-3D Generation), p. 6 (4. Experiments), p. 6 (4.1. Text-Guided Visual Synthesis), p. 8 (4.4. Ablation Study), p. 8 (4.4. Ablation Study).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

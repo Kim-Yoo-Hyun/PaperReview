@@ -149,4 +149,4 @@ PDF body evaluation/result cue (p. 10 (Figure/Table caption), p. 13 (7 Results),
 
 - **Evidence anchors reviewed:** datasets p. 13 (7 Results), p. 13 (7 Results), p. 14 (7 Results), p. 14 (7 Results), p. 30 (B.1 Unsupervised pre-training), p. 11 (7 Results), metrics p. 9 (Figure/Table caption), p. 11 (7 Results), p. 31 (B.3 Linear probing evaluation), p. 18 (Figure/Table caption), p. 11 (7 Results), p. 12 (7 Results), baselines p. 12 (7 Results), p. 14 (7 Results), p. 11 (7 Results), p. 11 (7 Results), p. 13 (7 Results), p. 13 (7 Results), results p. 10 (Figure/Table caption), p. 13 (7 Results), p. 14 (7 Results), p. 14 (7 Results), p. 8 (Figure/Table caption), p. 11 (7 Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

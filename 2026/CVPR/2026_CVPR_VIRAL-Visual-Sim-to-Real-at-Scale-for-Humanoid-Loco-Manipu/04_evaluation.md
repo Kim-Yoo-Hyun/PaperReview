@@ -144,7 +144,7 @@ PDF body evaluation/result cue (p. 6 (3.1. Robustness), p. 6 (Figure/Table capti
 
 - **Evidence anchors reviewed:** datasets p. 6 (3.2. Generalization), p. 6 (3.1. Robustness), p. 5 (3. Real-World Results of VIRAL), p. 5 (3.1. Robustness), metrics p. 7 (Figure/Table caption), p. 6 (Figure/Table caption), p. 6 (3.1. Robustness), p. 8 (Figure/Table caption), p. 4 (Figure/Table caption), p. 5 (3.1. Robustness), baselines p. 6 (3.1. Robustness), p. 5 (Figure/Table caption), p. 6 (3.2. Generalization), p. 2 (Figure/Table caption), p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), results p. 6 (3.1. Robustness), p. 6 (Figure/Table caption), p. 5 (3. Real-World Results of VIRAL), p. 8 (Figure/Table caption), p. 7 (Figure/Table caption), p. 5 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -147,4 +147,4 @@ PDF body evaluation/result cue (p. 8 (4.3. Pseudo-labeling engine analysis), p. 
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 7 (4.2. Experimental results), p. 7 (4.2. Experimental results), p. 8 (4.3. Pseudo-labeling engine analysis), metrics p. 23 (Figure/Table caption), p. 6 (4.1. Experimental Setup), p. 7 (4.1. Experimental Setup), p. 5 (4.1. Experimental Setup), p. 7 (4.1. Experimental Setup), p. 9 (4.4. CAL model analysis), baselines p. 7 (4.2. Experimental results), p. 7 (4.2. Experimental results), p. 6 (4.1. Experimental Setup), p. 8 (4.2. Experimental results), p. 8 (4.2. Experimental results), p. 9 (4.3. Pseudo-labeling engine analysis), results p. 8 (4.3. Pseudo-labeling engine analysis), p. 7 (4.2. Experimental results), p. 8 (4.2. Experimental results), p. 9 (4.3. Pseudo-labeling engine analysis), p. 9 (4.4. CAL model analysis), p. 7 (4.2. Experimental results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

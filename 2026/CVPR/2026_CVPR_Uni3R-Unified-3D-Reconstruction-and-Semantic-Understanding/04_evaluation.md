@@ -137,4 +137,4 @@ PDF body evaluation/result cue (p. 6 (4.2. Experiment Results), p. 6 (4.2. Exper
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Setup), p. 6 (4.1. Experimental Setup), p. 7 (0.724 17.28 13.31 ≈60min), p. 7 (0.724 17.28 13.31 ≈60min), p. 8 (0.724 17.28 13.31 ≈60min), p. 8 (0.724 17.28 13.31 ≈60min), metrics p. 8 (Figure/Table caption), p. 6 (4.2. Experiment Results), p. 8 (4.3. Analysis and Ablations), p. 6 (4.2. Experiment Results), p. 7 (0.724 17.28 13.31 ≈60min), p. 1 (Figure/Table caption), baselines p. 7 (0.724 17.28 13.31 ≈60min), p. 7 (0.724 17.28 13.31 ≈60min), p. 6 (4.1. Experimental Setup), p. 6 (4.2. Experiment Results), p. 1 (Figure/Table caption), p. 8 (4.3. Analysis and Ablations), results p. 6 (4.2. Experiment Results), p. 6 (4.2. Experiment Results), p. 7 (0.724 17.28 13.31 ≈60min), p. 7 (0.724 17.28 13.31 ≈60min), p. 8 (4.3. Analysis and Ablations), p. 8 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

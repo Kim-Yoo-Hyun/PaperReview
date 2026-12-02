@@ -153,4 +153,4 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 7 (4.4. Evaluati
 
 - **Evidence anchors reviewed:** datasets p. 8 (4.5. Ablation and Analysis), p. 6 (4.2. Implementation Details), p. 6 (4.3. Evaluation Setup and Metrics), p. 10 (4.5. Ablation and Analysis), p. 7 (4.3. Evaluation Setup and Metrics), p. 10 (4.5. Ablation and Analysis), metrics p. 7 (4.3. Evaluation Setup and Metrics), p. 7 (4.4. Evaluation Results), p. 9 (4.5. Ablation and Analysis), p. 10 (4.5. Ablation and Analysis), p. 6 (4.2. Implementation Details), p. 8 (4.4. Evaluation Results), baselines p. 7 (4.3. Evaluation Setup and Metrics), p. 7 (Figure/Table caption), p. 8 (4.4. Evaluation Results), p. 8 (4.4. Evaluation Results), p. 9 (4.5. Ablation and Analysis), p. 9 (4.5. Ablation and Analysis), results p. 7 (Figure/Table caption), p. 7 (4.4. Evaluation Results), p. 8 (4.4. Evaluation Results), p. 9 (4.5. Ablation and Analysis), p. 9 (4.5. Ablation and Analysis), p. 10 (4.5. Ablation and Analysis).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

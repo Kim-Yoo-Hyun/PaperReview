@@ -67,7 +67,7 @@ tactile writing domain maps to observation -> state/world model -> task and moti
 
 - **Evidence anchors reviewed:** problem p. 1 (I. INTRODUCTION), p. 1 (I. INTRODUCTION), p. 2 (I. INTRODUCTION), interface p. 4 (III. PHYSICLEAR - TACTILE AND PHYSICAL), p. 1 (I. INTRODUCTION), p. 1 (Abstract), p. 3 (III. PHYSICLEAR - TACTILE AND PHYSICAL), objective p. 6 (IV. OCTOPI - VISION-LANGUAGE PROPERTY-GUIDED).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

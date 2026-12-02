@@ -144,4 +144,4 @@ PDF body evaluation/result cue (p. 7 (4.2. Comparative Study), p. 7 (4.2. Compar
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experimental Settings), p. 6 (4.1. Experimental Settings), p. 8 (4.3. Ablation Study), p. 7 (4.2. Comparative Study), p. 8 (4.3. Ablation Study), p. 7 (4.2. Comparative Study), metrics p. 7 (4.2. Comparative Study), p. 8 (4.3. Ablation Study), p. 8 (4.3. Ablation Study), p. 7 (4.3. Ablation Study), p. 6 (4.1. Experimental Settings), p. 4 (Figure/Table caption), baselines p. 6 (4.2. Comparative Study), p. 7 (4.2. Comparative Study), p. 7 (4.3. Ablation Study), p. 5 (Figure/Table caption), p. 6 (4.1. Experimental Settings), p. 8 (4.3. Ablation Study), results p. 7 (4.2. Comparative Study), p. 7 (4.2. Comparative Study), p. 6 (4.2. Comparative Study), p. 8 (4.3. Ablation Study), p. 8 (4.3. Ablation Study), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

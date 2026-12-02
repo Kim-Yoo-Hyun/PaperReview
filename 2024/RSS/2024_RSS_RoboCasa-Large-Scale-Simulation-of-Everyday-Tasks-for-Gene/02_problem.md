@@ -70,4 +70,4 @@ benchmark writing domain maps to observation -> state/world model -> task and mo
 
 - **Evidence anchors reviewed:** problem p. 1 (I. INTRODUCTION), p. 2 (I. INTRODUCTION), p. 2 (I. INTRODUCTION), interface p. 4 (III. ROBOCASA SIMULATION), p. 4 (III. ROBOCASA SIMULATION), p. 5 (8) Navigation. These skills do not constitute an exhaustive), p. 6 (3) Can large-scale simulation datasets facilitate knowledge), objective no optimization/equation sentence selected.
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

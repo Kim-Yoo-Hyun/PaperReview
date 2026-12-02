@@ -120,7 +120,7 @@ FAST는 정규화한 연속 행동 청크에 차원별 이산 코사인 변환(D
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

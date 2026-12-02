@@ -71,7 +71,7 @@ offline_rl writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 1 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 3 (3. Preliminaries), interface p. 4 (4. Online RL with Offline Data), p. 5 (4.4. Per-Environment Design Choices), p. 3 (3. Preliminaries), p. 3 (3. Preliminaries), objective p. 5 (4.4. Per-Environment Design Choices), p. 5 (4.4. Per-Environment Design Choices), p. 1 (1. Introduction), p. 3 (4. Online RL with Offline Data), p. 4 (4.4. Per-Environment Design Choices), p. 2 (1. Introduction).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

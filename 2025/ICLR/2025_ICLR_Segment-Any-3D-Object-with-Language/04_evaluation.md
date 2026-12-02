@@ -146,4 +146,4 @@ ScanNetv2, ScanNet200, Replica에서 범주 주석 없는 학습 조건의 분�
 
 - **Evidence anchors reviewed:** datasets p. 10 (4 EXPERIMENTS), p. 7 (4 EXPERIMENTS), p. 8 (4 EXPERIMENTS), p. 8 (4 EXPERIMENTS), p. 9 (4 EXPERIMENTS), p. 9 (4 EXPERIMENTS), metrics p. 8 (4 EXPERIMENTS), p. 9 (4 EXPERIMENTS), p. 8 (4 EXPERIMENTS), p. 10 (4 EXPERIMENTS), p. 10 (4 EXPERIMENTS), p. 9 (4 EXPERIMENTS), baselines p. 8 (Figure/Table caption), p. 9 (4 EXPERIMENTS), p. 10 (4 EXPERIMENTS), p. 8 (Figure/Table caption), p. 18 (Figure/Table caption), p. 9 (Figure/Table caption), results p. 8 (4 EXPERIMENTS), p. 9 (4 EXPERIMENTS), p. 10 (4 EXPERIMENTS), p. 9 (Figure/Table caption), p. 19 (Figure/Table caption), p. 8 (4 EXPERIMENTS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

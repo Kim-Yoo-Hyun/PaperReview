@@ -140,4 +140,4 @@ PDF body evaluation/result cue (p. 5 (4.1. Experimental Setup), p. 6 (4.2. Exper
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Experimental Setup), p. 5 (4.1. Experimental Setup), p. 6 (4.2. Experimental Result), p. 6 (4.2. Experimental Result), p. 7 (4.3. Ablation Study), p. 7 (4.3. Ablation Study), metrics p. 5 (4.1. Experimental Setup), p. 5 (4.1. Experimental Setup), p. 7 (4.3. Ablation Study), p. 7 (4.3. Ablation Study), p. 8 (Figure/Table caption), p. 8 (4.3. Ablation Study), baselines p. 8 (4.3. Ablation Study), p. 5 (4.2. Experimental Result), p. 6 (4.2. Experimental Result), p. 6 (4.2. Experimental Result), p. 7 (4.2. Experimental Result), p. 7 (4.2. Experimental Result), results p. 5 (4.1. Experimental Setup), p. 6 (4.2. Experimental Result), p. 8 (4.3. Ablation Study), p. 5 (4.2. Experimental Result), p. 6 (4.2. Experimental Result), p. 7 (4.3. Ablation Study).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

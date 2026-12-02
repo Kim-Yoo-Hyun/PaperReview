@@ -142,4 +142,4 @@ PDF body evaluation/result cue (p. 11 (6.2 Search-based reasoning is), p. 11 (6.
 
 - **Evidence anchors reviewed:** datasets p. 9 (5.4 Task suite), p. 9 (5.4 Task suite), p. 8 (5.1 Baselines), p. 8 (5 Experiments), p. 11 (6.2 Search-based reasoning is), p. 10 (5.5 Evaluation and metrics), metrics p. 10 (5.5 Evaluation and metrics), p. 10 (6.1 Feasibility planning is required), p. 11 (6.2 Search-based reasoning is), p. 11 (6.2 Search-based reasoning is), p. 12 (6.4 Plan termination is made), p. 12 (6.4 Plan termination is made), baselines p. 10 (6.1 Feasibility planning is required), p. 10 (6.1 Feasibility planning is required), p. 8 (5 Experiments), p. 8 (5 Experiments), p. 11 (6.1 Feasibility planning is required), p. 12 (6.4 Plan termination is made), results p. 11 (6.2 Search-based reasoning is), p. 11 (6.2 Search-based reasoning is), p. 10 (6.1 Feasibility planning is required), p. 12 (6.4 Plan termination is made), p. 12 (6.4 Plan termination is made), p. 10 (6.1 Feasibility planning is required).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

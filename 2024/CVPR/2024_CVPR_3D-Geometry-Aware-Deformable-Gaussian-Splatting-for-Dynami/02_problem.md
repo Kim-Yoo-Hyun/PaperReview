@@ -73,4 +73,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 3 (3. Method), p. 4 (3
 
 - **Evidence anchors reviewed:** problem p. 1 (1. Introduction), p. 2 (1. Introduction), p. 1 (1. Introduction), p. 2 (1. Introduction), p. 4 (3.1. Preliminary), interface p. 4 (3.2. Gaussian Canonical Field), p. 3 (3. Method), p. 1 (1. Introduction), p. 1 (1. Introduction), objective p. 5 (3.4. Rasterization), p. 3 (3. Method), p. 5 (3.5. Optimization).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

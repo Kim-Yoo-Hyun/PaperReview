@@ -144,4 +144,4 @@ PDF body evaluation/result cue (p. 8 (5.6. Recovering Light Conditions), p. 7 (5
 
 - **Evidence anchors reviewed:** datasets p. 4 (4.1. Cloudy - a 3D Clouds Dataset), p. 6 (5.1. Diffusion Posterior Sampling), p. 8 (5.5. Comparative Evaluation), p. 4 (4.1. Cloudy - a 3D Clouds Dataset), p. 7 (5.5. Comparative Evaluation), p. 8 (5.5. Comparative Evaluation), metrics p. 8 (5.6. Recovering Light Conditions), p. 6 (5. Results), p. 6 (5.1. Diffusion Posterior Sampling), p. 7 (5.2. Monoplanar Representation), p. 7 (5.5. Comparative Evaluation), p. 8 (5.6. Recovering Light Conditions), baselines p. 7 (5.2. Monoplanar Representation), p. 8 (5.5. Comparative Evaluation), p. 8 (5.6. Recovering Light Conditions), results p. 8 (5.6. Recovering Light Conditions), p. 7 (5.5. Comparative Evaluation), p. 6 (5.2. Monoplanar Representation), p. 6 (5.1. Diffusion Posterior Sampling), p. 7 (5.2. Monoplanar Representation), p. 8 (5.6. Recovering Light Conditions).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

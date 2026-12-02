@@ -70,7 +70,7 @@ il writing domain maps to observation -> state/world model -> task and motion de
 
 - **Evidence anchors reviewed:** problem p. 4 (A. Problem Formulation), interface p. 17 (A. Implementation Details of Our BiDP), p. 4 (A. Problem Formulation), p. 4 (A. Problem Formulation), p. 17 (A. Implementation Details of Our BiDP), objective p. 4 (A. Problem Formulation).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

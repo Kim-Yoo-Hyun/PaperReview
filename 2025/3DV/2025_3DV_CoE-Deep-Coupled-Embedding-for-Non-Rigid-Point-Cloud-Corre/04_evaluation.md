@@ -141,4 +141,4 @@ PDF body evaluation/result cue (p. 8 (5.7. Shape Segmentation), p. 7 (5.3. Non-i
 
 - **Evidence anchors reviewed:** datasets p. 7 (5.3. Non-isometric Shape Matching), p. 7 (5.2. Near-isometric Shape Matching), p. 6 (5.2. Near-isometric Shape Matching), p. 8 (5.5. Robustness), p. 8 (5.5. Robustness), p. 6 (5.2. Near-isometric Shape Matching), metrics p. 7 (5.2. Near-isometric Shape Matching), p. 7 (5.2. Near-isometric Shape Matching), p. 8 (5.5. Robustness), p. 8 (5.6. Partial Shape Matching), p. 11 (Figure/Table caption), p. 12 (Figure/Table caption), baselines p. 7 (5.3. Non-isometric Shape Matching), p. 7 (5.4. Generalisation), p. 8 (5.5. Robustness), p. 16 (Figure/Table caption), p. 6 (5. Experiments), p. 8 (5.5. Robustness), results p. 8 (5.7. Shape Segmentation), p. 7 (5.3. Non-isometric Shape Matching), p. 7 (5.4. Generalisation), p. 8 (5.5. Robustness), p. 6 (5. Experiments), p. 6 (5.1. Baselines).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

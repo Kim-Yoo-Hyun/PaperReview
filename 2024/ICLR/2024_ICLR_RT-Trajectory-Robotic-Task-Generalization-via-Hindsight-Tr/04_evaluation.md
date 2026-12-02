@@ -141,4 +141,4 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 8 (Figure/Table 
 
 - **Evidence anchors reviewed:** datasets p. 5 (4 EXPERIMENTS), p. 15 (B.2 COLLECTING HUMAN-DRAWN TRAJECTORY SKETCHES), p. 5 (4 EXPERIMENTS), p. 15 (B.2 COLLECTING HUMAN-DRAWN TRAJECTORY SKETCHES), p. 14 (B.1 GUI FOR HUMAN-DRAWN TRAJECTORY SKETCHES), p. 14 (B.1 GUI FOR HUMAN-DRAWN TRAJECTORY SKETCHES), metrics p. 7 (Figure/Table caption), p. 7 (Figure/Table caption), p. 14 (Figure/Table caption), p. 15 (B.2 COLLECTING HUMAN-DRAWN TRAJECTORY SKETCHES), p. 15 (Figure/Table caption), p. 8 (Figure/Table caption), baselines p. 10 (Figure/Table caption), p. 3 (Figure/Table caption), p. 9 (Figure/Table caption), p. 10 (Figure/Table caption), p. 14 (Figure/Table caption), p. 14 (Figure/Table caption), results p. 7 (Figure/Table caption), p. 8 (Figure/Table caption), p. 17 (Figure/Table caption), p. 7 (Figure/Table caption), p. 14 (Figure/Table caption), p. 15 (B.2 COLLECTING HUMAN-DRAWN TRAJECTORY SKETCHES).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

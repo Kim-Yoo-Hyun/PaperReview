@@ -140,4 +140,4 @@ PDF body evaluation/result cue (p. 6 (4.3. Quantitative Results of Success Rate)
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Experiment Setup), p. 6 (4.1. Experiment Setup), p. 7 (4.4. Further Analysis), p. 8 (4.4. Further Analysis), p. 7 (4.4. Further Analysis), p. 8 (4.4. Further Analysis), metrics p. 7 (4.3. Quantitative Results of Success Rate), p. 6 (4.1. Experiment Setup), p. 6 (4.3. Quantitative Results of Success Rate), p. 7 (4.3. Quantitative Results of Success Rate), p. 8 (4.4. Further Analysis), p. 8 (4.4. Further Analysis), baselines p. 6 (4.3. Quantitative Results of Success Rate), p. 6 (4.2. Baselines), p. 7 (4.4. Further Analysis), p. 7 (4.4. Further Analysis), p. 8 (4.4. Further Analysis), p. 8 (4.4. Further Analysis), results p. 6 (4.3. Quantitative Results of Success Rate), p. 7 (4.4. Further Analysis), p. 8 (4.4. Further Analysis), p. 6 (4.1. Experiment Setup), p. 7 (4.3. Quantitative Results of Success Rate), p. 8 (4.4. Further Analysis).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

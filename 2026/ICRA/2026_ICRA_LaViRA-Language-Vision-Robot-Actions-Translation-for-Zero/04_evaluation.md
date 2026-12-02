@@ -138,4 +138,4 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 5 (IV. SIMULATIO
 
 - **Evidence anchors reviewed:** datasets p. 5 (IV. SIMULATION EXPERIMENTS), p. 6 (V. REAL-WORLD EXPERIMENTS), p. 5 (IV. SIMULATION EXPERIMENTS), p. 6 (V. REAL-WORLD EXPERIMENTS), metrics p. 5 (IV. SIMULATION EXPERIMENTS), p. 6 (IV. SIMULATION EXPERIMENTS), p. 6 (IV. SIMULATION EXPERIMENTS), p. 5 (IV. SIMULATION EXPERIMENTS), p. 7 (Figure/Table caption), p. 3 (Figure/Table caption), baselines p. 7 (Figure/Table caption), p. 5 (IV. SIMULATION EXPERIMENTS), p. 5 (IV. SIMULATION EXPERIMENTS), p. 6 (IV. SIMULATION EXPERIMENTS), p. 6 (IV. SIMULATION EXPERIMENTS), results p. 7 (Figure/Table caption), p. 5 (IV. SIMULATION EXPERIMENTS), p. 5 (IV. SIMULATION EXPERIMENTS), p. 6 (IV. SIMULATION EXPERIMENTS), p. 6 (IV. SIMULATION EXPERIMENTS).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

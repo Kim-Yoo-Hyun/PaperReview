@@ -117,7 +117,7 @@ PDF body method statement (p. 2 (1. INrRopucTION), p. 2 (7 S65 69K- Graplt), p. 
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 

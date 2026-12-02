@@ -134,4 +134,4 @@ PDF body evaluation/result cue (p. 7 (Figure/Table caption), p. 8 (5.3. Ablation
 
 - **Evidence anchors reviewed:** datasets p. 5 (5.1.1. Datasets and Evaluation Metrics), p. 6 (5.1.1. Datasets and Evaluation Metrics), p. 5 (5. Experiments), p. 6 (5.1.1. Datasets and Evaluation Metrics), p. 7 (5.2.3. Baseline Comparison), p. 7 (5.2.1. Datasets and Evaluation Metrics), metrics p. 6 (5.1.3. Baseline Comparison), p. 7 (5.3. Ablation Studies), p. 8 (5.3. Ablation Studies), p. 7 (Figure/Table caption), p. 5 (Figure/Table caption), p. 6 (5.1.1. Datasets and Evaluation Metrics), baselines p. 6 (5.1.3. Baseline Comparison), p. 6 (Figure/Table caption), p. 7 (5.1.3. Baseline Comparison), p. 7 (5.2.3. Baseline Comparison), p. 8 (5.3. Ablation Studies), p. 5 (Figure/Table caption), results p. 7 (Figure/Table caption), p. 8 (5.3. Ablation Studies), p. 6 (5.1.3. Baseline Comparison), p. 8 (5.3. Ablation Studies), p. 6 (5.1.3. Baseline Comparison), p. 7 (5.2.3. Baseline Comparison).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

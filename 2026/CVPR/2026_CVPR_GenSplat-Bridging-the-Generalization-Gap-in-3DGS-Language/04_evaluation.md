@@ -139,4 +139,4 @@ PDF body evaluation/result cue (p. 7 (4.3. Comparison with State-of-the-Art Mode
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.2. Evaluation Datasets and Metrics), p. 7 (4.4. Ablation Study), p. 6 (4.3. Comparison with State-of-the-Art Models), p. 7 (4.3. Comparison with State-of-the-Art Models), p. 8 (4.4. Ablation Study), p. 8 (4.4. Ablation Study), metrics p. 6 (4.2. Evaluation Datasets and Metrics), p. 6 (4.1. Implementation Details), p. 7 (4.3. Comparison with State-of-the-Art Models), p. 7 (4.4. Ablation Study), p. 2 (Figure/Table caption), baselines p. 7 (4.4. Ablation Study), p. 7 (4.3. Comparison with State-of-the-Art Models), p. 8 (4.4. Ablation Study), p. 6 (4.2. Evaluation Datasets and Metrics), p. 6 (4.3. Comparison with State-of-the-Art Models), results p. 7 (4.3. Comparison with State-of-the-Art Models), p. 7 (4.3. Comparison with State-of-the-Art Models), p. 2 (Figure/Table caption), p. 6 (4.3. Comparison with State-of-the-Art Models), p. 6 (4.2. Evaluation Datasets and Metrics), p. 8 (4.4. Ablation Study).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

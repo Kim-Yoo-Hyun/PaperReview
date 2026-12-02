@@ -155,7 +155,7 @@ PDF body evaluation/result cue (p. 11 (VI. EXPERIMENTS), p. 13 (VI. EXPERIMENTS)
 
 - **Evidence anchors reviewed:** datasets p. 10 (VI. EXPERIMENTS), p. 10 (VI. EXPERIMENTS), p. 11 (VI. EXPERIMENTS), p. 12 (VI. EXPERIMENTS), p. 12 (VI. EXPERIMENTS), p. 11 (VI. EXPERIMENTS), metrics p. 11 (VI. EXPERIMENTS), p. 11 (VI. EXPERIMENTS), p. 14 (VI. EXPERIMENTS), p. 13 (VI. EXPERIMENTS), p. 13 (VI. EXPERIMENTS), p. 15 (VI. EXPERIMENTS), baselines p. 11 (VI. EXPERIMENTS), p. 11 (VI. EXPERIMENTS), p. 12 (VI. EXPERIMENTS), p. 13 (VI. EXPERIMENTS), p. 15 (VI. EXPERIMENTS), p. 4 (Figure/Table caption), results p. 11 (VI. EXPERIMENTS), p. 13 (VI. EXPERIMENTS), p. 11 (VI. EXPERIMENTS), p. 13 (VI. EXPERIMENTS), p. 14 (VI. EXPERIMENTS), p. 16 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

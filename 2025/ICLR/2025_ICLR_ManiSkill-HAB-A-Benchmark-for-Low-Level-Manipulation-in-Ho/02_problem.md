@@ -70,4 +70,4 @@ benchmark writing domain maps to observation -> state/world model -> task and mo
 
 - **Evidence anchors reviewed:** problem p. 2 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), p. 4 (3 PRELIMINARIES), p. 5 (3 PRELIMINARIES), p. 6 (3 PRELIMINARIES), interface p. 4 (3 PRELIMINARIES), p. 6 (5 METHODOLOGY), p. 5 (3 PRELIMINARIES), p. 7 (5 METHODOLOGY), objective p. 6 (5 METHODOLOGY), p. 6 (5 METHODOLOGY), p. 8 (5 METHODOLOGY), p. 19 (A.4.3 SAC VS PPO FOR RL TRAINING).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

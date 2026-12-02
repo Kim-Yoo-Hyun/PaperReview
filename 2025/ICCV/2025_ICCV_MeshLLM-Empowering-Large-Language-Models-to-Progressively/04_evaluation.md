@@ -113,4 +113,4 @@ PDF body evaluation/result cue (p. 3 (Figure/Table caption), p. 1 (1.1. Construc
 
 - **Evidence anchors reviewed:** datasets p. 1 (1.1. Construction of Primitive-Mesh), p. 1 (1.1. Construction of Primitive-Mesh), p. 2 (2.2. Training Strategy Analysis), metrics p. 1 (2.1. Shape Novelty Analysis), p. 1 (2.1. Shape Novelty Analysis), p. 2 (2.1. Shape Novelty Analysis), p. 2 (2.2. Training Strategy Analysis), p. 3 (Figure/Table caption), p. 3 (Figure/Table caption), baselines p. 1 (1.2. Metric Details), p. 1 (2.1. Shape Novelty Analysis), results p. 3 (Figure/Table caption), p. 1 (1.1. Construction of Primitive-Mesh), p. 2 (2.2. Training Strategy Analysis), p. 1 (1.1. Construction of Primitive-Mesh).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

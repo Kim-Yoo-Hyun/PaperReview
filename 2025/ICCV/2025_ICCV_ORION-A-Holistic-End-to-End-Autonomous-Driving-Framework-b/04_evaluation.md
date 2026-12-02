@@ -148,4 +148,4 @@ Bench2Drive 폐루프에서 ORION이 기록한 77.74는 주행 점수이고 54.6
 
 - **Evidence anchors reviewed:** datasets p. 5 (4.1. Dataset and Evaluation Metrics), p. 5 (4.1. Dataset and Evaluation Metrics), p. 8 (4.5. Ablation Study), p. 8 (4.5. Ablation Study), p. 7 (4.5. Ablation Study), p. 6 (4.4. Qualitative Results), metrics p. 5 (4.1. Dataset and Evaluation Metrics), p. 6 (4.3. Main Results), p. 7 (4.5. Ablation Study), p. 5 (4.1. Dataset and Evaluation Metrics), p. 6 (25.00 71.11 78.33 30.00 69.15 54.72(+16.12)), p. 7 (4.5. Ablation Study), baselines p. 7 (4.5. Ablation Study), p. 5 (4.1. Dataset and Evaluation Metrics), p. 5 (4.1. Dataset and Evaluation Metrics), p. 6 (4.5. Ablation Study), p. 6 (25.00 71.11 78.33 30.00 69.15 54.72(+16.12)), p. 7 (4.5. Ablation Study), results p. 7 (4.5. Ablation Study), p. 6 (25.00 71.11 78.33 30.00 69.15 54.72(+16.12)), p. 6 (25.00 71.11 78.33 30.00 69.15 54.72(+16.12)), p. 8 (4.5. Ablation Study), p. 7 (Figure/Table caption), p. 5 (4.1. Dataset and Evaluation Metrics).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

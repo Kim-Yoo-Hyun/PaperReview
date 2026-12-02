@@ -70,4 +70,4 @@ PDF body contribution framing (p. 2 (1. Introduction), p. 2 (1. Introduction), p
 
 - **Evidence anchors reviewed:** problem p. 2 (1. Introduction), p. 2 (1. Introduction), interface p. 4 (3.2. Two-Level Semantic Feature Extraction), p. 2 (1. Introduction), p. 3 (3.2. Two-Level Semantic Feature Extraction), p. 4 (3.2. Two-Level Semantic Feature Extraction), objective p. 4 (3.2. Two-Level Semantic Feature Extraction), p. 4 (3.2. Two-Level Semantic Feature Extraction), p. 5 (3.3. Contrastive Codebook Learning), p. 5 (3.3. Contrastive Codebook Learning).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

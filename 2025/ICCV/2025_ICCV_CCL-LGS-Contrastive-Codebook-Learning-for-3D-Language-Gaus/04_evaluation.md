@@ -145,4 +145,4 @@ PDF body evaluation/result cue (p. 6 (4.1. Experiments on LERF), p. 7 (4.1. Expe
 
 - **Evidence anchors reviewed:** datasets p. 6 (4. Experiments), p. 6 (4. Experiments), p. 7 (4.1. Experiments on LERF), p. 7 (4.1. Experiments on LERF), p. 8 (4.2. Experiments on 3D-OVS), p. 8 (4.2. Experiments on 3D-OVS), metrics p. 6 (4. Experiments), p. 6 (4.1. Experiments on LERF), p. 1 (Figure/Table caption), p. 7 (4.1. Experiments on LERF), p. 7 (4.1. Experiments on LERF), p. 8 (4.2. Experiments on 3D-OVS), baselines p. 7 (4.1. Experiments on LERF), p. 7 (Figure/Table caption), p. 1 (Figure/Table caption), p. 6 (4.1. Experiments on LERF), p. 6 (4.1. Experiments on LERF), p. 8 (4.2. Experiments on 3D-OVS), results p. 6 (4.1. Experiments on LERF), p. 7 (4.1. Experiments on LERF), p. 8 (4.2. Experiments on 3D-OVS), p. 7 (4.1. Experiments on LERF), p. 8 (4.2. Experiments on 3D-OVS), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

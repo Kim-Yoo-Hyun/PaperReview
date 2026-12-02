@@ -147,4 +147,4 @@ PDF body evaluation/result cue (p. 8 (4.2. Simulation Results), p. 13 (Figure/Ta
 
 - **Evidence anchors reviewed:** datasets p. 7 (4.2. Simulation Results), p. 7 (4.2. Simulation Results), p. 8 (4.3. Real-World Results), p. 8 (4.3. Real-World Results), p. 6 (4.1. Experimental Settings), metrics p. 8 (4.2. Simulation Results), p. 13 (Figure/Table caption), p. 1 (Figure/Table caption), p. 8 (4.3. Real-World Results), p. 7 (4.1. Experimental Settings), p. 6 (4.1. Experimental Settings), baselines p. 8 (4.2. Simulation Results), p. 6 (4.1. Experimental Settings), p. 7 (4.2. Simulation Results), p. 7 (4.2. Simulation Results), p. 6 (4.1. Experimental Settings), p. 8 (4.2. Simulation Results), results p. 8 (4.2. Simulation Results), p. 13 (Figure/Table caption), p. 7 (4.2. Simulation Results), p. 7 (4.2. Simulation Results), p. 8 (4.2. Simulation Results), p. 1 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

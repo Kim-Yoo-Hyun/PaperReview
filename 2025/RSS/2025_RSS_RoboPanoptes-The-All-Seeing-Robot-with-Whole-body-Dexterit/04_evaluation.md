@@ -151,7 +151,7 @@ PDF body evaluation/result cue (p. 9 (B. Sweeping Task), p. 9 (C. Stowing Task),
 
 - **Evidence anchors reviewed:** datasets p. 7 (A. Unboxing Task), p. 8 (B. Sweeping Task), p. 4 (V. DATA COLLECTION INTERFACE), p. 4 (V. DATA COLLECTION INTERFACE), p. 5 (21 Whole), p. 5 (21 Whole), metrics p. 8 (A. Unboxing Task), p. 8 (B. Sweeping Task), p. 9 (B. Sweeping Task), p. 9 (C. Stowing Task), p. 6 (21 Whole), p. 4 (V. DATA COLLECTION INTERFACE), baselines p. 8 (A. Unboxing Task), p. 4 (VI. WHOLE-Bopy VisUoMOTOR POLICY), p. 6 (VII. PRACTICAL Cons), p. 7 (VII. PRACTICAL Cons), p. 9 (C. Stowing Task), p. 9 (B. Sweeping Task), results p. 9 (B. Sweeping Task), p. 9 (C. Stowing Task), p. 6 (21 Whole), p. 10 (IX. LIMITATIONS AND FUTURE WORK), p. 8 (B. Sweeping Task), p. 8 (B. Sweeping Task).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

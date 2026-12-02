@@ -147,4 +147,4 @@ PDF body evaluation/result cue (p. 9 (4 Experiments), p. 7 (4 Experiments), p. 7
 
 - **Evidence anchors reviewed:** datasets p. 21 (A.7 Generalization to More Datasets), p. 18 (A.4 Summary of Existing Event-RGB Datasets), p. 18 (A.4 Summary of Existing Event-RGB Datasets), p. 21 (A.7 Generalization to More Datasets), p. 7 (4 Experiments), p. 7 (4 Experiments), metrics p. 7 (4 Experiments), p. 17 (A.2 Video Depth Estimation Results on MVSEC), p. 17 (A.2 Video Depth Estimation Results on MVSEC), p. 9 (4 Experiments), p. 21 (A.8 Statistical Analysis and Robustness Validation), p. 21 (A.7 Generalization to More Datasets), baselines p. 8 (4 Experiments), p. 20 (A.6 Runtime and Memory Analysis), p. 21 (A.7 Generalization to More Datasets), p. 7 (4 Experiments), p. 7 (4 Experiments), p. 8 (4 Experiments), results p. 9 (4 Experiments), p. 7 (4 Experiments), p. 7 (4 Experiments), p. 8 (4 Experiments), p. 8 (4 Experiments), p. 9 (4 Experiments).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

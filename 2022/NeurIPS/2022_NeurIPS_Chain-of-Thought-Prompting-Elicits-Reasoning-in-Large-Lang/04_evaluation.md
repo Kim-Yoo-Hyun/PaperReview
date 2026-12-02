@@ -148,4 +148,4 @@ PDF body evaluation/result cue (p. 7 (3.2 Results), p. 7 (3.2 Results), p. 5 (3.
 
 - **Evidence anchors reviewed:** datasets p. 7 (3.2 Results), p. 5 (3.2 Results), p. 4 (3.2 Results), p. 5 (3.2 Results), p. 6 (3.2 Results), p. 7 (3.2 Results), metrics p. 6 (3.2 Results), p. 5 (3.2 Results), p. 5 (3.2 Results), p. 6 (3.2 Results), p. 16 (Figure/Table caption), p. 23 (Figure/Table caption), baselines p. 6 (3.2 Results), p. 7 (3.2 Results), p. 5 (3.2 Results), p. 6 (3.2 Results), p. 7 (3.2 Results), p. 23 (Figure/Table caption), results p. 7 (3.2 Results), p. 7 (3.2 Results), p. 5 (3.2 Results), p. 5 (3.2 Results), p. 8 (3.2 Results), p. 2 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

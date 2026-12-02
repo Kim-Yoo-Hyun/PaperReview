@@ -71,4 +71,4 @@ navigation writing domain maps to observation -> state/world model -> task and m
 
 - **Evidence anchors reviewed:** problem p. 1 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), p. 1 (1 INTRODUCTION), p. 2 (1 INTRODUCTION), interface p. 2 (1 INTRODUCTION), p. 4 (C Input Label Set), p. 1 (ABSTRACT), p. 4 (C Input Label Set), objective p. 1 (ABSTRACT), p. 2 (1 INTRODUCTION), p. 4 (C Input Label Set), p. 4 (C Input Label Set), p. 1 (1 INTRODUCTION), p. 5 (C Input Label Set).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

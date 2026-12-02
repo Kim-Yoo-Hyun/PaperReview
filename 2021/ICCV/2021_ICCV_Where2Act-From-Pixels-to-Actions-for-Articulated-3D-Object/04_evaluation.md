@@ -150,7 +150,7 @@ PDF body evaluation/result cue (p. 7 (5.2. Metrics and Baselines), p. 7 (5.2. Me
 
 - **Evidence anchors reviewed:** datasets p. 5 (5.1. Framework and Settings), p. 5 (5.1. Framework and Settings), p. 8 (5.4. Real-world Data), p. 6 (5.1. Framework and Settings), p. 6 (5.2. Metrics and Baselines), p. 8 (5.4. Real-world Data), metrics p. 1 (Figure/Table caption), p. 6 (5.2. Metrics and Baselines), p. 8 (5.3. Results and Analysis), p. 6 (5.2. Metrics and Baselines), p. 7 (5.3. Results and Analysis), p. 7 (5.3. Results and Analysis), baselines p. 6 (5.2. Metrics and Baselines), p. 6 (5.2. Metrics and Baselines), p. 5 (5.1. Framework and Settings), p. 7 (5.2. Metrics and Baselines), p. 7 (5.2. Metrics and Baselines), p. 8 (5.3. Results and Analysis), results p. 7 (5.2. Metrics and Baselines), p. 7 (5.2. Metrics and Baselines), p. 1 (Figure/Table caption), p. 5 (5. Experiments), p. 5 (5. Experiments), p. 6 (5.2. Metrics and Baselines).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -71,4 +71,4 @@ PDF body contribution framing (p. 1 (ABSTRACT), p. 2 (B L), p. 2 (B L), p. 1 (AB
 
 - **Evidence anchors reviewed:** problem p. 2 (B L), p. 1 (B L), p. 1 (ABSTRACT), p. 2 (B L), interface p. 1 (ABSTRACT), p. 2 (B L), p. 2 (B L), p. 1 (ABSTRACT), objective p. 1 (ABSTRACT).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

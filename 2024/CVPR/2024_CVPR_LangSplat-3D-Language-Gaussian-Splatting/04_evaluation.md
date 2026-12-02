@@ -143,4 +143,4 @@ PDF body evaluation/result cue (p. 6 (4.2. Results on the LERF dataset), p. 7 (4
 
 - **Evidence anchors reviewed:** datasets p. 6 (4.1. Settings), p. 6 (4.1. Settings), p. 7 (4.2. Results on the LERF dataset), p. 8 (4.3. Results on the 3D-OVS dataset), p. 7 (4.3. Results on the 3D-OVS dataset), p. 8 (4.3. Results on the 3D-OVS dataset), metrics p. 6 (4.1. Settings), p. 6 (4.1. Settings), p. 7 (4.2. Results on the LERF dataset), p. 7 (4.2. Results on the LERF dataset), p. 8 (4.3. Results on the 3D-OVS dataset), p. 8 (4.3. Results on the 3D-OVS dataset), baselines p. 6 (4.2. Results on the LERF dataset), p. 6 (4.2. Results on the LERF dataset), p. 7 (4.3. Results on the 3D-OVS dataset), p. 7 (4.2. Results on the LERF dataset), p. 8 (4.3. Results on the 3D-OVS dataset), p. 8 (4.3. Results on the 3D-OVS dataset), results p. 6 (4.2. Results on the LERF dataset), p. 7 (4.3. Results on the 3D-OVS dataset), p. 7 (4.2. Results on the LERF dataset), p. 8 (4.3. Results on the 3D-OVS dataset), p. 6 (4.1. Settings), p. 4 (Figure/Table caption).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)

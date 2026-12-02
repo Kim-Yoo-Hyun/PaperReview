@@ -140,7 +140,7 @@ PDF body evaluation/result cue (p. 8 (5.5. Ablation Studies), p. 7 (5.4. Articul
 
 - **Evidence anchors reviewed:** datasets p. 7 (5.2. Baselines), p. 6 (5.1. Datasets), p. 6 (5.1. Datasets), p. 8 (5.4. Articulated Object Reconstruction), p. 8 (5.6. Real-World Experiments), p. 7 (5.4. Articulated Object Reconstruction), metrics p. 7 (5.3. Evaluation Metrics), p. 8 (5.5. Ablation Studies), p. 7 (5.3. Evaluation Metrics), p. 12 (Figure/Table caption), p. 6 (5.2. Baselines), p. 6 (5.1. Datasets), baselines p. 7 (5.4. Articulated Object Reconstruction), p. 6 (5.2. Baselines), p. 6 (5.2. Baselines), p. 7 (5.4. Articulated Object Reconstruction), p. 8 (5.5. Ablation Studies), p. 8 (5.5. Ablation Studies), results p. 8 (5.5. Ablation Studies), p. 7 (5.4. Articulated Object Reconstruction), p. 7 (5.4. Articulated Object Reconstruction), p. 8 (5.5. Ablation Studies), p. 12 (Figure/Table caption), p. 6 (Dataset).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

@@ -148,7 +148,7 @@ PDF body evaluation/result cue (p. 5 (4.2. Benchmark Results), p. 7 (4.2. Benchm
 
 - **Evidence anchors reviewed:** datasets p. 5 (4. Evaluation), p. 8 (4.3. Real World Results), p. 6 (4.2. Benchmark Results), p. 7 (4.2. Benchmark Results), p. 7 (4.2. Benchmark Results), p. 8 (4.3. Real World Results), metrics p. 5 (4.1. Metrics and Points of Comparison), p. 7 (4.2. Benchmark Results), p. 7 (4.2. Benchmark Results), p. 8 (4.3. Real World Results), p. 8 (4.3. Real World Results), p. 5 (4.1. Metrics and Points of Comparison), baselines p. 7 (4.2. Benchmark Results), p. 5 (4.1. Metrics and Points of Comparison), p. 6 (4.2. Benchmark Results), p. 7 (4.2. Benchmark Results), p. 5 (4.1. Metrics and Points of Comparison), p. 8 (4.3. Real World Results), results p. 5 (4.2. Benchmark Results), p. 7 (4.2. Benchmark Results), p. 7 (4.2. Benchmark Results), p. 8 (4.3. Real World Results), p. 5 (4.2. Benchmark Results), p. 6 (4.2. Benchmark Results).
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Semantic QA — PDF body cross-check
 

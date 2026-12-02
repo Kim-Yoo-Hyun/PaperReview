@@ -114,7 +114,7 @@ CLIP은 웹에서 수집한 이미지·텍스트 4억 쌍으로 두 인코더를
 
 ## Reproduction Checklist
 
-[공통 검토 기준](../../../research/READING_STATUS.md#note-checks)
+[공통 검토 기준](../../../research/README.md#note-checks)
 
 ## Verification Questions
 
