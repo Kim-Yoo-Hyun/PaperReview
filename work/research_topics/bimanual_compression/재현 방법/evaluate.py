@@ -14,10 +14,15 @@ from prepare import digest, write_json
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--stage", choices=["smoke", "fp_gate"], required=True)
+    ap.add_argument("--stage", choices=["smoke", "fp_gate", "explore"], required=True)
     ap.add_argument("--device", choices=["cuda", "cpu"], default="cuda")
     ap.add_argument("--checkpoint", choices=["sft", "rl"], default="sft")
+    ap.add_argument("--variant", choices=["bf16", "text_rtn8", "text_rtn4"], default="bf16")
     args = ap.parse_args()
+    if args.stage == "explore":
+        assert args.checkpoint == "rl" and args.device == "cuda"
+    else:
+        assert args.variant == "bf16", "The legacy gate remains uncompressed"
     if args.device == "cpu" and args.stage != "smoke":
         raise ValueError("CPU is only a plumbing smoke check; the declared gate uses CUDA.")
     assert Path("/.dockerenv").exists()
@@ -25,9 +30,11 @@ def main():
     import torch
     from PIL import Image
 
-    protocol_file = Path(__file__).with_name("protocol.json")
+    protocol_file = Path(__file__).with_name("exploration_protocol.json" if args.stage == "explore" else "protocol.json")
     protocol = json.loads(protocol_file.read_text())
     root = Path("/data/results") / (args.stage + ("_cpu" if args.device == "cpu" else "") + ("-rl" if args.checkpoint == "rl" else ""))
+    if args.stage == "explore":
+        root = Path("/data/results/exploration-v2") / args.variant
     root.mkdir(parents=True, exist_ok=True)
     # Do not overwrite completed or partial runs. Explicit review is required
     # before a fresh attempt so infrastructure failures remain visible.
@@ -44,6 +51,9 @@ def main():
               "protocol_sha256": digest(protocol_file), "declared_seeds": protocol[args.stage],
               "recipe_sha256": {p.name: digest(p) for p in sorted(Path(__file__).parent.glob("*.py"))},
               "episodes": [], "scope": "BF16 capability qualification, not compression or efficiency evidence"}
+    if args.stage == "explore":
+        report.update(variant=args.variant, scope=protocol["scope"])
+    budget_s = protocol["run_budget_s"] if args.stage == "explore" else protocol["first_gpu_budget_hours"] * 3600
     try:
         free = int(subprocess.check_output(["nvidia-smi", "--query-gpu=memory.free", "--format=csv,noheader,nounits"]).decode().strip())
         required_free = 24576 if args.device == "cuda" else 8192
@@ -57,8 +67,19 @@ def main():
         report["model_manifest_sha256"] = digest(Path("/data/manifests") / ("model-rl.json" if args.checkpoint == "rl" else "model.json"))
         model, loading = load_policy(model_path=model_path, device=args.device)
         report["loading"] = loading
+        if args.stage == "explore":
+            from explore import perturb, same_input
+            report["perturbation"] = perturb(model, args.variant)
+            write_json(report_path, report)
+            if args.variant != "bf16":
+                baseline = root.parent / "bf16"
+                baseline_report = json.loads((baseline / "evaluation.json").read_text())
+                assert baseline_report["status"] == "completed" and baseline_report["completed"] == len(protocol["explore"])
+                diagnostic = root / "same_input"
+                diagnostic.mkdir()
+                report["same_input"] = same_input(model, baseline, diagnostic)
         for seed in protocol[args.stage]:
-            if time.time() - started > protocol["first_gpu_budget_hours"] * 3600:
+            if time.time() - started > budget_s:
                 report["status"] = "time_budget_exhausted"
                 break
             episode = {"seed": seed, "reset_attempts": [], "controller": [], "chunks": [], "status": "started"}

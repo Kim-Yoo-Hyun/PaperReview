@@ -1,0 +1,128 @@
+{
+  "analysis_recipe_sha256": {
+    "analyze_exploration.py": "7c95ba65595e928f8c74c87d2069ee8e7c7271af73edb1581dada91b97afcbc9",
+    "exploration_protocol.json": "e390472fc83e730844c078f0e322fcc77fa1d630a413deb861f9edf4c6e6333a",
+    "prepare.py": "cdc7700e8d6a3e5949c925f33f1b3f6be9704a0ebf3243feb90c5e88880a6c73",
+    "protocol.json": "6ca16c3a87d80e23675072745a2db7d4232b251955802ff603615aa912fa5e16"
+  },
+  "calibration_seeds_used": 0,
+  "confirmation_seeds_used": 0,
+  "observed_pot_models": [
+    0
+  ],
+  "paired_initial_conditions_equal": 20,
+  "physical_replay": {
+    "elapsed_s": 176.53075098991394,
+    "matched_outcomes": 60,
+    "matched_pre_action_images": 305,
+    "max_joint_error": 0.0,
+    "max_pot_position_error_m": 0.0,
+    "max_pot_quaternion_component_error": 0.0,
+    "status": "pass"
+  },
+  "protocol_sha256": "e390472fc83e730844c078f0e322fcc77fa1d630a413deb861f9edf4c6e6333a",
+  "scope": "Exploratory paired numerical PTQ diagnostic, not method confirmation, whole-model low-bit deployment, or speed/memory evidence.",
+  "target_parameters": 6476005376,
+  "total_parameters": 7558079936,
+  "uncertainty": "Wilson 95% intervals for proportions; 10000 paired seed bootstrap draws, RNG seed 20261202, for net success difference; exact McNemar p is exploratory, not a go/no-go threshold.",
+  "variants": {
+    "bf16": {
+      "controller_failures": 0,
+      "elapsed_s": 100.79993891716003,
+      "episodes": 20,
+      "evaluation_sha256": "6aa60677b534d67f4e6c9b7989fba96e62bf9c3d1e106648e79286be24d5428c",
+      "physics_steps": 43373,
+      "recorded_chunks": 89,
+      "success_wilson95": [
+        0.531299122381256,
+        0.8881382985923343
+      ],
+      "successes": 15
+    },
+    "text_rtn4": {
+      "controller_failures": 0,
+      "elapsed_s": 126.17977380752563,
+      "episodes": 20,
+      "evaluation_sha256": "c3d3d6ae8e94a52711b078111f8e99795ff099a8897c6b06a7de913f1945ebc3",
+      "paired": {
+        "both_failed": 4,
+        "exploratory_exact_mcnemar_p": 0.0390625,
+        "gained": 1,
+        "lost": 8,
+        "paired_bootstrap95": [
+          -0.6,
+          -0.1
+        ],
+        "recovery": 0.2,
+        "recovery_denominator": 5,
+        "recovery_wilson95": [
+          0.03622410863243014,
+          0.6244653702374747
+        ],
+        "retained": 7,
+        "retention": 0.4666666666666667,
+        "retention_denominator": 15,
+        "retention_wilson95": [
+          0.24809535365737387,
+          0.698830199745016
+        ],
+        "success_difference": -0.35
+      },
+      "physics_steps": 62110,
+      "recorded_chunks": 126,
+      "same_input": {
+        "arm_mse_rad2_frame_mean": 0.06992609803726514,
+        "frames": 89,
+        "gripper_half_threshold_disagreements": 305
+      },
+      "success_wilson95": [
+        0.21880653237281705,
+        0.6134184992377469
+      ],
+      "successes": 8
+    },
+    "text_rtn8": {
+      "controller_failures": 0,
+      "elapsed_s": 115.38908219337463,
+      "episodes": 20,
+      "evaluation_sha256": "53fdee3093373160c91dbc58aef74ba6920464e8bb4bf538df3741a95a829a55",
+      "paired": {
+        "both_failed": 4,
+        "exploratory_exact_mcnemar_p": 1.0,
+        "gained": 1,
+        "lost": 2,
+        "paired_bootstrap95": [
+          -0.2,
+          0.1
+        ],
+        "recovery": 0.2,
+        "recovery_denominator": 5,
+        "recovery_wilson95": [
+          0.03622410863243014,
+          0.6244653702374747
+        ],
+        "retained": 13,
+        "retention": 0.8666666666666667,
+        "retention_denominator": 15,
+        "retention_wilson95": [
+          0.6211801716767764,
+          0.9626387408969346
+        ],
+        "success_difference": -0.05
+      },
+      "physics_steps": 44054,
+      "recorded_chunks": 90,
+      "same_input": {
+        "arm_mse_rad2_frame_mean": 0.0028924042503903646,
+        "frames": 89,
+        "gripper_half_threshold_disagreements": 15
+      },
+      "success_wilson95": [
+        0.4810271816464765,
+        0.8545227551323956
+      ],
+      "successes": 14
+    }
+  },
+  "verified": true
+}

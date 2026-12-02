@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "declared_on": "2026-12-02",
+  "revision_reason": "User requested reconsidering the overly restrictive 80% entrance gate. Reopen bounded exploratory diagnostics; do not relabel the old gate as passed.",
+  "parent_commit": "298f8cb460ec99e62380b23d84bfecb990aecce8",
+  "legacy_protocol_sha256": "6ca16c3a87d80e23675072745a2db7d4232b251955802ff603615aa912fa5e16",
+  "task": "lift_pot",
+  "checkpoint": "rl",
+  "model_revision": "a25b1a5ff648110df4601640ec15245a45d58281",
+  "scope": "Exploratory paired numerical PTQ diagnostic, not method confirmation, whole-model low-bit deployment, or speed/memory evidence.",
+  "entrance": "Verified loading, finite actions, reproducible resets, fixed controller and seed accounting. No minimum baseline success rate.",
+  "explore": [100100188,100100207,100100208,100100209,100100211,100100214,100100216,100100218,100100220,100100224,100100227,100100228,100100238,100100247,100100263,100100264,100100269,100100281,100100285,100100292],
+  "confirmation_reserve": [100105002,100105010,100105019,100105028,100105029,100105049,100105050,100105067,100105071,100105084,100105093,100105097,100105098,100105108,100105109,100105110,100105115,100105117,100105119,100105127,100105130,100105140,100105145,100105147,100105152,100105168,100105170,100105186,100105194,100105201,100105204,100105211,100105212,100105214,100105218,100105221,100105223,100105232,100105235,100105237,100105244,100105246,100105249,100105264,100105268,100105279,100105285,100105286,100105289,100105292],
+  "calibration": "Legacy train calibration 10 seeds remain unused; RTN uses only weights, no fitted thresholds or calibration objective.",
+  "variants": ["bf16", "text_rtn8", "text_rtn4"],
+  "quantization": {
+    "target": "224 Llama transformer attention q/k/v/o and MLP gate/up/down Linear weights only",
+    "rule": "Per-output-row symmetric RTN: qmax=2^(b-1)-1; FP32 scale=max(abs(W))/qmax; round-to-even and clamp [-qmax,qmax]; dequantize and cast to BF16. Zero rows stay zero.",
+    "unchanged": "Vision backbone, multimodal/proprio projectors, embeddings, language output head, biases, activations, SDPA and BF16 operators",
+    "implementation": "Dequantized numerical weights; no packed integer kernel or storage-saving claim. Not a full QVLA reproduction."
+  },
+  "precision": "BF16 storage and execution, with declared transformer weight perturbation",
+  "horizon": 25,
+  "execute": 25,
+  "max_action_waypoints": 200,
+  "sampling": "argmax",
+  "model_attention": "Pinned bidirectional SDPA",
+  "run_budget_s": 1800,
+  "metrics": ["success over all 20 declared seeds", "paired lost/gained successes", "FP-success retention with its denominator", "FP-failure recovery with its denominator", "paired bootstrap interval over seeds", "same-input decoded arm/gripper error"],
+  "uncertainty": "Wilson 95% intervals for proportions; 10000 paired seed bootstrap draws, RNG seed 20261202, for net success difference; exact McNemar p is exploratory, not a go/no-go threshold.",
+  "reset_failure": "No seed replacement or denominator reduction; incomplete infrastructure runs remain incomplete.",
+  "decision": "A reproducible paired change motivates failure attribution and simple controls. No symptom in these two RTN settings limits this diagnostic, not all PTQ. A small baseline-success denominator limits precision, not research validity. Confirm any chosen method later on unused seeds; confirmation reserve is not executed now."
+}

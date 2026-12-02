@@ -1,5 +1,5 @@
 """Replay every saved gate command without model inference or seed replacement."""
-import hashlib
+import argparse
 import json
 import shutil
 import time
@@ -12,22 +12,34 @@ from prepare import digest, write_json
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--suite", choices=["bootstrap", "exploration-v2"], default="bootstrap")
+    args = parser.parse_args()
     root = Path("/data/results")
+    stages, expected_n = ("fp_gate", "fp_gate-rl"), 30
+    if args.suite == "exploration-v2":
+        root = root / args.suite
+        stages, expected_n = ("bf16", "text_rtn8", "text_rtn4"), 20
+        if (root / "physical_replay.json").exists():
+            raise FileExistsError(root / "physical_replay.json")
     report = {"status": "started", "runs": [], "matched_outcomes": 0,
               "max_joint_error": 0.0, "max_pot_position_error_m": 0.0,
               "max_pot_quaternion_component_error": 0.0,
               "matched_pre_action_images": 0, "elapsed_s": 0}
     recipe = root / "replay_recipe"
     recipe.mkdir(exist_ok=True)
-    for name in ("replay.py", "environment.py", "prepare.py", "pins.json", "protocol.json", "Dockerfile"):
+    names = ["replay.py", "environment.py", "prepare.py", "pins.json", "protocol.json", "Dockerfile"]
+    if args.suite == "exploration-v2":
+        names.append("exploration_protocol.json")
+    for name in names:
         shutil.copyfile(Path(__file__).with_name(name), recipe / name)
     report["recipe_sha256"] = {p.name:digest(p) for p in recipe.iterdir()}
     start = time.time()
     try:
-        for stage in ("fp_gate", "fp_gate-rl"):
+        for stage in stages:
             directory = root / stage
             original = json.loads((directory / "evaluation.json").read_text())
-            assert original["status"] == "completed" and original["completed"] == 30
+            assert original["status"] == "completed" and original["completed"] == expected_n
             for episode in original["episodes"]:
                 row = {"stage": stage, "seed": episode["seed"], "reset_attempts": [], "controller": []}
                 report["runs"].append(row)

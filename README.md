@@ -4,7 +4,7 @@
 
 ## 현재 연구 상태
 
-**2026-12-02: 현재 채택한 연구 주제는 없다.** 양팔 VLA 압축 후보의 기본 능력 검증·물리 재생과 두 실행 조합의 재심사를 완료했다. 새 실행 근거를 확보하지 못해 현재 조합의 보류를 유지하며, 관계 보존 가설의 효과는 미측정이다. 서랍 설계의 추가 투자 중단도 유지한다. [양팔 후보의 결과·재개 조건](./work/research_topics/bimanual_compression/내용/README.md) · [서랍 최종 판단](./work/research_topics/instruction_revision/내용/README.md#drawer-conclusion) · [다음 작업과 재개 조건](./TODO.md)
+**2026-12-02: 양팔 VLA 압축 후보의 소규모 탐색을 재개했다.** 기본 성공률 80%를 탐색 진입에 요구했던 판단을 수정하고, 같은 초기 조건에서 압축 오차에 따른 성공 손실·회복을 비교한다. 논문 주제 채택과 관계 보존 방법의 효용은 아직 미확정이다. 서랍 설계의 추가 투자 중단은 유지한다. [새 탐색 설계·결과](./work/research_topics/bimanual_compression/내용/README.md#exploration-v2) · [서랍 최종 판단](./work/research_topics/instruction_revision/내용/README.md#drawer-conclusion) · [다음 작업](./TODO.md)
 
 | 하려는 일 | 시작점 |
 |---|---|

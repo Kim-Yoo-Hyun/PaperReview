@@ -1,6 +1,6 @@
-# Docker 실행 계약과 기본 능력 검산
+# Docker 실행 계약과 기본 능력·압축 탐색 검산
 
-**2026-12-02: 모델 로딩·관측·행동·시뮬레이션을 확인하고, 같은 30개 시드에서 SFT/RL 정책을 각각 평가했다.** 저장 명령 60개 실행도 모두 재생했다. SFT 1/30, RL 18/30으로 사전 기준 24/30에 미달해 압축 비교는 보류한다. [질문·선행·해석](../내용/README.md) · [다음 작업](../../../../TODO.md)
+**2026-12-02: 최초 기본 능력 검사 후, 진입 기준을 재검토해 v2 수치 오차 탐색을 실행했다.** 최초 30개 시드의 SFT 1/30·RL 18/30과 당시 24/30 미통과 기록은 보존한다. v2의 별도 20개 시드에서는 BF16 15/20, text RTN8 14/20, text RTN4 8/20이었다. [설계 변경·질문·해석](../내용/README.md#exploration-v2) · [다음 작업](../../../../TODO.md)
 
 ## 보존한 증거
 
@@ -11,7 +11,8 @@
 | [runtime.json](./results/2026-12-02-bootstrap/runtime.json) | 실제 이미지 ID·GPU/CUDA·패키지·의존 소스 버전 |
 | [evidence.tar.xz](./results/2026-12-02-bootstrap/evidence.tar.xz) · [SHA256SUMS](./results/2026-12-02-bootstrap/SHA256SUMS) | 평가별 원자료·고정 실행 코드·입력 파일 해시·실패한 준비 시도. 모델 가중치·전체 자산은 포함하지 않음 |
 | [초기 입력](./results/2026-12-02-bootstrap/initial.png) · [RL 시험 시드 완료](./results/2026-12-02-bootstrap/final_rl.png) | 모델에 제공한 224×224 영상의 육안 확인용. 통계 표본을 추가하지 않음 |
-| [실행 기반 재심사](./results/2026-12-02-execution-review/execution_review.json) · [점검 코드](./review_execution.py) | 공식 설정과 기존 60개 시행의 대조, 두 조합의 저자 보고값·공개 checkpoint revision. 추가 정책 실행은 0회 |
+| [이전 실행 기반 재심사](./results/2026-12-02-execution-review/execution_review.json) · [점검 코드](./review_execution.py) | 당시 설정 대조·저자 보고값·보류 판단의 이력. 그 재심사 단계의 추가 정책 실행은 0회 |
+| [v2 탐색 검산](./results/2026-12-02-exploration-v2/analysis.json) · [원자료](./results/2026-12-02-exploration-v2/evidence.tar.xz) · [해시](./results/2026-12-02-exploration-v2/SHA256SUMS) | 20개 초기 조건의 세 변형, 전체 분모·손실·회복·불확실성·가중치 변경 범위·명령 재생 |
 
 정책 평가는 SFT 165.58초, RL 139.75초, 저장 명령 재생은 196.36초였다. 프로세스 벽시계 시간이며 GPU 활성 시간·실시간 배포 지연·효율 비교가 아니다. 별도 시험 시드의 CPU/GPU 실행과 MPLib expert 검사는 주 평가의 분모에서 제외했다. OIDN 2.0.1로 실행한 이전 CPU 시험과 로더의 초기 두 오류는 archive의 `results/legacy_oidn_2_0_1`에 보존했다.
 
@@ -33,7 +34,7 @@
 
 두 의존성 문제를 Docker 안에서 고쳤다. TensorFlow의 요구 범위에 맞춰 protobuf를 4.25.8로 고정했고, SAPIEN의 OIDN 2.0.1을 **Blackwell 지원이 추가된 2.3.3**으로 교체했다. [공식 OIDN 릴리스](https://github.com/RenderKit/oidn/releases/tag/v2.3.3). 라이브러리 파일의 실제 로딩과 렌더링 오류 소멸을 확인했다. SAPIEN의 Vulkan ICD fallback과 사용하지 않는 Curobo의 선택적 import 경고는 남아 있다. 실제 제어기는 MPLib이며, 주 평가의 TOPP 예외는 0건이다. headless 렌더링은 Vulkan 경로로 확인했으며 별도 EGL 컨텍스트 검증을 주장하지 않는다.
 
-## 행동·관측·평가 계약
+## 최초 행동·관측·평가 계약
 
 - **정책:** 기존 BF16 가중치, `implement_version=official`, `ROBOT_PLATFORM=ALOHA`, 14차원, H=25, E=25, argmax. 학습·LoRA 추가·PTQ는 하지 않았다. SFT는 projector가 별도 파일이고 RL은 본체에도 포함돼 있어, index의 전체 키와 별도 projector strict load를 검사한다. 두 곳에 함께 있는 RL projector 값도 대조한다.
 - **출력 head:** 256-class 행동 logits를 bin 중심 255개로 매핑하는 원래 경로다. 연속 L1 head가 아니다. 설치된 fork의 `LlamaSdpaAttention`을 확인한다. 해당 fork의 eager 경로는 causal이므로 동등하다고 가정하지 않는다.
@@ -71,7 +72,7 @@ docker run --rm --gpus all --network none --cpus 4 --memory 12g --memory-swap 12
 
 [검산 코드](./verify.py)는 시드 분리, 실제 입력과 행동 파일의 연결, frozen code 해시, 두 평가의 전 시행, 물리 재생 기록을 확인한다. 위 판정은 이 Docker·정책·제어 계약에 한정된다. 논문 보고 성공률의 재현이나 다른 기체·새 checkpoint의 성능으로 확대하지 않는다.
 
-## 실행 기반 재심사 재현
+## 이전 실행 기반 재심사 재현
 
 `review_execution.py`는 준비된 source·manifest·평가 기록을 읽고 Hugging Face의 메타데이터와 작은 JSON만 조회한다. 정책·시뮬레이터를 실행하지 않는다. 점검한 항목과 남은 차이는 [재심사 판정](../내용/README.md#execution-review)에 있다. 기존 SFT/RL 저장소의 revision은 최초 평가 때와 같았다. SimpleVLA-RL 대체 입력은 `ed1d1cd992c3a40821849a58dad82521f9a69160`이며, FP32 저장 가중치는 약 30.23GB로 표시되지만 다운로드하지 않았다. 해당 모델의 BF16 실행 능력은 미검증이다.
 
@@ -82,3 +83,21 @@ docker run --rm --cpus 2 --memory 4g --mount type=volume,src=paper-bimanual-comp
 이 명령은 원격 메타데이터 조회에 네트워크가 필요하다. 출력 파일이 이미 있으면 중단하며, 재검토는 새 경로에 저장한다. 원격 head와 응답 해시는 조회 시점의 기록이다. 저자 논문 수치는 수동 원문 확인으로 표시해 기계 검산·로컬 실측과 구분한다.
 
 원자료 연결의 한계도 유지한다. 초기 SFT 평가 JSON에는 모델 manifest 해시가 없으며, 당시 고정 코드의 `/data/model` 기본 경로와 별도 manifest로 입력을 추적한다. RL 평가에는 manifest 해시가 직접 남아 있다. SFT 기록에 과거의 해시가 있었던 것처럼 값을 추가하지 않았다. 최초 원자료 archive와 물리 재생 결과는 기존 해시로 보존한다.
+
+## v2 수치 오차 탐색
+
+[exploration_protocol.json](./exploration_protocol.json)은 최초 `protocol.json`을 수정하지 않고 새로 선언한 탐색 설계다. 같은 RL checkpoint·Docker 이미지·관측·H/E·제어기를 사용한다. 전체 7,558,079,936개 파라미터 중 언어 transformer 선형 가중치 **6,476,005,376개, 224행렬**에만 RTN을 적용한다. 각 출력 행의 FP32 absmax scale, ties-to-even 반올림, 대칭 정수 범위, 역양자화 후 BF16 저장을 사용한다. 각 변형은 원본 체크포인트를 새로 읽는다. 변경 전·후 가중치 해시와 MSE는 평가 JSON에 기록한다. [수치 변환·동일 입력 진단 코드](./explore.py)
+
+새 결과 디렉터리를 사용하는 준비된 volume에서 실행한다. 기존 시도는 덮어쓰지 않는다. 아래 세 조건의 최대 실행 예산은 각각 30분이며, 실제 정책 실행은 약 101·115·126초였다. 이 시간에는 로딩·수치 변환·동일 입력 검사도 포함되므로 정밀도별 추론 속도 비교로 쓰지 않는다.
+
+```sh
+for BC_VARIANT in bf16 text_rtn8 text_rtn4; do
+  docker run --rm --gpus all --network none --cpus 4 --memory 30g --memory-swap 30g --mount type=volume,src=paper-bimanual-compression-data,dst=/data --mount "type=bind,src=$BC_RECIPE,dst=/recipe,readonly" "$BC_IMAGE" timeout 1800 python /recipe/evaluate.py --stage explore --checkpoint rl --variant "$BC_VARIANT"
+done
+docker run --rm --gpus all --network none --cpus 4 --memory 12g --memory-swap 12g --mount type=volume,src=paper-bimanual-compression-data,dst=/data --mount "type=bind,src=$BC_RECIPE,dst=/recipe,readonly" "$BC_IMAGE" timeout 1800 python /recipe/replay.py --suite exploration-v2
+docker run --rm --network none --cpus 2 --memory 4g --mount type=volume,src=paper-bimanual-compression-data,dst=/data --mount "type=bind,src=$BC_RECIPE,dst=/recipe,readonly" "$BC_IMAGE" python /recipe/analyze_exploration.py
+```
+
+원자료 검산에는 모델 재다운로드나 GPU가 필요하지 않다. source를 준비한 빈 재현 volume에 v2 archive를 `tar -xJf ... -C /data`로 복원하고 마지막 분석 명령만 실행한다. archive에는 각 평가의 frozen recipe·관측/명령·로그, 분석 코드, 모델 manifest를 담았다. 최초 archive와 분리해 저장하며 50개 확증 예약 시드와 10개 보정 시드는 사용하지 않았다.
+
+실제 물리 재생은 약 176.53초였으며 60/60개 결과·305개 입력 영상/상태가 일치했다. 청크 실행 후 관절·냄비 자세의 최대 오차는 0이었다. 비교 범위는 기록한 청크 경계이며 모든 physics microstep의 접촉 궤적을 대조한 것은 아니다.
