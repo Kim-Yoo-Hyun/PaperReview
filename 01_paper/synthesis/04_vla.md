@@ -314,13 +314,13 @@ Gato/CLIP/CLIPort → PaLM-E/RT-1/RT-2 → MT-Opt/AutoRT data engine → Open X-
 - [LIBERO-PRO: Towards Robust and Fair Evaluation of Vision-Language-Action Models Beyond Memorization](../2025/arXiv/2025_arXiv_LIBERO-PRO-Towards-Robust-and-Fair-Evaluation-of-Vision-La/01_overview.md)
 - [Colosseum V2: Benchmarking Generalization for Vision Language Action Models](../2026/RA-L/2026_RA-L_Colosseum-V2-Benchmarking-Generalization-for-Vision-Langua/01_overview.md)
 
-기억·perturbation·sensor 추가·activation 개입은 같은 일반화 지표로 묶지 않는다. RoboMME를 등록했어도 현재 N3 native 관측 일치는 미검증이며 기존 후보 HOLD는 유지한다.
+기억·perturbation·sensor 추가·activation 개입은 같은 일반화 지표로 묶지 않는다.
 
 ### 2026-10-25 top-tier 보완 — 읽기 전 비교 연결
 
 [RoboArena](../2025/CoRL/2025_CoRL_RoboArena-Distributed-Real-World-Evaluation-of-Generalist/01_overview.md)의 분산 pairwise 순위와 [STAR-Gen](../2026/RA-L/2026_RA-L_A-Taxonomy-for-Evaluating-Generalist-Robot-Manipulation-Po/01_overview.md)의 시각·의미·행동 변화 축을 LIBERO-Plus·THE COLOSSEUM과 함께 읽는다. 두 benchmark는 질문이 다르다. 전자는 실환경 정책 순위, 후자는 일반화 조건의 분해다. 실로봇 데이터가 있다는 이유만으로 모든 embodiment를 평가한 것으로 해석하지 않는다.
 
-[Gen2Act](../2025/CoRL/2025_CoRL_Gen2Act-Human-Video-Generation-in-Novel-Scenarios-enables/01_overview.md)는 생성 인간 영상에서 robot action으로 이어지는 interface, [Mobility VLA](../2024/CoRL/2024_CoRL_Mobility-VLA-Multimodal-Instruction-Navigation-with-Long-C/01_overview.md)는 tour video에서 goal frame·graph·navigation으로 이어지는 interface를 제공한다. Video prior의 이득은 정지 semantic cue와, 긴 문맥의 이득은 같은 tour를 받는 retrieval baseline과 비교한다. 이들은 새 방법의 직접 선행이며 기존 memory/latent-action HOLD를 자동 해제하는 근거가 아니다.
+[Gen2Act](../2025/CoRL/2025_CoRL_Gen2Act-Human-Video-Generation-in-Novel-Scenarios-enables/01_overview.md)는 생성 인간 영상에서 robot action으로 이어지는 interface, [Mobility VLA](../2024/CoRL/2024_CoRL_Mobility-VLA-Multimodal-Instruction-Navigation-with-Long-C/01_overview.md)는 tour video에서 goal frame·graph·navigation으로 이어지는 interface를 제공한다. Video prior의 이득은 정지 semantic cue와, 긴 문맥의 이득은 같은 tour를 받는 retrieval baseline과 비교한다. 이들은 새 방법의 직접 선행이다.
 
 ## Open Questions
 
@@ -353,6 +353,7 @@ Gato/CLIP/CLIPort → PaLM-E/RT-1/RT-2 → MT-Opt/AutoRT data engine → Open X-
 - [반응형 navigation의 계획 변경 — GAP-P4](../research/vla_gaps.md#반응형-navigation의-계획-변경--gap-p4)
 - [숨은 시연 정보·coverage 연결 — GAP-CF1/CF2](../research/vla_gaps.md#숨은-시연-정보coverage-연결--gap-cf1cf2)
 - [단일 VLA 내부의 RL·가치 표현 공동 학습 — GAP-UNIFIED](../research/vla_gaps.md#단일-vla-내부의-rl가치-표현-공동-학습--gap-unified)
+- [Ψ₀의 학습·제어 경계 — 2026-11-16에서 남은 질문](../research/vla_gaps.md#ψ₀의-학습제어-경계--2026-11-16에서-남은-질문)
 
 ## Ψ₀의 학습·제어 경계 — 2026-11-16
 
@@ -364,5 +365,3 @@ Gato/CLIP/CLIPort → PaLM-E/RT-1/RT-2 → MT-Opt/AutoRT data engine → Open X-
 | 전신 실행 | 별도 AMO RL 하위 제어기 | 단일 배포 경로와 단일 정책의 RL 학습은 별개 |
 | 현재 공개 구현 | 후속 SONIC·새 데이터 recipe 포함 | 논문 당시 checkpoint/data/controller와 버전 구분 |
 | 성공 평가 | 실패 subtask 이후 보조 개입 가능 | Subtask와 무개입 full-task 성공을 구분 |
-
-**Open question — 연구자 해석:** 고정 데이터·controller·물리 시간에서 VLA reward update가 지시별 행동 구별과 복구를 함께 개선하는가? 단순 unfreeze·데이터 선택·controller 차이로 설명되는 이득을 제외해야 한다. 기존 UNIFIED/LANGRET 질문의 통제변수를 보강하며 후보 gate·실행 우선순위는 변경하지 않는다. [구체적 평가 경계](../2026/RSS/2026_RSS_An-Open-Foundation-Model-Towards-Universal-Humanoid-Loco-M/04_evaluation.md).

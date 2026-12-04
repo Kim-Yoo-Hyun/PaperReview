@@ -261,7 +261,7 @@ TD → Q-Learning → REINFORCE/Policy-Gradient Theorem → PILCO/TRPO/PPO/SAC/M
 
 [ReMix](../2024/CoRL/2024_CoRL_ReMix-Optimizing-Data-Mixtures-for-Large-Scale-Imitation-L/01_overview.md)의 domain mixture, [DexMimicGen](../2025/ICRA/2025_ICRA_DexMimicGen-Automated-Data-Generation-for-Bimanual-Dextero/01_overview.md)의 trajectory 생성, [TRANSIC](../2024/CoRL/2024_CoRL_TRANSIC-Sim-to-Real-Policy-Transfer-by-Learning-from-Onlin/01_overview.md)의 online correction은 서로 다른 데이터 개입이다. 기존 DataMIL·HIL-SERL과 비교할 때 시연 수뿐 아니라 domain 비율, privileged state, 사람 개입 시간과 target 접근을 맞춘다. [Equivariant Diffusion Policy의 IJRR 확장](../2026/IJRR/2026_IJRR_Equivariant-diffusion-policy-for-sample-efficient-robotic/01_overview.md)은 구조적 대칭성으로 설명되는 데이터 효율을 대조한다.
 
-[Delphic](../2024/ICLR/2024_ICLR_Delphic-Offline-Reinforcement-Learning-under-Nonidentifiab/01_overview.md)과 [DML-IL](../2026/ICLR/2026_ICLR_Causal-Imitation-Learning-under-Expert-Observable-and-Expe/01_overview.md)은 숨은 정보 문제의 서로 다른 가정을 제공한다. 관측과 양립하는 모델 간 불확실성을 다루는 것과 유효한 history instrument로 식별하는 것을 구분한다. 의료/연속 제어 결과를 VLA 전이 효과로 옮겨 적지 않는다. GAP-CF·GAP-N의 기존 HOLD와 정보/비용 비교 요건은 유지한다.
+[Delphic](../2024/ICLR/2024_ICLR_Delphic-Offline-Reinforcement-Learning-under-Nonidentifiab/01_overview.md)과 [DML-IL](../2026/ICLR/2026_ICLR_Causal-Imitation-Learning-under-Expert-Observable-and-Expe/01_overview.md)은 숨은 정보 문제의 서로 다른 가정을 제공한다. 관측과 양립하는 모델 간 불확실성을 다루는 것과 유효한 history instrument로 식별하는 것을 구분한다. 의료/연속 제어 결과를 VLA 전이 효과로 옮겨 적지 않는다.
 
 ## Open Questions
 
@@ -275,11 +275,10 @@ TD → Q-Learning → REINFORCE/Policy-Gradient Theorem → PILCO/TRPO/PPO/SAC/M
 - [2026 공식 보완: 데이터 구성과 배포 경험의 개입 위치](../research/learning_gaps.md#2026-공식-보완-데이터-구성과-배포-경험의-개입-위치)
 - [GAP-CAUSAL — 편향된 offline data에서 무엇을 알 수 있고, 어떤 추가 정보가 필요한가?](../research/learning_gaps.md#gap-causal--편향된-offline-data에서-무엇을-알-수-있고-어떤-추가-정보가-필요한가)
 - [GAP-DATA-TRANSFER — 좋은 학습 데이터의 선택 기준은 모델과 작업이 바뀌어도 유지되는가?](../research/learning_gaps.md#gap-data-transfer--좋은-학습-데이터의-선택-기준은-모델과-작업이-바뀌어도-유지되는가)
+- [인간·휴머노이드 자료의 역할 구분 — 2026-11-16에서 남은 질문](../research/learning_gaps.md#인간휴머노이드-자료의-역할-구분--2026-11-16에서-남은-질문)
 
 ## 인간·휴머노이드 자료의 역할 구분 — 2026-11-16
 
 **CURATION-HYPOTHESIS / abstract·공식 data schema 기반.** [EgoDex](../2026/ICLR/2026_ICLR_EgoDex-Learning-Dexterous-Manipulation-from-Large-Scale-Eg/01_overview.md)는 인간 손 궤적 예측 자료이고 [Humanoid Everyday](../2026/ICRA/2026_ICRA_Humanoid-Everyday-A-Comprehensive-Robotic-Dataset-for-Open/01_overview.md)는 로봇별 action schema를 가진 시연 자료다. Ψ₀ recipe의 전제이지만 손 예측과 robot closed-loop 성공을 같은 지표로 해석하지 않는다.
 
 Dataset 원출처를 우선한다. Ψ₀의 EgoDex900M 표기는 원자료 약90M과 불일치한다. HE 전체 corpus와 Ψ₀에서 사용한31h도 구별한다. [EgoDex 공식 schema/split](https://github.com/apple-aiml-research/ml-egodex) · [HE 공식 schema](https://github.com/physical-superintelligence-lab/Humanoid-Everyday).
-
-**Open question:** 같은 robot finetune/interaction budget에서 인간 pose 사전학습의 이득이 데이터 품질·retargeting·과제 중복 이후에도 남는가? RL 효과를 판단하기 전에 data recipe와 weighted imitation을 통제한다. 문헌 연결이며 실험 결과가 아니다.

@@ -400,6 +400,24 @@ class DocumentMaintenanceTest(unittest.TestCase):
             self.assertEqual(len(errors), 1)
             self.assertIn("escapes workspace: 02_research/RESULTS.md", errors[0])
 
+    def test_reference_links_need_a_definition_outside_paper_notes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            workspace = Path(directory)
+            archive = workspace / "01_paper"
+            research = workspace / "02_research"
+            (archive / "2026" / "RSS" / "paper").mkdir(parents=True)
+            (archive / "research").mkdir()
+            research.mkdir()
+            (workspace / "CLAUDE.md").write_text("# Rules\n")
+            (archive / "research" / "gaps.md").write_text(
+                "# Gaps\n[BitVLA][E12] and [kept][E01]\n\n[E01]: https://example.org/a\n")
+            (archive / "2026" / "RSS" / "paper" / "03_method.md").write_text(
+                "# Method\nz = k[1][2] - k[2][2]; storage [9][11]; [bookshelf][near]\n")
+            errors = []
+            with patch.object(audit, "ROOT", archive):
+                audit.audit_markdown_documents(errors)
+            self.assertEqual(errors, ["Markdown reference link undefined: 01_paper/research/gaps.md:2 -> [e12]"])
+
     def test_malformed_table_and_unclosed_fence_are_detected(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

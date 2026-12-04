@@ -2,24 +2,33 @@
 
 짝 문서(분야 정리): [ROBOTICS_TRENDS.md](../synthesis/ROBOTICS_TRENDS.md)
 
-2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 옮긴 서술은 규칙 이전의 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 과거 후보 판정은 [종료·보류 결과](../../02_research/00_topics/RESULTS.md)를 따른다. `후속 연구 확인`과 `상태`는 `/goal-tree map`이나 `/blindspot`에서 이 신호를 다룰 때 채운다. 규칙은 [research/와 synthesis/의 역할](./README.md#research-vs-synthesis)에 있다.
+맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](./README.md#research-vs-synthesis) 4번에 있다.
 
-| 신호 | 옮겨 온 곳 | 후속 연구 확인 | 상태 |
+## 신호
+
+| 신호 | 출처 | 후속 연구 확인 | 상태 |
 |---|---|---|---|
-| [검증 원장에서 찾은 연구 공백](#검증-원장에서-찾은-연구-공백) | ROBOTICS_TRENDS.md | — | 미확인 |
-| [실물 장비를 기준으로 다시 찾은 연구 공백](#실물-장비를-기준으로-다시-찾은-연구-공백) | ROBOTICS_TRENDS.md | — | 미확인 |
-| [1. 접촉 조작과 촉각](#1-접촉-조작과-촉각) | ROBOTICS_TRENDS.md | — | 미확인 |
-| [2. 시연 수집과 실세계 학습](#2-시연-수집과-실세계-학습) | ROBOTICS_TRENDS.md | — | 미확인 |
-| [3. 시뮬레이션, 시스템 식별과 실기 전이](#3-시뮬레이션-시스템-식별과-실기-전이) | ROBOTICS_TRENDS.md | — | 미확인 |
-| [4. 휴머노이드와 이동 조작](#4-휴머노이드와-이동-조작) | ROBOTICS_TRENDS.md | — | 미확인 |
-| [5. 상태 추정, 지도와 관측 선택](#5-상태-추정-지도와-관측-선택) | ROBOTICS_TRENDS.md | — | 미확인 |
-| [6. 계획, 제어와 안전](#6-계획-제어와-안전) | ROBOTICS_TRENDS.md | — | 미확인 |
-| [7. 지상 현장 로봇](#7-지상-현장-로봇) | ROBOTICS_TRENDS.md | — | 미확인 |
-| [8. 다중 로봇과 통신 제약](#8-다중-로봇과-통신-제약) | ROBOTICS_TRENDS.md | — | 미확인 |
-| [9. 변형체 조작](#9-변형체-조작) | ROBOTICS_TRENDS.md | — | 미확인 |
-| [10. 하드웨어, 소프트 로봇과 공동 설계](#10-하드웨어-소프트-로봇과-공동-설계) | ROBOTICS_TRENDS.md | — | 미확인 |
-| [11. 사람과 로봇의 협업, 보조와 의료](#11-사람과-로봇의-협업-보조와-의료) | ROBOTICS_TRENDS.md | — | 미확인 |
-| [12. 공중·수중 및 특수 플랫폼](#12-공중수중-및-특수-플랫폼) | ROBOTICS_TRENDS.md | — | 미확인 |
+
+## 옮긴 절 목록
+
+2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
+
+| 절 | 옮겨 온 곳 |
+|---|---|
+| [검증 원장에서 찾은 연구 공백](#검증-원장에서-찾은-연구-공백) | ROBOTICS_TRENDS.md |
+| [실물 장비를 기준으로 다시 찾은 연구 공백](#실물-장비를-기준으로-다시-찾은-연구-공백) | ROBOTICS_TRENDS.md |
+| [1. 접촉 조작과 촉각](#1-접촉-조작과-촉각) | ROBOTICS_TRENDS.md |
+| [2. 시연 수집과 실세계 학습](#2-시연-수집과-실세계-학습) | ROBOTICS_TRENDS.md |
+| [3. 시뮬레이션, 시스템 식별과 실기 전이](#3-시뮬레이션-시스템-식별과-실기-전이) | ROBOTICS_TRENDS.md |
+| [4. 휴머노이드와 이동 조작](#4-휴머노이드와-이동-조작) | ROBOTICS_TRENDS.md |
+| [5. 상태 추정, 지도와 관측 선택](#5-상태-추정-지도와-관측-선택) | ROBOTICS_TRENDS.md |
+| [6. 계획, 제어와 안전](#6-계획-제어와-안전) | ROBOTICS_TRENDS.md |
+| [7. 지상 현장 로봇](#7-지상-현장-로봇) | ROBOTICS_TRENDS.md |
+| [8. 다중 로봇과 통신 제약](#8-다중-로봇과-통신-제약) | ROBOTICS_TRENDS.md |
+| [9. 변형체 조작](#9-변형체-조작) | ROBOTICS_TRENDS.md |
+| [10. 하드웨어, 소프트 로봇과 공동 설계](#10-하드웨어-소프트-로봇과-공동-설계) | ROBOTICS_TRENDS.md |
+| [11. 사람과 로봇의 협업, 보조와 의료](#11-사람과-로봇의-협업-보조와-의료) | ROBOTICS_TRENDS.md |
+| [12. 공중·수중 및 특수 플랫폼](#12-공중수중-및-특수-플랫폼) | ROBOTICS_TRENDS.md |
 
 ## 로보틱스 연구 동향(ROBOTICS_TRENDS.md)에서 옮긴 서술
 

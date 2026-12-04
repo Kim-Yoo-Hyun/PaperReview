@@ -13,15 +13,14 @@
 
 | 이전 경로 | 현재 경로 |
 |---|---|
-| `research/OPENVLA_LINEAGE.md`, `research/VLA_ACTION_SPACE.md`, `research/VLA_EFFICIENCY.md`, `work/update/ROBOTICS_TRENDS.md` | `01_paper/research/` (L1 주제별 조사) |
+| `research/OPENVLA_LINEAGE.md`, `research/VLA_ACTION_SPACE.md`, `research/VLA_EFFICIENCY.md`, `work/update/ROBOTICS_TRENDS.md` | 2026-12-04 `01_paper/research/`, 2026-12-05 계보·비교·동향은 `01_paper/synthesis/`, 한계·공백 절은 `01_paper/research/<키워드>_gaps.md` |
 | `research/RESEARCH_GUIDE.md`의 분야별 검색 지도 | `01_paper/research/SEARCH_MAP.md` |
 | `research/RESEARCH_GUIDE.md` | `02_research/RESEARCH_GUIDE.md` |
 | `research/EXTERNAL_COVERAGE.md`, `research/GAPFILL.md` | `01_paper/work/update/` (등록 범위 심사 기록) |
 | `work/research_topics/instruction_revision/`, `work/research_topics/bimanual_compression/` | `02_research/00_topics/t01/`, `t02/` (L2 토픽) |
 | 각 연구의 `내용/`, `재현 방법/` | `01_contents/`, `02_reproducibility/` |
-| `work/research_topics/README.md`, `RESULTS.md` | `02_research/00_topics/README.md`(토픽 목록), `02_research/00_topics/RESULTS.md` |
+| `work/research_topics/README.md`, `RESULTS.md` | `02_research/README.md`(토픽·연구 목록), `02_research/00_topics/RESULTS.md` |
 | `AGENTS.md`, `README.md`, `TODO.md` | 루트 `CLAUDE.md`(공통)·`01_paper/CLAUDE.md`·`02_research/CLAUDE.md`, `README.md`, `02_research/TODO.md` |
-| `01_paper/research/`의 주제별 조사 네 편 (2026-12-05) | 계보·비교·동향은 `01_paper/synthesis/`, 한계·공백 절은 `01_paper/research/<키워드>_gaps.md` |
 | `synthesis/01`–`07`의 Open Questions 절 서술 (2026-12-05) | `01_paper/research/<트랙>_gaps.md` (synthesis에는 질문 한 줄과 링크) |
 
 | 정리한 파일 | 복원 경로 |

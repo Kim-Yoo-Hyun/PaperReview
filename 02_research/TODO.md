@@ -4,7 +4,8 @@
 
 ## 지금 (2026-12-05)
 
-- [ ] 연구 우선순위를 정한다(사용자). 그 다음 `/goal-tree init`으로 Tier 1 문장과 측정 가능한 성공 기준을 확정한다.
+- [ ] Semantic Scholar API 무료 키를 받아 셸 환경변수 `SEMANTIC_SCHOLAR_API_KEY`로 둔다(사용자, `~/.bashrc`). 키는 저장소 파일에 적지 않는다.
+- [ ] `/goal-tree init`에서 연구 우선순위를 Tier 1 문장과 측정 가능한 성공 기준으로 정한다(사용자 결정). 기록은 `01_paper/research/goal_tree.md`에만 둔다.
 - [ ] 병목 노드 하나에 첫 `/blindspot`을 돌린다.
 
 ## 조건이 되면
@@ -12,8 +13,10 @@
 | 조건 | 할 일 |
 |---|---|
 | 첫 블라인드 스팟이 끝난 뒤 | quality gate 7개 항목이 탐색을 막을 만큼 무거운지 다시 평가한다. |
-| 첫 smoke test 직전 | `run_meta.json`을 쓰는 작은 Docker 래퍼를 `smoke/`에 만든다. |
-| 첫 rN의 P0 | 후보 벤치마크만 `01_paper/work/sources/benchmark_catalog.json`에 실물 상관 근거·포화 정도·RTX 5090 비용을 기록한다. LIBERO는 sanity check로만 쓴다. |
+| 첫 diagnosed BS로 토픽을 세울 때 | 토픽 카드를 [L2 필드](./CLAUDE.md#l2-토픽)대로 쓴다. 별도 카드 양식 파일은 두 번째 토픽에서 반복이 보이면 만든다. |
+| 첫 smoke test | 실행 스크립트가 `run_meta.json`을 직접 쓰게 한다(별도 도구 없음, [실행 환경](./CLAUDE.md#실행-환경)). |
+| 대체·주 벤치마크가 처음 필요할 때 (`/goal-tree map` 또는 첫 rN의 P0) | `01_paper/synthesis/BENCHMARKS.md`를 표 한 장(벤치마크 · 실물 상관 근거 · 포화 정도 · RTX 5090 실행 비용 · 확인일)으로 만든다. 후보는 생성물 `benchmark_catalog.json`에서 찾는다. LIBERO는 sanity check로만 쓴다. |
+| 첫 rN의 P1 직전 | 반복 실행용 실행 래퍼와 실험 추적 도구를 도입한다. `run_meta.json` 필드는 그대로 둔다. |
 | P3 진입 전 | 시뮬레이션 → 테스트베드 → 실물의 진입 조건을 정한다. 근거 후보: SIMPLER(`pr-0941`) MMRV·상관, AutoEval(`pr-1025`) 하드웨어 표류, RTC(`pr-1002`) 실제 지연, STEP(`pr-1027`) 순차 검정. `ABSTRACT_CHECKED` 논문은 본문을 확인한 뒤 쓴다. |
 
 ## 아카이브 유지

@@ -31,7 +31,7 @@
 | L2 토픽 | `02_research/00_topics/tNN/` | diagnosed 블라인드 스팟에서 토픽을 세우고 smoke test 하나로 해볼 만한지 가볍게 확인한다. 해결 아이디어는 이 층에서 처음 다룬다. | smoke test에서 해볼 만한 신호가 있고 사용자가 `go`로 결정 |
 | L3 본격 연구 | `02_research/NN_rN/` | 승격된 토픽을 셋업부터 논문화·실물 확인까지 진행한다(P0–P4). | P0 끝의 continue / kill 판정과 단계별 주장 범위 |
 
-research/와 synthesis/의 역할 구분은 [L1 안내의 규칙](./01_paper/research/README.md#research-vs-synthesis)에 있다.
+자료는 역할에 따라 세 곳에 나눠 둔다: `01_paper/synthesis/`는 분야가 어디까지 왔는가, `01_paper/research/`는 아직 안 된 것과 그 원인, `02_research/`는 해결 아이디어와 투자 판정(go/park/kill, 규칙 이전 판정은 [RESULTS](./02_research/00_topics/RESULTS.md))이다. 자세한 규칙은 [L1 안내의 역할 규칙](./01_paper/research/README.md#research-vs-synthesis)에 있다.
 
 층 사이의 연결과 되먹임:
 
@@ -57,7 +57,9 @@ research/와 synthesis/의 역할 구분은 [L1 안내의 규칙](./01_paper/res
 - 연구는 시뮬레이션·벤치마크 데이터셋 → 테스트베드(통제된 실물 환경) → 실물 로봇 배포 순서로 진행한다.
 - 핵심 contribution은 시뮬레이션과 벤치마크 단계에서 충분한 실험으로 확보한다. 실물 로봇 실험은 새로 발견하는 단계가 아니라, 확보한 주장이 실제 환경에서도 유지되는지 확인하는 단계로 둔다.
 - 목표 트리 노드와 블라인드 스팟마다 어느 단계에서 검증할 수 있는지 적는다. 시뮬레이션으로 재현할 수 없는 실패(접촉 물리, 센서 노이즈, 지연 등)는 따로 표시하고, 대신 보여줄 벤치마크나 데이터셋이 있는지 확인한다.
-- 벤치마크를 고를 때는 실물 성능과의 상관 근거, 포화 정도, 실행 비용을 함께 기록한다.
+- 벤치마크를 고를 때는 실물 성능과의 상관 근거, 포화 정도, 실행 비용을 `01_paper/synthesis/BENCHMARKS.md` 표 한 곳에 기록한다(처음 필요할 때 만든다). 목표 트리·블라인드 스팟·P0에서는 그 행을 링크한다. 어떤 논문이 어떤 벤치마크를 썼는지는 생성물 `01_paper/work/sources/benchmark_catalog.json`에서 찾는다.
+
+<a id="아이디어-차용"></a>
 
 ### 아이디어 차용: 로보틱스 안/밖에서도 찾는다
 
@@ -81,11 +83,6 @@ research/와 synthesis/의 역할 구분은 [L1 안내의 규칙](./01_paper/res
 
 ## 실행 환경
 
-- 시뮬레이션, 정책 추론·학습, 성능 측정과 그 의존성 설치는 사용자가 선택한 컴퓨터의 로컬 Docker 안에서만 수행한다.
-- 재개할 때 endpoint·daemon·아키텍처·메모리, 필요한 GPU·CUDA·EGL, 모델과 자산 버전을 실제로 확인한다.
-- 실험 근거에는 배치·자세·시드·시간·비교 단위와 저장 명령의 재생 조건을 적는다. 환경·명령·검산은 해당 연구의 `02_reproducibility/README.md`(토픽은 `smoke/`)에 둔다.
-- 실행 기록은 실행마다 결과 옆의 `run_meta.json` 파일 하나에 둔다: 커밋과 dirty 여부, 이미지 digest, config, 시드, 시작·종료 시각, exit code, GPU 시간. 에피소드별 결과에는 시드·초기 조건·성공 기준 판본·실패 코드(`01_paper/research/failure_codes.md`, 첫 블라인드 스팟 진단에서 만든다)를 남긴다.
-- Host에는 baseline code나 그 dependency를 설치하지 않는다. Host에서 pip/conda/apt install, editable install, ROS/colcon build, CUDA/native extension compile, baseline entry-point 실행을 하지 않는다.
-- 이 Host 금지는 실험·테스트·재현에 쓰는 코드(baseline, 시뮬레이터, 학습·평가 코드)와 그 의존성에 적용한다. Claude Code가 쓰는 외부 MCP 서버·skill 도구는 대상이 아니며 Host에서 `uvx`·`npx`로 실행하거나 `uv tool install`로 설치할 수 있다. 실수를 막는 안전망으로 `.claude/hooks/host_install_guard.py`(PreToolUse hook)가 Host의 pip·conda·apt 설치와 colcon·catkin 빌드를 막는다. 정규식 검사라 격리를 대신하지 않는다.
-- Dataset·source mount는 가능한 한 read-only로 둔다. Derived cache, prediction, checkpoint, evaluation output은 명시된 workspace artifact 경로에만 쓴다.
-- Docker: 결과·log·exit status·`docker inspect` 정보를 먼저 보존하고 검증한다. 실행 중이거나 재개·진단에 필요한 container는 유지하고, 다른 연구의 container와 소유권이 불명확한 container는 절대 건드리지 않는다. 테스트가 끝났거나 container 생성이 실패한 뒤에는 이 저장소에서 만든 것으로 확인된 불필요한 container만 삭제한다.
+- 실험(시뮬레이션, 정책 추론·학습, 성능 측정)과 그 의존성 설치는 로컬 Docker 안에서만 한다. 재개 확인, 실행 기록, mount, container 관리는 [토픽·연구 규칙의 실행 환경](./02_research/CLAUDE.md#실행-환경)에 있다.
+- Host에는 실험·테스트·재현에 쓰는 코드(baseline, 시뮬레이터, 학습·평가 코드)와 그 의존성을 설치하지 않는다: pip/conda/apt install, editable install, ROS/colcon build, CUDA/native extension compile, baseline entry-point 실행을 하지 않는다. Claude Code가 쓰는 외부 MCP 서버·skill 도구는 대상이 아니며 Host에서 `uvx`·`npx`로 실행하거나 `uv tool install`로 설치할 수 있다.
+- 안전망으로 `.claude/hooks/host_install_guard.py`(PreToolUse hook)가 Host의 pip·conda·apt 설치와 colcon·catkin 빌드를 막는다. 정규식 검사라 격리를 대신하지 않는다.

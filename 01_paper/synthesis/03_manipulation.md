@@ -181,7 +181,7 @@ Planning Optimal Grasps → Contact-Invariant Optimization → GraspNet/Contact-
 - [JIGGLE: An Active Sensing Framework for Boundary Parameters Estimation in Deformable Surgical Environments](../2024/RSS/2024_RSS_JIGGLE-An-Active-Sensing-Framework-for-Boundary-Parameters/01_overview.md)
 - [AdaptiGraph: Material-Adaptive Graph-Based Neural Dynamics for Robotic Manipulation](../2024/RSS/2024_RSS_AdaptiGraph-Material-Adaptive-Graph-Based-Neural-Dynamics/01_overview.md)
 
-Attachment와 material adaptation의 직접 선행을 연결한다. 정보 이득이나 예측 오차 감소를 task 성공 개선으로 대체하지 않으며 GAP-DE의 기존 HOLD를 유지한다.
+Attachment와 material adaptation의 직접 선행을 연결한다. 정보 이득이나 예측 오차 감소를 task 성공 개선으로 대체하지 않는다.
 
 ### 2026-10-25 top-tier 보완 — 읽기 전 비교 연결
 

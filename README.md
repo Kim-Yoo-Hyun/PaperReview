@@ -23,7 +23,7 @@ L3 본격 연구   02_research/NN_rN/       P0 셋업 → P1 본 실험 → P2 r
 ```text
 01_self/
 ├── README.md                  이 문서
-├── CLAUDE.md                  공통 규칙: 역할, 3층 지도, 연구 판단, 근거 표기, 실행 환경
+├── CLAUDE.md                  공통 규칙: 역할, 3층 지도, 연구 판단, 근거 표기, Host 설치 금지
 ├── .mcp.json                  문헌 MCP (arxiv, semantic-scholar)
 ├── .claude/                   스킬(/goal-tree, /blindspot), Host 설치 차단 hook, 설정
 ├── 01_paper/                  [L1] 논문 근거와 연구 공백
@@ -34,7 +34,7 @@ L3 본격 연구   02_research/NN_rN/       P0 셋업 → P1 본 실험 → P2 r
 │   ├── research/              아직 안 된 것과 그 원인: gap 신호, 목표 트리, 블라인드 스팟
 │   └── work/                  원장(sources/), 생성·감사 도구(scripts/), 변경 기록(update/)
 └── 02_research/               [L2·L3] 토픽과 본격 연구
-    ├── CLAUDE.md              토픽·연구 규칙
+    ├── CLAUDE.md              토픽·연구 규칙과 실험 실행 환경(Docker, run_meta.json)
     ├── README.md              토픽·연구 목록 (ID·상태·링크)
     ├── TODO.md                다음 작업
     ├── RESEARCH_GUIDE.md      연구 설계 단계와 투자 판단 기준
@@ -58,7 +58,7 @@ L3 본격 연구   02_research/NN_rN/       P0 셋업 → P1 본 실험 → P2 r
 
 ## 재현
 
-시뮬레이션, 정책 학습·추론, 성능 측정은 로컬 Docker 안에서만 실행한다. 환경·명령·검산은 각 연구의 `02_reproducibility/README.md`(새 토픽은 `smoke/`)에, 실행 기록은 결과 옆 `run_meta.json`에 둔다. 조건은 [공통 규칙의 실행 환경](./CLAUDE.md#실행-환경)에 있다.
+시뮬레이션, 정책 학습·추론, 성능 측정은 로컬 Docker 안에서만 실행한다. 환경·명령·검산은 각 연구의 `02_reproducibility/README.md`(새 토픽은 `smoke/`)에, 실행 기록은 결과 옆 `run_meta.json`에 둔다. 조건은 [토픽·연구 규칙의 실행 환경](./02_research/CLAUDE.md#실행-환경)에, Host 설치 금지는 [공통 규칙](./CLAUDE.md#실행-환경)에 있다.
 
 ## 표기
 

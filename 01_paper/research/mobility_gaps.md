@@ -2,19 +2,31 @@
 
 짝 문서(분야 정리): [06_mobility.md](../synthesis/06_mobility.md)
 
-2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 옮긴 서술은 규칙 이전의 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 과거 후보 판정은 [종료·보류 결과](../../02_research/00_topics/RESULTS.md)를 따른다. `후속 연구 확인`과 `상태`는 `/goal-tree map`이나 `/blindspot`에서 이 신호를 다룰 때 채운다. 규칙은 [research/와 synthesis/의 역할](./README.md#research-vs-synthesis)에 있다.
+맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](./README.md#research-vs-synthesis) 4번에 있다.
 
-| 신호 | 옮겨 온 곳 | 후속 연구 확인 | 상태 |
+## 신호
+
+| 신호 | 출처 | 후속 연구 확인 | 상태 |
 |---|---|---|---|
-| [접촉을 유지하는 이동 조작의 단일 VLA 강화학습](#접촉을-유지하는-이동-조작의-단일-vla-강화학습) | 06_mobility.md | — | 미확인 |
-| [3D affordance와 whole-body 제어의 분리](#3d-affordance와-whole-body-제어의-분리) | 06_mobility.md | — | 미확인 |
-| [정책 교체와 접근 조건](#정책-교체와-접근-조건) | 06_mobility.md | — | 미확인 |
-| [GAP-THERMAL — 순간적으로 가능한 행동을 장시간 반복할 수 있는가?](#gap-thermal--순간적으로-가능한-행동을-장시간-반복할-수-있는가) | 06_mobility.md | — | 미확인 |
+
+## 옮긴 절 목록
+
+2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
+
+| 절 | 옮겨 온 곳 |
+|---|---|
+| [접촉을 유지하는 이동 조작의 단일 VLA 강화학습](#접촉을-유지하는-이동-조작의-단일-vla-강화학습) | 06_mobility.md |
+| [3D affordance와 whole-body 제어의 분리](#3d-affordance와-whole-body-제어의-분리) | 06_mobility.md |
+| [정책 교체와 접근 조건](#정책-교체와-접근-조건) | 06_mobility.md |
+| [GAP-THERMAL — 순간적으로 가능한 행동을 장시간 반복할 수 있는가?](#gap-thermal--순간적으로-가능한-행동을-장시간-반복할-수-있는가) | 06_mobility.md |
+| [Ψ₀–AMO–SONIC의 비교 경계 — 2026-11-16에서 남은 질문](#ψ₀amosonic의-비교-경계--2026-11-16에서-남은-질문) | 06_mobility.md |
 
 ## 06_mobility.md 열린 질문에서 옮긴 서술
 
 <a id="gap-mobile-contact-rl-2026"></a>
 ### 접촉을 유지하는 이동 조작의 단일 VLA 강화학습
+
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#mobility--접촉을-유지하는-이동-조작의-단일-vla-강화학습)로 옮겼다.
 
 **2026-11-09 / GAP-MOBILE-CONTACT-RL / 3순위 예비 탐색 / CURATION-HYPOTHESIS.** [선정 범위](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_RL_ADDITIONAL_GAPS_2026-11-09.md#robotics-reorientation), [근거 R17–R20](../work/sources/vla_rl_additional_gaps_2026-11-09.json). 기존 HANDOFF의 정지 후 정책 교체/도착점 재사용 질문을 재명명한 것이 아니다.
 
@@ -24,7 +36,7 @@
 
 **남은 탐색:** 고정된 low-level servo 위에서 하나의 학습 정책이 base·arm reference를 출력할 때, 학습된 공동 적응이 coordinated whole-body MPC/IK·행동 모방·residual RL보다 낫게 만드는 접촉 조건은 무엇인가? WholeBodyVLA 등 본문/부록의 contact-maintenance 비교까지 확인하지 못해, 이 질문의 신규성은 접촉 후보보다 더 불확실하다. 사전 학습된 policy의 action space 확장 자체가 큰 구현 과제다.
 
-비교는 task 성공과 함께 grasp/contact 유지, wrench, collision, joint-limit margin, base 이동 거리·소요 시간을 기록한다. Staged docking은 참고선이며 강한 기준선은 **base와 arm을 동시에 조정하는 고전 whole-body 제어**다. 정지 후 수행해도 충분한 task만 골라 통합 모델을 주장하지 않는다. 두 학습 정책을 한 이름으로 감싼 시스템은 사용자가 원하는 단일 행동 정책과 구별한다. 공개 mobile checkpoint/환경/실물 플랫폼은 아직 고정하지 않았으며, 석사 범위의 검증 부담이 커 우선 실행 후보로 올리지 않는다.
+비교는 task 성공과 함께 grasp/contact 유지, wrench, collision, joint-limit margin, base 이동 거리·소요 시간을 기록한다. Staged docking은 참고선이며 강한 기준선은 **base와 arm을 동시에 조정하는 고전 whole-body 제어**다. 정지 후 수행해도 충분한 task만 골라 통합 모델을 주장하지 않는다. 두 학습 정책을 한 이름으로 감싼 시스템은 사용자가 원하는 단일 행동 정책과 구별한다.
 
 ### 3D affordance와 whole-body 제어의 분리
 
@@ -44,11 +56,19 @@
 <a id="gap-thermal-2026"></a>
 ### GAP-THERMAL — 순간적으로 가능한 행동을 장시간 반복할 수 있는가?
 
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#mobility--gap-thermal--순간적으로-가능한-행동을-장시간-반복할-수-있는가)로 옮겼다.
+
 - 갱신: 2026-10-23. `CURATION-HYPOTHESIS`; locomotion·whole-body control·actuator/thermal engineering 질문. [확장 조사](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/BROAD_RESEARCH_GAP_SCOUT_2026-10-23.md).
 - **문제와 중요성:** 짧은 task 성공과 연속 운용의 능력은 다르다. Payload, ambient temperature, 이동/조작의 반복으로 열이 쌓이면 가능한 torque와 task schedule도 달라질 수 있다. 처리량과 회복 시간을 포함한 장시간 능력을 봐야 한다.
 - **이미 답한 범위:** [FALCON, L4DC 2026](https://proceedings.mlr.press/v331/zhang26a.html)은 force-adaptive humanoid loco-manipulation을 다룬다. 온도 기반 reward/input은 [thermal-aware quadruped policy](https://arxiv.org/abs/2603.01631), 성능/열 trade-off와 residual policy는 [후속 thermal residual policy](https://arxiv.org/html/2605.27046v3)에 이미 있다. 두 thermal 논문은 확인한 출처 기준 arXiv이며 acceptance를 확정하지 않는다. [Humanoids 2025 liquid-cooling leg](https://ieeexplore.ieee.org/abstract/document/11203109)처럼 hardware 설계도 직접 대안이다.
 - **남은 질문 — 연구자 해석:** 고정된 thermal model에서 배운 제한이 다른 payload·ambient·cooling 상태 및 이동/조작 전환에서도 충분한가? Task 하나의 속도를 낮추는 것보다 task sequence·rest·contact allocation을 바꾸는 것이 같은 열 한도에서 유효 처리량을 높이는 조건은 무엇인가? 일반적인 thermal-aware RL이라는 주장은 새롭지 않다.
 - **최소 검증:** 초기 온도·배터리·주변 온도·payload·냉각 대기·motor limits를 통제하고 온도·전류·joint command·contact를 같은 시간축에 남긴다. Torque derating, 고정 rest schedule, thermal-aware MPC/기존 RL, 제안된 scheduling을 같은 최대 온도·안전 한도에서 비교한다. 완료 task/hour, downtime, tracking/contact failure, 온도 추정 오차, 한도 초과를 기록한다. 더 느리게 움직인 효과를 제거하지 않고 endurance 향상으로만 보고하지 않는다.
-- **가치·반증·자원:** 운용 가치가 있지만 hardware 의존성이 가장 높다. 기존 derating/rest만으로 같은 처리량을 얻으면 새 학습의 필요성을 줄인다. 실제 thermal parameter와 장시간 telemetry 없이 simulator endurance를 실제 지속 시간으로 주장하지 않는다. 현재는 hardware/데이터 확보 전 문헌 보존 대상으로 둔다. GPU만으로 재개 가능한 주제가 아니다.
+- **가치·반증·자원:** 운용 가치가 있지만 hardware 의존성이 가장 높다. 기존 derating/rest만으로 같은 처리량을 얻으면 새 학습의 필요성을 줄인다. 실제 thermal parameter와 장시간 telemetry 없이 simulator endurance를 실제 지속 시간으로 주장하지 않는다.
 
 <a id="psi0-controller-boundary"></a>
+
+## synthesis 본문에서 옮긴 열린 질문
+
+### Ψ₀–AMO–SONIC의 비교 경계 — 2026-11-16에서 남은 질문
+
+Open question은 controller 변경이 상위 VLA 성능 개선처럼 보이는 조건이며, 동일 feasible command·시간 예산에서 tracking과 task success를 따로 측정해야 한다.

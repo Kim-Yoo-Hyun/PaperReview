@@ -88,4 +88,4 @@
 
 ## GPU 재실행 또는 이전 실험 전체 복원
 
-새 실험을 재개할 근거와 [환경 규칙](../../../../CLAUDE.md#실행-환경)을 먼저 확인한다. 정리 전 커밋을 별도 checkout으로 복원하면 Dockerfile·실행기·모든 부모 보관본·기존 명령이 함께 돌아온다. GPU·CUDA·EGL과 모델·자산 버전을 확인한 뒤 [당시 재현 문서](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/bc24120fb77d9cfe0be88da6b318ebc76a14938d/work/research_topics/instruction_revision/재현%20방법/README.md)의 해당 절을 따른다. 이미지나 가중치를 새로 설치하거나 물리 재생을 수행한 것으로 현재의 보관본 검산을 보고하지 않는다.
+새 실험을 재개할 근거와 [환경 규칙](../../../CLAUDE.md#실행-환경)을 먼저 확인한다. 정리 전 커밋을 별도 checkout으로 복원하면 Dockerfile·실행기·모든 부모 보관본·기존 명령이 함께 돌아온다. GPU·CUDA·EGL과 모델·자산 버전을 확인한 뒤 [당시 재현 문서](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/bc24120fb77d9cfe0be88da6b318ebc76a14938d/work/research_topics/instruction_revision/재현%20방법/README.md)의 해당 절을 따른다. 이미지나 가중치를 새로 설치하거나 물리 재생을 수행한 것으로 현재의 보관본 검산을 보고하지 않는다.

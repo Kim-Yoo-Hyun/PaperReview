@@ -23,6 +23,8 @@
 | [VLA 경량화와 실행 비용](./VLA_EFFICIENCY.md) | 모델 크기·추론·행동 실행·학습 비용을 어떻게 줄이고 무엇을 잃는가(32편). 실행 시간 방법(RTC·PaceVLA·Real-Time EXPO-FT)의 상세는 이 문서에 둔다. 2026-12-02 | [vla_efficiency](../research/vla_efficiency_gaps.md) |
 | [로보틱스 연구 동향](./ROBOTICS_TRENDS.md) | 2024~2026년 분야별 흐름과 최근 경쟁 연구. 2026-11-19 | [robotics_trends](../research/robotics_trends_gaps.md) |
 
+벤치마크의 실물 성능 상관 근거·포화 정도·실행 비용은 처음 필요할 때 `BENCHMARKS.md` 표 한 장으로 만들고, 목표 트리·블라인드 스팟·연구 P0에서 그 행을 링크한다([검증 단계 규칙](../../CLAUDE.md#검증-단계-시뮬레이션-우선-실물-로봇은-마지막)).
+
 비교표는 각 논문의 설정과 근거 수준을 따른다. 자동 생성된 읽기 목록의 순서와 근거는 [전체 등급](../research/READING_TIERS.csv)을 참조한다. 열린 질문은 각 문서에 한 줄로 두고 research/의 `<키워드>_gaps.md`에 링크한다. 규칙 이전에 쓴 열린 질문 절의 서술은 2026-12-05에 gap 문서로 원문 그대로 옮겼다. 과거 후보 판단은 [종료·보류 결과](../../02_research/00_topics/RESULTS.md)에 있다.
 
 <a id="공통-비교-규약과-질문-분류"></a>

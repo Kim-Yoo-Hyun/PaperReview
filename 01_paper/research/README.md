@@ -5,8 +5,8 @@
 | 묶음 | 파일 | 역할 |
 |---|---|---|
 | 연구 공백 | `goal_tree.md` | 목표 트리(Tier 1~3), 노드별 논문 매핑·상태·검증 단계. `/goal-tree init`이 만든다. |
-| | `<키워드>_gaps.md` | 키워드별 limitation·future work·열린 질문 신호와 후속 연구 확인 결과. 트랙별: [control](./control_gaps.md) · [learning](./learning_gaps.md) · [manipulation](./manipulation_gaps.md) · [vla](./vla_gaps.md) · [safety](./safety_gaps.md) · [mobility](./mobility_gaps.md) · [perception](./perception_gaps.md). 주제별: [vla_action_space](./vla_action_space_gaps.md) · [vla_efficiency](./vla_efficiency_gaps.md) · [robotics_trends](./robotics_trends_gaps.md). 새 키워드는 목표 트리·블라인드 스팟 작업에서 처음 필요할 때 만든다. |
-| | [blindspots/](./blindspots/LOG.md) | 블라인드 스팟 진단(`BS-XXX.md`)과 선별 기록(`LOG.md`). L2·L3에서 발견한 새 실패도 `LOG.md`에 후보로 올린다. |
+| | `<키워드>_gaps.md` | 키워드별 limitation·future work·열린 질문 신호 표와, 그 아래 규칙 이전 문서에서 옮긴 서술. 트랙별: [control](./control_gaps.md) · [learning](./learning_gaps.md) · [manipulation](./manipulation_gaps.md) · [vla](./vla_gaps.md) · [safety](./safety_gaps.md) · [mobility](./mobility_gaps.md) · [perception](./perception_gaps.md). 주제별: [vla_action_space](./vla_action_space_gaps.md) · [vla_efficiency](./vla_efficiency_gaps.md) · [robotics_trends](./robotics_trends_gaps.md). 새 키워드는 목표 트리·블라인드 스팟 작업에서 처음 필요할 때 만든다. |
+| | [blindspots/](./blindspots/LOG.md) | 블라인드 스팟 진단(`BS-XXX.md`)과 선별 기록(`LOG.md`) |
 | | `failure_codes.md` | 블라인드 스팟·토픽·실험 결과가 함께 쓰는 실패 코드 표 한 장. 첫 블라인드 스팟 진단에서 만든다. |
 | | [candidates.md](./candidates.md) | 탐색 중 찾은 미등록 논문. 블라인드 스팟의 핵심 근거가 될 때만 정식 등록한다. |
 | 검색 | [분야별 검색 지도](./SEARCH_MAP.md) | 공백 탐색·새로움 검증에 쓰는 동의어와 검색식 |
@@ -14,25 +14,26 @@
 | | [노트 공통 기준](#note-checks) | 표준 노트 다섯 개에서 원문으로 확인할 질문 |
 | 감사 | [SOURCE_AUDIT.md](./SOURCE_AUDIT.md) | 원장 1,252편의 원문 감사(생성물) |
 
-규칙 이전에 쓴 주제별 조사 네 편(OpenVLA 계보, 행동 공간, 경량화, 동향)과 트랙별 열린 질문은 2026-12-05에 나누었다. 계보·비교·동향은 [synthesis/의 주제별 조사](../synthesis/README.md#주제별-조사)에, 한계·후속 과제·공백 서술은 위 `<키워드>_gaps.md`에 원문 그대로 있다. 조사에서 나온 연구 후보의 투자 판정은 문헌이 아니므로 [종료·보류 결과](../../02_research/00_topics/RESULTS.md)에 둔다. 외부 목록 대비 등록 범위와 누락 논문 심사는 레지스트리 관리 기록이라 [레지스트리 변경](../work/update/REGISTRY.md) 옆에 있다.
+규칙 이전에 쓴 주제별 조사 네 편(OpenVLA 계보, 행동 공간, 경량화, 동향)과 트랙별 열린 질문은 2026-12-05에 나누었다. 계보·비교·동향은 [synthesis/의 주제별 조사](../synthesis/README.md#주제별-조사)에, 한계·후속 과제·공백 서술은 위 `<키워드>_gaps.md`에 원문 그대로 있다. 그 서술과 synthesis에 섞여 있던 과거 후보 판정·재개 조건·진행 기록·방법 제안은 같은 날 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 옮겼다. 외부 목록 대비 등록 범위와 누락 논문 심사는 레지스트리 관리 기록이라 [레지스트리 변경](../work/update/REGISTRY.md) 옆에 있다.
 
 <a id="research-vs-synthesis"></a>
 
 ## research/와 synthesis/의 역할 규칙
 
-| | [synthesis/](../synthesis/README.md) | research/ |
-|---|---|---|
-| 묻는 것 | 분야가 지금 어디까지 왔는가 | 아직 안 된 것은 무엇이고 왜 안 되는가 |
-| 다루는 것 | 분야별 누적 논문 정리, 방법 계보, 분야별 비교표, 대표 벤치마크와 성능 흐름, 현재 트렌드·동향 | gap·limitation·future work 수집, 목표 트리, 블라인드 스팟 진단, 미등록 후보 논문 |
-| 성격 | 분야 정리·동향 | 연구 후보를 찾기 위한 자료조사 |
-| 갱신 시점 | 논문을 정독하거나 분야 동향을 조사할 때 | 목표 트리를 만들거나 블라인드 스팟을 분석할 때 |
+| | [synthesis/](../synthesis/README.md) | research/ | [02_research/](../../02_research/README.md) |
+|---|---|---|---|
+| 묻는 것 | 분야가 지금 어디까지 왔는가 | 아직 안 된 것은 무엇이고 왜 안 되는가 | 무엇으로 고칠 수 있고 투자할 만한가 |
+| 다루는 것 | 분야별 누적 논문 정리, 방법 계보, 분야별 비교표, 대표 벤치마크와 성능 흐름, 현재 트렌드·동향 | gap·limitation·future work 수집과 해결 여부, 목표 트리, 블라인드 스팟 진단, 미등록 후보 논문 | 해결 아이디어, 토픽 카드·smoke test, 본격 연구, `go`/`park`/`kill` 판정(규칙 이전 판정은 [RESULTS](../../02_research/00_topics/RESULTS.md)) |
+| 성격 | 분야 정리·동향 | 연구 후보를 찾기 위한 자료조사 | 실험과 투자 판정 |
+| 갱신 시점 | 논문을 정독하거나 분야 동향을 조사할 때 | 목표 트리를 만들거나 블라인드 스팟을 분석할 때 | 토픽을 세우거나 실험 결과를 판정할 때 |
 
-1. research/에서는 연구 후보가 될 만한가를 판단한다. 논문 내용을 다시 요약하지 않고 노트와 synthesis/로 링크한다.
+1. research/에서는 공백이 실제로 있고 아직 해결되지 않았는지(신호 상태), 왜 실패하는지(블라인드 스팟)까지만 판단한다. 해결 아이디어와 투자 판정(HOLD·NO-GO·재개 조건·우선순위 포함)은 02_research/에 둔다. 논문 내용을 다시 요약하지 않고 노트와 synthesis/로 링크한다.
 2. 저자가 직접 적은 limitation과 future work는 블라인드 스팟 자체가 아니라 신호다. 후속 연구가 이미 해결했는지 먼저 확인하고, 해결되지 않았으면 `/blindspot`에서 원인을 진단한다.
 3. synthesis/에는 열린 질문을 한 줄로 적고, 자세한 gap은 research/의 `<키워드>_gaps.md`에 두어 서로 링크한다. 트랙 키워드는 synthesis 파일 이름(`04_vla.md` → `vla`)을, 새 키워드는 [검색 지도](./SEARCH_MAP.md)의 표현을 쓴다.
-4. `<키워드>_gaps.md`의 기준은 맨 위 표 한 장이다: 신호(조건 축·행동) | 출처(`[pr-XXXX]` 노트·원문 위치) | 후속 연구 확인(검색일·검색어·결과) | 상태(`미확인` / `해결됨 pr-XXXX` / `미해결` / `BS-XXX` / `보류(필요한 근거)`). 새 신호는 표에만 적는다. 표 아래 "옮긴 서술"은 규칙 이전 문서에서 원문 그대로 옮긴 근거다. 그 신호를 다룰 때 표의 확인·상태 칸을 채우고, 옮긴 서술은 고치지 않는다.
+4. `<키워드>_gaps.md`의 기준은 맨 위 "신호" 표 한 장이다: 신호(조건 축·행동) | 출처(`[pr-XXXX]` 노트·원문 위치) | 후속 연구 확인(검색일·검색어·결과) | 상태(`해결됨 pr-XXXX` / `미해결` / `BS-XXX` / `보류(필요한 근거)`). 신호 한 행에는 실패 하나만 적는다. 그 아래 "옮긴 절 목록"과 "옮긴 서술"은 규칙 이전 문서의 원문 보관본이다. `/goal-tree map`·`/blindspot`이 그 노드를 다룰 때 서술에서 신호를 뽑아 신호 표에 행을 추가하고(출처에 서술 앵커를 함께 적는다), 옮긴 서술은 고치지 않는다.
 5. 목표 트리(`goal_tree.md`), 블라인드 스팟(`blindspots/`), 미등록 후보 논문(`candidates.md`)은 각 스킬(`/goal-tree`, `/blindspot`)의 규칙을 따른다.
 6. diagnosed 블라인드 스팟은 [L2 토픽](../../02_research/CLAUDE.md#l2-토픽)으로 넘긴다. 연결 규칙은 [공통 규칙](../../CLAUDE.md#연구-3층-지도)에 있다.
+7. 읽기 등급(`READING_TIERS.csv`), [노트 공통 기준](#note-checks), 원문 감사(`SOURCE_AUDIT.md`)는 L1 판단이 아니라 레지스트리 보조 자료다. 논문 노트 약 2,800개가 이 위치를 링크하므로 research/에 두며, 고치는 방법은 [레지스트리 규칙](../CLAUDE.md#파일을-고치는-방법)을 따른다.
 
 <a id="note-checks"></a>
 

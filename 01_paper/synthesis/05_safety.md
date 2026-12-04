@@ -167,7 +167,7 @@ World-model policy ranking, 센서 결손 대비, 군중 예측 보정의 적용
 
 [General agents need world models](../2025/ICML/2025_ICML_General-agents-need-world-models/01_overview.md)의 정책에서 추출 가능한 예측 모델과 [WorldTest/AutumnBench](../2026/ICML/2026_ICML_Benchmarking-World-Model-Learning-with-Environment-Level-Q/01_overview.md)의 환경 질의는 dWorldEval의 정책 순위 평가와 목적이 다르다. 명시적 video architecture의 필요성, 예측 품질, task return, counterfactual 질의 능력을 한 결론으로 합치지 않는다.
 
-로봇에 옮길 때는 같은 관측 이력으로 구별할 수 없는 환경 쌍과 행동 선택에 필요한 질의를 먼저 정한다. WorldTest의 grid-world 결과를 로봇 안전/제어의 검증으로 승격하지 않는다. GAP-WM·SYSID의 기존 직접 충돌 및 HOLD는 유지한다.
+로봇에 옮길 때는 같은 관측 이력으로 구별할 수 없는 환경 쌍과 행동 선택에 필요한 질의를 먼저 정한다. WorldTest의 grid-world 결과를 로봇 안전/제어의 검증으로 승격하지 않는다.
 
 ## Open Questions
 

@@ -141,9 +141,10 @@ Cross-embodiment 비교에서는 base/arm action 단위·제어 주기·시연 �
 - [3D affordance와 whole-body 제어의 분리](../research/mobility_gaps.md#3d-affordance와-whole-body-제어의-분리)
 - [정책 교체와 접근 조건](../research/mobility_gaps.md#정책-교체와-접근-조건)
 - [GAP-THERMAL — 순간적으로 가능한 행동을 장시간 반복할 수 있는가?](../research/mobility_gaps.md#gap-thermal--순간적으로-가능한-행동을-장시간-반복할-수-있는가)
+- [Ψ₀–AMO–SONIC의 비교 경계 — 2026-11-16에서 남은 질문](../research/mobility_gaps.md#ψ₀amosonic의-비교-경계--2026-11-16에서-남은-질문)
 
 ## Ψ₀–AMO–SONIC의 비교 경계 — 2026-11-16
 
 [AMO](../2025/RSS/2025_RSS_AMO-Adaptive-Motion-Optimization-for-Hyper-Dexterous-Human/01_overview.md)의 OCR 기반 노트를 지정 본문으로 교정했다. Ψ₀ v1의 직접 하위 controller이며 adaptation/trajectory optimization과 RL lower policy를 구분한다. [SONIC](../2026/Science-Robotics/2026_Science-Robotics_SONIC-Supersizing-Motion-Tracking-for-Natural-Humanoid-Who/01_overview.md)은 공개 code/DOI를 보완했지만 과거 본문 전체를 이번에 다시 검토한 것은 아니다.
 
-[Ψ₀ 공개 repository](https://github.com/physical-superintelligence-lab/Psi0)의 후속 SONIC 모델은 논문 v1 AMO 결과와 같은 실행 조건이 아니다. Whole-body control token의 통합과 VLA backbone의 RL 공동 갱신을 구분한다. Open question은 controller 변경이 상위 VLA 성능 개선처럼 보이는 조건이며, 동일 feasible command·시간 예산에서 tracking과 task success를 따로 측정해야 한다. 새 효과를 입증하거나 기존 REFERENCE tier를 자동 승격한 것은 아니다.
+[Ψ₀ 공개 repository](https://github.com/physical-superintelligence-lab/Psi0)의 후속 SONIC 모델은 논문 v1 AMO 결과와 같은 실행 조건이 아니다. Whole-body control token의 통합과 VLA backbone의 RL 공동 갱신을 구분한다. 새 효과를 입증하거나 기존 REFERENCE tier를 자동 승격한 것은 아니다.

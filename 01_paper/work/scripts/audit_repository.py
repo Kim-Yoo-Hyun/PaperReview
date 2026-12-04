@@ -413,6 +413,8 @@ def audit_markdown_documents(errors: list[str]) -> dict[str, int]:
     boundary = workspace_root()
     paths = sorted(path for path in boundary.rglob("*.md") if ".git" not in path.parts)
     link_re = re.compile(r"(?<!\\)\[[^\]\n]*\]\(([^)\n]+)\)")
+    reference_use_re = re.compile(r"(?<!\\)\[[^\]\n]+\]\[([^\]\n]+)\]")
+    reference_definition_re = re.compile(r"^\s{0,3}\[([^\]\n]+)\]:\s*\S")
     checked = 0
     for path in paths:
         content = path.read_text(encoding="utf-8")
@@ -421,6 +423,8 @@ def audit_markdown_documents(errors: list[str]) -> dict[str, int]:
             errors.append(f"Markdown H1 missing: {relative}")
         fence = None
         table_columns = None
+        reference_definitions: set[str] = set()
+        reference_uses: list[tuple[int, str]] = []
         for number, line in enumerate(content.splitlines(), 1):
             marker = re.match(r"^\s{0,3}(`{3,}|~{3,})(.*)$", line)
             if marker:
@@ -441,7 +445,12 @@ def audit_markdown_documents(errors: list[str]) -> dict[str, int]:
                     errors.append(f"Markdown table column mismatch: {relative}:{number} ({columns} != {table_columns})")
             else:
                 table_columns = None
+            definition = reference_definition_re.match(line)
+            if definition:
+                reference_definitions.add(definition.group(1).strip().lower())
+                continue
             prose = re.sub(r"(`+).*?\1", "", line)
+            reference_uses.extend((number, label.strip().lower()) for label in reference_use_re.findall(prose))
             for raw_target in link_re.findall(prose):
                 target = raw_target.strip()
                 if target.startswith("<") and ">" in target:
@@ -462,6 +471,12 @@ def audit_markdown_documents(errors: list[str]) -> dict[str, int]:
                     errors.append(f"Markdown link target missing: {relative}:{number} -> {raw_target}")
         if fence:
             errors.append(f"Markdown code fence unclosed: {relative}")
+        # Paper notes quote formulas (k[1][2]) and numbered citations ([9][11]); check the
+        # reference-style links only in rule, synthesis, research and study documents.
+        note_folder = len(relative.parts) > 2 and relative.parts[0] == "01_paper" and re.fullmatch(r"\d{4}|\d{4}-\d{4}", relative.parts[1])
+        for number, label in ([] if note_folder else reference_uses):
+            if label not in reference_definitions and not label.isdigit():
+                errors.append(f"Markdown reference link undefined: {relative}:{number} -> [{label}]")
     return {"files": len(paths), "links": checked}
 
 
