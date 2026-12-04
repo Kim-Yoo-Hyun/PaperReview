@@ -32,4 +32,7 @@ runs/
 *.pdf
 
 # Frozen geometry dependency of the retained final drawer results.
-!/work/research_topics/instruction_revision/재현 방법/results/2026-11-26-drawer-camera-window/study.zip
+!/02_research/00_topics/t01/02_reproducibility/results/2026-11-26-drawer-camera-window/study.zip
+
+# Claude Code personal settings (mirror of .claude/settings.json for subdirectory launches)
+.claude/settings.local.json

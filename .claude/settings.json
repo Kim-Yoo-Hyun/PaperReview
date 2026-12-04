@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__arxiv__search_papers",
+      "mcp__arxiv__get_abstract",
+      "mcp__arxiv__download_paper",
+      "mcp__arxiv__list_papers",
+      "mcp__arxiv__read_paper",
+      "mcp__arxiv__get_paper_outline",
+      "mcp__arxiv__read_paper_section",
+      "mcp__arxiv__search_paper_text"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "arxiv",
+    "semantic-scholar"
+  ],
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=\"$(git rev-parse --show-toplevel 2>/dev/null)/.claude/hooks/host_install_guard.py\"; [ -f \"$f\" ] && python3 \"$f\" || true"
+          }
+        ]
+      }
+    ]
+  }
+}

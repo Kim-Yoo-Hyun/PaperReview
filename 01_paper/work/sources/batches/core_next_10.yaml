@@ -1,0 +1,3900 @@
+# 부록 A · 템플릿 4 | NEXT 30편 | 2026-12-04
+# PDF 쪽수는 지정한 판본의 표지부터 센다. HTML만 확인한 논문은 절 제목으로 위치를 적는다.
+- id: 2026-wang-liveness-ope
+  registry_id: pr-1198
+  title: Offline Policy Evaluation for Manipulation Policies via Discounted Liveness Formulation
+  authors:
+    - Hao Wang
+    - Joshua Bowden
+    - Colton Crosby
+    - Somil Bansal
+  affiliations:
+    - University of Southern California
+    - Stanford University
+  year: 2026
+  venue: RSS
+  links:
+    paper: https://www.roboticsproceedings.org/rss22/p154.html
+    project: https://github.com/haowwang/offline_policy_eval_manipulation
+    code: https://github.com/haowwang/offline_policy_eval_manipulation
+  tier: 2
+  one_line_summary: 이 연구는 희소한 성공 신호와 시간 초과로 잘린 조작 롤아웃에서 과제 진행도를 반영하는 가치 함수를 얻도록 오프라인 정책 평가를 할인 liveness 문제로 정식화한다.
+  key_contributions:
+    - 궤적에서 도달한 최소 목표 함수 값을 전파하는 할인 Bellman 연산자를 정의하고 상한 노름에서 수축 사상임을 증명했다.
+    - 성공 에피소드에서 먼저 구한 가치로 목표 함수를 부트스트랩해 시간 초과 에피소드의 비관적 값을 교정하고, 시뮬레이션 두 과제와 실물 천 접기에서 TD(0)·Monte Carlo 기준선과 비교했다.
+  method_tags:
+    - RL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - RGB
+    - 고유수용감각
+  data_source_tags:
+    - 혼합
+  openness:
+    code: 부분
+    weights: unknown
+    data: 부분
+  datasets_benchmarks:
+    - LIBERO-Spatial
+    - Robomimic Square
+    - Franka Panda 천 접기 원격조작 자료
+  limitations:
+    paper_reported: 부트스트랩에 쓰이는 상태 겹침을 신경망이 학습하므로 값이 과도하게 낙관적일 수 있고, 성능이 자료 구성에 크게 의존하며, 회복 행동이 없는 정책에서는 효과가 줄어든다.
+    subsequent_work: unknown
+  prior_work:
+    - unknown
+  verification: 부분확인
+  notes: 평가 대상은 LIBERO-Spatial의 π0 롤아웃, Robomimic Square의 diffusion policy 롤아웃, Meta Quest 3로 원격조작한 Franka Panda 천 접기 시연이다. 가치 함수 입력은 SigLIP2 영상 임베딩과 고유수용 상태이며 천 접기에서는 기준 카메라 영상만 쓴다. 시뮬레이션은 학습 200·시험 100 에피소드, 실물은 학습 150·시험 20 에피소드이고 결과는 PDF 6쪽 그림 3과 16쪽 표 IV에 있다. 방법 축의 RL은 희소 보상에서 가치를 갱신하는 정책 평가를 뜻하며 제어 정책은 새로 학습하지 않는다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://www.roboticsproceedings.org/rss22/p154.html
+      저자·소속 원문: https://www.roboticsproceedings.org/rss22/p154.pdf#page=1
+      방법·평가 원문: https://www.roboticsproceedings.org/rss22/p154.pdf
+    pdf_sha256: 79bf1d3e0f9105ecd6ec92c417301c46e68a34605f7e6ed1abef9b9e47e55b12
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 14
+      - 16
+    summary_source: https://www.roboticsproceedings.org/rss22/p154.pdf
+    openness:
+      code:
+        scope: Square 과제의 할인 도달 Bellman 손실과 기준선 학습 · loss_fn.py
+        source: https://raw.githubusercontent.com/haowwang/offline_policy_eval_manipulation/45bbad6756aea9ad69176e1c44f7da2dc99c249d/loss_fn.py
+        release_reference: https://github.com/haowwang/offline_policy_eval_manipulation/blob/45bbad6756aea9ad69176e1c44f7da2dc99c249d/README.md
+        access: 구현 파일 본문 확인
+      weights:
+        scope: 저자 저장소와 README에서 학습된 가치 함수 체크포인트를 찾지 못했다.
+        source: https://github.com/haowwang/offline_policy_eval_manipulation
+      data:
+        scope: Square 과제 정책 롤아웃의 학습용 임베딩 자료 · train_processed.pth (시험용 test_processed.pth 별도)
+        source: https://drive.google.com/file/d/1rl-WM2kd8odnsfzdPGUhvEKjvD2lujGj/view
+        release_reference: https://github.com/haowwang/offline_policy_eval_manipulation/blob/45bbad6756aea9ad69176e1c44f7da2dc99c249d/README.md
+        access: 저자 공유 파일의 개별 상세 화면과 파일명 확인
+    paper_reported_limitation:
+      source: https://www.roboticsproceedings.org/rss22/p154.pdf#page=9
+      location: PDF 9쪽
+  changed_from:
+    id: pr-1198
+    tier: NEXT
+    tags:
+      - offline-evaluation
+      - truncation-bias
+      - manipulation
+      - value-function
+    facets: {}
+    venue: RSS
+    links:
+      page: https://www.roboticsproceedings.org/rss22/p154.html
+    openness:
+      code: not_identified
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: not_identified
+        source: null
+        evidence: not_identified
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: existing manifest artifact status preserved
+- id: 2026-yu-ac2-vla
+  registry_id: pr-1199
+  title: 'AC2-VLA: Action-Context-Aware Adaptive Computation in Vision-Language-Action Models for Efficient Robotic Manipulation'
+  authors:
+    - Wenda Yu
+    - Tianshi Wang
+    - Fengling Li
+    - Jingjing Li
+    - Lei Zhu
+  affiliations:
+    - Tongji University
+    - University of Technology Sydney
+    - University of Electronic Science and Technology of China
+  year: 2026
+  venue: IJCAI
+  links:
+    paper: https://ijcai.org/proceedings/2026/228
+  tier: 2
+  one_line_summary: AC2-VLA는 직전 행동과 관측·지시로 만든 행동 맥락에 따라 VLA 추론의 특징 재사용, 시각 토큰 가지치기, 층 건너뛰기를 함께 결정해 계산량을 줄인다.
+  key_contributions:
+    - 직전 행동을 주된 신호로 쓰는 경량 라우터가 캐시 재사용·토큰 유지·층 실행 게이트를 한 번에 예측한다.
+    - 조밀한 정책을 교사로 두는 행동 유도 자기증류로 라우터만 학습했고, SIMPLER에서 CogACT 대비 FLOPs 29.4%와 1.79배 속도 향상을 보고했다.
+  method_tags:
+    - IL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - RGB
+    - 언어
+    - 기타
+  data_source_tags:
+    - 실제로봇
+  openness:
+    code: unknown
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - SIMPLER (Google Robot·WidowX)
+    - Open X-Embodiment Bridge 부분집합
+  limitations:
+    paper_reported: unknown
+    subsequent_work: unknown
+  prior_work:
+    - pr-0118
+  verification: 부분확인
+  notes: CogACT(Prismatic-7B VLM과 DiT-Base 행동 헤드)의 시각·언어 백본을 고정하고 라우터만 Bridge 부분집합에서 3,000단계 학습했다. 평가는 SIMPLER의 Google Robot 시각 일치·변형 집계와 WidowX 시각 일치 프로토콜이며 제어 주기는 각각 3 Hz와 5 Hz다. 성공률과 효율 비교는 PDF 5–6쪽 표 1–3, 구성 요소 제거 실험은 7쪽 표 4에 있다. 모달리티의 기타는 라우터가 받는 직전 행동이며 실물 로봇 실험은 없다.
+  vla:
+    backbone:
+      name: CogACT (Prismatic-7B VLM · DiT-Base 행동 헤드)
+      size: 7B (Prismatic VLM)
+    action_representation:
+      - 연속(diffusion·flow matching)
+    architecture: 단일 모델
+    training:
+      - 기타
+    evaluation:
+      sim_benchmarks:
+        - SIMPLER
+      real_robot_tasks: 0
+      scope: PDF 5–7쪽. 라우터는 조밀한 CogACT를 교사로 하는 행동 유도 자기증류로 학습했고 평가는 SIMPLER 시뮬레이션에 한정된다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://ijcai.org/proceedings/2026/228
+      저자·소속 원문: https://ijcai.org/proceedings/2026/0228.pdf#page=1
+      방법·평가 원문: https://ijcai.org/proceedings/2026/0228.pdf
+    pdf_sha256: 60cdc9d7154543fbb354089211d944609e1d69e4037aa7625c9aaf29996c7cda
+    method_evaluation_pages:
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+    summary_source: https://ijcai.org/proceedings/2026/0228.pdf
+    openness:
+      code:
+        scope: arXiv판 초록이 코드 위치로 밝힌 저장소 github.com/SunnyYWD/AC-2-VLA가 조회일에 존재하지 않는 주소(404)로 응답했다.
+        source: https://github.com/SunnyYWD/AC-2-VLA
+        access: 저장소 주소 응답 확인
+      weights:
+        scope: 게재본과 저자 공개 경로에서 이 실험에 대응하는 배포 파일을 특정하지 못했다.
+        source: https://ijcai.org/proceedings/2026/228
+      data:
+        scope: 게재본과 저자 공개 경로에서 이 실험에 대응하는 배포 파일을 특정하지 못했다.
+        source: https://ijcai.org/proceedings/2026/228
+    prior_work:
+      - registry_id: pr-0118
+        type: 비판
+        basis: VLA-Cache 같은 시간 재사용 방법이 시각 단서로만 계산량을 배분한다고 지적하고 행동 맥락 기반 통합 라우팅으로 대체해 효율 기준선으로 비교했다.
+        source: https://ijcai.org/proceedings/2026/0228.pdf#page=1
+  changed_from:
+    id: pr-1199
+    tier: NEXT
+    tags:
+      - VLA
+      - adaptive-computation
+      - latency
+      - action-context
+    facets: {}
+    venue: IJCAI
+    links:
+      page: https://ijcai.org/proceedings/2026/228
+      project: https://github.com/SunnyYWD/AC-2-VLA
+      code: https://github.com/SunnyYWD/AC-2-VLA
+    openness:
+      code: released
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: released
+        source: https://github.com/SunnyYWD/AC-2-VLA
+        evidence: manifest_link
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: existing manifest artifact status preserved
+- id: 2026-fei-wcm
+  registry_id: pr-1200
+  title: 'WCM: A World Critic Model for Vision-Language-Action Reinforcement Learning'
+  authors:
+    - Senyu Fei
+    - Xiaopeng Yu
+    - Siyin Wang
+    - Xianzhong Zhao
+    - Jingjing Gong
+    - Xipeng Qiu
+  affiliations:
+    - Tongji University
+    - Shanghai Innovation Institute
+    - Fudan University
+  year: 2026
+  venue: arXiv
+  links:
+    paper: https://arxiv.org/abs/2607.29613
+    project: https://sylvestf.github.io/wcm-homepage/
+    code: https://github.com/sylvestf/WCM
+  tier: 2
+  one_line_summary: WCM은 관측 이력에서 다음 잠재 상태 예측과 가치 추정을 함께 학습하는 비평가로 VLA 강화학습의 부분 관측 문제를 다룬다.
+  key_contributions:
+    - LeJEPA 구조의 관측 인코더·인과 트랜스포머·두 예측 헤드로 다음 잠재 상태와 반환값을 동시에 학습하고 SIGReg로 잠재 표현의 붕괴를 막는다.
+    - Flow-SDE·PPO·AWR·RECAP의 기존 비평가를 WCM으로 바꿔 네 시뮬레이션 벤치마크 149개 과제와 WidowX-250S 실물 일곱 과제에서 평가했다.
+  method_tags:
+    - RL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - RGB
+    - 언어
+    - 고유수용감각
+  data_source_tags:
+    - 혼합
+  openness:
+    code: 부분
+    weights: 부분
+    data: 부분
+  datasets_benchmarks:
+    - ManiSkill (RL4VLA 설정)
+    - MetaWorld
+    - CALVIN
+    - LIBERO-Plus
+    - WidowX-250S 실물 7과제
+  limitations:
+    paper_reported: unknown
+    subsequent_work: unknown
+  prior_work:
+    - pr-1171
+    - pr-0958
+  verification: 부분확인
+  notes: 시뮬레이션에서는 소수 시연 SFT로 초기화한 π0·π0.5·OpenVLA-OFT를 희소 0/1 보상의 온정책 RL로 미세조정한다. 실물은 WidowX-250S에서 3인칭·손목 카메라와 말단 자세·그리퍼 상태를 입력으로 10 Hz, 행동 묶음 5로 제어하며 과제당 원격조작 100궤적과 8회 반복 RL을 사용했다. 실패한 실물 롤아웃은 사람이 교정해 성공 궤적으로 바꾼다. 결과는 PDF 7쪽 표 1, 8쪽 표 2, 9쪽 표 3에 있다.
+  vla:
+    backbone:
+      name: π0 · π0.5 · OpenVLA-OFT
+      size: unknown
+    action_representation:
+      - 연속(diffusion·flow matching)
+      - 이산 토큰
+    architecture: 기타
+    training:
+      - SFT
+      - RL 파인튜닝
+    evaluation:
+      sim_benchmarks:
+        - ManiSkill
+        - MetaWorld
+        - CALVIN
+        - LIBERO-Plus
+      real_robot_tasks: 7
+      scope: PDF 6–9쪽, 16–19쪽. 논문은 OpenVLA-OFT를 자기회귀 모델로, π0 계열을 흐름 정합 모델로 분류한다. WCM은 정책이 아닌 비평가를 대체한다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://arxiv.org/abs/2607.29613
+      저자·소속 원문: https://arxiv.org/pdf/2607.29613v1#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2607.29613v1
+    pdf_sha256: 45366b3fcac97ce006dc4ec352651c74983ffae8e880da0c2e7840eb67c001e7
+    method_evaluation_pages:
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 16
+      - 19
+    summary_source: https://arxiv.org/pdf/2607.29613v1
+    openness:
+      code:
+        scope: 세계 예측 비평가 모델과 학습·평가 스크립트 · world_critic/model.py (README는 강화학습 코드를 순차 공개한다고 안내)
+        source: https://raw.githubusercontent.com/sylvestf/WCM/d028ebbff2cf0a761f5d12a4bdc7095c0acd5522/world_critic/model.py
+        release_reference: https://github.com/sylvestf/WCM/blob/d028ebbff2cf0a761f5d12a4bdc7095c0acd5522/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: 실물 집기·놓기 자료로 학습한 WCM 체크포인트 · best.pt
+        source: https://huggingface.co/Sylvest/pick-place-wcm-ckpt/resolve/9cbbda60ba72966cf3bf6c4684f28d31f28f66b9/best.pt
+        release_reference: https://huggingface.co/Sylvest/pick-place-wcm-ckpt
+        access: 파일 목록과 파일 첫 구간 확인
+      data:
+        scope: README가 실물 집기·놓기 자료로 안내한 181개 에피소드의 WCM 형식 LeRobot 자료 · data/chunk-000/file-000.parquet
+        source: https://huggingface.co/datasets/Sylvest/pick-place-wcm/resolve/0600e5a90f70a1695b14c0cfc5ad9feb04c3d413/data/chunk-000/file-000.parquet
+        release_reference: https://huggingface.co/datasets/Sylvest/pick-place-wcm
+        access: 파일 목록과 파일 첫 구간 확인
+    prior_work:
+      - registry_id: pr-1171
+        type: 확장
+        basis: πRL의 Flow-SDE로 π 계열 정책을 갱신하면서 단일 프레임 MLP 비평가를 WCM으로 바꿨다.
+        source: https://arxiv.org/pdf/2607.29613v1#page=16
+      - registry_id: pr-0958
+        type: 확장
+        basis: RLinf가 구현한 OpenVLA-OFT용 PPO를 사용하고 그 MLP 비평가를 WCM으로 바꿨다.
+        source: https://arxiv.org/pdf/2607.29613v1#page=16
+  changed_from:
+    id: pr-1200
+    tier: NEXT
+    tags:
+      - VLA
+      - reinforcement-learning
+      - critic
+      - world-model
+      - partial-observability
+    facets: {}
+    venue: arXiv
+    links:
+      page: https://arxiv.org/abs/2607.29613
+      project: https://github.com/sylvestf/WCM
+      code: https://github.com/sylvestf/WCM
+    openness:
+      code: released
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: released
+        source: https://raw.githubusercontent.com/sylvestf/WCM/d028ebbff2cf0a761f5d12a4bdc7095c0acd5522/world_critic/training.py
+        verified_on: '2026-11-20'
+        evidence: 해당 논문을 명시하는 저장소에서 구현 파일을 열어 확인했다. world_critic/training.py
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: existing manifest artifact status preserved
+- id: 2026-dong-real-time-expo-ft
+  registry_id: pr-1201
+  title: Reinforcement Learning for Real-Time Vision-Language-Action Policies
+  authors:
+    - Perry Dong
+    - Kuo-Han Hung
+    - Dorsa Sadigh
+    - Chelsea Finn
+  affiliations:
+    - Stanford University
+  year: 2026
+  venue: arXiv
+  links:
+    paper: https://arxiv.org/abs/2609.18207
+    project: https://pd-perry.github.io/real-time-expo-ft/
+    code: https://github.com/pd-perry/expo-ft
+  tier: 2
+  one_line_summary: Real-Time EXPO-FT는 큰 VLA가 지연된 관측으로 행동 묶음 후보를 비동기 생성하고 가벼운 편집 정책이 최신 관측으로 수정·선택하도록 강화학습으로 미세조정한다.
+  key_contributions:
+    - 지연 구간의 행동 접두를 조건으로 학습한 VLA와 최신 관측에 조건화된 편집 정책·행동 묶음 Q 함수를 함께 학습하고, 잡음 공간 비평가로 백업 후보를 걸러 계산을 줄였다.
+    - Kinetix 열 개 환경의 4단계 지연 조건에서 평균 96.2% 성공을 보고했고, 실물 동적 과제 네 개에서 온라인 로봇 자료 10분 이내로 평균 성공을 12.5/30에서 29/30으로 높였다.
+  method_tags:
+    - 하이브리드
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - RGB
+    - 언어
+    - 고유수용감각
+  data_source_tags:
+    - 혼합
+  openness:
+    code: 부분
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - Kinetix
+    - DROID 구성 실물 동적 조작 4과제
+  limitations:
+    paper_reported: 실험에서 사람이 환경을 초기화해 운영 부담이 있고, 과제마다 성공 판정기를 따로 설계해야 한다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-1094
+    - pr-1093
+    - pr-1002
+    - pr-0061
+  verification: 부분확인
+  notes: 실물은 단팔 DROID 구성에서 측면·손목 224×224 RGB 두 장과 말단 위치·자세를 받아 30 Hz 데카르트 속도 명령을 낸다. π0.5 추론 지연은 약 67 ms이며 세 과제에는 100 ms를 더해 지연 d=5, 동적 집기는 d=3으로 두었다. 과제당 30회 평가했고 결과는 PDF 8쪽 표 I과 13쪽 표 II에 있다. Kinetix 실험은 VLA가 아닌 상태 기반 흐름 정책을 기본 정책으로 쓴다. 언어 지시는 본문에 명시되지 않았고 공개 코드의 과제 설정에서 확인했다.
+  vla:
+    backbone:
+      name: π0.5
+      size: Gemma 2B 언어 백본 · 300M 행동 전문가 (LoRA)
+    action_representation:
+      - 연속(diffusion·flow matching)
+    architecture: 기타
+    training:
+      - SFT
+      - 기타
+    evaluation:
+      sim_benchmarks:
+        - Kinetix
+      real_robot_tasks: 4
+      scope: PDF 4–8쪽, 14–16쪽. VLA는 접두 조건 흐름 정합 BC로 갱신하고 편집 정책과 비평가는 강화학습으로 학습한다. Kinetix에는 VLA 대신 상태 기반 흐름 정책을 썼다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://arxiv.org/abs/2609.18207
+      저자·소속 원문: https://arxiv.org/pdf/2609.18207v1#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2609.18207v1
+    pdf_sha256: 6572e8f3568be6aca79f1a13819c3beb5f2613f5d7f33413e3892162b30533cd
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+    summary_source: https://arxiv.org/pdf/2609.18207v1
+    openness:
+      code:
+        scope: 실시간 편집 정책·행동 묶음 비평가 학습기 · expo_ft/agents/alg/realtime_expo_ft.py (과제 설정은 pick·dynamic_pick·light2만 확인)
+        source: https://raw.githubusercontent.com/pd-perry/expo-ft/88e9219cb307eef56fd9f36bf66a2d1f20a9570a/expo_ft/agents/alg/realtime_expo_ft.py
+        release_reference: https://github.com/pd-perry/expo-ft/blob/88e9219cb307eef56fd9f36bf66a2d1f20a9570a/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: 프로젝트 페이지와 저자 저장소에서 이 실험에 대응하는 체크포인트를 찾지 못했다.
+        source: https://pd-perry.github.io/real-time-expo-ft/
+      data:
+        scope: 프로젝트 페이지와 저자 저장소에서 이 실험의 시연·온라인 자료 배포 파일을 찾지 못했다.
+        source: https://pd-perry.github.io/real-time-expo-ft/
+    prior_work:
+      - registry_id: pr-1094
+        type: 확장
+        basis: 큰 VLA 기본 정책과 작은 편집 정책으로 구성된 EXPO-FT 위에 실시간 추론 지연을 다루는 비동기 생성과 동기 편집을 더했다.
+        source: https://arxiv.org/pdf/2609.18207v1#page=2
+      - registry_id: pr-1093
+        type: 확장
+        basis: EXPO의 편집 정책 목적과 가치 기반 후보 선택을 행동 묶음 단위로 사용한다.
+        source: https://arxiv.org/pdf/2609.18207v1#page=3
+      - registry_id: pr-1002
+        type: 비판
+        basis: 실시간 청킹은 지연 중 부드러운 실행을 제공하지만 학습 자료 분포를 넘어서는 개선 수단이 없다고 지적하고 Kinetix에서 비교했다.
+        source: https://arxiv.org/pdf/2609.18207v1#page=2
+      - registry_id: pr-0061
+        type: 확장
+        basis: π0.5를 기본 정책으로 두고 접두 조건 LoRA 미세조정 뒤 온라인 강화학습을 수행했다.
+        source: https://arxiv.org/pdf/2609.18207v1#page=14
+    paper_reported_limitation:
+      source: https://arxiv.org/pdf/2609.18207v1#page=9
+      location: PDF 9쪽
+  changed_from:
+    id: pr-1201
+    tier: NEXT
+    tags:
+      - VLA
+      - reinforcement-learning
+      - latency
+      - reactive-control
+    facets: {}
+    venue: arXiv
+    links:
+      page: https://arxiv.org/abs/2609.18207
+      project: https://pd-perry.github.io/real-time-expo-ft/
+      code: https://github.com/pd-perry/expo-ft
+    openness:
+      code: released
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: released
+        source: https://raw.githubusercontent.com/pd-perry/expo-ft/HEAD/eval_droid_policy.py
+        evidence: 저자 구현 파일 · eval_droid_policy.py
+        verified_on: '2026-11-20'
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: existing manifest artifact status preserved
+- id: 2026-kim-roboalign
+  registry_id: pr-1202
+  title: 'RoboAlign: Learning Test-Time Reasoning for Language-Action Alignment in Vision-Language-Action Models'
+  authors:
+    - Dongyoung Kim
+    - Sumin Park
+    - Woomin Song
+    - Seungku Kim
+    - Taeyoung Kim
+    - Huiwon Jang
+    - Jinwoo Shin
+    - Jaehyung Kim
+    - Younggyo Seo
+  affiliations:
+    - KAIST
+    - RLWRLD
+    - Yonsei University
+    - UC Berkeley
+  year: 2026
+  venue: arXiv
+  links:
+    paper: https://arxiv.org/abs/2603.21341
+  tier: 2
+  one_line_summary: RoboAlign은 MLLM이 추론 뒤 FAST 행동 토큰을 내도록 SFT한 다음 행동 토큰 정확도 보상의 GRPO로 추론을 정렬해 그 위에 만든 VLA의 성능을 높인다.
+  key_contributions:
+    - 체화 추론 VQA·추론 증류·FAST 토큰 예측을 섞은 SFT 뒤, 정답 토큰과의 접두 일치율과 형식 보상으로 GRPO를 적용하는 2단계 학습을 제시했다.
+    - 고정한 MLLM 위에 확산 행동 헤드를 새로 학습해 LIBERO·CALVIN·실물 환경에서 SFT만 한 모델보다 각각 17.5%·18.9%·106.6%의 상대 향상을 보고했다.
+  method_tags:
+    - IL
+    - RL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - RGB
+    - 언어
+  data_source_tags:
+    - 혼합
+  openness:
+    code: unknown
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - BridgeData V2
+    - LIBERO
+    - CALVIN ABC→D
+    - Franka Research 3 실물 4과제
+    - MMStar·RoboSpatial·Where2Place·BLINK·Robot-R1 Bench
+  limitations:
+    paper_reported: unknown
+    subsequent_work: unknown
+  prior_work:
+    - pr-0749
+    - pr-0917
+  verification: 부분확인
+  notes: 주 백본은 Qwen2.5-VL-7B-Instruct이며 SFT 2.28M 샘플 뒤 BridgeV2 12.8K 샘플로 GRPO를 수행했다. VLA는 GR00T N1.5 코드 기반으로 MLLM 18번째 층 은닉 상태를 받는 확산 행동 전문가를 벤치마크별로 새로 학습하고 MLLM은 고정했다. 실물은 Franka Research 3의 집어 옮기기 네 과제로 과제당 시연 60개, 평가 96회이며 결과는 PDF 6쪽 표 2–3과 7쪽 표 4에 있다. 배포 시 고유수용 상태 입력 여부는 본문에 명시되지 않았다.
+  vla:
+    backbone:
+      name: Qwen2.5-VL-7B-Instruct (추가 실험 Qwen3-VL-8B-Instruct)
+      size: 7B (주 실험)
+    action_representation:
+      - 연속(diffusion·flow matching)
+    architecture: 기타
+    training:
+      - SFT
+      - RL 파인튜닝
+      - co-training(웹데이터 병행)
+    evaluation:
+      sim_benchmarks:
+        - LIBERO
+        - CALVIN ABC→D
+      real_robot_tasks: 4
+      scope: PDF 3–7쪽, 13쪽. RL은 MLLM 백본의 FAST 토큰 예측에 적용하고 배포 행동은 고정 백본 위 확산 헤드가 낸다. SFT 혼합에는 LLaVA-OneVision 등 일반 VQA 자료가 들어간다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://arxiv.org/abs/2603.21341
+      저자·소속 원문: https://arxiv.org/pdf/2603.21341v1#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2603.21341v1
+    pdf_sha256: ccd58d6cc635122a0e20aa5a9c7efa2c91a79497e445d840256e80b489183188
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 13
+    summary_source: https://arxiv.org/pdf/2603.21341v1
+    openness:
+      code:
+        scope: arXiv 원문·초록 페이지와 Hugging Face 논문 연결 정보에서 저자 코드 저장소를 찾지 못했다.
+        source: https://arxiv.org/abs/2603.21341
+      weights:
+        scope: arXiv 원문과 Hugging Face 논문 연결 정보에서 학습된 MLLM·VLA 체크포인트를 찾지 못했다.
+        source: https://arxiv.org/abs/2603.21341
+      data:
+        scope: arXiv 원문과 Hugging Face 논문 연결 정보에서 RoboAlign VQA·추론 자료나 실물 시연 배포를 찾지 못했다.
+        source: https://arxiv.org/abs/2603.21341
+    prior_work:
+      - registry_id: pr-0749
+        type: 결합
+        basis: FAST 토큰화로 저수준 행동을 MLLM 어휘에 넣고 그 예측 정확도를 강화학습 보상으로 쓴다.
+        source: https://arxiv.org/pdf/2603.21341v1#page=3
+      - registry_id: pr-0917
+        type: 결합
+        basis: GR00T N1.5 학습 틀을 VLA 변환 파이프라인으로 써서 고정 MLLM 위에 확산 행동 헤드를 학습한다.
+        source: https://arxiv.org/pdf/2603.21341v1#page=5
+  changed_from:
+    id: pr-1202
+    tier: NEXT
+    tags:
+      - VLA
+      - reinforcement-learning
+      - action-alignment
+      - reasoning
+    facets: {}
+    venue: arXiv
+    links:
+      page: https://arxiv.org/abs/2603.21341
+    openness:
+      code: not_identified
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: not_identified
+        source: null
+        evidence: not_identified
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: existing manifest artifact status preserved
+- id: 2025-xu-stare-vla
+  registry_id: pr-1203
+  title: 'STARE-VLA: Progressive Stage-Aware Reinforcement for Fine-Tuning Vision-Language-Action Models'
+  authors:
+    - Feng Xu
+    - Guangyao Zhai
+    - Xin Kong
+    - Tingzhong Fu
+    - Daniel F.N. Gordon
+    - Xueli An
+    - Benjamin Busam
+  affiliations:
+    - Technical University of Munich
+    - Imperial College London
+    - Munich Research Center, Huawei Technologies
+  year: 2025
+  venue: arXiv
+  links:
+    paper: https://arxiv.org/abs/2512.05107
+    project: https://sites.google.com/view/stare-vla
+  tier: 2
+  one_line_summary: StARe-VLA는 조작 궤적을 접근·파지·운반·배치 같은 단계로 나누고 단계별 비용과 보상을 주어 VLA의 선호 최적화와 PPO 미세조정을 돕는다.
+  key_contributions:
+    - 말단 장치의 위치·자세 임계값으로 단계 경계를 정하는 규칙 기반 StARe 모듈이 단계 비용과 잠재 기반 성형 보상을 계산한다.
+    - 단계별 선호 정렬 StA-TPO와 단계 보상 StA-PPO를 SFT 뒤에 잇는 IPI 파이프라인으로 SimplerEnv WidowX 98.0%, ManiSkill3 96.4%의 평균 성공을 보고했다.
+  method_tags:
+    - IL
+    - RL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - RGB
+    - 언어
+  data_source_tags:
+    - 시뮬
+  openness:
+    code: unknown
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - SimplerEnv WidowX 4과제
+    - ManiSkill3 Franka 4과제
+  limitations:
+    paper_reported: unknown
+    subsequent_work: unknown
+  prior_work:
+    - pr-0956
+    - pr-1171
+  verification: 부분확인
+  notes: OpenVLA-7B와 π0.5 base를 SFT 100K단계, 선호 최적화 50K단계, PPO 600K 환경 단계로 미세조정했다. ManiSkill3 시연은 MPLib 운동 계획기로 과제당 100개를 만들고 선호 쌍은 과제당 50개를 썼다. 단계 비용과 보상은 시뮬레이터의 말단·물체 위치로 계산하며 평가는 방법·설정당 300 에피소드다. 결과는 PDF 11쪽 표 1과 12쪽 표 2에 있고 실물 실험은 없다.
+  vla:
+    backbone:
+      name: OpenVLA-7B · π0.5 base
+      size: 7B (OpenVLA)
+    action_representation:
+      - 이산 토큰
+      - 연속(diffusion·flow matching)
+    architecture: 단일 모델
+    training:
+      - SFT
+      - RL 파인튜닝
+      - 기타
+    evaluation:
+      sim_benchmarks:
+        - SimplerEnv
+        - ManiSkill3
+      real_robot_tasks: 0
+      scope: PDF 8–13쪽, 18–20쪽. 기타는 단계 비용을 더한 DPO형 궤적 선호 최적화(StA-TPO)다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://arxiv.org/abs/2512.05107
+      저자·소속 원문: https://arxiv.org/pdf/2512.05107v2#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2512.05107v2
+    pdf_sha256: b76fbbd8a943ab679df56bd42bd538da6c6725bd19ac231fbdce89e114ff3da3
+    method_evaluation_pages:
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 18
+      - 19
+      - 20
+    summary_source: https://arxiv.org/pdf/2512.05107v2
+    openness:
+      code:
+        scope: 등록된 프로젝트 사이트는 과제별 성공·실패 영상만 제공하며 코드 링크를 찾지 못했다.
+        source: https://sites.google.com/view/stare-vla
+      weights:
+        scope: 프로젝트 사이트와 arXiv 원문에서 미세조정 체크포인트 배포를 찾지 못했다.
+        source: https://sites.google.com/view/stare-vla
+      data:
+        scope: 프로젝트 사이트와 arXiv 원문에서 시연·선호 쌍 자료 배포를 찾지 못했다.
+        source: https://sites.google.com/view/stare-vla
+    prior_work:
+      - registry_id: pr-0956
+        type: 비판
+        basis: RL4VLA를 포함한 기존 VLA 강화학습 미세조정이 궤적 단위로 최적화해 희소 보상과 거친 신용 할당 문제가 있다고 지적하고 같은 백본의 기준선으로 비교했다.
+        source: https://arxiv.org/pdf/2512.05107v2#page=4
+      - registry_id: pr-1171
+        type: 비판
+        basis: πRL을 궤적 단위 온라인 강화학습 미세조정으로 묶어 지적하고 π0.5 기반 기준선으로 비교했다.
+        source: https://arxiv.org/pdf/2512.05107v2#page=4
+  changed_from:
+    id: pr-1203
+    tier: NEXT
+    tags:
+      - VLA
+      - reinforcement-learning
+      - credit-assignment
+      - reward-shaping
+    facets: {}
+    venue: arXiv
+    links:
+      page: https://arxiv.org/abs/2512.05107
+      project: https://sites.google.com/view/stare-vla
+    openness:
+      code: not_identified
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: not_identified
+        source: https://sites.google.com/view/stare-vla
+        evidence: manifest_link
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: existing manifest artifact status preserved
+    authors:
+      - Feng Xu
+      - Guangyao Zhai
+      - Xin Kong
+      - Tingzhong Fu
+      - Daniel F. N. Gordon
+      - Xueli An
+      - Benjamin Busam
+- id: 2026-hoque-egodex
+  registry_id: pr-1205
+  title: 'EgoDex: Learning Dexterous Manipulation from Large-Scale Egocentric Video'
+  authors:
+    - Ryan Hoque
+    - Peide Huang
+    - David J. Yoon
+    - Mouli Sivapurapu
+    - Jian Zhang
+  affiliations:
+    - Apple
+  year: 2026
+  venue: ICLR
+  links:
+    paper: https://proceedings.iclr.cc/paper_files/paper/2026/hash/07fcc6e2b89439d3ee5ab60939aaa6a0-Abstract-Conference.html
+    project: https://github.com/apple-aiml-research/ml-egodex
+    code: https://github.com/apple-aiml-research/ml-egodex
+  tier: 2
+  one_line_summary: EgoDex는 Apple Vision Pro로 수집한 829시간의 1인칭 영상과 손·상체 3D 자세로 손재주 조작 학습용 자료와 손 궤적 예측 벤치마크를 제공한다.
+  key_contributions:
+    - 194개 탁상 과제의 338,000개 시연에 30 Hz 1080p 영상, 카메라 내·외부 파라미터, 손가락 관절을 포함한 상체 자세, 언어 주석을 함께 기록했다.
+    - 손목·손끝 궤적 예측과 목표 영상 조건 역동역학 벤치마크를 정의하고 best-of-K 거리로 BC·DDPM·흐름 정합 정책 14개를 비교했다.
+  method_tags:
+    - IL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 기타
+  modality_tags:
+    - RGB
+    - 언어
+    - 고유수용감각
+  data_source_tags:
+    - 인간영상
+  openness:
+    code: 부분
+    weights: unknown
+    data: Y
+  datasets_benchmarks:
+    - EgoDex
+  limitations:
+    paper_reported: 장면과 배경 다양성이 탁상 환경으로 제한되고, 자세 주석 자체가 모델 예측이어서 심한 가림이나 빠른 동작에서 부정확할 수 있다.
+    subsequent_work: unknown
+  prior_work:
+    - unknown
+  verification: 부분확인
+  notes: 로봇 실험은 없으며 정책은 사람 양손의 손목 위치·6D 방향과 손끝 위치로 이루어진 48차원 행동 묶음을 예측한다. 입력은 현재 1인칭 영상, 논문이 고유수용 관측으로 부르는 골격 자세, CLIP으로 인코딩한 언어 설명이며 기체 축의 기타는 사람 손을 뜻한다. 각 모델은 8개 A100에서 50,000단계 학습했고 과제별 1% 고정 시험 집합으로 평가했으며 결과는 PDF 8쪽 표 2와 9쪽 표 4에 있다. 자료 공개와 벤치마크가 중심인 논문이다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://proceedings.iclr.cc/paper_files/paper/2026/hash/07fcc6e2b89439d3ee5ab60939aaa6a0-Abstract-Conference.html
+      저자·소속 원문: https://proceedings.iclr.cc/paper_files/paper/2026/file/07fcc6e2b89439d3ee5ab60939aaa6a0-Paper-Conference.pdf#page=1
+      방법·평가 원문: https://proceedings.iclr.cc/paper_files/paper/2026/file/07fcc6e2b89439d3ee5ab60939aaa6a0-Paper-Conference.pdf
+    pdf_sha256: 82b6bc252813862f79743d9afd07fb9a9bf36dd03fb2804c362400ccebcab2a8
+    method_evaluation_pages:
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 19
+      - 20
+    summary_source: https://proceedings.iclr.cc/paper_files/paper/2026/file/07fcc6e2b89439d3ee5ab60939aaa6a0-Paper-Conference.pdf
+    openness:
+      code:
+        scope: 자료 적재·시각화와 best-of-K 거리 계산 예제 · compute_metrics.py (대규모 학습 코드는 제공하지 않는다고 README가 밝힘)
+        source: https://raw.githubusercontent.com/apple-aiml-research/ml-egodex/718d9ebd8ec17187f72a74a08c66deea80178cb6/compute_metrics.py
+        release_reference: https://github.com/apple-aiml-research/ml-egodex/blob/718d9ebd8ec17187f72a74a08c66deea80178cb6/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: 저자 저장소와 README에서 학습한 궤적 예측 모델의 체크포인트를 찾지 못했다.
+        source: https://github.com/apple-aiml-research/ml-egodex
+      data:
+        scope: 학습 집합 다섯 부분, 시험 집합, 추가 자료의 1인칭 영상·HDF5 자세 파일 · test.zip
+        source: https://ml-site.cdn-apple.com/datasets/egodex/test.zip
+        release_reference: https://github.com/apple-aiml-research/ml-egodex/blob/718d9ebd8ec17187f72a74a08c66deea80178cb6/README.md
+        access: 배포 주소 응답 헤더와 README 파일 목록 확인
+    paper_reported_limitation:
+      source: https://proceedings.iclr.cc/paper_files/paper/2026/file/07fcc6e2b89439d3ee5ab60939aaa6a0-Paper-Conference.pdf#page=10
+      location: PDF 10쪽
+  changed_from:
+    id: pr-1205
+    tier: NEXT
+    tags:
+      - robot-data
+      - human-video
+      - dexterous-manipulation
+      - Benchmark
+    facets: {}
+    venue: ICLR
+    links:
+      page: https://arxiv.org/abs/2505.11709
+      project: https://github.com/apple-aiml-research/ml-egodex
+      code: https://github.com/apple-aiml-research/ml-egodex
+    openness:
+      code: released
+      weights: not_recorded
+      data: released
+    artifact_profiles:
+      code:
+        status: released
+        source: https://raw.githubusercontent.com/apple-aiml-research/ml-egodex/HEAD/compute_metrics.py
+        evidence: 저자 구현 파일 · compute_metrics.py
+        verified_on: '2026-11-20'
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: released
+        source: https://ml-site.cdn-apple.com/datasets/egodex/part1.zip
+        verified_on: '2026-11-20'
+        evidence: Apple이 배포하는 EgoDex 훈련 자료 첫 부분.
+- id: 2026-zhao-humanoid-everyday
+  registry_id: pr-1206
+  title: 'Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation'
+  authors:
+    - Zhenyu Zhao
+    - Hongyi Jing
+    - Xiawei Liu
+    - Jiageng Mao
+    - Abha Jha
+    - Hanwen Yang
+    - Rong Xue
+    - Sergey Zakharov
+    - Vitor Guizilini
+    - Yue Wang
+  affiliations:
+    - University of Southern California
+    - Toyota Research Institute
+  year: 2026
+  venue: ICRA
+  links:
+    paper: https://arxiv.org/abs/2510.08807
+    project: https://humanoideveryday.github.io/
+    code: https://github.com/physical-superintelligence-lab/Humanoid-Everyday
+  tier: 2
+  one_line_summary: Humanoid Everyday는 Unitree G1·H1 휴머노이드 원격조작으로 260개 과제 10.3k 궤적의 다중 감각 조작 자료를 모으고 기존 모방학습 정책을 실물에서 비교한다.
+  key_contributions:
+    - Unitree 원격조작 코드를 다중 프로세스·비동기 입출력 구조로 바꿔 30 Hz에서 RGB·깊이·LiDAR·촉각·IMU·관절 자세·행동과 언어 주석을 동기화해 기록했다.
+    - 일곱 범주 대표 과제에서 DP·DP3·ACT·OpenVLA·π0-FAST·π0.5·GR00T N1.5를 각 10회 실물 평가하고, 이 자료로 먼저 미세조정하면 VLA 성능이 높아지는지 확인했다.
+  method_tags:
+    - IL
+  task_tags:
+    - 조작
+    - 모바일매니퓰레이션
+  embodiment_tags:
+    - 휴머노이드
+  modality_tags:
+    - RGB
+    - depth
+    - 언어
+    - 고유수용감각
+  data_source_tags:
+    - 실제로봇
+  openness:
+    code: 부분
+    weights: unknown
+    data: 부분
+  datasets_benchmarks:
+    - Humanoid Everyday
+  limitations:
+    paper_reported: 기존 모방학습 정책 구조만 평가했고, 클라우드 평가 시스템은 장면 자동 초기화를 아직 지원하지 않는다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-1025
+    - pr-0913
+  verification: 부분확인
+  notes: G1은 29자유도와 촉각 센서가 있는 Dex3-1 세 손가락 손, H1은 27자유도와 INSPIRE 손을 쓰며 둘 다 RealSense RGB-D와 Livox LiDAR를 장착했다. 운영자는 Apple Vision Pro로 손목·손가락을 추적하고 역기구학과 dex-retargeting으로 상체를 원격조작한다. 평가는 일곱 과제에서 정책마다 10회 시행했고 정책 행동 공간은 28자유도이며 결과는 PDF 6쪽 표 II에 있다. 기존 정책을 평가하는 자료·벤치마크 논문이며 정책 입력에 LiDAR·촉각을 쓴다는 기술은 없다.
+  vla:
+    backbone:
+      name: OpenVLA · π0-FAST · π0.5 · GR00T N1.5 등 평가 모델
+      size: unknown
+    action_representation:
+      - 이산 토큰
+      - 연속(diffusion·flow matching)
+    architecture: 기타
+    training:
+      - SFT
+    evaluation:
+      sim_benchmarks:
+        - unknown
+      real_robot_tasks: 7
+      scope: PDF 6–7쪽. 전체 자료로 미세조정한 뒤 범주별 자료로 다시 미세조정했고 DP·DP3·ACT와 함께 비교했다.
+  humanoid:
+    control_scope:
+      - 상체 조작
+      - 손 정밀조작
+    training:
+      - 텔레오퍼레이션 모방
+    hardware:
+      - Unitree G1 (Dex3-1 손)
+      - Unitree H1 (INSPIRE 손)
+    hand_type:
+      - 다지 손
+    sim_to_real: N
+    scope: PDF 4쪽 기체·원격조작, 6쪽 실물 정책 평가. 걷기를 포함한 과제의 하체 제어 방식은 본문에 기술되지 않았다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://api.crossref.org/works/10.1109/icra57385.2026.11696267
+      저자·소속 원문: https://arxiv.org/pdf/2510.08807v3#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2510.08807v3
+    pdf_sha256: 831ca6eada80353438665e9c697b65ad91f2ddf457ae794196a8d1a668d17b6a
+    method_evaluation_pages:
+      - 4
+      - 5
+      - 6
+      - 7
+    summary_source: https://arxiv.org/pdf/2510.08807v3
+    openness:
+      code:
+        scope: 다중 프로세스 원격조작·자료 수집 파이프라인 · teleop/master.py (자료 적재기는 별도 저장소, 정책 학습 코드와 클라우드 평가는 미확인)
+        source: https://raw.githubusercontent.com/physical-superintelligence-lab/Humanoid-Teleop/28d38d6cd3be8995e7e91f34ababa99234f49d5a/teleop/master.py
+        release_reference: https://github.com/physical-superintelligence-lab/Humanoid-Teleop/blob/28d38d6cd3be8995e7e91f34ababa99234f49d5a/README.md
+        access: 파일 목록과 구현 파일 응답 확인
+      weights:
+        scope: 프로젝트 페이지와 저자 저장소에서 평가 정책의 체크포인트를 찾지 못했다. 클라우드 평가 페이지는 준비 중으로 표시된다.
+        source: https://humanoideveryday.github.io/
+      data:
+        scope: LeRobot 형식 전체 판본의 에피소드 파일 · data/chunk-000/episode_000000.parquet (8,949 에피소드·246 과제로 논문 수치와 차이)
+        source: https://huggingface.co/datasets/USC-PSI-Lab/humanoid-everyday/resolve/71f6210e91c2a7e8b8e4d47db0147444a1a0640e/data/chunk-000/episode_000000.parquet
+        release_reference: https://github.com/physical-superintelligence-lab/Humanoid-Everyday/blob/7c427fdb01a919dfd1b0697353e41b689a0f7e26/README.md
+        access: 파일 목록과 meta/info.json 확인
+    prior_work:
+      - registry_id: pr-1025
+        type: 비판
+        basis: AutoEval 같은 정책 업로드형 실물 평가가 로봇팔 플랫폼에 한정된다고 지적하고 휴머노이드용 클라우드 평가 플랫폼을 제시했다.
+        source: https://arxiv.org/pdf/2510.08807v3#page=3
+      - registry_id: pr-0913
+        type: 비판
+        basis: AgiBot World를 바퀴 기반이며 대부분 그리퍼를 쓰는 자료로 분류하고 기존 휴머노이드 자료의 과제·환경·전신 기능 한계를 지적했다.
+        source: https://arxiv.org/pdf/2510.08807v3#page=3
+    paper_reported_limitation:
+      source: https://arxiv.org/pdf/2510.08807v3#page=7
+      location: PDF 7쪽
+  changed_from:
+    id: pr-1206
+    tier: NEXT
+    tags:
+      - robot-data
+      - humanoid
+      - loco-manipulation
+      - multimodal
+      - Benchmark
+    facets: {}
+    venue: ICRA
+    links:
+      page: https://arxiv.org/abs/2510.08807
+      project: https://humanoideveryday.github.io/
+      code: https://github.com/physical-superintelligence-lab/Humanoid-Everyday
+    openness:
+      code: released
+      weights: not_recorded
+      data: released
+    artifact_profiles:
+      code:
+        status: released
+        source: https://github.com/physical-superintelligence-lab/Humanoid-Everyday
+        evidence: manifest_link
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: released
+        source: https://huggingface.co/api/datasets/USC-GVL/humanoid-everyday
+        evidence: 배포 파일 목록에서 확인한 범위 · meta/tasks.jsonl
+        verified_on: '2026-11-20'
+- id: 2024-wen-foundationpose
+  registry_id: pr-1207
+  title: 'FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects'
+  authors:
+    - Bowen Wen
+    - Wei Yang
+    - Jan Kautz
+    - Stan Birchfield
+  affiliations:
+    - NVIDIA
+  year: 2024
+  venue: CVPR
+  links:
+    paper: https://openaccess.thecvf.com/content/CVPR2024/html/Wen_FoundationPose_Unified_6D_Pose_Estimation_and_Tracking_of_Novel_Objects_CVPR_2024_paper.html
+    project: https://nvlabs.github.io/FoundationPose/
+    code: https://github.com/NVlabs/FoundationPose
+  tier: 2
+  one_line_summary: FoundationPose는 CAD 모델이나 소수의 참조 영상만 주어진 새 물체에 대해 미세조정 없이 RGB-D 영상에서 6D 자세를 추정하고 추적한다.
+  key_contributions:
+    - CAD 모델이 없을 때는 참조 영상으로 물체 중심 신경장을 학습해 렌더링하고, 두 설정에서 같은 자세 정제·순위 네트워크를 사용한다.
+    - Objaverse·GSO 자산에 LLM이 만든 문구와 확산 모델로 텍스처를 증강한 합성 자료로만 학습하고, 5개 공개 데이터셋에서 두 설정의 자세 추정·추적 4개 과제를 평가했다.
+  method_tags:
+    - unknown
+  task_tags:
+    - unknown
+  embodiment_tags:
+    - unknown
+  modality_tags:
+    - RGB
+    - depth
+  data_source_tags:
+    - 합성
+  openness:
+    code: 부분
+    weights: 부분
+    data: 부분
+  datasets_benchmarks:
+    - LINEMOD
+    - Occluded-LINEMOD
+    - YCB-Video
+    - T-LESS
+    - YCBInEOAT
+    - Objaverse-LVIS·GSO 합성 학습 자료
+  limitations:
+    paper_reported: 외부 2D 검출에 의존하며 검출 오류·누락이 자세 추정의 병목이 된다. 무늬 없는 물체·심한 가림·약한 윤곽 단서가 겹치면 방향 추정에 실패한다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-0495
+    - pr-0511
+  verification: 부분확인
+  notes: 입력은 RGB-D 영상과 Mask R-CNN·CNOS의 2D 검출이며, 물체 정보로 CAD 모델 또는 약 16장의 참조 영상을 받는다(PDF 2·5쪽). 정제·순위 네트워크는 Isaac Sim에서 Objaverse-LVIS·GSO 자산으로 렌더링한 합성 자료로만 학습하고, 신경장은 시험 시 물체마다 참조 영상에 맞춘다(PDF 2·4쪽). 로봇을 제어하거나 로봇 과업을 실행하지 않으며, YCBInEOAT의 로봇 조작 영상은 PDF 7쪽 표 4의 추적 평가 자료로만 쓴다. RTX 3090에서 초기 자세 추정은 물체당 약 1.3초, 추적은 약 32 Hz다(PDF 8쪽).
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://openaccess.thecvf.com/content/CVPR2024/html/Wen_FoundationPose_Unified_6D_Pose_Estimation_and_Tracking_of_Novel_Objects_CVPR_2024_paper.html
+      저자·소속 원문: https://openaccess.thecvf.com/content/CVPR2024/papers/Wen_FoundationPose_Unified_6D_Pose_Estimation_and_Tracking_of_Novel_Objects_CVPR_2024_paper.pdf#page=1
+      방법·평가 원문: https://openaccess.thecvf.com/content/CVPR2024/papers/Wen_FoundationPose_Unified_6D_Pose_Estimation_and_Tracking_of_Novel_Objects_CVPR_2024_paper.pdf
+    pdf_sha256: ce914493bfde225899ecc99ae67eeec9282720712b77ff0b37fd5ef829fcfefd
+    method_evaluation_pages:
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+    summary_source: https://openaccess.thecvf.com/content/CVPR2024/papers/Wen_FoundationPose_Unified_6D_Pose_Estimation_and_Tracking_of_Novel_Objects_CVPR_2024_paper.pdf
+    openness:
+      code:
+        scope: 모델 기반·모델 없는 설정의 추론·평가 코드와 물체별 신경장 학습 코드가 공개됐다 · estimater.py. 정제·순위 네트워크의 학습 루프와 LLM 텍스처 증강 합성 자료 생성 코드는 파일 목록에서 확인하지 못했다.
+        source: https://raw.githubusercontent.com/NVlabs/FoundationPose/a1b694b83e633c2cb6115b9063d940a687759392/estimater.py
+        release_reference: https://github.com/NVlabs/FoundationPose/blob/a1b694b83e633c2cb6115b9063d940a687759392/readme.md
+        access: 파일 목록과 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: 확산 기반 텍스처 증강 자료 없이 학습한 정제기·점수기 체크포인트가 공개됐다 · 2023-10-28-18-33-37/model_best.pth, 2024-01-11-20-02-45/model_best.pth. 저자는 Stable Diffusion의 법적 제약으로 증강 자료로 학습한 가중치를 공개하지 못하며 성능이 다소 낮을 수 있다고 밝혔다.
+        source: https://drive.google.com/file/d/1E9FPB5WFIBMLrOJqZLpoVOK4Mjzrrxhv/view
+        release_reference: https://github.com/NVlabs/FoundationPose/blob/a1b694b83e633c2cb6115b9063d940a687759392/readme.md
+        access: 배포 폴더 파일 목록과 저자 공개 안내 확인
+      data:
+        scope: 'GSO·Objaverse 자산으로 렌더링한 합성 학습 자료가 공개됐다 · gso, objaverse_path_tracing 폴더의 zip 묶음(예: 5261509.zip). 저자는 확산 기반 텍스처 증강 자료를 공개하지 못한다고 밝혔다.'
+        source: https://drive.google.com/file/d/1oBB3y-51qxYhQtJ0ySeeNo8_-P3wF3ZY/view
+        release_reference: https://github.com/NVlabs/FoundationPose/blob/a1b694b83e633c2cb6115b9063d940a687759392/readme.md
+        access: 배포 폴더 파일 목록과 저자 공개 안내 확인
+    prior_work:
+      - registry_id: pr-0495
+        type: 결합
+        basis: 물체 신경장의 기하 함수에 넣는 3D 좌표에 Instant-NGP의 다중 해상도 해시 인코딩을 적용한다.
+        source: https://openaccess.thecvf.com/content/CVPR2024/papers/Wen_FoundationPose_Unified_6D_Pose_Estimation_and_Tracking_of_Novel_Objects_CVPR_2024_paper.pdf#page=4
+      - registry_id: pr-0511
+        type: 결합
+        basis: 물체 신경장의 색 렌더링에 NeuS의 종 모양 확률밀도 가중치를 쓰고 자기 가림을 반영하는 적분 범위를 따른다.
+        source: https://openaccess.thecvf.com/content/CVPR2024/papers/Wen_FoundationPose_Unified_6D_Pose_Estimation_and_Tracking_of_Novel_Objects_CVPR_2024_paper.pdf#page=4
+    paper_reported_limitation:
+      source: https://arxiv.org/pdf/2312.08344v2#page=15
+      location: arXiv v2 PDF 15쪽 부록 §5.4
+  changed_from:
+    id: pr-1207
+    tier: NEXT
+    tags:
+      - 6D pose
+      - tracking
+      - RGB-D
+      - novel objects
+    facets: {}
+    venue: CVPR
+    links:
+      page: https://openaccess.thecvf.com/content/CVPR2024/html/Wen_FoundationPose_Unified_6D_Pose_Estimation_and_Tracking_of_Novel_Objects_CVPR_2024_paper.html
+      project: https://nvlabs.github.io/FoundationPose/
+      code: https://github.com/NVlabs/FoundationPose
+    openness:
+      code: released
+      weights: not_recorded
+      data: not_applicable
+    artifact_profiles:
+      code:
+        status: released
+        source: https://raw.githubusercontent.com/NVlabs/FoundationPose/HEAD/run_demo.py
+        evidence: 저자 구현 파일 · run_demo.py
+        verified_on: '2026-11-20'
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_applicable
+        source: null
+        evidence: paper_type and evaluation note scope; no data artifact cue
+- id: 2024-dass-learning-to-look
+  registry_id: pr-1208
+  title: 'Learning to Look: Seeking Information for Decision Making via Policy Factorization'
+  authors:
+    - Shivin Dass
+    - Jiaheng Hu
+    - Ben Abbatematteo
+    - Peter Stone
+    - Roberto Martín-Martín
+  affiliations:
+    - The University of Texas at Austin
+    - Sony AI
+  year: 2024
+  venue: CoRL
+  links:
+    paper: https://proceedings.mlr.press/v270/dass25a.html
+    project: https://robin-lab.cs.utexas.edu/learning2look/
+    code: https://github.com/UT-Austin-RobIn/l2l
+  tier: 2
+  one_line_summary: DISaM은 정보를 찾는 정책과 그 정보로 조작하는 정책을 분리하고, 조작 정책의 행동 차이를 보상으로 정보 탐색 정책을 학습한다.
+  key_contributions:
+    - 능동 지각이 필요한 조작을 분해된 문맥 MDP로 정식화하고, 실제 문맥을 받는 조작 정책을 행동 모방으로 학습한 뒤 예측 문맥과 실제 문맥에서 나온 행동 분포 차이를 내재 보상으로 정보 탐색 정책을 PPO로 학습한다.
+    - 배포 시 인코더 앙상블로 조작 정책의 불확실성을 계산해 정보 탐색과 조작을 전환하며, 시뮬레이션 세 과제와 Tiago++ 실물 두 과제에서 기준선보다 높은 성공률을 보고했다.
+  method_tags:
+    - IL
+    - RL
+  task_tags:
+    - 조작
+    - 모바일매니퓰레이션
+  embodiment_tags:
+    - 모바일매니퓰레이터
+    - 단팔
+  modality_tags:
+    - RGB
+    - 고유수용감각
+  data_source_tags:
+    - 혼합
+  openness:
+    code: 부분
+    weights: 부분
+    data: 부분
+  datasets_benchmarks:
+    - Cooking·Walls·Assembly 시뮬레이션 과제
+    - Tiago++ Button·Teatime 실물 과제
+  limitations:
+    paper_reported: 정보 탐색 정책에 관측 이력이나 기억이 없고, 두 정책의 행동 공간이 겹치면 서로 방해할 수 있으며, 긴 과제에서는 정보 탐색 학습에 오랜 시간이 걸린다.
+    subsequent_work: unknown
+  prior_work:
+    - unknown
+  verification: 부분확인
+  notes: 실물에서는 PAL Tiago++의 머리 카메라를 두 정책이 공유하고, 조작 정책은 영상과 고유수용 상태로 6D 데카르트 증분(Teatime은 이동 증분 포함)을 낸다. 조작 시연은 TeleMoMa로 수집했고 실물 정보 탐색 정책은 동기화한 시뮬레이션으로 보상을 계산하며 학습했다. 평가는 시뮬레이션 3 시드×50회, 실물 1 시드×10회이고 결과는 PDF 8쪽 그림 5와 20쪽 표 1에 있다. 언어 변형은 인코더가 영상에서 CLIP 문장 임베딩을 예측하므로 배포 입력에 언어 지시가 들어가지 않는다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://proceedings.mlr.press/v270/dass25a.html
+      저자·소속 원문: https://raw.githubusercontent.com/mlresearch/v270/d9fe509ba390176a5fd650178a381a0a7b2d4f64/assets/dass25a/dass25a.pdf#page=1
+      방법·평가 원문: https://raw.githubusercontent.com/mlresearch/v270/d9fe509ba390176a5fd650178a381a0a7b2d4f64/assets/dass25a/dass25a.pdf
+    pdf_sha256: 0912563dfbb60a3ac242b7900e0c54a79b32e38db7ce0f783c2f4631daf55917
+    method_evaluation_pages:
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 16
+      - 17
+      - 19
+      - 20
+    summary_source: https://raw.githubusercontent.com/mlresearch/v270/d9fe509ba390176a5fd650178a381a0a7b2d4f64/assets/dass25a/dass25a.pdf
+    openness:
+      code:
+        scope: 조작 정책 모방학습과 정보 탐색 정책 PPO 반복 학습 · l2l/scripts/dual_optimization.py (시뮬레이션 세 과제와 Tiago 설정 포함, 실물 과제용 동기화 시뮬레이션은 미확인)
+        source: https://raw.githubusercontent.com/UT-Austin-RobIn/l2l/37382315d4e262d381862752931fe7445c2a0594/l2l/scripts/dual_optimization.py
+        release_reference: https://github.com/UT-Austin-RobIn/l2l/blob/37382315d4e262d381862752931fe7445c2a0594/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: 시뮬레이션 세 과제의 정보 탐색 정책 체크포인트 폴더 · disam_kitchen·disam_two_arm·disam_walled (조작 정책은 별도 IR 폴더)
+        source: https://utexas.box.com/s/jwglzicuax5rx516soe4r9psvyc05zzf
+        release_reference: https://github.com/UT-Austin-RobIn/l2l/blob/37382315d4e262d381862752931fe7445c2a0594/README.md
+        access: 저자 공유 폴더의 항목명 확인
+      data:
+        scope: 시뮬레이션 세 과제의 시연 자료 · skill_walled_oh_n200.h5 등 h5 파일 5개
+        source: https://utexas.box.com/s/zui5pynnbhi4a07p1ah29vmak7v7rw69
+        release_reference: https://github.com/UT-Austin-RobIn/l2l/blob/37382315d4e262d381862752931fe7445c2a0594/README.md
+        access: 저자 공유 폴더의 파일명 확인
+    paper_reported_limitation:
+      source: https://raw.githubusercontent.com/mlresearch/v270/d9fe509ba390176a5fd650178a381a0a7b2d4f64/assets/dass25a/dass25a.pdf#page=8
+      location: PDF 8쪽
+  changed_from:
+    id: pr-1208
+    tier: NEXT
+    tags:
+      - active perception
+      - policy factorization
+      - partial observability
+    facets: {}
+    venue: CoRL
+    links:
+      page: https://proceedings.mlr.press/v270/dass25a.html
+      project: https://robin-lab.cs.utexas.edu/learning2look/
+      code: https://github.com/UT-Austin-RobIn/l2l
+    openness:
+      code: released
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: released
+        source: https://raw.githubusercontent.com/UT-Austin-RobIn/l2l/HEAD/l2l/scripts/train_il.py
+        evidence: 저자 구현 파일 · l2l/scripts/train_il.py
+        verified_on: '2026-11-20'
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+- id: 2026-yang-active-6d-pose
+  registry_id: pr-1209
+  title: Active 6D pose estimation for textureless objects using multi-view RGB frames
+  authors:
+    - Jun Yang
+    - Wenjie Xue
+    - Sahar Ghavidel
+    - Steven L. Waslander
+  affiliations:
+    - University of Toronto Institute for Aerospace Studies and Robotics Institute
+    - Epson Canada Ltd
+  year: 2026
+  venue: IJRR
+  links:
+    paper: https://journals.sagepub.com/doi/10.1177/02783649251411922
+    project: https://trailab.github.io/ActiveODPE/
+  tier: 2
+  one_line_summary: 이 연구는 다시점 RGB 영상에서 물체의 3D 위치를 먼저 추정하고 이를 이용해 방향을 구한 뒤, 자세 불확실성을 가장 줄이는 다음 카메라 시점을 고르는 능동 6D 자세 추정 방법을 제시한다.
+  key_contributions:
+    - MEC-Net이 낸 마스크·윤곽·중심 측정으로 위치를 다시점 최적화하고, 추정한 크기로 정규화한 템플릿 정합과 최대 혼합 모델로 대칭과 측정 불확실성을 처리해 방향을 구한다.
+    - 위치·방향 엔트로피의 가중합을 최소화하는 정보 이론적 다음 시점 선택을 제안하고 ROBI·TOD와 새 투명 물체 자료 T-ROBI에서 무작위·최대 거리 시점 선택보다 적은 시점으로 높은 정확도를 보고했다.
+  method_tags:
+    - unknown
+  task_tags:
+    - unknown
+  embodiment_tags:
+    - unknown
+  modality_tags:
+    - RGB
+    - 기타
+  data_source_tags:
+    - 합성
+  openness:
+    code: unknown
+    weights: unknown
+    data: 부분
+  datasets_benchmarks:
+    - ROBI
+    - TOD
+    - T-ROBI
+    - ROBI·T-ROBI 합성 자료
+  limitations:
+    paper_reported: 물체 위치를 단봉 가우시안으로 모델링해 심한 가림에서 실패할 수 있고, 다음 시점 선택이 시각적 모호성을 해소하지 못하며, 미리 정한 이산 시점 집합과 CAD 모델·카메라 자세를 가정한다.
+    subsequent_work: unknown
+  prior_work:
+    - unknown
+  verification: 부분확인
+  notes: 입력은 카메라 자세가 알려진 다시점 RGB 영상(T-ROBI는 단색 영상)과 물체 CAD 모델이며 모달리티의 기타는 카메라 자세다. YOLOv8과 MEC-Net은 합성 자료로만 학습하고 실제 자료에서 평가했다. 다음 시점 선택은 미리 정한 후보 시점에서 오프라인으로 평가했으며 로봇 과제 실행은 없다. 결과는 PDF 15–18쪽 표 2–8에 있다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://api.crossref.org/works/10.1177/02783649251411922
+      저자·소속 원문: https://arxiv.org/pdf/2503.03726v2#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2503.03726v2
+    pdf_sha256: bef03adb3292970aa7a0896199b8dca6f5772b5d9d690bd432ed619ef3d3d087
+    method_evaluation_pages:
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+      - 17
+      - 18
+      - 19
+    summary_source: https://arxiv.org/pdf/2503.03726v2
+    openness:
+      code:
+        scope: 프로젝트 페이지의 코드 링크는 주석 처리되어 있고 연결된 저장소에는 프로젝트 페이지 파일만 있다.
+        source: https://github.com/TRAILab/ActiveODPE/blob/9ab6276161b8f71c02702dae47c212440d2c0af3/README.md
+        access: 파일 목록 확인
+      weights:
+        scope: 프로젝트 페이지와 T-ROBI 자료 페이지에서 MEC-Net·YOLOv8 가중치 배포를 찾지 못했다.
+        source: https://trailab.github.io/ActiveODPE/
+      data:
+        scope: T-ROBI 실제 다시점 자료 · TROBI.zip (합성 자료 TROBI_synthetic.zip과 물체 모델 별도, ROBI 물체 합성 자료는 미확인)
+        source: https://drive.google.com/file/d/1Nmxym76NCM6xd76lD2W7dBfAIclqsXWM/view
+        release_reference: https://www.trailab.utias.utoronto.ca/t-robi-dataset
+        access: 저자 공유 파일의 개별 상세 화면과 파일명 확인
+    paper_reported_limitation:
+      source: https://arxiv.org/pdf/2503.03726v2#page=19
+      location: PDF 19–20쪽
+  changed_from:
+    id: pr-1209
+    tier: NEXT
+    tags:
+      - active perception
+      - 6D pose
+      - RGB
+      - next-best-view
+    facets: {}
+    venue: IJRR
+    links:
+      page: https://api.crossref.org/works/10.1177/02783649251411922
+      project: https://trailab.github.io/ActiveODPE/
+    openness:
+      code: project_only
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: project_only
+        source: https://trailab.github.io/ActiveODPE/
+        evidence: manifest_link
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+- id: 2026-lin-pose-vla
+  registry_id: pr-1212
+  title: Universal Pose Pretraining for Generalizable Vision-Language-Action Policies
+  authors:
+    - Haitao Lin
+    - Hanyang Yu
+    - Jingshun Huang
+    - He Zhang
+    - Yonggen Ling
+    - Ping Tan
+    - Xiangyang Xue
+    - Yanwei Fu
+  affiliations:
+    - Tencent Robotics X
+    - Futian Laboratory
+    - The Hong Kong University of Science and Technology
+    - Fudan University
+    - Shanghai Innovation Institute
+  year: 2026
+  venue: RSS
+  links:
+    paper: https://roboticsproceedings.org/rss22/p145.html
+    project: https://hetolin.github.io/PoseVLA/
+    code: https://github.com/hetolin/PoseVLA
+  tier: 2
+  one_line_summary: Pose-VLA는 카메라 기준 3D 자세 예측으로 VLM을 먼저 사전학습한 뒤 로봇별 행동 전문가를 붙여 적은 시연으로 조작 정책을 맞춘다.
+  key_contributions:
+    - 물체 자세와 그리퍼 궤적을 카메라 좌표계의 이산 자세 토큰으로 통일해 이미지 140만 장·3D 주석 650만 개의 비로봇 자료와 로봇 궤적 약 155만 개를 함께 사전학습한다.
+    - RoboTwin 2.0에서 평균 79.5%, LIBERO에서 평균 96.0%를 기록했고 실물 양팔 네 과제에서 과제당 시연 약 100개로 π0.5 등과 비교했다.
+  method_tags:
+    - IL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 양팔
+    - 단팔
+  modality_tags:
+    - RGB
+    - depth
+    - 언어
+    - 고유수용감각
+  data_source_tags:
+    - 혼합
+  openness:
+    code: 부분
+    weights: 부분
+    data: unknown
+  datasets_benchmarks:
+    - Omni3D
+    - Omni6DPose
+    - BOP
+    - AgiBot World Beta
+    - InternData-A1
+    - RoboTwin 2.0
+    - LIBERO
+    - Xtrainer 실물 양팔 조작
+  limitations:
+    paper_reported: 사전학습이 강체 물체 자료에 의존하며, 공간 사전지식에 집중한 결과 복잡한 의미적 방해 요소 앞에서 백본의 원래 의미 추론 능력이 약해지는 절충이 있다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-0746
+  verification: 부분확인
+  notes: 실물은 각 팔에 1자유도 평행 그리퍼를 단 양팔 Xtrainer와 헤드 RealSense D455·손목 D405 깊이 카메라를 사용한다(PDF 6–7쪽). 네 과제마다 평균 100개 시연을 모았고 과제당 60회 평가했다고 본문과 그림 5가 적는다. 시뮬레이션 비교에서는 깊이와 레이맵 입력을 가리고 RGB만 입력했다(PDF 6쪽). 저장소 README는 논문 수치(RoboTwin Easy 79.91·Hard 79.10)와 함께 이와 다른 저장소 결과(89.40·88.60)를 표기한다.
+  vla:
+    backbone:
+      name: PaliGemma
+      size: 3B
+    action_representation:
+      - 연속(diffusion·flow matching)
+    architecture: 단일 모델
+    training:
+      - SFT
+      - 기타
+    evaluation:
+      sim_benchmarks:
+        - RoboTwin 2.0
+        - LIBERO
+      real_robot_tasks: 4
+      scope: PDF 6–8쪽. 3D 자세 토큰 사전학습 뒤 flow matching 행동 전문가를 사후학습했고 RoboTwin 2.0 50개 과제의 Easy·Hard, LIBERO 네 묶음, 실물 양팔 네 과제를 평가했다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://roboticsproceedings.org/rss22/p145.html
+      저자·소속 원문: https://roboticsproceedings.org/rss22/p145.pdf#page=1
+      방법·평가 원문: https://roboticsproceedings.org/rss22/p145.pdf
+    pdf_sha256: 5a25cdd44550ff0ed9c3e2907b258bbe28779377f9256ba7630518554cee74f4
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+    summary_source: https://roboticsproceedings.org/rss22/p145.pdf
+    openness:
+      code:
+        scope: 3D 자세 사전학습·RoboTwin 사후학습과 평가 구현이며 LIBERO 평가와 실물 배치 코드는 찾지 못했다 · posevla/modeling_posevla.py
+        source: https://raw.githubusercontent.com/hetolin/PoseVLA/1520c6b595fe75de4efe587dc5b5c2716376e4ae/posevla/modeling_posevla.py
+        release_reference: https://github.com/hetolin/PoseVLA/blob/1520c6b595fe75de4efe587dc5b5c2716376e4ae/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: 1단계 사전학습 체크포인트와 README가 안내하는 RoboTwin 사후학습 체크포인트가 있고 LIBERO·실물 정책 가중치는 찾지 못했다 · model.safetensors
+        source: https://huggingface.co/hetolin/PoseVLA-stage1/resolve/2bf05b6880b22ac85dd6c3c4e9c34ddc71b15be6/model.safetensors
+        release_reference: https://huggingface.co/hetolin/PoseVLA-stage1/resolve/2bf05b6880b22ac85dd6c3c4e9c34ddc71b15be6/README.md
+        access: 모델 카드 본문과 파일 목록 확인
+      data:
+        scope: 저장소는 AgiBot World·InternData-A1 등 외부 공개 자료의 내려받기 스크립트만 제공하며 저자가 수집한 실물 양팔 시연 파일은 찾지 못했다.
+        source: https://github.com/hetolin/PoseVLA/blob/1520c6b595fe75de4efe587dc5b5c2716376e4ae/README.md
+    prior_work:
+      - registry_id: pr-0746
+        type: 확장
+        basis: π0를 따라 PaliGemma 백본에 경량 행동 전문가를 붙여 flow matching으로 사후학습하며 행동 전문가는 처음부터 학습한다.
+        source: https://roboticsproceedings.org/rss22/p145.pdf#page=5
+    paper_reported_limitation:
+      source: https://roboticsproceedings.org/rss22/p145.pdf#page=9
+      location: PDF 9쪽
+  changed_from:
+    id: pr-1212
+    tier: NEXT
+    tags:
+      - VLA
+      - pose tokens
+      - pretraining
+      - embodiment alignment
+    facets: {}
+    venue: RSS
+    links:
+      page: https://roboticsproceedings.org/rss22/p145.html
+      project: https://hetolin.github.io/PoseVLA/
+      code: https://github.com/hetolin/PoseVLA
+    openness:
+      code: released
+      weights: reported
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: released
+        source: https://raw.githubusercontent.com/hetolin/PoseVLA/HEAD/eval_detection.py
+        evidence: 저자 구현 파일 · eval_detection.py
+        verified_on: '2026-11-20'
+      weights:
+        status: reported
+        evidence: 배포 파일 목록에서 확인한 범위 · model.safetensors
+        source: https://huggingface.co/api/models/hetolin/PoseVLA-stage1
+        verified_on: '2026-11-20'
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+- id: 2026-yang-robo3r
+  registry_id: pr-1213
+  title: 'Robo3R: Enhancing Robotic Manipulation with Accurate Feed-Forward 3D Reconstruction'
+  authors:
+    - Sizhe Yang
+    - Linning Xu
+    - Hao Li
+    - Juncheng Mu
+    - Jia Zeng
+    - Dahua Lin
+    - Jiangmiao Pang
+  affiliations:
+    - Shanghai AI Laboratory
+    - The Chinese University of Hong Kong
+    - University of Science and Technology of China
+    - Tsinghua University
+  year: 2026
+  venue: RSS
+  links:
+    paper: https://roboticsproceedings.org/rss22/p056.html
+    project: https://yangsizhe.github.io/robo3r/
+    code: https://github.com/InternRobotics/Robo3R
+  tier: 2
+  one_line_summary: Robo3R은 RGB 영상과 로봇 관절 상태에서 로봇 기준 좌표계의 미터 단위 3D 형상을 한 번의 순전파로 복원해 깊이 카메라를 대신한다.
+  key_contributions:
+    - Isaac Sim으로 만든 10만 장면·400만 프레임의 합성 자료 Robo3R-4M으로 국소 형상, 상대 카메라 자세, 전역 상사 변환을 함께 예측하는 재구성 모델을 학습한다.
+    - 마스크 점 헤드와 키포인트 기반 PnP 외부 파라미터 추정을 도입하고 모방학습·심투리얼·파지 합성·충돌 회피 계획에서 깊이 카메라와 기존 재구성 모델을 대체해 비교했다.
+  method_tags:
+    - IL
+    - 고전제어
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+    - 양팔
+  modality_tags:
+    - RGB
+    - 고유수용감각
+  data_source_tags:
+    - 혼합
+  openness:
+    code: 부분
+    weights: 부분
+    data: 부분
+  datasets_benchmarks:
+    - Robo3R-4M
+    - Robo3R 재구성 평가 세트
+    - 실물 모방학습 네 과제
+    - Push Cube·Pick Cube 심투리얼
+    - AnyGrasp 파지 합성
+    - cuRobo 충돌 회피 계획
+  limitations:
+    paper_reported: 현재 핀홀 카메라와 제한된 종류의 로봇 기체만 지원한다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-0056
+  verification: 부분확인
+  notes: 재구성 모델은 단안·쌍안 RGB와 관절각을 입력받아 점군을 출력하고, 하류 정책은 이 점군을 입력으로 쓴다(PDF 3, 7쪽). 실물 평가는 Franka Research 3 단팔과 XHand를 단 UR5e 양팔에서 RealSense D455를 쓰고 10 Hz로 제어했다(PDF 6쪽). 모방학습 네 과제는 3D 입력 ManiFlow로 과제당 16회, 심투리얼 두 과제는 Isaac Sim 시연 200개로 학습해 16회 평가했다(PDF 7–8쪽). 재구성 모델 자체는 합성 자료의 지도학습이며 IL 태그는 하류 ManiFlow 정책, 고전제어 태그는 cuRobo 계획 실험을 가리킨다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://roboticsproceedings.org/rss22/p056.html
+      저자·소속 원문: https://roboticsproceedings.org/rss22/p056.pdf#page=1
+      방법·평가 원문: https://roboticsproceedings.org/rss22/p056.pdf
+    pdf_sha256: b2a72356f2956dd46eca4b65e3f605f015a121a51307ec171435ddbfb9d9a1a6
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+    summary_source: https://roboticsproceedings.org/rss22/p056.pdf
+    openness:
+      code:
+        scope: 재구성 모델의 학습·평가·추론 구현이며 하류 모방학습·심투리얼 정책 실험 코드는 찾지 못했다 · robo3r/models/robo3r.py
+        source: https://raw.githubusercontent.com/InternRobotics/Robo3R/10fbd8efe40c8a1f4539f2c2c68f649e4e2bff7e/robo3r/models/robo3r.py
+        release_reference: https://github.com/InternRobotics/Robo3R/blob/10fbd8efe40c8a1f4539f2c2c68f649e4e2bff7e/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: Franka용 재구성 체크포인트 두 파일(franka_wQpos·franka_woQpos)과 Pi3 초기 가중치만 있고 UR5e 양팔용 재구성 모델과 하류 정책 가중치는 찾지 못했다 · franka_wQpos.pth
+        source: https://huggingface.co/yangsizhe/Robo3R/resolve/437d1a3638a33195aae77d5c98b64eaaa151f7db/franka_wQpos.pth
+        release_reference: https://github.com/InternRobotics/Robo3R/blob/10fbd8efe40c8a1f4539f2c2c68f649e4e2bff7e/README.md
+        access: 파일 목록과 README 안내 확인
+      data:
+        scope: Franka FR3로 생성한 Robo3R-4M 학습 부분집합과 1k 장면 평가 세트 두 개가 있고 실물 모방학습 시연은 찾지 못했다 · 1kScenes_in-gripper_test/1kScenes_in-gripper_test.tar.gz
+        source: https://huggingface.co/datasets/yangsizhe/Robo3R/resolve/43a317341c6aa584f303dffc64df942ee92a02b9/1kScenes_in-gripper_test/1kScenes_in-gripper_test.tar.gz
+        release_reference: https://github.com/InternRobotics/Robo3R/blob/10fbd8efe40c8a1f4539f2c2c68f649e4e2bff7e/README.md
+        access: 파일 목록과 README 안내 확인
+    prior_work:
+      - registry_id: pr-0056
+        type: 확장
+        basis: VGGT의 Alternating-Attention 구조를 백본으로 쓰고 로봇 상태 융합과 재구성 헤드를 추가했다.
+        source: https://roboticsproceedings.org/rss22/p056.pdf#page=4
+    paper_reported_limitation:
+      source: https://roboticsproceedings.org/rss22/p056.pdf#page=9
+      location: PDF 9쪽
+  changed_from:
+    id: pr-1213
+    tier: NEXT
+    tags:
+      - 3D reconstruction
+      - metric scale
+      - robot state
+      - manipulation
+    facets: {}
+    venue: RSS
+    links:
+      page: https://roboticsproceedings.org/rss22/p056.html
+      project: https://yangsizhe.github.io/robo3r/
+      code: https://github.com/InternRobotics/Robo3R
+    openness:
+      code: released
+      weights: reported
+      data: released
+    artifact_profiles:
+      code:
+        status: released
+        source: https://raw.githubusercontent.com/InternRobotics/Robo3R/HEAD/eval.py
+        evidence: 저자 구현 파일 · eval.py
+        verified_on: '2026-11-20'
+      weights:
+        status: reported
+        evidence: 배포 파일 목록에서 확인한 범위 · pi3.pth
+        source: https://huggingface.co/api/models/yangsizhe/Robo3R
+        verified_on: '2026-11-20'
+      data:
+        status: released
+        source: https://huggingface.co/api/datasets/yangsizhe/Robo3R
+        evidence: 배포 파일 목록에서 확인한 범위 · 1kScenes_in-gripper_test/1kScenes_in-gripper_test.tar.gz
+        verified_on: '2026-11-20'
+- id: 2026-qian-geopredict
+  registry_id: pr-1214
+  title: 'GeoPredict: Leveraging Predictive Kinematics and 3D Gaussian Geometry for Precise VLA Manipulation'
+  authors:
+    - Jingjing Qian
+    - Boyao Han
+    - Chen Shi
+    - Lei Xiao
+    - Long Yang
+    - Shaoshuai Shi
+    - Li Jiang
+  affiliations:
+    - The Chinese University of Hong Kong, Shenzhen
+    - Hunan University
+    - Voyager Research, Didi Chuxing
+  year: 2026
+  venue: CVPR
+  links:
+    paper: https://openaccess.thecvf.com/content/CVPR2026/html/Qian_GeoPredict_Leveraging_Predictive_Kinematics_and_3D_Gaussian_Geometry_for_Precise_CVPR_2026_paper.html
+    project: https://jingjingqian75.github.io/GeoPredict-Page/
+    code: https://github.com/jingjingqian75/GeoPredict
+  tier: 2
+  one_line_summary: GeoPredict는 로봇 키포인트의 미래 궤적과 작업공간의 미래 3D 가우시안 형상을 학습 중에 예측하게 해 연속 행동 VLA의 3D 추론을 보강한다.
+  key_contributions:
+    - π0에 관절·말단 키포인트의 과거 궤적을 인코딩하고 미래 궤적을 예측하는 모듈과, 예측 궤적 주변의 가우시안 밀도를 높여 미래 깊이 렌더링으로 감독하는 3D 가우시안 형상 모듈을 추가한다.
+    - 두 예측 모듈은 학습 중에만 쓰며 RoboCasa Human-50에서 평균 52.4%로 π0의 42.3%를 넘었고 LIBERO와 실물 세 범주에서도 비교했다.
+  method_tags:
+    - IL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - RGB
+    - 언어
+    - 고유수용감각
+  data_source_tags:
+    - 혼합
+  openness:
+    code: 부분
+    weights: 부분
+    data: unknown
+  datasets_benchmarks:
+    - RoboCasa Human-50
+    - LIBERO
+    - DISCOVER 실물 조작
+  limitations:
+    paper_reported: 다시점 RGB-D와 카메라 외부 파라미터를 확보해야 해 규모 확장에 부담이 있다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-0746
+  verification: 부분확인
+  notes: 관측은 환경 카메라 두 대와 손목 카메라 한 대이며 깊이 감독은 학습 시 224×224 환경 카메라 두 대에만 적용한다(PDF 6쪽). 예측 3DGS 모듈은 추론 시 실행하지 않는다(PDF 5쪽). 실물은 DISCOVER 로봇 팔에서 공간·형상·시각 강건성 세 범주를 범주당 전문가 궤적 50개로 학습하고 범주당 20회 평가했다(PDF 6, 8쪽, 표 5).
+  vla:
+    backbone:
+      name: π0 (PaliGemma)
+      size: unknown
+    action_representation:
+      - 연속(diffusion·flow matching)
+    architecture: 단일 모델
+    training:
+      - SFT
+    evaluation:
+      sim_benchmarks:
+        - RoboCasa Human-50
+        - LIBERO
+      real_robot_tasks: 3
+      scope: PDF 6–8쪽. 예측 모듈의 보조 손실을 더해 미세조정했고 RoboCasa 24개 과제, LIBERO 네 묶음, 실물 세 범주를 π0와 비교했다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://openaccess.thecvf.com/content/CVPR2026/html/Qian_GeoPredict_Leveraging_Predictive_Kinematics_and_3D_Gaussian_Geometry_for_Precise_CVPR_2026_paper.html
+      저자·소속 원문: https://openaccess.thecvf.com/content/CVPR2026/papers/Qian_GeoPredict_Leveraging_Predictive_Kinematics_and_3D_Gaussian_Geometry_for_Precise_CVPR_2026_paper.pdf#page=1
+      방법·평가 원문: https://openaccess.thecvf.com/content/CVPR2026/papers/Qian_GeoPredict_Leveraging_Predictive_Kinematics_and_3D_Gaussian_Geometry_for_Precise_CVPR_2026_paper.pdf
+    pdf_sha256: f1155061464799b376176dcf89c4b30ab3ebb904bbcbb7d51e73eb07546f4f81
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+    summary_source: https://openaccess.thecvf.com/content/CVPR2026/papers/Qian_GeoPredict_Leveraging_Predictive_Kinematics_and_3D_Gaussian_Geometry_for_Precise_CVPR_2026_paper.pdf
+    openness:
+      code:
+        scope: RoboCasa 학습·평가 구현이며 LIBERO와 실물 실험 코드는 찾지 못했다 · models/geopredict.py
+        source: https://raw.githubusercontent.com/jingjingqian75/GeoPredict/5191756e8c4f16de2b63c28636341f2d4f5cdf2e/models/geopredict.py
+        release_reference: https://github.com/jingjingqian75/GeoPredict/blob/5191756e8c4f16de2b63c28636341f2d4f5cdf2e/readme.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: RoboCasa용 GeoPredict 체크포인트만 있고 LIBERO·실물 정책 가중치는 찾지 못했다 · GeoPredict_robocasa.pth
+        source: https://huggingface.co/Jingjing0601/GeoPredict-Robocasa/resolve/a7487887f878ea330f194b074bf55c2c413fe0c0/GeoPredict_robocasa.pth
+        release_reference: https://huggingface.co/Jingjing0601/GeoPredict-Robocasa/resolve/a7487887f878ea330f194b074bf55c2c413fe0c0/README.md
+        access: 모델 카드 본문과 파일 목록 확인
+      data:
+        scope: README가 ModelScope의 RoboCasa 학습 자료를 안내하지만 파일 목록 조회가 권한 오류로 거부되어 내용을 확인하지 못했고 실물 시연은 찾지 못했다.
+        source: https://modelscope.cn/datasets/JingjingQian/GeoPredict-Robocasa
+    prior_work:
+      - registry_id: pr-0746
+        type: 확장
+        basis: π0를 기반 VLA로 두고 블록 단위 인과 주의를 확장해 궤적·형상 예측 질의를 추가했다.
+        source: https://openaccess.thecvf.com/content/CVPR2026/papers/Qian_GeoPredict_Leveraging_Predictive_Kinematics_and_3D_Gaussian_Geometry_for_Precise_CVPR_2026_paper.pdf#page=3
+    paper_reported_limitation:
+      source: https://openaccess.thecvf.com/content/CVPR2026/papers/Qian_GeoPredict_Leveraging_Predictive_Kinematics_and_3D_Gaussian_Geometry_for_Precise_CVPR_2026_paper.pdf#page=8
+      location: PDF 8쪽
+  changed_from:
+    id: pr-1214
+    tier: NEXT
+    tags:
+      - VLA
+      - 3D Gaussian
+      - predictive geometry
+      - kinematics
+    facets: {}
+    venue: CVPR
+    links:
+      page: https://openaccess.thecvf.com/content/CVPR2026/html/Qian_GeoPredict_Leveraging_Predictive_Kinematics_and_3D_Gaussian_Geometry_for_Precise_CVPR_2026_paper.html
+      project: https://github.com/jingjingqian75/GeoPredict
+      code: https://github.com/jingjingqian75/GeoPredict
+    openness:
+      code: released
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: released
+        source: https://raw.githubusercontent.com/jingjingqian75/GeoPredict/5191756e8c4f16de2b63c28636341f2d4f5cdf2e/models/gaussian.py
+        verified_on: '2026-11-20'
+        evidence: 해당 논문을 명시하는 저장소에서 구현 파일을 열어 확인했다. models/gaussian.py
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+- id: 2026-song-reconvla
+  registry_id: pr-1215
+  title: 'ReconVLA: Reconstructive Vision-Language-Action Model as Effective Robot Perceiver'
+  authors:
+    - Wenxuan Song
+    - Ziyang Zhou
+    - Han Zhao
+    - Jiayi Chen
+    - Pengxiang Ding
+    - Haodong Yan
+    - Yuxin Huang
+    - Feilong Tang
+    - Donglin Wang
+    - Haoang Li
+  affiliations:
+    - The Hong Kong University of Science and Technology (Guangzhou)
+    - Westlake University
+    - Zhejiang University
+    - Monash University
+  year: 2026
+  venue: AAAI
+  links:
+    paper: https://ojs.aaai.org/index.php/AAAI/article/view/38921
+    project: https://zionchow.github.io/ReconVLA/
+    code: https://github.com/Chowzy069/Reconvla
+  tier: 2
+  one_line_summary: ReconVLA는 VLA의 시각 출력으로 조작 대상 영역을 복원하도록 보조 학습해 행동 예측 중 시각 주의를 대상 물체에 모은다.
+  key_contributions:
+    - VLA가 출력한 복원 토큰을 조건으로 확산 트랜스포머가 조작 대상 영역(gaze region)의 VAE 잠재를 잡음에서 복원하게 해 별도 입력이나 경계 상자 출력 없이 암묵적 접지를 학습한다.
+    - BridgeData V2·LIBERO·CALVIN에서 10만 개 이상 궤적·200만 샘플의 사전학습 자료를 구성하고 CALVIN과 실물 PiPer 과제에서 명시적·CoT 접지 방식 및 기존 VLA와 비교했다.
+  method_tags:
+    - IL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - RGB
+    - 언어
+    - 고유수용감각
+  data_source_tags:
+    - 혼합
+  openness:
+    code: 부분
+    weights: 부분
+    data: N
+  datasets_benchmarks:
+    - CALVIN ABC→D
+    - CALVIN ABCD→D
+    - BridgeData V2
+    - LIBERO
+    - AgileX PiPer 실물 조작
+  limitations:
+    paper_reported: unknown
+    subsequent_work: unknown
+  prior_work:
+    - pr-0535
+  verification: 부분확인
+  notes: 행동은 이산 토큰으로 자기회귀 생성하고 복원 손실은 보조 감독으로 함께 학습한다(PDF 3–4쪽). 시뮬레이션은 Franka Panda의 CALVIN에서 500회 롤아웃으로 평가했다(PDF 4–6쪽). 실물은 6자유도 AgileX PiPer와 1자유도 평행 그리퍼, 고정 RealSense D515와 손목 ORBBEC Dabai 카메라를 쓰며 과제당 평균 150개 궤적으로 학습해 네 과제와 미지 물체 두 과제를 과제당 20회 평가했다(PDF 7쪽).
+  vla:
+    backbone:
+      name: LLaVA-7b (Qwen2-7B·SigLIP-so400m)
+      size: 7B
+    action_representation:
+      - 이산 토큰
+    architecture: 단일 모델
+    training:
+      - SFT
+    evaluation:
+      sim_benchmarks:
+        - CALVIN
+      real_robot_tasks: 4
+      scope: PDF 4–7쪽. 복원·행동 손실로 사전학습한 뒤 과제별로 미세조정했고 CALVIN 두 분할과 실물 네 과제 및 미지 물체 두 과제를 평가했다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://ojs.aaai.org/index.php/AAAI/article/view/38921
+      저자·소속 원문: https://ojs.aaai.org/index.php/AAAI/article/download/38921/42883#page=1
+      방법·평가 원문: https://ojs.aaai.org/index.php/AAAI/article/download/38921/42883
+    pdf_sha256: 9b0e81a2f51f190a8719914d8a9c362056e1db90db6b3540e5a35f806414c37a
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+    summary_source: https://ojs.aaai.org/index.php/AAAI/article/download/38921/42883
+    openness:
+      code:
+        scope: 사전학습·미세조정 학습 스크립트와 CALVIN 평가 구현이며 실물 배치 코드는 찾지 못했다 · reconvla/train_vla.py
+        source: https://raw.githubusercontent.com/Chowzy069/Reconvla/047ccd9f3278161dcf82d731716e466e1209ef1c/reconvla/train_vla.py
+        release_reference: https://github.com/Chowzy069/Reconvla/blob/047ccd9f3278161dcf82d731716e466e1209ef1c/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: 사전학습 체크포인트와 CALVIN ABC→D 미세조정 체크포인트만 있고 ABCD→D·실물 정책은 찾지 못했다 · checkpoint-5554/config.json
+        source: https://huggingface.co/zzyzyzy/ReconVLA/resolve/8fbe73e804f22abe67f7080e54dde21a37809315/checkpoint-5554/config.json
+        release_reference: https://huggingface.co/zzyzyzy/ReconVLA/resolve/8fbe73e804f22abe67f7080e54dde21a37809315/README.md
+        access: 모델 카드와 설정 파일 본문 확인
+      data:
+        scope: README는 원시 데이터를 포함하지 않는다고 밝히고 BridgeData V2·LIBERO·CALVIN을 직접 내려받아 전처리하도록 안내하며, 구성한 사전학습 자료와 실물 궤적은 배포하지 않았다.
+        source: https://github.com/Chowzy069/Reconvla/blob/047ccd9f3278161dcf82d731716e466e1209ef1c/README.md
+        release_reference: https://github.com/Chowzy069/Reconvla/blob/047ccd9f3278161dcf82d731716e466e1209ef1c/README.md
+        access: 저자 공개 안내 확인
+    prior_work:
+      - registry_id: pr-0535
+        type: 결합
+        basis: Visual Instruction Tuning으로 인용한 사전학습 VLM LLaVA-7b를 VLA 백본으로 사용한다.
+        source: https://ojs.aaai.org/index.php/AAAI/article/download/38921/42883#page=4
+  changed_from:
+    id: pr-1215
+    tier: NEXT
+    tags:
+      - VLA
+      - visual grounding
+      - reconstruction
+      - manipulation
+    facets: {}
+    venue: AAAI
+    links:
+      page: https://ojs.aaai.org/index.php/AAAI/article/view/38921
+      project: not identified
+    openness:
+      code: not_identified
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: not_identified
+        source: null
+        evidence: not_identified
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+- id: 2026-xu-gap
+  registry_id: pr-1216
+  title: Action-Geometry Prediction with 3D Geometric Prior for Bimanual Manipulation
+  authors:
+    - Chongyang Xu
+    - Haipeng Li
+    - Shen Cheng
+    - Haoqiang Fan
+    - Ziliang Feng
+    - Shuaicheng Liu
+  affiliations:
+    - Sichuan University
+    - University of Electronic Science and Technology of China
+    - Dexmal
+  year: 2026
+  venue: CVPR
+  links:
+    paper: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Action-Geometry_Prediction_with_3D_Geometric_Prior_for_Bimanual_Manipulation_CVPR_2026_paper.html
+    project: https://github.com/Chongyang-99/GAP
+    code: https://github.com/Chongyang-99/GAP
+  tier: 2
+  one_line_summary: GAP은 사전학습 3D 기하 모델의 RGB 특징 위에서 양팔 행동 묶음과 미래 3D 점 지도를 함께 예측하는 확산 정책이다.
+  key_contributions:
+    - 과거·현재 RGB의 π3 기하 특징, DINOv3 의미 특징, 고유수용감각을 융합한 문맥으로 확산 디코더가 행동 묶음과 미래 3D 잠재를 함께 생성하고 점 지도로 복호화한다.
+    - RoboTwin 2.0의 32개 양팔 과제와 실물 네 과제에서 ACT·DP·DP3·G3Flow·RDT 등과 비교하고 미래 점 지도 예측의 기여를 소거 실험으로 확인했다.
+  method_tags:
+    - IL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 양팔
+  modality_tags:
+    - RGB
+    - 고유수용감각
+  data_source_tags:
+    - 혼합
+  openness:
+    code: 부분
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - RoboTwin 2.0
+    - AgileX Cobot Magic 실물 양팔 조작
+  limitations:
+    paper_reported: unknown
+    subsequent_work: unknown
+  prior_work:
+    - pr-0566
+  verification: 부분확인
+  notes: 시뮬레이션은 RoboTwin 2.0의 16개 Dominant-select, 8개 Sync-bimanual, 8개 Seq-coordinate 과제를 과제당 시연 100개로 학습하고 3개 시드×100회로 평가했다(PDF 5–7쪽). 실물은 AgileX Cobot Magic과 RealSense D435i 세 대(480×640)를 쓰며 과제당 원격조작 시연 50개로 학습해 네 과제를 20회씩 평가했다(PDF 8쪽, 표 5). 본문은 실물 과제에 Stack Three Bowls를 적지만 표 5에는 그 대신 Place Empty Cup이 있다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Action-Geometry_Prediction_with_3D_Geometric_Prior_for_Bimanual_Manipulation_CVPR_2026_paper.html
+      저자·소속 원문: https://openaccess.thecvf.com/content/CVPR2026/papers/Xu_Action-Geometry_Prediction_with_3D_Geometric_Prior_for_Bimanual_Manipulation_CVPR_2026_paper.pdf#page=1
+      방법·평가 원문: https://openaccess.thecvf.com/content/CVPR2026/papers/Xu_Action-Geometry_Prediction_with_3D_Geometric_Prior_for_Bimanual_Manipulation_CVPR_2026_paper.pdf
+    pdf_sha256: 10f479d23ebfd17c18c76ea57b36507e7ba5e5f2becd8ab3f865a8c7cfdac901
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+    summary_source: https://openaccess.thecvf.com/content/CVPR2026/papers/Xu_Action-Geometry_Prediction_with_3D_Geometric_Prior_for_Bimanual_Manipulation_CVPR_2026_paper.pdf
+    openness:
+      code:
+        scope: RoboTwin 특징 추출·학습·평가 구현이며 실물 배치 코드는 찾지 못했다 · gap_policy/policy/gap.py
+        source: https://raw.githubusercontent.com/Chongyang-99/GAP/dc6591904f564354b8cb2aeb3f016bdfc75ca5f5/gap_policy/policy/gap.py
+        release_reference: https://github.com/Chongyang-99/GAP/blob/dc6591904f564354b8cb2aeb3f016bdfc75ca5f5/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: README는 외부 Pi3·DINOv3 가중치 내려받기만 안내하며 학습한 GAP 체크포인트는 찾지 못했다.
+        source: https://github.com/Chongyang-99/GAP/blob/dc6591904f564354b8cb2aeb3f016bdfc75ca5f5/README.md
+      data:
+        scope: 공식 RoboTwin 시연을 전처리해 쓰도록 안내하며 저자가 수집한 실물 원격조작 시연은 찾지 못했다.
+        source: https://github.com/Chongyang-99/GAP/blob/dc6591904f564354b8cb2aeb3f016bdfc75ca5f5/README.md
+    prior_work:
+      - registry_id: pr-0566
+        type: 확장
+        basis: ACT의 DETR 구조와 행동 묶음 예측 위에 사전학습 2D·3D 인코더와 미래 점 지도 예측을 더했다.
+        source: https://openaccess.thecvf.com/content/CVPR2026/papers/Xu_Action-Geometry_Prediction_with_3D_Geometric_Prior_for_Bimanual_Manipulation_CVPR_2026_paper.pdf#page=4
+  changed_from:
+    id: pr-1216
+    tier: NEXT
+    tags:
+      - bimanual manipulation
+      - 3D geometry
+      - diffusion policy
+      - action chunk
+    facets: {}
+    venue: CVPR
+    links:
+      page: https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Action-Geometry_Prediction_with_3D_Geometric_Prior_for_Bimanual_Manipulation_CVPR_2026_paper.html
+      project: https://github.com/Chongyang-99/GAP
+      code: https://github.com/Chongyang-99/GAP
+    openness:
+      code: released
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: released
+        source: https://raw.githubusercontent.com/Chongyang-99/GAP/HEAD/deploy_policy.py
+        evidence: 저자 구현 파일 · deploy_policy.py
+        verified_on: '2026-11-20'
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+- id: 2025-hu-aawr
+  registry_id: pr-1217
+  title: Real-World Reinforcement Learning of Active Perception Behaviors
+  authors:
+    - Edward S. Hu
+    - Jie Wang
+    - Xingfang Yuan
+    - Fiona Luo
+    - Muyao Li
+    - Gaspard Lambrechts
+    - Oleh Rybkin
+    - Dinesh Jayaraman
+  affiliations:
+    - University of Pennsylvania
+    - University of Liège
+    - UC Berkeley
+  year: 2025
+  venue: NeurIPS
+  links:
+    paper: https://papers.neurips.cc/paper_files/paper/2025/hash/aa1b1a959c80086cba61d0fd66de412f-Abstract-Conference.html
+    project: https://penn-pal-lab.github.io/aawr/
+    code: https://github.com/penn-pal-lab/aawr
+  tier: 2
+  one_line_summary: AAWR은 학습 때만 쓸 수 있는 특권 센서로 가치 함수를 학습해 부분 관측 정책의 능동 지각 행동을 실물에서 강화학습한다.
+  key_contributions:
+    - 특권 관측을 받는 Q·V 함수로 이점을 추정해 부분 관측 정책의 가중 회귀를 감독하는 비대칭 AWR을 제안하고 POMDP에서 이 목적함수가 정책 개선 문제와 같음을 유도했다.
+    - 시뮬레이션 3개와 실물 5개 과제에서 AWR·BC·증류·VIB 등과 비교하고, Franka 탐색 정책이 대상 물체를 찾은 뒤 π0에 넘기는 구조로 검색 성능을 평가했다.
+  method_tags:
+    - RL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - RGB
+    - 고유수용감각
+    - 기타
+  data_source_tags:
+    - 혼합
+  openness:
+    code: 부분
+    weights: N
+    data: 부분
+  datasets_benchmarks:
+    - Camouflage Pick
+    - Fully Obs. Pick
+    - Active Perception Koch
+    - Koch Blind Pick
+    - Bookshelf-P·Bookshelf-D
+    - Shelf-Cabinet
+    - Complex
+  limitations:
+    paper_reported: 능동 지각 정책과 범용 정책을 전환하는 구조이며 범용 기반 정책을 AAWR로 직접 미세조정하지는 않았다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-1184
+    - pr-0624
+  verification: 부분확인
+  notes: Franka 탐색 정책은 손목 RGB 84×84의 DINOv2 특징, 최근 6스텝 말단 위치, 점유 격자를 입력받고 분할 마스크·경계 상자는 학습 시 비평자에만 제공된다(PDF 22쪽). 대상이 연속 검출되면 DROID 구성 Franka에서 π0 FAST-DROID 체크포인트로 전환해 파지한다(PDF 8, 21쪽). Koch Blind Pick은 관절 위치와 초기 물체 위치만 입력받으며 오프라인 2만 스텝 뒤 온라인 1,200 전이로 학습해 40회 평가했다(PDF 27–28쪽). Franka 네 과제는 온라인 상호작용 없이 오프라인으로만 학습했다(PDF 7쪽, 표 1).
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://papers.neurips.cc/paper_files/paper/2025/hash/aa1b1a959c80086cba61d0fd66de412f-Abstract-Conference.html
+      저자·소속 원문: https://papers.neurips.cc/paper_files/paper/2025/file/aa1b1a959c80086cba61d0fd66de412f-Paper-Conference.pdf#page=1
+      방법·평가 원문: https://papers.neurips.cc/paper_files/paper/2025/file/aa1b1a959c80086cba61d0fd66de412f-Paper-Conference.pdf
+    pdf_sha256: cb6d113bff5935b45ac91b62f62f5523ff0ec58b382434f38d82c2cdba8bd301
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 21
+      - 22
+      - 27
+      - 28
+    summary_source: https://papers.neurips.cc/paper_files/paper/2025/file/aa1b1a959c80086cba61d0fd66de412f-Paper-Conference.pdf
+    openness:
+      code:
+        scope: IQL 기반 특권 Q·V 학습과 AWR 정책 추출 구현이며 실물 로봇 코드는 하위 모듈로 연결되어 있고 real_robot/readme.md에 작성 중으로 표시된다 · src/algorithm/asym_awr.py
+        source: https://raw.githubusercontent.com/penn-pal-lab/aawr/05845db6c0da25993e816c44f47c123487f20cd1/src/algorithm/asym_awr.py
+        release_reference: https://github.com/penn-pal-lab/aawr/blob/05845db6c0da25993e816c44f47c123487f20cd1/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: 논문 체크리스트는 학습한 가중치를 공개하겠다고 적었으나 고정 커밋의 저장소에서 가중치 파일을 찾지 못했다.
+        source: https://papers.neurips.cc/paper_files/paper/2025/file/aa1b1a959c80086cba61d0fd66de412f-Paper-Conference.pdf#page=36
+        release_reference: https://github.com/penn-pal-lab/aawr/blob/05845db6c0da25993e816c44f47c123487f20cd1/README.md
+        access: 저자 공개 안내 확인
+      data:
+        scope: 시뮬레이션 xArm 들기 과제의 시연 버퍼만 있고 실물 Koch·Franka 시연은 찾지 못했다 · data/gymnasium_xarm_lift_bc/buffer.pkl
+        source: https://github.com/penn-pal-lab/aawr/blob/05845db6c0da25993e816c44f47c123487f20cd1/data/gymnasium_xarm_lift_bc/buffer.pkl
+        release_reference: https://github.com/penn-pal-lab/aawr/blob/05845db6c0da25993e816c44f47c123487f20cd1/README.md
+        access: 파일 목록 확인
+    prior_work:
+      - registry_id: pr-1184
+        type: 확장
+        basis: 비평자로 이점을 추정하는 AWAC 계열 AWR을 바탕으로 비평자에 특권 관측을 추가했다.
+        source: https://papers.neurips.cc/paper_files/paper/2025/file/aa1b1a959c80086cba61d0fd66de412f-Paper-Conference.pdf#page=4
+      - registry_id: pr-0624
+        type: 결합
+        basis: 특권 Q·V 네트워크를 IQL의 기대분위 회귀 목적함수로 학습한다.
+        source: https://papers.neurips.cc/paper_files/paper/2025/file/aa1b1a959c80086cba61d0fd66de412f-Paper-Conference.pdf#page=5
+    paper_reported_limitation:
+      source: https://papers.neurips.cc/paper_files/paper/2025/file/aa1b1a959c80086cba61d0fd66de412f-Paper-Conference.pdf#page=9
+      location: PDF 9쪽
+  changed_from:
+    id: pr-1217
+    tier: NEXT
+    tags:
+      - active perception
+      - real-world RL
+      - privileged value
+      - partial observability
+    facets: {}
+    venue: NeurIPS
+    links:
+      page: https://papers.neurips.cc/paper_files/paper/2025/hash/aa1b1a959c80086cba61d0fd66de412f-Abstract-Conference.html
+      project: https://penn-pal-lab.github.io/aawr/
+      code: https://github.com/penn-pal-lab/aawr
+    openness:
+      code: released
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: released
+        source: https://raw.githubusercontent.com/penn-pal-lab/aawr/HEAD/src/train_il.py
+        evidence: 저자 구현 파일 · src/train_il.py
+        verified_on: '2026-11-20'
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+    authors:
+      - Edward Hu
+      - Jie Wang
+      - Xingfang Yuan
+      - Fiona Luo
+      - Muyao Li
+      - Gaspard Lambrechts
+      - Oleh Rybkin
+      - Dinesh Jayaraman
+- id: 2024-hollenstein-colored-noise-ppo
+  registry_id: pr-1218
+  title: 'Colored Noise in PPO: Improved Exploration and Performance through Correlated Action Sampling'
+  authors:
+    - Jakob Hollenstein
+    - Georg Martius
+    - Justus Piater
+  affiliations:
+    - University of Innsbruck
+    - Max Planck Institute for Intelligent Systems
+    - University of Tübingen
+  year: 2024
+  venue: AAAI
+  links:
+    paper: https://ojs.aaai.org/index.php/AAAI/article/view/29139
+    project: https://github.com/jkbjh/cn-ppo-paper-code
+    code: https://github.com/jkbjh/cn-ppo-paper-code
+  tier: 2
+  one_line_summary: 이 연구는 PPO의 확률적 정책 표집 잡음을 시간 상관을 가진 유색 잡음으로 바꿔 탐색과 학습 성능을 비교한다.
+  key_contributions:
+    - 재매개변수화된 가우시안 정책에서 표준 정규 잡음을 유색 잡음 수열로 대체해 각 스텝의 주변 분포는 가우시안으로 유지하면서 시간 상관을 부여한다.
+    - 16개 연속 제어 환경에서 잡음 색과 병렬 수집 환경 수를 바꿔 β=0.5가 백색 잡음보다 나은 기본값임을 보이고, 갱신 표본이 많을수록 상관이 큰 잡음이 유리해지는 경향을 분석했다.
+  method_tags:
+    - RL
+  task_tags:
+    - 조작
+    - 이동
+    - 내비게이션
+  embodiment_tags:
+    - 기타
+  modality_tags:
+    - 고유수용감각
+    - 기타
+  data_source_tags:
+    - 시뮬
+  openness:
+    code: Y
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - DeepMind Control Suite
+    - D4RL Adroit door
+    - mujoco_maze
+    - Mountain Car
+  limitations:
+    paper_reported: unknown
+    subsequent_work: unknown
+  prior_work:
+    - pr-0524
+  verification: 부분확인
+  notes: 환경은 Cartpole·Hopper Hop·Cheetah Run·Walker Run·Reacher Hard 등 dm_control 과제, Door, UMaze·4 Rooms의 Point·Ant·Swimmer 미로 과제와 Mountain Car다(PDF 3쪽). 잡음 색 8종과 병렬 수집 환경 수 8종을 20개 시드로 조합해 20480회 실험을 수행했고 각 실행은 2,048,000 스텝이며 10,240 스텝마다 50회 평가했다(PDF 3쪽). 실물 로봇 실험은 없고, 정책 입력은 저장소의 MlpPolicy·FlattenObservation 설정 기준 저차원 상태 벡터다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://ojs.aaai.org/index.php/AAAI/article/view/29139
+      저자·소속 원문: https://ojs.aaai.org/index.php/AAAI/article/download/29139/30155#page=1
+      방법·평가 원문: https://ojs.aaai.org/index.php/AAAI/article/download/29139/30155
+    pdf_sha256: 1025739c3e8417af2e8e461a774030c1c5d5e9c43bdac616f635c731dc5ade97
+    method_evaluation_pages:
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+    summary_source: https://ojs.aaai.org/index.php/AAAI/article/download/29139/30155
+    openness:
+      code:
+        scope: 유색 잡음 행동 분포를 쓰는 PPO 정책과 실험 실행 스크립트 · cnppo/cnpolicy.py
+        source: https://raw.githubusercontent.com/jkbjh/cn-ppo-paper-code/f2422442468a646ae37dc5e40cca72c3a7b62260/cnppo/cnpolicy.py
+        release_reference: https://github.com/jkbjh/cn-ppo-paper-code/blob/f2422442468a646ae37dc5e40cca72c3a7b62260/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: 저자가 연결한 저장소에서 학습한 정책 가중치 파일을 찾지 못했다.
+        source: https://github.com/jkbjh/cn-ppo-paper-code/blob/f2422442468a646ae37dc5e40cca72c3a7b62260/README.md
+      data:
+        scope: 시뮬레이터 상호작용으로 자료를 생성하는 온라인 강화학습이며 저자가 배포한 데이터 파일은 찾지 못했다.
+        source: https://github.com/jkbjh/cn-ppo-paper-code/blob/f2422442468a646ae37dc5e40cca72c3a7b62260/README.md
+    prior_work:
+      - registry_id: pr-0524
+        type: 확장
+        basis: PPO의 확률적 정책에 시간 상관 유색 잡음을 넣는 수정을 제안하고 기본 백색 잡음 PPO와 비교한다.
+        source: https://ojs.aaai.org/index.php/AAAI/article/download/29139/30155#page=1
+  changed_from:
+    id: pr-1218
+    tier: NEXT
+    tags:
+      - PPO
+      - exploration
+      - temporal correlation
+      - action noise
+    facets: {}
+    venue: AAAI
+    links:
+      page: https://ojs.aaai.org/index.php/AAAI/article/view/29139
+      project: https://github.com/jkbjh/cn-ppo-paper-code
+      code: https://github.com/jkbjh/cn-ppo-paper-code
+    openness:
+      code: released
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: released
+        source: https://raw.githubusercontent.com/jkbjh/cn-ppo-paper-code/f2422442468a646ae37dc5e40cca72c3a7b62260/cnppo/cnpolicy.py
+        verified_on: '2026-11-20'
+        evidence: 해당 논문을 명시하는 저장소에서 구현 파일을 열어 확인했다. cnppo/cnpolicy.py
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+- id: 2024-padalkar-rl-sct
+  registry_id: pr-1219
+  title: Guiding real-world reinforcement learning for in-contact manipulation tasks with Shared Control Templates
+  authors:
+    - Abhishek Padalkar
+    - Gabriel Quere
+    - Antonin Raffin
+    - João Silvério
+    - Freek Stulp
+  affiliations:
+    - German Aerospace Center (DLR)
+  year: 2024
+  venue: Autonomous Robots
+  links:
+    paper: https://link.springer.com/article/10.1007/s10514-024-10164-6
+  tier: 2
+  one_line_summary: RL-SCT는 보조 로봇용 공유 제어 템플릿의 제약으로 상태·행동 공간을 줄여 접촉이 있는 조작 기술을 실물 로봇에서 직접 강화학습한다.
+  key_contributions:
+    - 공유 제어 템플릿의 입력 사상·능동 제약·상태 전이 거리를 강화학습의 행동 공간 축소, 안전 제약, 자동 보상 형성에 대응시킨다.
+    - 시뮬레이션 KUKA IIWA 붓기에서 SCT 유무를 SAC·TQC로 비교하고 실물 SARA에서 붓기와 그리드 클램프 삽입을 충돌 없이 학습했다.
+  method_tags:
+    - RL
+    - 고전제어
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - 고유수용감각
+    - 기타
+  data_source_tags:
+    - 혼합
+  openness:
+    code: unknown
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - 시뮬레이션 KUKA IIWA 붓기
+    - SARA 실물 붓기
+    - SARA 그리드 클램프 삽입
+  limitations:
+    paper_reported: 알려진 제약이 있는 물체 사용 과제에 맞춰져 있어 저글링·이동 같은 정교한 운동 기술에는 덜 적합하고, 새 과제마다 SCT를 설계하는 작업이 번거롭다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-0620
+  verification: 부분확인
+  notes: 실물은 DLR의 7자유도 SARA 팔이며 직교 위치 제어기가 8 kHz로 동작하고, 시뮬레이션 KUKA IIWA 제어기는 100 Hz다(PDF 8쪽). 붓기 상태는 머그 기준 보온병 끝의 6D 자세이고 그리드 클램프 삽입 상태는 구멍 기준 클램프 위치와 힘/토크 센서의 힘이다(PDF 8, 12쪽). 실물 붓기는 5회 학습 세션 평균 65회 에피소드(16분), 삽입은 70회 미만 에피소드(약 17분)에 학습되었으며 초록은 삽입을 75회로 적는다(PDF 1, 10, 12쪽).
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://link.springer.com/article/10.1007/s10514-024-10164-6
+      저자·소속 원문: https://link.springer.com/content/pdf/10.1007/s10514-024-10164-6.pdf#page=1
+      방법·평가 원문: https://link.springer.com/content/pdf/10.1007/s10514-024-10164-6.pdf
+    pdf_sha256: 7aab5f995fd6a7c3c8eef488842e21defbd86d330b9657c73076755862cc5482
+    method_evaluation_pages:
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+    summary_source: https://link.springer.com/content/pdf/10.1007/s10514-024-10164-6.pdf
+    openness:
+      code:
+        scope: 논문과 출판사 페이지에서 코드 공개 안내를 찾지 못했다. 논문은 Stable-Baselines3의 SAC·TQC 구현을 사용했다고만 적는다.
+        source: https://link.springer.com/article/10.1007/s10514-024-10164-6
+      weights:
+        scope: 논문과 출판사 페이지에서 학습한 정책 가중치의 공개 경로를 찾지 못했다.
+        source: https://link.springer.com/article/10.1007/s10514-024-10164-6
+      data:
+        scope: 논문과 출판사 페이지에서 학습 상호작용 자료의 공개 경로를 찾지 못했다.
+        source: https://link.springer.com/article/10.1007/s10514-024-10164-6
+    prior_work:
+      - registry_id: pr-0620
+        type: 결합
+        basis: SCT로 제약한 환경에서 SAC를 학습하며 실물 실험은 모두 SAC로 수행했다.
+        source: https://link.springer.com/content/pdf/10.1007/s10514-024-10164-6.pdf#page=8
+    paper_reported_limitation:
+      source: https://link.springer.com/content/pdf/10.1007/s10514-024-10164-6.pdf#page=13
+      location: PDF 13쪽
+  changed_from:
+    id: pr-1219
+    tier: NEXT
+    tags:
+      - real-world RL
+      - contact
+      - constraints
+      - shared control
+    facets: {}
+    venue: Autonomous Robots
+    links:
+      page: https://link.springer.com/article/10.1007/s10514-024-10164-6
+      project: not identified
+    openness:
+      code: not_identified
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: not_identified
+        source: null
+        evidence: not_identified
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+- id: 2025-naik-task-success-pose-uncertainty
+  registry_id: pr-1220
+  title: Robotic task success evaluation under multi-modal non-parametric object pose uncertainty
+  authors:
+    - Lakshadeep Naik
+    - Thorbjørn Mosekjær Iversen
+    - Aljaz Kramberger
+    - Norbert Krüger
+  affiliations:
+    - University of Southern Denmark
+    - Danish Institute for Advanced Studies
+  year: 2025
+  venue: Industrial Robot
+  links:
+    paper: https://doi.org/10.1108/ir-10-2024-0467
+  tier: 2
+  one_line_summary: 이 연구는 물체 자세 추정 오차와 과제 성공에 허용되는 오차를 다봉 비모수 분포로 표현해 행동 실행 전에 과제 성공 확률을 예측한다.
+  key_contributions:
+    - 오프라인에서 물체 좌표계에 이산 오차를 주입해 동역학 시뮬레이션과 기구학 해법기로 허용 오차 공간을 미리 계산하고, 온라인에서 추정 자세 분포의 오차 공간 위에 이를 적분해 성공 확률을 구한다.
+    - 파지 성공과 기반 자세의 IK 가용성 두 이동 조작 과제에서 맹목 실행·시각 신뢰도·가우시안 가정 기준선과 시도·성공·실패 횟수를 비교했다.
+  method_tags:
+    - 모델기반
+  task_tags:
+    - 모바일매니퓰레이션
+  embodiment_tags:
+    - 모바일매니퓰레이터
+  modality_tags:
+    - unknown
+  data_source_tags:
+    - 시뮬
+  openness:
+    code: unknown
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - YCB 물체 5종 파지
+    - MY-MM 다시점 자세 추적 데이터셋
+  limitations:
+    paper_reported: unknown
+    subsequent_work: unknown
+  prior_work:
+    - unknown
+  verification: 부분확인
+  notes: 파지 과제는 YCB 물체 5종을 기본·추가 시점과 세 가림 조건(없음·약 30%·약 50%)으로 물체당 20회 시험했고 제안법은 100회 중 91회 성공·6회 실패했다(PDF 5–7쪽, 표 I). IK 가용성 과제는 MY-MM 데이터셋의 로봇·외부 카메라로 자세 분포를 추정하고 정답 자세로 IK를 판정한 혼합 설정이며 50회 중 48회 성공했다(PDF 5–7쪽). 허용 오차 공간은 NVIDIA Isaac Sim과 Lula 기구학 해법기로 계산했다(PDF 5쪽). 정독 판본은 IROS 2024 투고본으로 표시된 arXiv v1이며 Industrial Robot 게재본 PDF는 접근하지 못했다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://api.crossref.org/works/10.1108/IR-10-2024-0467
+      저자·소속 원문: https://arxiv.org/pdf/2403.10874v1#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2403.10874v1
+    pdf_sha256: 020c03799f922b1b61849e219a5241817cd808989ad7d741c67181616d029bd5
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+    summary_source: https://arxiv.org/pdf/2403.10874v1
+    openness:
+      code:
+        scope: arXiv 판본과 저자 연구 페이지에서 이 프레임워크의 구현 공개 경로를 찾지 못했다.
+        source: https://arxiv.org/abs/2403.10874
+      weights:
+        scope: 학습 정책을 제안하지 않으며 저자가 배포한 모델 가중치를 찾지 못했다.
+        source: https://arxiv.org/abs/2403.10874
+      data:
+        scope: 각주가 연결한 MY-MM 페이지의 SDU Nextcloud 공유(MY-MM)는 확인했으나 파일 목록을 열람하지 못했고, 계산한 허용 오차 공간과 파지 실험 자료는 찾지 못했다.
+        source: https://lakshadeep.github.io/mymm/
+  changed_from:
+    id: pr-1220
+    tier: NEXT
+    tags:
+      - pose uncertainty
+      - task success
+      - mobile manipulation
+      - tolerance
+    facets: {}
+    venue: Industrial Robot
+    links:
+      page: https://api.crossref.org/works/10.1108/IR-10-2024-0467
+      project: not identified
+    openness:
+      code: not_identified
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: not_identified
+        source: null
+        evidence: not_identified
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+- id: 2026-yang-structrl
+  registry_id: pr-1221
+  title: 'StructRL: Structured Action-Space Exploration for Flow-Based VLAs'
+  authors:
+    - Jiarui Yang
+    - Bin Zhu
+    - Jingjing Chen
+    - Na Zou
+    - Yanwei Fu
+    - Jianggang Zhu
+    - Yu-Gang Jiang
+  affiliations:
+    - Fudan University
+    - Singapore Management University
+    - Shanghai Artificial Intelligence Laboratory
+  year: 2026
+  venue: arXiv
+  links:
+    paper: https://arxiv.org/abs/2608.15139
+    project: https://flyfaerss.github.io/structrl/
+  tier: 2
+  one_line_summary: StructRL은 흐름 기반 VLA의 강화학습에서 탐색 잡음을 노이즈 제거 체인 밖 행동 공간에 시간 상관·행동군별 크기로 넣어 탐색 효율을 높인다.
+  key_contributions:
+    - 체인 중간에 넣은 구조화 잡음이 남은 노이즈 제거 단계에서 약해지는 Structured Noise Dilution을 확인하고, 결정적 ODE 출력 뒤 AR(1) 상관과 위치·회전·그리퍼별 크기를 가진 잡음을 넣는다.
+    - 마지막 단계 재생으로 흐름 디코더를 갱신하며 π0·π0.5·GR00T N1.5의 LIBERO·ManiSkill·CALVIN 강화학습과 FR3 실물 두 과제에서 체인 내부 잡음 방식과 비교했다.
+  method_tags:
+    - RL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - RGB
+    - 언어
+    - 고유수용감각
+  data_source_tags:
+    - 혼합
+  openness:
+    code: unknown
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - LIBERO
+    - ManiSkill
+    - CALVIN
+    - FR3 Pick-Banana·Plug-Charger-In
+  limitations:
+    paper_reported: unknown
+    subsequent_work: unknown
+  prior_work:
+    - pr-1171
+    - pr-1184
+    - pr-0061
+    - pr-0746
+  verification: 부분확인
+  notes: 시뮬레이션은 PPO로 갱신했고 LIBERO 실험의 few-shot SFT 체크포인트는 πRL에서 가져왔다(PDF 6쪽). 실물은 FR3와 ROS 2 직교 임피던스 제어, 256×256 RGB 두 시점, TCP 자세·속도·그리퍼·힘/토크를 포함한 19차원 상태를 쓰며 10 Hz로 실행한다(PDF 14쪽). 두 과제는 시연 10개로 SFT한 π0.5를 AWAC 비동기 학습과 SpaceMouse 개입으로 갱신했고 바나나 집기는 60분 뒤 25회 중 21회 성공했다(PDF 9쪽).
+  vla:
+    backbone:
+      name: π0 · π0.5 · GR00T N1.5
+      size: unknown
+    action_representation:
+      - 연속(diffusion·flow matching)
+    architecture: 기타
+    training:
+      - SFT
+      - RL 파인튜닝
+    evaluation:
+      sim_benchmarks:
+        - LIBERO
+        - ManiSkill
+        - CALVIN
+      real_robot_tasks: 2
+      scope: PDF 6–9쪽. 세 VLA를 시뮬레이션 세 벤치마크에서 PPO로, 실물 두 과제에서 π0.5를 AWAC로 갱신했다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://arxiv.org/abs/2608.15139
+      저자·소속 원문: https://arxiv.org/pdf/2608.15139v1#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2608.15139v1
+    pdf_sha256: 1cdf2ab3ef49151d86a28b561d65c13962b06ac6876249c036d026e23629b204
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 14
+      - 15
+    summary_source: https://arxiv.org/pdf/2608.15139v1
+    openness:
+      code:
+        scope: 논문과 프로젝트 페이지에서 코드 저장소 연결을 찾지 못했다.
+        source: https://flyfaerss.github.io/structrl/
+      weights:
+        scope: 논문과 프로젝트 페이지에서 가중치 공개 경로를 찾지 못했다.
+        source: https://flyfaerss.github.io/structrl/
+      data:
+        scope: 논문과 프로젝트 페이지에서 실물 시연·롤아웃 자료의 공개 경로를 찾지 못했다.
+        source: https://flyfaerss.github.io/structrl/
+    prior_work:
+      - registry_id: pr-1171
+        type: 대체
+        basis: πRL의 Flow-SDE처럼 체인 내부에 잡음을 넣는 대신 행동 공간에 구조화 잡음을 넣고, LIBERO에서는 πRL의 few-shot SFT 체크포인트에서 시작해 비교한다.
+        source: https://arxiv.org/pdf/2608.15139v1#page=6
+      - registry_id: pr-1184
+        type: 결합
+        basis: 실물 강화학습에서 StructRL의 행동 공간 우도를 비동기 AWAC 학습기와 결합했다.
+        source: https://arxiv.org/pdf/2608.15139v1#page=2
+      - registry_id: pr-0061
+        type: 확장
+        basis: π0.5를 기반 VLA로 두고 시뮬레이션과 FR3 실물에서 행동 공간 강화학습으로 갱신했다.
+        source: https://arxiv.org/pdf/2608.15139v1#page=2
+      - registry_id: pr-0746
+        type: 확장
+        basis: π0를 기반 VLA 중 하나로 두고 LIBERO·ManiSkill에서 강화학습으로 갱신했다.
+        source: https://arxiv.org/pdf/2608.15139v1#page=6
+  changed_from:
+    id: pr-1221
+    tier: NEXT
+    tags:
+      - VLA
+      - RL
+      - flow policy
+      - structured exploration
+    facets: {}
+    venue: arXiv
+    links:
+      page: https://arxiv.org/abs/2608.15139
+      project: not identified
+    openness:
+      code: not_identified
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: not_identified
+        source: null
+        evidence: not_identified
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+- id: 2026-jin-soe
+  registry_id: pr-1222
+  title: 'SOE: Sample-Efficient Robot Policy Self-Improvement via On-Manifold Exploration'
+  authors:
+    - Yang Jin
+    - Jun Lv
+    - Han Xue
+    - Wendi Chen
+    - Chuan Wen
+    - Cewu Lu
+  affiliations:
+    - Shanghai Jiao Tong University
+    - Shanghai Innovation Institute
+    - Noematrix Ltd.
+  year: 2026
+  venue: ICRA
+  links:
+    paper: https://arxiv.org/abs/2509.19292
+    project: https://ericjin2002.github.io/SOE/
+    code: https://github.com/EricJin2002/SOE
+  tier: 2
+  one_line_summary: SOE는 관측을 정보 병목 잠재 공간으로 압축하고 그 공간 안에서만 섭동해 모방학습 정책이 안전하고 다양한 행동을 탐색하며 스스로 개선되게 한다.
+  key_contributions:
+    - 확산 정책의 관측 임베딩 옆에 변분 정보 병목 기반 잠재 인코더·디코더를 덧붙여 기본 경로의 성능을 유지하면서 탐색 경로에서 다양한 행동 청크를 만든다.
+    - 잠재 차원의 신호 대 잡음비로 유효 차원을 골라 사용자가 탐색 방향을 지정하게 했고, 실물 세 과제와 RoboMimic 네 과제에서 DP·SIME보다 큰 성공률 개선을 보였고 실물 궤적의 jerk는 SIME보다 낮았다.
+  method_tags:
+    - IL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - RGB
+    - 고유수용감각
+  data_source_tags:
+    - 혼합
+  openness:
+    code: Y
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - RoboMimic Lift·Can·Square·Transport
+    - Flexiv Rizon4 실물 조작 3과제
+  limitations:
+    paper_reported: unknown
+    subsequent_work: unknown
+  prior_work:
+    - pr-0019
+  verification: 부분확인
+  notes: Flexiv Rizon4와 Robotiq 2F-85, 측면·손목 RealSense D435i 두 대를 쓰고 10 Hz 직교 공간 제어로 20단계 행동 청크를 실행한다. 실물 시연은 sigma.7 햅틱 장치로 과제당 30~50개를 모았고, 성공한 탐색 궤적만 시연과 합쳐 다시 학습한다. 저자는 이 절차를 거부 샘플링 미세조정과 같은 틀로 설명한다. 실물 결과는 PDF 6쪽 표 I, RoboMimic 다회차 결과는 PDF 7쪽 그림 6·7에 있다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://api.crossref.org/works/10.1109/icra57385.2026.11696357
+      저자·소속 원문: https://arxiv.org/pdf/2509.19292v1#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2509.19292v1
+    pdf_sha256: b93683822ba27eee862cebf8c5a0735f86d47d1ebb4af8d9a9577e8f4f79e400
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+    summary_source: https://arxiv.org/pdf/2509.19292v1
+    publisher_version:
+      source: https://api.crossref.org/works/10.1109/icra57385.2026.11696357
+      scope: ICRA 2026 게재본(1062–1069쪽)은 구독 전용이라 arXiv v1을 읽었다.
+    openness:
+      code:
+        scope: 잠재 탐색 경로를 붙인 확산 정책과 시뮬레이션·실물 다회차 개선 파이프라인 · src/policy/dp_ext.py
+        source: https://raw.githubusercontent.com/EricJin2002/SOE/9b5be5a7be16c39e8aa5314aad4bff29c6c81261/src/policy/dp_ext.py
+        release_reference: https://github.com/EricJin2002/SOE/blob/9b5be5a7be16c39e8aa5314aad4bff29c6c81261/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: 저자 저장소(9b5be5a)의 README와 파일 목록에서 학습된 체크포인트 배포를 찾지 못했다.
+        source: https://github.com/EricJin2002/SOE/blob/9b5be5a7be16c39e8aa5314aad4bff29c6c81261/README.md
+      data:
+        scope: 저자 저장소(9b5be5a)에서 실물 시연·탐색 궤적 배포를 찾지 못했다. 시뮬레이션은 공개 RoboMimic ph 자료를 내려받는 스크립트만 있다.
+        source: https://github.com/EricJin2002/SOE/blob/9b5be5a7be16c39e8aa5314aad4bff29c6c81261/README.md
+    prior_work:
+      - registry_id: pr-0019
+        type: 확장
+        basis: 기본 정책을 Diffusion Policy로 두고 그 관측 임베딩에 잠재 탐색 경로를 덧붙여 함께 학습한다.
+        source: https://arxiv.org/pdf/2509.19292v1#page=4
+  changed_from:
+    id: pr-1222
+    tier: NEXT
+    tags:
+      - robot self-improvement
+      - latent exploration
+      - action manifold
+      - manipulation
+    facets: {}
+    venue: ICRA
+    links:
+      page: https://arxiv.org/abs/2509.19292
+      project: https://ericjin2002.github.io/SOE/
+      code: https://github.com/EricJin2002/SOE
+    openness:
+      code: released
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: released
+        source: https://raw.githubusercontent.com/EricJin2002/SOE/9b5be5a7be16c39e8aa5314aad4bff29c6c81261/src/train.py
+        verified_on: '2026-11-20'
+        evidence: 해당 논문을 명시하는 저장소에서 구현 파일을 열어 확인했다. src/train.py
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+- id: 2025-liu-activepose
+  registry_id: pr-1223
+  title: 'ActivePose: Active 6D Object Pose Estimation and Tracking for Robotic Manipulation'
+  authors:
+    - Sheng Liu
+    - Zhe Li
+    - Weiheng Wang
+    - Han Sun
+    - Heng Zhang
+    - Hongpeng Chen
+    - Yusen Qin
+    - Arash Ajoudani
+    - Yizhao Wang
+  affiliations:
+    - Karlsruhe Institute of Technology
+    - Shanghai Jiao Tong University
+    - Istituto Italiano di Tecnologia
+    - The Hong Kong Polytechnic University
+    - D-Robotics
+  year: 2025
+  venue: arXiv
+  links:
+    paper: https://arxiv.org/abs/2509.11364
+  tier: 2
+  one_line_summary: ActivePose는 VLM과 CAD 렌더링으로 시점에 따른 6D 자세 모호성을 판정해 다음 시점을 고르고, 시연으로 학습한 확산 정책으로 카메라 팔을 움직여 조작 중 자세 추적을 유지한다.
+  key_contributions:
+    - 렌더링한 CAD 시점의 FoundationPose 가설 엔트로피로 모호·비모호 예시를 골라 VLM 프롬프트를 만들고, 기구학적으로 가능한 후보 시점을 VLM 모호도와 엔트로피의 가중합으로 순위화한다.
+    - 물체·말단 자세 이력에서 카메라 궤적을 생성하는 확산 정책 추적기를 학습했고, 양팔 실물에서 고정 시점·무작위 시점·자세 서보 등 기준선보다 높은 추정·추적 성공률과 펙 삽입 사례 결과를 보고했다.
+  method_tags:
+    - IL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 양팔
+  modality_tags:
+    - RGB
+    - depth
+    - 고유수용감각
+  data_source_tags:
+    - 실제로봇
+  openness:
+    code: N
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - MP6D 물체 3종
+    - PyBullet 능동 자세 추정
+    - 양팔 Franka 실물 추적·펙 삽입
+  limitations:
+    paper_reported: 외부 VLM API 질의 지연이 실시간 로봇 응용의 제약이 되며, 최악의 경우 다음 시점 선택 한 주기에 약 11초가 걸린다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-1207
+    - pr-0019
+  verification: 부분확인
+  notes: 감지용 Franka Panda 팔의 손목 RealSense D435(640×480, 30 Hz) RGB-D와 평행 그리퍼를 단 조작용 Franka Panda 팔을 쓴다. 추적 정책은 과제당 원격조작 시연 10개(10 Hz, 약 200프레임)로 학습하며 FoundationPose가 추정한 물체 자세와 말단 자세의 최근 이력을 입력으로 받는다. 자세 추정은 시나리오별 100회, 추적은 실물 네 운동 시나리오별 50회, 펙 삽입은 20회 평가했다. 결과는 PDF 6쪽 표 I·II와 PDF 7쪽 표 III–V에 있다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://arxiv.org/abs/2509.11364
+      저자·소속 원문: https://arxiv.org/pdf/2509.11364v2#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2509.11364v2
+    pdf_sha256: 2fb147499d8ceb10ddfaf644156151398d182de28f9a28a2af867add521179e4
+    method_evaluation_pages:
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+    summary_source: https://arxiv.org/pdf/2509.11364v2
+    openness:
+      code:
+        scope: 저자는 PDF 2쪽에서 코드를 오픈소스로 공개할 예정이라고 밝혔다. arXiv 초록 페이지와 웹 검색에서 저장소를 찾지 못했다.
+        source: https://arxiv.org/pdf/2509.11364v2#page=2
+      weights:
+        scope: 논문과 arXiv 초록 페이지에 가중치 공개 안내가 없고 배포 파일을 찾지 못했다.
+        source: https://arxiv.org/abs/2509.11364
+      data:
+        scope: 논문과 arXiv 초록 페이지에 시연 자료 공개 안내가 없고 배포 파일을 찾지 못했다.
+        source: https://arxiv.org/abs/2509.11364
+    prior_work:
+      - registry_id: pr-1207
+        type: 결합
+        basis: CAD 렌더링 시점과 실시간 관측의 자세 가설·엔트로피를 FoundationPose로 계산해 모호성 판단과 시점 점수에 쓴다.
+        source: https://arxiv.org/pdf/2509.11364v2#page=2
+      - registry_id: pr-0019
+        type: 결합
+        basis: Diffusion Policy의 조건부 확산 정식화를 말단 행동 대신 카메라 궤적을 생성하는 능동 추적기로 쓴다.
+        source: https://arxiv.org/pdf/2509.11364v2#page=2
+    paper_reported_limitation:
+      source: https://arxiv.org/pdf/2509.11364v2#page=7
+      location: PDF 7쪽
+  changed_from:
+    id: pr-1223
+    tier: NEXT
+    tags:
+      - active perception
+      - 6D pose
+      - VLM
+      - next-best-view
+    facets: {}
+    venue: arXiv
+    links:
+      page: https://arxiv.org/abs/2509.11364
+      project: not identified
+    openness:
+      code: not_identified
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: not_identified
+        source: null
+        evidence: not_identified
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+- id: 2026-cui-imagine-verify
+  registry_id: pr-1224
+  title: 'Imagine then Verify: Affordance-Targeted Active Perception for Task-Oriented Grasping in Cluttered Scenes'
+  authors:
+    - Jingzhi Cui
+    - Xuefeng Liu
+    - Feng Han
+    - Xinyu Liu
+    - Wei Chen
+    - Jianwei Niu
+  affiliations:
+    - Beihang University
+  year: 2026
+  venue: arXiv
+  links:
+    paper: https://arxiv.org/abs/2609.23504
+  tier: 2
+  one_line_summary: ATAP은 가려진 물체 형상을 생성 모델로 상상해 기능 부위 위치 가설을 세우고, 그 부위를 실제 깊이 관측으로 확인할 수 있는 시점을 골라 과제 지향 파지를 수행한다.
+  key_contributions:
+    - SAM 3D 형상 완성과 GEAL 어포던스 예측으로 완성 표면의 기능 부위를 추정하고, 부분 관측과의 정합 모호성을 여러 정합 가설로 유지한다.
+    - 어포던스 검증 이득·가설 엔트로피 감소·이동 비용을 합친 다음 시점 계획으로 ManiSkill3 세 과제에서 고정 시점·재구성 기반 기준선보다, 실물 두 과제에서 고정 시점 기준선보다 높은 기능 파지 성공률을 보고했다.
+  method_tags:
+    - unknown
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - RGB
+    - depth
+    - 언어
+    - 고유수용감각
+  data_source_tags:
+    - unknown
+  openness:
+    code: unknown
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - ManiSkill3 과제 지향 파지 3과제
+    - Franka Research 3 실물 2과제
+  limitations:
+    paper_reported: 심한 가림에서 표적 위치 파악 실패가 주로 발생해 현재 틀이 초기 그라운딩과 분할의 신뢰성에 의존한다.
+    subsequent_work: unknown
+  prior_work:
+    - unknown
+  verification: 부분확인
+  notes: 정책을 새로 학습하지 않고 GPT-4o, Grounding DINO, SAM2, SAM 3D, GEAL, AnyGrasp를 조합하며 다음 시점은 표적 중심 구면 후보 128개에서 최대 5회 고른다. 시뮬레이션은 ManiSkill3의 Franka Panda와 손목 RGB-D 카메라로 머그·칼·가위 과제를 과제당 100장면 평가했고 결과는 PDF 6쪽 표 I에 있다. 실물은 Franka Research 3와 손목 RealSense L515로 머그·가위 과제를 과제당 20장면 평가했고 PDF 7쪽 표 III에 있다. 학습 단계가 없어 방법·자료 출처 축은 unknown으로 둔다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://arxiv.org/abs/2609.23504
+      저자·소속 원문: https://arxiv.org/pdf/2609.23504v1#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2609.23504v1
+    pdf_sha256: 215572a6b1cad4a75969e9e5fce91f5fb9d726d52cd6127e762069742e2e757a
+    method_evaluation_pages:
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+    summary_source: https://arxiv.org/pdf/2609.23504v1
+    openness:
+      code:
+        scope: 논문 본문, arXiv 초록 페이지, 웹 검색에서 코드 저장소나 공개 안내를 찾지 못했다.
+        source: https://arxiv.org/abs/2609.23504
+      weights:
+        scope: 학습된 가중치를 새로 만드는 방법이 아니며 공개 안내나 배포 파일을 찾지 못했다.
+        source: https://arxiv.org/abs/2609.23504
+      data:
+        scope: 시뮬레이션 장면·실물 시행 자료의 공개 안내나 배포 파일을 찾지 못했다.
+        source: https://arxiv.org/abs/2609.23504
+    paper_reported_limitation:
+      source: https://arxiv.org/pdf/2609.23504v1#page=7
+      location: PDF 7쪽
+  changed_from:
+    id: pr-1224
+    tier: NEXT
+    tags:
+      - active perception
+      - affordance
+      - grasping
+      - shape completion
+    facets: {}
+    venue: arXiv
+    links:
+      page: https://arxiv.org/abs/2609.23504
+      project: not identified
+    openness:
+      code: not_identified
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: not_identified
+        source: null
+        evidence: not_identified
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+- id: 2026-shcherba-estimate-dont-imitate
+  registry_id: pr-1225
+  title: 'Estimate, Don''t Imitate: Reusing Differentiable State-Based Policies for Visuomotor Control'
+  authors:
+    - Denis Shcherba
+    - Adrian Abel
+    - Eckart Cobo-Briesewitz
+    - Paul Mattes
+    - Wojciech Samek
+    - Marc Toussaint
+  affiliations:
+    - Fraunhofer Heinrich-Hertz-Institut
+    - Technische Universität Berlin
+    - Robotics Institute Germany
+    - BIFOLD – Berlin Institute for the Foundations of Learning and Data
+  year: 2026
+  venue: arXiv
+  links:
+    paper: https://arxiv.org/abs/2609.34018
+  tier: 2
+  one_line_summary: 이 연구는 시뮬레이션에서 학습한 특권 상태 전문가를 고정하고 영상에서 그 전문가의 입력 상태만 추정하도록 학습해 픽셀–행동 모방보다 높은 성공률을 얻는다.
+  key_contributions:
+    - 상태 회귀 손실에서 고정된 미분 가능 전문가를 통과한 행동 일치 손실로 학습 진행에 따라 가중을 옮기는 혼합 목적을 제안했다.
+    - 다섯 목표 조건 조작 과제에서 같은 학습 예산의 ACT·flow·MIP 픽셀 모방과 전체 상태 flow 복제보다 높은 성공률을 보였고, 실물 Panda의 PandaCube에서 25회 중 19회 목표에 도달했다.
+  method_tags:
+    - IL
+    - RL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+    - 기타
+  modality_tags:
+    - RGB
+    - 고유수용감각
+    - 기타
+  data_source_tags:
+    - 시뮬
+  openness:
+    code: unknown
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - CSRL 기반 PandaSphere·PandaCube·AllegroCube
+    - TraySpiral·TrayPlate
+    - Panda 실물 PandaCube
+  limitations:
+    paper_reported: 실물 실패는 주로 동역학·접촉 불일치에서 비롯되고 상태·행동 손실의 최적 가중은 과제마다 다르다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-0866
+  verification: 부분확인
+  notes: 전문가는 MuJoCo Warp에서 TD7과 HER 항을 쓴 CSRL로 학습하고 과제마다 1만 개 시연 에피소드를 만든다. 추정기는 외부(트레이 과제는 손목 포함) 카메라 영상 4프레임, 고유수용감각, 목표를 받아 물체·목표 상대 상태를 예측하며 DINOv3-LoRA를 쓴다. 시뮬레이션은 과제당 1,000회 평가해 PDF 6쪽 표 II와 PDF 7쪽 표 III에 정리했고, AllegroCube는 16자유도 Allegro 손 과제다. 실물은 도메인 무작위화로 학습한 추정기를 Panda에 올려 PandaCube 25회(40초·200단계 예산)를 평가했으며 PDF 8쪽 표 IV에 있다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://arxiv.org/abs/2609.34018
+      저자·소속 원문: https://arxiv.org/pdf/2609.34018v1#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2609.34018v1
+    pdf_sha256: de94b28080ee3f4a10971a551b7cee14ea976b7c0066644663b523c6c7b25a2f
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+    summary_source: https://arxiv.org/pdf/2609.34018v1
+    openness:
+      code:
+        scope: 논문은 보충 영상 링크만 제공한다. arXiv 초록 페이지와 웹 검색에서 코드 저장소를 찾지 못했다.
+        source: https://arxiv.org/abs/2609.34018
+      weights:
+        scope: 전문가·추정기 가중치의 공개 안내나 배포 파일을 찾지 못했다.
+        source: https://arxiv.org/abs/2609.34018
+      data:
+        scope: 시뮬레이션 시연 자료의 공개 안내나 배포 파일을 찾지 못했다.
+        source: https://arxiv.org/abs/2609.34018
+    prior_work:
+      - registry_id: pr-0866
+        type: 확장
+        basis: DeXtreme처럼 상태 기반 정책을 두고 별도 추정기를 붙이는 계열을 고정 전문가 사후 학습으로 좁히고 행동 일치 손실을 더한다.
+        source: https://arxiv.org/pdf/2609.34018v1#page=3
+    paper_reported_limitation:
+      source: https://arxiv.org/pdf/2609.34018v1#page=8
+      location: PDF 8쪽
+  changed_from:
+    id: pr-1225
+    tier: NEXT
+    tags:
+      - state estimation
+      - visuomotor control
+      - policy distillation
+      - manipulation
+    facets: {}
+    venue: arXiv
+    links:
+      page: https://arxiv.org/abs/2609.34018
+      project: not identified
+    openness:
+      code: not_identified
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: not_identified
+        source: null
+        evidence: not_identified
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: existing manifest artifact status preserved
+- id: 2026-yang-geometric-foundation-vla
+  registry_id: pr-1226
+  title: Understanding the Impact of Geometric Foundation Models on Vision-Language-Action Models
+  authors:
+    - Yurou Yang
+    - Muyuan Lin
+    - Roberto Martin-Martin
+    - Martin Labrie
+    - Shreekant Gayaka
+    - Cheng-Hao Kuo
+    - Luca Carlone
+  affiliations:
+    - Amazon Personal Robotics Group
+    - University of Texas at Austin
+    - Massachusetts Institute of Technology
+  year: 2026
+  venue: ECCV
+  links:
+    paper: https://link.springer.com/chapter/10.1007/978-3-032-37271-0_2
+  tier: 2
+  one_line_summary: 이 연구는 GR00T-N1.5와 VGGT를 대상으로 VLA의 기하 이해 부족을 선형 탐침으로 측정하고 기하 토큰 주입 방식과 학습 조건이 조작 성공률에 주는 영향을 통계적으로 분석한다.
+  key_contributions:
+    - 조기 융합·후기 융합·Spatial Forcing 세 방식을 같은 GR00T-N1.5 위에 구현하고 NYU Depth V2 선형 탐침으로 VLA와 VGGT 사이의 깊이 정보 격차를 정량화했다.
+    - RoboCasa·LIBERO·Unitree G1 평가에서 과제별 미세조정만으로는 유의한 향상이 없고, RoboCasa 전체 중간 학습과 단일 카메라 조건에서 조기 융합이 유의하게 앞선다고 보고했다.
+  method_tags:
+    - IL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 휴머노이드
+  modality_tags:
+    - RGB
+    - 언어
+    - 고유수용감각
+  data_source_tags:
+    - unknown
+  openness:
+    code: unknown
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - RoboCasa 8과제
+    - LIBERO
+    - NYU Depth V2 선형 탐침
+    - Unitree G1 실물 집기·놓기
+  limitations:
+    paper_reported: 결론은 GR00T-N1.5와 VGGT 조합에 한정되고, 실물 G1을 제외한 대부분의 결과가 일부 포화된 시뮬레이션 벤치마크에서 나왔다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-0917
+    - pr-0056
+    - pr-0097
+  verification: 부분확인
+  notes: 새 정책보다 기하 VLA의 설계 요인을 비교하는 분석 논문이다. 기준선은 행동 전문가만, 융합 모델은 융합 모듈과 행동 전문가만 미세조정하며 RoboCasa는 8과제×5에피소드×15회(총 600회)를 왼쪽·오른쪽·손목 카메라로 평가해 PDF 11쪽 표 2에 정리했다. Unitree G1은 병·공·상자 세 물체 범주를 집어 내려놓는 시험 90회를 평가했고 PDF 11쪽 표 3에 있다. 시뮬레이션 학습은 벤치마크 제공 시연을 쓰지만 G1 학습 자료의 수집 방식은 원문에서 확인하지 못했다.
+  vla:
+    backbone:
+      name: GR00T-N1.5 + VGGT 기하 토큰
+      size: unknown
+    action_representation:
+      - 연속(diffusion·flow matching)
+    architecture: 이중 시스템(고수준 추론 + 저수준 제어)
+    training:
+      - SFT
+    evaluation:
+      sim_benchmarks:
+        - RoboCasa
+        - LIBERO
+      real_robot_tasks: 1
+      scope: PDF 9–12쪽. G1 실물 평가는 세 물체 범주를 집어 내려놓는 과제 한 종류이며 90회다.
+  humanoid:
+    control_scope:
+      - unknown
+    training:
+      - unknown
+    hardware: Unitree G1
+    hand_type:
+      - unknown
+    sim_to_real: unknown
+    scope: PDF 9–12쪽. 탁상 집기·놓기 실물 평가이며 하체 제어 여부, 손 형태, 학습 자료 수집 방식은 기술되지 않았다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://link.springer.com/chapter/10.1007/978-3-032-37271-0_2
+      저자·소속 원문: https://arxiv.org/pdf/2605.24642v1#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2605.24642v1
+    pdf_sha256: 92dbf1113f1bbb398a5463a7b4918c4bbda4f981d637bd6264e1196c14dc31cb
+    method_evaluation_pages:
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+    summary_source: https://arxiv.org/pdf/2605.24642v1
+    publisher_version:
+      source: https://link.springer.com/chapter/10.1007/978-3-032-37271-0_2
+      scope: ECCV 2026 LNCS 21–38쪽 판본은 구독 전용이라 같은 제목·저자의 arXiv v1을 읽었다.
+    openness:
+      code:
+        scope: 논문은 조기·후기 융합 시제품을 직접 구현했다고만 밝힌다. arXiv 초록 페이지·출판사 페이지·웹 검색에서 저장소를 찾지 못했다.
+        source: https://arxiv.org/abs/2605.24642
+      weights:
+        scope: 융합 모델 체크포인트의 공개 안내나 배포 파일을 찾지 못했다.
+        source: https://arxiv.org/abs/2605.24642
+      data:
+        scope: G1 실물 자료의 공개 안내나 배포 파일을 찾지 못했다.
+        source: https://arxiv.org/abs/2605.24642
+    prior_work:
+      - registry_id: pr-0917
+        type: 결합
+        basis: 조기·후기 융합 시제품과 Spatial Forcing 재구현을 모두 GR00T-N1.5 위에 만들고 이를 기준선으로 비교한다.
+        source: https://arxiv.org/pdf/2605.24642v1#page=6
+      - registry_id: pr-0056
+        type: 결합
+        basis: 모든 실험에서 VGGT 백본 토큰을 기하 정보원으로 주입하거나 정렬 목표로 쓴다.
+        source: https://arxiv.org/pdf/2605.24642v1#page=6
+      - registry_id: pr-0097
+        type: 결합
+        basis: OpenVLA·π0 기반으로 공개된 Spatial Forcing을 GR00T로 옮겨 세 주입 전략 중 하나로 비교한다.
+        source: https://arxiv.org/pdf/2605.24642v1#page=6
+    paper_reported_limitation:
+      source: https://arxiv.org/pdf/2605.24642v1#page=14
+      location: PDF 14쪽
+  changed_from:
+    id: pr-1226
+    tier: NEXT
+    tags:
+      - VLA
+      - 3D reconstruction
+      - geometry fusion
+      - representation probing
+    facets: {}
+    venue: ECCV
+    links:
+      page: https://link.springer.com/chapter/10.1007/978-3-032-37271-0_2
+      project: not identified
+    openness:
+      code: not_identified
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: not_identified
+        source: null
+        evidence: not_identified
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: existing manifest artifact status preserved
+- id: 2026-yue-prism
+  registry_id: pr-1227
+  title: 'PRISM: Precision Forcing for Generalist Vision-Language-Action Policies'
+  authors:
+    - Chenghao Yue
+    - Peiyan Li
+    - Hao Wang
+    - Lei Lv
+    - Jiahao Chen
+    - Huaping Liu
+    - Yu Luo
+    - Yuanlong Zhang
+  affiliations:
+    - Seen-E Robotics
+    - Tsinghua University
+    - Dalian University of Technology
+    - Tongji University
+    - Peking University
+  year: 2026
+  venue: arXiv
+  links:
+    paper: https://arxiv.org/abs/2610.14704
+    project: https://seen-e.github.io/PRISM/
+    code: https://github.com/seen-e/PRISM
+  tier: 2
+  one_line_summary: PRISM은 시연 궤적에서 정밀도 요구를 오프라인으로 점수화해 flow matching 손실을 재가중하고 VLM 조건 표현이 그 요구를 예측하도록 학습해 VLA의 정밀 조작 성공률을 높인다.
+  key_contributions:
+    - 관절·말단 움직임과 그리퍼 상태로 프레임별 정밀도 요구를 추정하는 PPS, 이를 flow 시간·SNR 게이트와 결합한 손실 가중 PSW, 조건 표현에 요구를 예측시키는 CPR을 제안했고 추론 구조는 바꾸지 않는다.
+    - RLBench-10과 LIBERO에서 π0.5와 StarVLA의 성능을 유지하거나 높였고, 실물 양팔 정밀 세 과제의 평균 종단 성공률을 38.3%에서 86.7%로 높였다.
+  method_tags:
+    - IL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 양팔
+    - 단팔
+  modality_tags:
+    - RGB
+    - 언어
+    - 고유수용감각
+  data_source_tags:
+    - 혼합
+  openness:
+    code: Y
+    weights: N
+    data: N
+  datasets_benchmarks:
+    - RLBench-10
+    - LIBERO
+    - MSSM 실물 3과제
+  limitations:
+    paper_reported: 정밀도 목표를 정책 학습 전에 오프라인으로 계산하는 2단계 절차가 필요하다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-0061
+  verification: 부분확인
+  notes: 실물은 팔당 7자유도인 TianJi Marvin 양팔과 평행 그리퍼, 머리·양 손목 카메라를 쓰고 VR 원격조작 시연을 과제당 500개 모았으며 15 Hz로 제어한다. 드라이브 커넥터 삽입(간극 0.15 mm), 양팔 커넥터 결합, 나사 조이기를 과제당 20회 평가해 PDF 9쪽 표 3에 정리했다. 시뮬레이션 결과는 PDF 7쪽 표 1·2에 있고 RLBench는 단일 팔 설정이다. 비교한 DAgger 변형은 과제당 교정 시연 100개를 추가로 쓴다.
+  vla:
+    backbone:
+      name: π0.5 · StarVLA π형 flow matching 변형
+      size: unknown
+    action_representation:
+      - 연속(diffusion·flow matching)
+    architecture: 단일 모델
+    training:
+      - SFT
+    evaluation:
+      sim_benchmarks:
+        - RLBench-10
+        - LIBERO
+      real_robot_tasks: 3
+      scope: PDF 6–9쪽. 실물 세 과제는 π0.5에만 적용해 과제당 20회 평가했다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://arxiv.org/abs/2610.14704
+      저자·소속 원문: https://arxiv.org/pdf/2610.14704v1#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2610.14704v1
+    pdf_sha256: ebf99d5286da055d1926ff9f242929326f3d34c7b92541812c09aa17f3d98d4a
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 16
+    summary_source: https://arxiv.org/pdf/2610.14704v1
+    openness:
+      code:
+        scope: π0.5/OpenPI와 StarVLA에 통합한 PPS·PSW·CPR 학습·서빙 코드 · prism/psw_torch.py
+        source: https://raw.githubusercontent.com/seen-e/PRISM/5a84f5a9e69bbbb5e64b45c999adc9a532219928/prism/psw_torch.py
+        release_reference: https://github.com/seen-e/PRISM/blob/5a84f5a9e69bbbb5e64b45c999adc9a532219928/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: README는 데이터셋·사전학습 가중치·실험 출력을 배포에서 의도적으로 제외했다고 밝힌다.
+        source: https://github.com/seen-e/PRISM/blob/5a84f5a9e69bbbb5e64b45c999adc9a532219928/README.md
+      data:
+        scope: README는 데이터셋·사전학습 가중치·실험 출력을 배포에서 의도적으로 제외했다고 밝힌다.
+        source: https://github.com/seen-e/PRISM/blob/5a84f5a9e69bbbb5e64b45c999adc9a532219928/README.md
+    prior_work:
+      - registry_id: pr-0061
+        type: 확장
+        basis: π0.5를 기반 정책으로 두고 학습 손실 가중과 조건 표현 감독만 바꾸며 실물 실험도 π0.5에 적용한다.
+        source: https://arxiv.org/pdf/2610.14704v1#page=6
+    paper_reported_limitation:
+      source: https://arxiv.org/pdf/2610.14704v1#page=9
+      location: PDF 9쪽
+  changed_from:
+    id: pr-1227
+    tier: NEXT
+    tags:
+      - VLA
+      - Flow Matching
+      - precision manipulation
+      - representation learning
+    facets: {}
+    venue: arXiv
+    links:
+      page: https://arxiv.org/abs/2610.14704
+      project: https://seen-e.github.io/PRISM/
+      code: https://github.com/seen-e/PRISM
+    openness:
+      code: released
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: released
+        source: https://raw.githubusercontent.com/seen-e/PRISM/5a84f5a9e69bbbb5e64b45c999adc9a532219928/prism/data.py
+        verified_on: '2026-11-20'
+        evidence: 해당 논문을 명시하는 저장소에서 구현 파일을 열어 확인했다. prism/data.py
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: existing manifest artifact status preserved
+- id: 2026-ma-insertanything
+  registry_id: pr-1253
+  title: 'InsertAnything: Generalizable Contact-Rich Precision Insertion from Simulation to Reality'
+  authors:
+    - Zhenghua Ma
+    - Xinpan Meng
+    - Zeyu Liu
+    - Muyuan Ma
+    - Hengdi Zhang
+    - Houcheng Li
+    - Long Cheng
+  affiliations:
+    - University of Chinese Academy of Sciences
+    - State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute of Automation, Chinese Academy of Sciences
+    - PaXini AI Technology (Beijing) Co., Ltd.
+  year: 2026
+  venue: arXiv
+  links:
+    paper: https://arxiv.org/abs/2609.24511
+    project: https://mzhsoul.github.io/InsertAnything/
+    code: https://github.com/mzhsoul/InsertAnything
+  tier: 2
+  one_line_summary: InsertAnything은 목표 구멍 자세와 3차원 손끝 힘을 입력으로 하는 삽입 정책을 시뮬레이션에서만 PPO로 학습해 실제 Franka에 미세조정 없이 배치한다.
+  key_contributions:
+    - 평면 정렬·요 정렬·축 방향 삽입을 분리하고 정렬 상태로 삽입 보상을 조절하는 게이트 보상, 힘 신호 EMA 평활화, 상태 독립 표준편차로 힘 피드백 학습을 안정화했다.
+    - 공칭 간극 0.02 mm까지의 다섯 형상에서 간극·형상 간 전이를 평가했고, 육각 구멍 한 정책으로 미학습 실물 삽입 8과제 160회 중 95.0%를 성공했다.
+  method_tags:
+    - RL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - 촉각
+    - 고유수용감각
+    - 기타
+  data_source_tags:
+    - 시뮬
+  openness:
+    code: Y
+    weights: 부분
+    data: 부분
+  datasets_benchmarks:
+    - Isaac Lab Factory 기반 5형상×4간극 삽입
+    - ManipulationNet peg-in-hole
+    - 미학습 실물 삽입 8과제
+  limitations:
+    paper_reported: 목표 구멍 자세를 사전 보정에 의존하며, 시각 기반 위치 추정과 파지·이송·실패 복구의 통합은 후속 과제로 남겼다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-0736
+    - pr-1166
+  verification: 부분확인
+  notes: Franka Emika 팔에 Paxini PX-6AXGEN3 손끝 센서를 달고, 정책은 15 Hz로 평균 행동을 내며 SERL의 직교 임피던스 제어기가 1 kHz로 목표 자세를 추종한다. 행위자 입력은 보정한 목표 구멍 대비 손끝 자세, 추정 속도, 기준값을 뺀 3차원 손끝 힘, 직전 행동이고 critic만 시뮬레이션 상태를 쓴다. Hexagon-IV 구멍 위치 편향 실험은 정책당 45회이며, ManipulationNet 20/20은 사람이 과제 상태만 보고하는 Human-in-the-Loop 프로토콜 결과다. 결과는 PDF 7–11쪽 그림 4–8과 표 III에 있다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://arxiv.org/abs/2609.24511
+      저자·소속 원문: https://arxiv.org/pdf/2609.24511v1#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2609.24511v1
+    pdf_sha256: f2b36438a34db0d970f8eb68e2c5a15a3ba375ccd20cafc1103988fd76ffb241
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      - 18
+    summary_source: https://arxiv.org/pdf/2609.24511v1
+    openness:
+      code:
+        scope: Isaac Lab 단일 구멍 삽입 환경, RL-Games 학습·평가 스크립트, 실물 폐루프 배치 유틸리티 · source/InsertAnything/InsertAnything/tasks/direct/insertanything/insertanything_env.py
+        source: https://raw.githubusercontent.com/mzhsoul/InsertAnything/c076feed4ed9b09433d110c8fb62445f1e6dc395/source/InsertAnything/InsertAnything/tasks/direct/insertanything/insertanything_env.py
+        release_reference: https://github.com/mzhsoul/InsertAnything/blob/c076feed4ed9b09433d110c8fb62445f1e6dc395/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: L자·육각 Tol. III 두 시뮬레이션 정책만 배포한다 · InsertAnything-HexagonHole-III-Direct-v0.pth
+        source: https://huggingface.co/tOMRmA/InsertAnything-checkpoints/resolve/6e4ada0a2a27fa9c782ae9ab5c56952a74e459e6/InsertAnything-HexagonHole-III-Direct-v0.pth
+        release_reference: https://huggingface.co/tOMRmA/InsertAnything-checkpoints/resolve/6e4ada0a2a27fa9c782ae9ab5c56952a74e459e6/README.md
+        access: 파일 본문 첫 구간 확인
+      data:
+        scope: 다섯 형상·네 간극의 시뮬레이션 페그·구멍 자산을 배포하며 실물 시행 기록은 찾지 못했다 · source/InsertAnything/InsertAnything/tasks/direct/insertanything/assets/hexagon/hexagon_peg_IV.usd
+        source: https://raw.githubusercontent.com/mzhsoul/InsertAnything/c076feed4ed9b09433d110c8fb62445f1e6dc395/source/InsertAnything/InsertAnything/tasks/direct/insertanything/assets/hexagon/hexagon_peg_IV.usd
+        release_reference: https://github.com/mzhsoul/InsertAnything/blob/c076feed4ed9b09433d110c8fb62445f1e6dc395/README.md
+        access: 파일 본문 첫 구간 확인
+    prior_work:
+      - registry_id: pr-0736
+        type: 결합
+        basis: 다섯 형상의 학습 환경을 Isaac Lab의 Factory 위에 구성한다.
+        source: https://arxiv.org/pdf/2609.24511v1#page=3
+      - registry_id: pr-1166
+        type: 비판
+        basis: Factory·FORGE의 삽입 축 키포인트 거리 보상이 비원형 구멍의 요 오차를 반영하지 못한다고 보고 분리 게이트 보상과 비교한다.
+        source: https://arxiv.org/pdf/2609.24511v1#page=4
+    paper_reported_limitation:
+      source: https://arxiv.org/pdf/2609.24511v1#page=11
+      location: PDF 11쪽
+  changed_from:
+    id: pr-1253
+    tier: NEXT
+    tags:
+      - reinforcement-learning
+      - insertion
+      - force-feedback
+      - sim-to-real
+    facets: {}
+    venue: arXiv
+    links:
+      page: https://arxiv.org/abs/2609.24511
+      project: https://mzhsoul.github.io/InsertAnything/
+      code: https://github.com/mzhsoul/InsertAnything
+    openness:
+      code: released
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: released
+        source: https://github.com/mzhsoul/InsertAnything
+        evidence: manifest_link
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: note_cue_scan; no explicit data artifact status identified
+    authors: []
+- id: 2026-petkov-ladder
+  registry_id: pr-1255
+  title: 'LADDER: A Long-Horizon Robot Manipulation Benchmark'
+  authors:
+    - Petko Petkov
+    - Giuliano Albanese
+    - Nikolay Nikolov
+    - Luc Van Gool
+    - Jonathan Tremblay
+    - Danda Pani Paudel
+  affiliations:
+    - INSAIT, Sofia University “St. Kliment Ohridski”
+    - NVIDIA
+  year: 2026
+  venue: arXiv
+  links:
+    paper: https://arxiv.org/abs/2610.18053
+    project: https://ladder.insait.ai/
+    code: https://github.com/insait-institute/ladder
+  tier: 2
+  one_line_summary: LADDER는 같은 장면에서 하위 목표 수를 1개에서 10개까지 늘린 145개 과제로 긴 조작에서 저수준 정책·오케스트레이터·도구 선택 시스템이 어디서 실패하는지 측정한다.
+  key_contributions:
+    - SimplerEnv·RobotArena-∞·RoboLab 위에 세 장기 과제 모음을 만들고 여덟 과제 범주의 하위 목표마다 프로그램 술어로 진행을 판정한다.
+    - 하위 목표 계획·전환 트리거·시각 검증·실패 복구로 오케스트레이터를 나눠 열 개 시스템을 비교했고, 저수준 정책의 실행 오류가 주된 병목이며 도구 선택 시스템이 가장 높지만 비용이 크다고 보고했다.
+  method_tags:
+    - IL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 단팔
+  modality_tags:
+    - RGB
+    - depth
+    - 언어
+    - 고유수용감각
+  data_source_tags:
+    - 실제로봇
+  openness:
+    code: Y
+    weights: Y
+    data: Y
+  datasets_benchmarks:
+    - SimplerEnv-Long
+    - RobotArena-∞-Long
+    - RoboLab-Long
+    - BridgeData V2
+    - DROID
+    - LADDER 오프라인 VLM 벤치마크
+  limitations:
+    paper_reported: 고수준 VLM 추론이 느려 빠른 동작 중 반응적 조정이 어렵고, 평가가 탁상 집기·놓기에 한정되며 실물 실험의 장면 수가 시뮬레이션보다 적다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-0941
+    - pr-0100
+    - pr-1014
+    - pr-0041
+  verification: 부분확인
+  notes: 기존 정책과 오케스트레이터를 평가하는 벤치마크 논문이며 도구 선택 시스템 PSP-Agent를 새로 제안한다. WidowX 모음은 BridgeData V2로 저자가 학습한 Qwen3-VL-2B 기반 π0형 정책(2.8B)을 5 Hz로, RoboLab-Long은 DROID로 미세조정된 공개 π0.5를 15 Hz로 쓴다. 시스템당 시뮬레이션 2,024 에피소드를 돌려 PDF 7쪽 표 3에 정리했고, 도구 선택 시스템은 시뮬레이션에서 참값 깊이를, 실물에서 MoGe-2 추정 깊이를 쓴다. 실물은 WidowX 9과제와 Franka 5과제를 과제·시스템당 12회 평가했으며 PDF 23쪽 표 10에 있다.
+  vla:
+    backbone:
+      name: Qwen3-VL-2B 기반 π0형 Bridge 정책 · π0.5-DROID (평가 대상 저수준 정책)
+      size: 2.8B (Bridge 정책) · 3.35B (π0.5-DROID), PDF 13쪽
+    action_representation:
+      - 연속(diffusion·flow matching)
+    architecture: 기타
+    training:
+      - SFT
+    evaluation:
+      sim_benchmarks:
+        - SimplerEnv-Long
+        - RobotArena-∞-Long
+        - RoboLab-Long
+      real_robot_tasks: 14
+      scope: PDF 9쪽 그림 7과 PDF 23쪽 표 10. WidowX 9과제·Franka 5과제이며 Franka 2과제는 PSP-Agent만 실행했다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://arxiv.org/abs/2610.18053
+      저자·소속 원문: https://arxiv.org/pdf/2610.18053v1#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2610.18053v1
+    pdf_sha256: 956bafb12a553044fed52928f805ac289a620042ac223ee8ad9cc0c67891d334
+    method_evaluation_pages:
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 13
+      - 23
+    summary_source: https://arxiv.org/pdf/2610.18053v1
+    openness:
+      code:
+        scope: 세 장기 과제 모음, 열 개 평가 방법 실행기, 오케스트레이터 검증기와 PSP-Agent 도구 · ladder/components/inference/api/client/hlc/verifiers.py
+        source: https://raw.githubusercontent.com/insait-institute/ladder/0cdc3f25bba9a7c64d16ac0282149f404a1662ac/ladder/components/inference/api/client/hlc/verifiers.py
+        release_reference: https://github.com/insait-institute/ladder/blob/0cdc3f25bba9a7c64d16ac0282149f404a1662ac/README.md
+        access: 구현 파일 본문 첫 구간 확인
+      weights:
+        scope: WidowX 모음에 쓰는 저자 학습 Bridge 저수준 정책의 EMA 체크포인트 · checkpoints/model-checkpoint-ema-030000.pt
+        source: https://huggingface.co/INSAIT-Institute/LADDER-Bridge-Policy/resolve/9952c3ed076b6d97fa60370792aae3b2595eaac8/checkpoints/model-checkpoint-ema-030000.pt
+        release_reference: https://huggingface.co/INSAIT-Institute/LADDER-Bridge-Policy/resolve/9952c3ed076b6d97fa60370792aae3b2595eaac8/README.md
+        access: 파일 본문 첫 구간 확인
+      data:
+        scope: 열 개 방법의 시뮬레이션 평가 에피소드와 실물 시행표, 별도 오프라인 VLM 벤치마크 · real_robot.csv
+        source: https://huggingface.co/datasets/INSAIT-Institute/LADDER-Evaluation-Episodes/resolve/5e226790a0955b00571f4ffa4f2436aae4005940/real_robot.csv
+        release_reference: https://huggingface.co/datasets/INSAIT-Institute/LADDER-Evaluation-Episodes/resolve/5e226790a0955b00571f4ffa4f2436aae4005940/README.md
+        access: 파일 본문 확인
+    prior_work:
+      - registry_id: pr-0941
+        type: 확장
+        basis: SimplerEnv의 자산을 유지하고 같은 장면에서 하위 목표 수를 늘린 SimplerEnv-Long을 만든다.
+        source: https://arxiv.org/pdf/2610.18053v1#page=3
+      - registry_id: pr-0100
+        type: 확장
+        basis: RobotArena-∞의 자산을 유지하고 하위 목표 수를 늘린 RobotArena-∞-Long을 만든다.
+        source: https://arxiv.org/pdf/2610.18053v1#page=3
+      - registry_id: pr-1014
+        type: 비판
+        basis: VoLo의 장기 확장 평가가 과제 길이를 배경·분포 밖 물체 변화와 함께 바꾼다고 지적하고 VoLo를 하위 목표 모드로 비교한다.
+        source: https://arxiv.org/pdf/2610.18053v1#page=3
+      - registry_id: pr-0041
+        type: 비판
+        basis: CALVIN은 지시를 따로 내려 과제당 하위 목표가 하나이고 도메인 내 미세조정을 요구한다고 비교한다.
+        source: https://arxiv.org/pdf/2610.18053v1#page=3
+    paper_reported_limitation:
+      source: https://arxiv.org/pdf/2610.18053v1#page=9
+      location: PDF 9쪽
+  changed_from:
+    id: pr-1255
+    tier: NEXT
+    tags:
+      - Benchmark
+      - long-horizon
+      - manipulation
+      - subgoals
+    facets: {}
+    venue: arXiv
+    links:
+      page: https://arxiv.org/abs/2610.18053
+      project: https://ladder.insait.ai/
+      code: https://github.com/insait-institute/ladder
+    openness:
+      code: released
+      weights: not_recorded
+      data: released
+    artifact_profiles:
+      code:
+        status: released
+        source: https://github.com/insait-institute/ladder
+        evidence: manifest_link
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: released
+        source: null
+        evidence: existing manifest artifact status preserved
+    authors: []
+- id: 2026-choi-see-selectively
+  registry_id: pr-1259
+  title: 'See Selectively, Act Adaptively: Dual-Level Structural Decomposition for Bimanual Robot Manipulation'
+  authors:
+    - Yoon-Ji Choi
+    - Young-Chae Son
+    - Soo-Chul Lim
+  affiliations:
+    - Dongguk University
+  year: 2026
+  venue: arXiv
+  links:
+    paper: https://arxiv.org/abs/2606.13279
+    project: https://choiyoonji.github.io/See-Selectively-Act-Adaptively/
+  tier: 2
+  one_line_summary: 이 연구는 π0.5 기반 양팔 VLA에 손목 시점 가중을 정하는 시각 라우터와 협조·팔별 경로를 고르는 행동 전문가 혼합을 더해 단계마다 바뀌는 시점 관련성과 팔 간 상호작용을 반영한다.
+  key_contributions:
+    - 외부 시점과 언어·상태 토큰으로 두 손목 시점의 관련성 가중을 예측하는 VSR과, LoRA 어댑터로 나눈 협조 전문가 하나·팔별 전문가 둘 중 하나를 행동 청크마다 고르는 IAMoE를 결합했다.
+    - 시연의 10%만 수동 표지하고 고유수용감각 KNN으로 라우터 표지를 전파했으며, RoboTwin 2.0 여섯 과제와 실물 세 장기 과제에서 같은 π0.5 단일 경로 기준선보다 높은 성공률을 보고했다.
+  method_tags:
+    - IL
+  task_tags:
+    - 조작
+  embodiment_tags:
+    - 양팔
+  modality_tags:
+    - RGB
+    - 언어
+    - 고유수용감각
+  data_source_tags:
+    - 혼합
+  openness:
+    code: unknown
+    weights: unknown
+    data: unknown
+  datasets_benchmarks:
+    - RoboTwin 2.0 6과제
+    - 실물 양팔 장기 3과제
+    - AIST-Bimanual 표지 전파 평가
+  limitations:
+    paper_reported: 라우터 감독에 과제별 소량의 표지 참조 집합이 필요하고 상호작용 모드를 독립·협조 두 범주로만 나눈다.
+    subsequent_work: unknown
+  prior_work:
+    - pr-0061
+  verification: 부분확인
+  notes: 외부·좌우 손목 카메라의 224×224 영상 세 장, 언어, 로봇 상태를 받아 14차원 양팔 관절·그리퍼 명령을 H=50 청크로 생성한다. 시뮬레이션은 과제당 시연 50개·평가 100회, 실물은 과제당 시연 40개·평가 10회이며 결과는 PDF 6쪽 표 I·II에 있다. Easy/Hard 평균 성공률은 81.2/58.0%로 같은 π0.5 기준선의 61.5/22.3%보다 높다. 실물 로봇 기종은 v1·v2 본문에서 확인하지 못했고 소속은 v2 표지에 없어 v1 표지에서 확인했다.
+  vla:
+    backbone:
+      name: π0.5
+      size: unknown
+    action_representation:
+      - 연속(diffusion·flow matching)
+    architecture: 단일 모델
+    training:
+      - SFT
+    evaluation:
+      sim_benchmarks:
+        - RoboTwin 2.0
+      real_robot_tasks: 3
+      scope: PDF 5–7쪽. 실물 세 과제는 각각 여섯 단계로 이뤄지며 과제당 10회 평가했다.
+  evidence:
+    verified_on: '2026-12-04'
+    sources:
+      발표처·서지: https://arxiv.org/abs/2606.13279
+      저자·소속 원문: https://arxiv.org/pdf/2606.13279v1#page=1
+      방법·평가 원문: https://arxiv.org/pdf/2606.13279v2
+    pdf_sha256: 513916cf07d6b09930416a3ea31d2aea7b659ce84aaa923d501d6319c0f3d98c
+    method_evaluation_pages:
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+    summary_source: https://arxiv.org/pdf/2606.13279v2
+    affiliation_source:
+      source: https://arxiv.org/pdf/2606.13279v1#page=1
+      pdf_sha256: 06e2bb1462d2127e1ff6bfe9a3397ff1e4826f8e0f7fdab30cd22520709758bf
+      scope: v2 표지에는 소속이 없어 같은 저자 순서의 v1 표지에서 Dongguk University를 확인했다. 방법·평가는 v2를 읽었다.
+    openness:
+      code:
+        scope: 프로젝트 페이지는 arXiv·저자 페이지 링크만 제공하고 코드 저장소나 공개 안내를 찾지 못했다.
+        source: https://choiyoonji.github.io/See-Selectively-Act-Adaptively/
+      weights:
+        scope: 프로젝트 페이지와 논문에서 가중치 공개 안내나 배포 파일을 찾지 못했다.
+        source: https://choiyoonji.github.io/See-Selectively-Act-Adaptively/
+      data:
+        scope: 프로젝트 페이지와 논문에서 실물 시연·라우터 표지 자료의 배포 파일을 찾지 못했다.
+        source: https://choiyoonji.github.io/See-Selectively-Act-Adaptively/
+    prior_work:
+      - registry_id: pr-0061
+        type: 확장
+        basis: 사전학습된 π0.5를 기반 정책으로 두고 VSR과 IAMoE를 경량 구조 변경으로 덧붙인다.
+        source: https://arxiv.org/pdf/2606.13279v2#page=2
+    paper_reported_limitation:
+      source: https://arxiv.org/pdf/2606.13279v2#page=8
+      location: PDF 8쪽
+  changed_from:
+    id: pr-1259
+    tier: NEXT
+    tags:
+      - Vision-Language-Action
+      - bimanual-manipulation
+      - mixture-of-experts
+      - imitation-learning
+    facets: {}
+    venue: arXiv
+    links:
+      page: https://arxiv.org/abs/2606.13279
+      project: https://choiyoonji.github.io/See-Selectively-Act-Adaptively/
+    openness:
+      code: not_identified
+      weights: not_recorded
+      data: not_identified
+    artifact_profiles:
+      code:
+        status: not_identified
+        source: https://choiyoonji.github.io/See-Selectively-Act-Adaptively/
+        evidence: manifest_link
+      weights:
+        status: not_recorded
+        evidence: no explicit checkpoint availability cue
+      data:
+        status: not_identified
+        source: null
+        evidence: existing manifest artifact status preserved
+    authors: []
