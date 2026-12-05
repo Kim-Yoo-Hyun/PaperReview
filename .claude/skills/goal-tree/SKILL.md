@@ -32,7 +32,7 @@ argument-hint: "[init | expand <노드ID> | map <노드ID> | status]"
 
 ### `map <노드ID>`
 1. 논문 원장(`01_paper/work/sources/papers.json`), CORE/NEXT 다축 태그(`01_paper/work/sources/batches/core_next_*.yaml`), 분야별 합성(`01_paper/synthesis/`)에서 후보를 좁힌 뒤, 후보 논문의 노트만 연다. 원장의 `provenance.content_evidence`가 `ABSTRACT_CHECKED`인 논문은 `[관측]` 근거로 쓰지 않는다.
-2. 논문별로 다음을 기록한다: 무엇을 해결했는가, 어떤 조건에서 검증했는가(환경·물체·로봇·horizon·sim/real·데이터 규모), 근거 위치. 논문 내용은 다시 요약하지 않고 노트와 `synthesis/`로 링크한다. 노트에 적힌 저자의 limitation·future work와 synthesis의 열린 질문은 블라인드 스팟이 아니라 신호이므로, 노드 키워드의 `01_paper/research/<키워드>_gaps.md` 신호 표에 한 행씩 모으고 후속 연구가 해결했는지 확인한다. 같은 파일의 옮긴 서술에 이미 있는 신호는 그 앵커를 출처에 함께 적는다(형식: `01_paper/research/README.md#research-vs-synthesis`).
+2. 논문별로 다음을 기록한다: 무엇을 해결했는가, 어떤 조건에서 검증했는가(환경·물체·로봇·horizon·sim/real·데이터 규모), 근거 위치. 논문 내용은 다시 요약하지 않고 노트와 `synthesis/`로 링크한다. 노트에 적힌 저자의 limitation·future work와 synthesis의 열린 질문은 블라인드 스팟이 아니라 신호이므로, 노드 키워드의 짝 gap 문서(`01_paper/research/gaps/NN_<키워드>_gaps.md`) 신호 표에 한 행씩 모으고 후속 연구가 해결했는지 확인한다. 같은 파일의 옮긴 서술에 이미 있는 신호는 그 앵커를 출처에 함께 적는다(형식: `01_paper/research/README.md#research-vs-synthesis`).
 3. 노드마다 검증 단계를 적는다: 시뮬레이션·벤치마크 / 테스트베드 / 실물 중 어디서 판정할 수 있는가. 시뮬레이션으로 재현할 수 없는 실패(접촉 물리, 센서 노이즈, 지연 등)는 따로 표시하고 대신 보여줄 벤치마크·데이터셋 이름을 적는다. 그 실물 상관 근거·포화 정도·실행 비용은 `01_paper/synthesis/BENCHMARKS.md`에 한 행으로 기록하고(처음 필요할 때 만든다) 링크한다.
 4. 노드 상태를 판정한다.
    - `solved`: 여러 논문이 재현 가능한 조건에서 해결

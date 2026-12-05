@@ -21,6 +21,6 @@
 
 ## 아카이브 유지
 
-- RA-L 촉각 삽입(`pr-1254`)은 공개 본문이 없어 다축 분류가 남았다. PDF를 확보하면 분류한다. [레지스트리 변경](../01_paper/work/update/REGISTRY.md#taxonomy-batches)
+- RA-L 촉각 삽입(`pr-1254`)은 공개 본문이 없어 다축 분류가 남았다. PDF를 확보하면 분류한다. [01_paper 변경 기록](../01_paper/work/REGISTRY.md#taxonomy-batches)
 - `pr-1045`(LIBERO-Plus): 원장 제목과 현재 arXiv 제목("In-depth Robustness Analysis of Vision-Language-Action Models")이 다르다. 판본을 확인하고 원장·노트를 함께 고친다.
 - `pr-1199`(AC2-VLA): 코드 저장소가 404인데 원장은 공개로 기록한다. `pr-1197`도 코드 공개 여부가 출처마다 다르다. 원문 감사 원장으로 다시 확인한다.

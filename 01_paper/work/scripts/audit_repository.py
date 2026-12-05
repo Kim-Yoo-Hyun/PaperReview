@@ -870,9 +870,10 @@ def main() -> None:
                 audited = [json.loads(line) for line in evidence.splitlines()]
                 if {row["id"] for row in audited} - set(paper_ids):
                     errors.append("source audit contains unrecognized stable paper IDs")
-                report = (ROOT / source_audit["report"]).read_text(encoding="utf-8")
-                if report != render_source_audit(audited, source_audit):
-                    errors.append("source audit report differs from its dated evidence ledger")
+                if report_path := source_audit.get("report"):
+                    report = (ROOT / report_path).read_text(encoding="utf-8")
+                    if report != render_source_audit(audited, source_audit):
+                        errors.append("source audit report differs from its dated evidence ledger")
                 reviewed_manifest = source_audit.get("manifest_sha256") or source_audit.get("postcheck", {}).get("manifest_sha256")
                 if reviewed_manifest == file_sha256(MANIFEST):
                     check_applied(audited, papers, ROOT)
@@ -1040,7 +1041,7 @@ def main() -> None:
                 missing_notes.append(str(folder / name))
     if missing_notes:
         errors.append(f"missing standard notes: {len(missing_notes)}")
-    with (ROOT / "research" / "READING_TIERS.csv").open(newline="", encoding="utf-8") as handle:
+    with (ROOT / "READING_TIERS.csv").open(newline="", encoding="utf-8") as handle:
         tiers = list(csv.DictReader(handle))
     counts = Counter(row["tier"] for row in tiers)
     tier_ids = [row.get("paper_id", "") for row in tiers]
@@ -1185,7 +1186,7 @@ def main() -> None:
     markdown_audit = audit_markdown_documents(errors)
     chain_audit = audit_research_chain(errors)
     queue_paths: list[str] = []
-    for path in sorted((ROOT / "synthesis").glob("0*.md")):
+    for path in [ROOT / "synthesis" / name for name in SYNTHESIS_BY_TRACK.values()]:
         text = path.read_text(encoding="utf-8")
         block = text.split("<!-- READING_QUEUE:START -->", 1)[1].split("<!-- READING_QUEUE:END -->", 1)[0]
         queue_paths += re.findall(r"\]\((\.\./[^)]+/01_overview\.md)\)", block)

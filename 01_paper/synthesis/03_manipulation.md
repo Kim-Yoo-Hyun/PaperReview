@@ -191,9 +191,9 @@ Attachment와 material adaptation의 직접 선행을 연결한다. 정보 이�
 
 ## Open Questions
 
-질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [조작과 접촉 gap 신호](../research/manipulation_gaps.md)에 있다.
+질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [조작과 접촉 gap 신호](../research/gaps/03_manipulation_gaps.md)에 있다.
 
-- [Controller gain과 정책 학습의 기여 분리](../research/manipulation_gaps.md#controller-gain과-정책-학습의-기여-분리)
-- [접촉 조작에서 VLA RL과 가변 임피던스 제어](../research/manipulation_gaps.md#접촉-조작에서-vla-rl과-가변-임피던스-제어)
-- [GAP-CONTACT — 접촉 센서가 필요한 조건과 제어 개선으로 충분한 조건](../research/manipulation_gaps.md#gap-contact--접촉-센서가-필요한-조건과-제어-개선으로-충분한-조건)
-- [GAP-DEFORM — 물성·고정 조건의 모호성이 언제 추가 탐색을 필요로 하는가?](../research/manipulation_gaps.md#gap-deform--물성고정-조건의-모호성이-언제-추가-탐색을-필요로-하는가)
+- [Controller gain과 정책 학습의 기여 분리](../research/gaps/03_manipulation_gaps.md#controller-gain과-정책-학습의-기여-분리)
+- [접촉 조작에서 VLA RL과 가변 임피던스 제어](../research/gaps/03_manipulation_gaps.md#접촉-조작에서-vla-rl과-가변-임피던스-제어)
+- [GAP-CONTACT — 접촉 센서가 필요한 조건과 제어 개선으로 충분한 조건](../research/gaps/03_manipulation_gaps.md#gap-contact--접촉-센서가-필요한-조건과-제어-개선으로-충분한-조건)
+- [GAP-DEFORM — 물성·고정 조건의 모호성이 언제 추가 탐색을 필요로 하는가?](../research/gaps/03_manipulation_gaps.md#gap-deform--물성고정-조건의-모호성이-언제-추가-탐색을-필요로-하는가)

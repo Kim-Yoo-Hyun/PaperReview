@@ -41,7 +41,7 @@ except ModuleNotFoundError:
 ROOT = Path(__file__).resolve().parents[2]
 MANIFEST = ROOT / "work" / "sources" / "papers.json"
 META = ROOT / "work" / "sources" / "registry_meta.json"
-TIERS = ROOT / "research" / "READING_TIERS.csv"
+TIERS = ROOT / "READING_TIERS.csv"
 REVIEW_MANIFESTS = [
     (ROOT / "work" / "sources" / "fulltext_review_manifest.json", "historical"),
     (ROOT / "work" / "sources" / "fulltext_reference_reinforcement_2026-09-02_review_manifest.json", "reference"),

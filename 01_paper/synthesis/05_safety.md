@@ -171,14 +171,14 @@ World-model policy ranking, 센서 결손 대비, 군중 예측 보정의 적용
 
 ## Open Questions
 
-질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [세계 모델, 안전과 복구 gap 신호](../research/safety_gaps.md)에 있다.
+질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [세계 모델, 안전과 복구 gap 신호](../research/gaps/05_safety_gaps.md)에 있다.
 
-- [시각 실패 정보가 실제 복구 결정을 바꾸는가?](../research/safety_gaps.md#시각-실패-정보가-실제-복구-결정을-바꾸는가)
-- [Recovery 평가와 action-conditioned 세계 모델의 출처 경계](../research/safety_gaps.md#recovery-평가와-action-conditioned-세계-모델의-출처-경계)
-- [복구 행동뿐 아니라 복구 가능성을 보존하는 VLA 강화학습](../research/safety_gaps.md#복구-행동뿐-아니라-복구-가능성을-보존하는-vla-강화학습)
-- [VLA의 시뮬레이션 RL 업데이트와 접촉·동역학 일반화](../research/safety_gaps.md#vla의-시뮬레이션-rl-업데이트와-접촉동역학-일반화)
-- [World-model RL과 VLA policy RL의 평가 대상 — 2026-11-08](../research/safety_gaps.md#world-model-rl과-vla-policy-rl의-평가-대상--2026-11-08)
-- [GAP-AUTH — 정책의 목표 추정 오류가 보호 대상 설정으로 전파되는가?](../research/safety_gaps.md#gap-auth--정책의-목표-추정-오류가-보호-대상-설정으로-전파되는가)
-- [2026-10-23 외부 문헌으로 좁힌 범위](../research/safety_gaps.md#2026-10-23-외부-문헌으로-좁힌-범위)
-- [GAP-WM — VLA 후보 수·분포가 바뀐 뒤에도 world-model 선택을 믿을 수 있는가?](../research/safety_gaps.md#gap-wm--vla-후보-수분포가-바뀐-뒤에도-world-model-선택을-믿을-수-있는가)
-- [GAP-SYSID — 파라미터를 더 맞출 것인가, 모델의 상태·구조를 바꿀 것인가?](../research/safety_gaps.md#gap-sysid--파라미터를-더-맞출-것인가-모델의-상태구조를-바꿀-것인가)
+- [시각 실패 정보가 실제 복구 결정을 바꾸는가?](../research/gaps/05_safety_gaps.md#시각-실패-정보가-실제-복구-결정을-바꾸는가)
+- [Recovery 평가와 action-conditioned 세계 모델의 출처 경계](../research/gaps/05_safety_gaps.md#recovery-평가와-action-conditioned-세계-모델의-출처-경계)
+- [복구 행동뿐 아니라 복구 가능성을 보존하는 VLA 강화학습](../research/gaps/05_safety_gaps.md#복구-행동뿐-아니라-복구-가능성을-보존하는-vla-강화학습)
+- [VLA의 시뮬레이션 RL 업데이트와 접촉·동역학 일반화](../research/gaps/05_safety_gaps.md#vla의-시뮬레이션-rl-업데이트와-접촉동역학-일반화)
+- [World-model RL과 VLA policy RL의 평가 대상 — 2026-11-08](../research/gaps/05_safety_gaps.md#world-model-rl과-vla-policy-rl의-평가-대상--2026-11-08)
+- [GAP-AUTH — 정책의 목표 추정 오류가 보호 대상 설정으로 전파되는가?](../research/gaps/05_safety_gaps.md#gap-auth--정책의-목표-추정-오류가-보호-대상-설정으로-전파되는가)
+- [2026-10-23 외부 문헌으로 좁힌 범위](../research/gaps/05_safety_gaps.md#2026-10-23-외부-문헌으로-좁힌-범위)
+- [GAP-WM — VLA 후보 수·분포가 바뀐 뒤에도 world-model 선택을 믿을 수 있는가?](../research/gaps/05_safety_gaps.md#gap-wm--vla-후보-수분포가-바뀐-뒤에도-world-model-선택을-믿을-수-있는가)
+- [GAP-SYSID — 파라미터를 더 맞출 것인가, 모델의 상태·구조를 바꿀 것인가?](../research/gaps/05_safety_gaps.md#gap-sysid--파라미터를-더-맞출-것인가-모델의-상태구조를-바꿀-것인가)

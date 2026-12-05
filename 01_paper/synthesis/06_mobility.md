@@ -135,13 +135,13 @@ Cross-embodiment 비교에서는 base/arm action 단위·제어 주기·시연 �
 
 ## Open Questions
 
-질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [이동, 전신 제어와 휴머노이드 gap 신호](../research/mobility_gaps.md)에 있다.
+질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [이동, 전신 제어와 휴머노이드 gap 신호](../research/gaps/06_mobility_gaps.md)에 있다.
 
-- [접촉을 유지하는 이동 조작의 단일 VLA 강화학습](../research/mobility_gaps.md#접촉을-유지하는-이동-조작의-단일-vla-강화학습)
-- [3D affordance와 whole-body 제어의 분리](../research/mobility_gaps.md#3d-affordance와-whole-body-제어의-분리)
-- [정책 교체와 접근 조건](../research/mobility_gaps.md#정책-교체와-접근-조건)
-- [GAP-THERMAL — 순간적으로 가능한 행동을 장시간 반복할 수 있는가?](../research/mobility_gaps.md#gap-thermal--순간적으로-가능한-행동을-장시간-반복할-수-있는가)
-- [Ψ₀–AMO–SONIC의 비교 경계 — 2026-11-16에서 남은 질문](../research/mobility_gaps.md#ψ₀amosonic의-비교-경계--2026-11-16에서-남은-질문)
+- [접촉을 유지하는 이동 조작의 단일 VLA 강화학습](../research/gaps/06_mobility_gaps.md#접촉을-유지하는-이동-조작의-단일-vla-강화학습)
+- [3D affordance와 whole-body 제어의 분리](../research/gaps/06_mobility_gaps.md#3d-affordance와-whole-body-제어의-분리)
+- [정책 교체와 접근 조건](../research/gaps/06_mobility_gaps.md#정책-교체와-접근-조건)
+- [GAP-THERMAL — 순간적으로 가능한 행동을 장시간 반복할 수 있는가?](../research/gaps/06_mobility_gaps.md#gap-thermal--순간적으로-가능한-행동을-장시간-반복할-수-있는가)
+- [Ψ₀–AMO–SONIC의 비교 경계 — 2026-11-16에서 남은 질문](../research/gaps/06_mobility_gaps.md#ψ₀amosonic의-비교-경계--2026-11-16에서-남은-질문)
 
 ## Ψ₀–AMO–SONIC의 비교 경계 — 2026-11-16
 

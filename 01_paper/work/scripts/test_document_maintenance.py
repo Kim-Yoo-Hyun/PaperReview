@@ -24,9 +24,7 @@ class DocumentMaintenanceTest(unittest.TestCase):
     def test_tier_generation_uses_manifest_evidence_without_retired_tracker(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            research = root / "research"
             synthesis = root / "synthesis"
-            research.mkdir()
             synthesis.mkdir()
             manifest = root / "papers.json"
             manifest.write_text(json.dumps([{"paper_id": "p1", "provenance": {"content_evidence": "FULL_TEXT_CHECKED"}}]))
@@ -34,7 +32,7 @@ class DocumentMaintenanceTest(unittest.TestCase):
             document.write_text("Manual question\n<!-- READING_QUEUE:START -->\nold\n<!-- READING_QUEUE:END -->\nManual answer\n")
             path = "./2011-2020/RSS/2020_RSS_Paper/01_overview.md"
             rows = [{"path": path, "title": "Paper", "year": "2020", "venue": "RSS", "tags": "robot"}]
-            with patch.multiple(reading, INDEX=research / "READING_TIERS.csv", SYNTHESIS=synthesis,
+            with patch.multiple(reading, INDEX=root / "READING_TIERS.csv", SYNTHESIS=synthesis,
                                 WORK_MANIFEST=manifest, CORE_GROUPS={"VLA": ["=Paper"]}, NEXT_GROUPS={},
                                 SYNTHESIS_FILES={"04_vla.md": ["VLA"]}):
                 reading.write_index(rows, {path: "CORE"}, {path: "VLA"}, {path: "VLA"}, {path: "p1"})
@@ -46,7 +44,7 @@ class DocumentMaintenanceTest(unittest.TestCase):
             self.assertTrue(first.endswith("\nManual answer\n"))
             self.assertIn("FULL_TEXT_CHECKED", first)
             self.assertNotIn("UNREAD", first)
-            self.assertEqual({p.name for p in research.iterdir()}, {"READING_TIERS.csv"})
+            self.assertEqual({p.name for p in root.iterdir()}, {"READING_TIERS.csv", "papers.json", "synthesis"})
 
     def test_missing_tier_identity_fails_before_overwriting_existing_csv(self):
         with tempfile.TemporaryDirectory() as directory:

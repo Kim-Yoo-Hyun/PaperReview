@@ -48,7 +48,7 @@
 
 ## 문헌 동향 조사에서 내린 후보 판정
 
-2026-11-19 [로보틱스 연구 동향](../../01_paper/research/robotics_trends_gaps.md#lab-gap-screen)의 실물 장비 기준 재검토에서 내린 판정과 조건별 탐색 질문이다. 판정의 문헌 근거(원장 태그 집계, 최근 3개월 경쟁 연구)는 그 문서에 남아 있다.
+2026-11-19 [로보틱스 연구 동향](../../01_paper/research/gaps/99_robotics_trends_gaps.md#lab-gap-screen)의 실물 장비 기준 재검토에서 내린 판정과 조건별 탐색 질문이다. 판정의 문헌 근거(원장 태그 집계, 최근 3개월 경쟁 연구)는 그 문서에 남아 있다.
 
 ### 기존 다섯 제안의 재판정
 
@@ -69,7 +69,7 @@
 | 반복 실기 계측 가능 | 적은 측정으로 sim-to-real 정책 순위가 뒤집히는 원인을 식별할 수 있는가 | 외관과 지연·gain, 단순 보정과 domain randomization | 보정 예산을 맞추면 단순 지연 보정과 차이가 없다. |
 | 시뮬레이션 두 대부터 시작 | 재접속 후 어떤 임무 상태 공유가 중복 작업을 줄이는가 | 지도·발견 사건·역할 변경, 같은 통신 예산 | 주기적 사건 공유만으로 충분하다. |
 
-이 표는 장비를 특정하기 전의 조건별 탐색 질문이다. 학교 로봇팔과 G1의 접근성을 반영한 우선순위 및 기존 실기 전이·지도 제안의 투자 판단은 [현행 후보](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/README.md#robotics-gap-candidates)와 [선행 재검토](../../01_paper/research/robotics_trends_gaps.md#lab-gap-screen)에 정리했다.
+이 표는 장비를 특정하기 전의 조건별 탐색 질문이다. 학교 로봇팔과 G1의 접근성을 반영한 우선순위 및 기존 실기 전이·지도 제안의 투자 판단은 [현행 후보](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/README.md#robotics-gap-candidates)와 [선행 재검토](../../01_paper/research/gaps/99_robotics_trends_gaps.md#lab-gap-screen)에 정리했다.
 
 ## 폐기한 후보
 
@@ -87,440 +87,99 @@
 
 <a id="moved-verdicts-2026-12-05"></a>
 
-## gap 문서와 synthesis에서 옮긴 과거 판정·아이디어
-
-2026-12-05에 research/의 gap 문서와 synthesis/에 섞여 있던 과거 후보 판정·재개 조건·진행 기록·방법 제안을 원문 그대로 옮겼다. 문단 전체는 그대로, 문장만 옮긴 것은 `>` 인용으로 둔다. 원래 자리에는 이 절로 가는 링크를 남겼다. 현재 유효한 판정은 이 문서 위쪽의 결과와 각 토픽 카드를 따른다.
-
-### vla · 단일 VLA 내부의 RL·가치 표현 공동 학습 — GAP-UNIFIED
-
-원래 위치: [vla_gaps.md § 단일 VLA 내부의 RL·가치 표현 공동 학습 — GAP-UNIFIED](../../01_paper/research/vla_gaps.md#단일-vla-내부의-rl가치-표현-공동-학습--gap-unified)
-
-> **CURATION-HYPOTHESIS / 우선 탐색**이며 기존 pipeline 후보의 판정을 바꾸지 않는다.
-
-**N1 보완:** [학습·목표 계약 검토](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/unified_vla_rl/%EB%82%B4%EC%9A%A9/README.md#n1-review)에서 merged warm-up + 새 LoRA라는 초기화 범위, joint clipping의 간접 효과, 목표 변경 시 배치가 바뀌는 원 환경을 확인했다. 같은 상태의 goal binding과 group별 clipping을 설계했지만 feasibility·behavior는 미검증이다. VLAC(pr-1111)·actor–critic 표현 연구(pr-1112)를 NEXT에 등록했으며 일반 detach 비교 이상의 기여가 필요한 상태를 유지한다.
-
-P0-PREP에서는 위 비교의 실행 코드를 작성하고 local Docker의 stdlib 제어 검사 15개를 통과했다. 이는 PyTorch gradient나 robot behavior의 검증이 아니며 `CURATION-HYPOTHESIS`를 유지한다. 실제 CUDA build·goal binding·gradient 경로는 [P0 재개](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/unified_vla_rl/%EC%9E%AC%ED%98%84%20%EB%B0%A9%EB%B2%95/README.md#resume)에서 확인한다.
-
-> **N2 내부 비실험 검토 완료:** [비교·종료 기준](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/unified_vla_rl/%EB%82%B4%EC%9A%A9/README.md#nonexperimental-completion)을 통합했다.
-
-### vla · 숨은 시연 정보·coverage 연결 — GAP-CF1/CF2
-
-원래 위치: [vla_gaps.md § 숨은 시연 정보·coverage 연결 — GAP-CF1/CF2](../../01_paper/research/vla_gaps.md#숨은-시연-정보coverage-연결--gap-cf1cf2)
-
-> 일반 deconfounding 적용이나 cue 대 시연량 비교 자체는 NO-GO다.
-
-[GAP-CF2 자료 심사](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/CAUSAL_DATA_SUFFICIENCY_REVIEW_2026-10-23.md) 후 **현재 공개 자료를 쓰는 설계는 문헌 진단으로 종료**했다. 사후 language annotation·미래 state 차분 action·데이터 통합을 행동 전 시연 정보의 기록으로 바꾸어 해석하지 않는다. CIVIL의 비용 기록 코드는 확인했지만 전체 비교 자료 연결은 미확보다. 새 증거 없이 동일 schema 확인이나 GPU 확보만으로 재개하지 않는다.
-
-### vla · 반응형 navigation의 계획 변경 — GAP-P4
-
-원래 위치: [vla_gaps.md § 반응형 navigation의 계획 변경 — GAP-P4](../../01_paper/research/vla_gaps.md#반응형-navigation의-계획-변경--gap-p4)
-
-반응형 navigation의 질문은 [GAP-PLAN](../../01_paper/research/control_gaps.md#gap-plan-2026)이 소유한다. [P3 계약 검사](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/experiments/reactive_nav_contract/README.md#results) 이후 [P4](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/experiments/reactive_nav_pilot/RESULTS.md)에서 Docker 상태 기반384 branch를 비교했으나 위험·보정 악화 joint gate를 통과하지 못해 현재 진단은 HOLD다. 이는 image/language 정책 실행이나 VLA 성능의 부정 결과가 아니다. ABot의 검토한 pose/occupancy loop에는 reactive pedestrian·physical clock의 연결이 미확인이며 native VLA는 HOLD다. 이미지/언어가 route 선택을 바꾸는 task와 checkpoint/controller/time/evaluator packet을 따로 확보해야 한다.
-
-### vla · 변형체의 task-conditioned 탐색 — GAP-DE1/DE2
-
-원래 위치: [vla_gaps.md § 변형체의 task-conditioned 탐색 — GAP-DE1/DE2](../../01_paper/research/vla_gaps.md#변형체의-task-conditioned-탐색--gap-de1de2)
-
-> 일반 방법 NO-GO, material–attachment 조합에 따른 탐색 필요성 진단은 REVISE/HOLD다.
-
-[GAP-DE2](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/DEFORMABLE_ASSET_SUFFICIENCY_REVIEW_2026-10-24.md) 후 **현재 공개 자산 설계는 종료·문헌 진단 HOLD**다. Scene의 물성 knob, object segmentation text, 목표 PCD, 공개 dynamics checkpoint를 모은 것만으로 native VLA 비교가 성립하지 않는다. Task pair·행동 전 정보·단순 feedback·물리 비용·실제 평가를 잇는 새 근거가 생길 때 재심사한다. 이는 native VLA를 실행해 얻은 부정 결과가 아니다.
-
-### vla · World-model 후보 선택과의 연결
-
-원래 위치: [vla_gaps.md § World-model 후보 선택과의 연결](../../01_paper/research/vla_gaps.md#world-model-후보-선택과의-연결)
-
-> E2의 chunk timing이나 C4/C6의 과거 판단을 우회하지 않는다.
-
-### vla · RL 후학습에서 지시별 행동 구분 능력의 보존 조건 — GAP-LANGRET
-
-원래 위치: [vla_gaps.md § RL 후학습에서 지시별 행동 구분 능력의 보존 조건 — GAP-LANGRET](../../01_paper/research/vla_gaps.md#rl-후학습에서-지시별-행동-구분-능력의-보존-조건--gap-langret)
-
-> 기존 GAP-RETENTION의 일반 방법 보류는 유지한다.
-
-**11/12 [LANGRET-N1/N2 완료](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/unified_vla_rl/%EB%82%B4%EC%9A%A9/README.md#langret-n2): 독립 방법 주제 분리를 보류하고 UNIFIED의 후속 보존 분석으로 통합했다.** RL’s Razor·TEMPO 등 직접 선행을 대조한 뒤 SimpleVLA-RL 최종본 G.2와 코드의 **병렬 이산 토큰** 경로를 선택했다. 공식 OFT의 L1·π₀.₅ flow·기존 U1 AR과 구별하며 token KL을 실행 명령/궤적 KL로 부르지 않는다. OBJ-01의 지시별 reward/종료·초기 능력·A 적응/B 보존·학습률/KL/behavior replay·분할·비용을 명세했다. [TEMPO-RL](../../01_paper/2026/arXiv/2026_arXiv_TEMPO-Semantic-Action-Decoupled-RL-Post-Training-for-Visio/01_overview.md)의 모듈별 RL 갱신도 직접 선행으로 등록했다. Native 준비/검증 상태는 [전용 재현 문서](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/unified_vla_rl/%EC%9E%AC%ED%98%84%20%EB%B0%A9%EB%B2%95/README.md#langret-p0-preparation)를 따른다. Routing과 보존의 추정 대상은 구별하며 기존 U1 계약은 유지한다.
-
-### vla · GAP-RETENTION — 올바른 replay로도 남는 지속학습 문제가 있는가?
-
-원래 위치: [vla_gaps.md § GAP-RETENTION — 올바른 replay로도 남는 지속학습 문제가 있는가?](../../01_paper/research/vla_gaps.md#gap-retention--올바른-replay로도-남는-지속학습-문제가-있는가)
-
-- **상태:** 방법 주제로는 보류. 알려진 recipe의 적용 경계 확인에 한정한다.
-
-- **기각/자원:** 충분한 ER·normalizer 수정으로 현상이 없어지거나 선행의 task/phase scaling 분석과 차이가 없으면 새 방법 연구를 종료한다. 여러 순서의 반복 학습이 필요해 네 VLA 질문 중 검증 비용이 크다. GPU가 있어도 즉시 재개하지 않는다. E1의 cross-robot 보존이나 초기 RL transfer의 RETIRED 판정을 바꾸지 않는다.
-
-### vla · GAP-MEMORY — 필요한 기억과 실행 능력 부족을 분리한 평가가 남는가?
-
-원래 위치: [vla_gaps.md § GAP-MEMORY — 필요한 기억과 실행 능력 부족을 분리한 평가가 남는가?](../../01_paper/research/vla_gaps.md#gap-memory--필요한-기억과-실행-능력-부족을-분리한-평가가-남는가)
-
-- **상태:** 직접 충돌이 강한 보류. 독립 memory module 또는 새 일반 memory benchmark 제안으로 채택하지 않는다.
-
-- **자원/기존 후보 관계:** 시뮬레이터·checkpoint·타임스탬프·GPU가 필요하며, 현재는 source/interface 비교까지 가능하다. Chunk 최적화로 바뀌면 기존 E2, history 선택으로 바뀌면 C1의 판정을 우회하지 않는다. RP-3의 persistent-memory 계획도 자동 재개하지 않는다.
-
-**2026-10-25 연결:** [GAP-N1](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/PROXY_OBSERVATION_CONTRACT_REVIEW_2026-10-25.md)은 selector와 target의 입력 정보 차이를 데이터 선택 전이의 통제 변수로 사용한다. [N2 source 심사](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/PROXY_OBSERVATION_QUALIFICATION_REVIEW_2026-10-25.md)에서 FrameSamp의 과거 index·mask 전달과 perceptual subgoal 제거를 조건부 확인했다. [N3 수정 packet](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/PROXY_OBSERVATION_REPAIR_REVIEW_2026-10-25.md)의 source/합성 계약 17/17 PASS는 실제 feature/model 연결이나 관측 equality의 증거가 아니다. N3-A 완료·전체 N3 PARTIAL, native qualification은 현재 로컬 Docker 자원 대기다. Memory 방법을 재개하지 않으며 단순 기억 유무 성능 차이는 subset 전이 가설의 근거가 아니다. [DATA-TRANSFER](../../01_paper/research/learning_gaps.md#gap-data-transfer-2026)가 질문을 소유하고 연구 채택·수집·학습 HOLD를 유지한다.
-
-### vla · GAP-LATENT — 영상에서 배운 행동 표현의 이득은 어떤 물리 조건까지 전달되는가?
-
-원래 위치: [vla_gaps.md § GAP-LATENT — 영상에서 배운 행동 표현의 이득은 어떤 물리 조건까지 전달되는가?](../../01_paper/research/vla_gaps.md#gap-latent--영상에서-배운-행동-표현의-이득은-어떤-물리-조건까지-전달되는가)
-
-> **상태:** **GAP-L2 검토 완료 — 일반 supervision/alignment/proxy 주장은 NO-GO, 물리 조건 진단은 REVISE / HOLD.**
-
-> E1의 정상 정렬 이후 effect 정보 질문으로 수렴하면 기존 gate로 합친다.
-
-- **재개 조건/자원:** 실제 task·관측 가능한 물리 개입·split·checkpoint/정규화 연결과 선행과 갈리는 예측이 필요하다. 공개 weight 목록은 확인했지만 payload/호환성/runtime은 미검증이며 GPU만으로 해소되지 않는다. 문헌·정적 감사는 완료했고 같은 확인을 반복하지 않는다. Native inference/학습은 로컬 Docker에서만 수행한다.
-
-### vla · VLA 공백 후보의 추가 대조 — 2026-10-23 GAP-V2
-
-원래 위치: [vla_gaps.md § VLA 공백 후보의 추가 대조 — 2026-10-23 GAP-V2](../../01_paper/research/vla_gaps.md#vla-공백-후보의-추가-대조--2026-10-23-gap-v2)
-
-> 기존 GAP-DATA·C1–C6·D1–D3·E1/E2의 판정은 그대로다.
-
-### vla · GAP-DATA — 언어·행동 supervision을 언제 어떻게 보완할 것인가
-
-원래 위치: [vla_gaps.md § GAP-DATA — 언어·행동 supervision을 언제 어떻게 보완할 것인가](../../01_paper/research/vla_gaps.md#gap-data--언어행동-supervision을-언제-어떻게-보완할-것인가)
-
-- 갱신: **2026-10-23**. 상태: **직접 충돌이 강한 보류 질문 / CURATION-HYPOTHESIS**. 현재 새 프로젝트로 채택하지 않는다.
-
-> 이 질문은 C2의 실행 경로 제약이나 E1의 로봇 간 action/effect 정렬을 자동 재개하지 않는다.
-
-> [GAP-CONTACT](../../01_paper/research/manipulation_gaps.md#gap-contact-2026)는 GAP-R2 직접 비교 후 진단 후보 HOLD로 축소했다.
-
-> 후속 심사와 현재 인계는 [TODO](../TODO.md)를 따른다.
-
-### vla · GAP-TERM — 자율 종료 조건에 따른 정책 선택
-
-원래 위치: [vla_gaps.md § GAP-TERM — 자율 종료 조건에 따른 정책 선택](../../01_paper/research/vla_gaps.md#gap-term--자율-종료-조건에-따른-정책-선택)
-
-- **과거 판정과 재사용:** [GAP-TERM1](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_TERMINATION_CONTRACT_REVIEW_2026-10-27.md)의 당시 독립 후보 NO-GO·진단 HOLD와 [GAP-TERM-R1](../TODO.md)의 확증/실행 경로는 보존한다. `On`/`Open`·gripper/controller 경계는 이전 계약을 재사용하되 특정 실패가 입증된 task pair로 승격하지 않는다. C4/C5/C6·E2·AUTH·DATA-TRANSFER의 기존 결과도 유지한다.
-
-- **현재 배치 — 질문 보존·공통 평가 원칙 활용:** [GAP-SELECT-E1](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_EXPLORATION_SELECTION_2026-10-28.md)에서 HANDOFF를 먼저 탐색하기로 했다. TERM의 goal/종료/controller 구별을 사용하되 별도 종료 후 실험까지 HANDOFF의 첫 pilot에 넣지 않는다. 실제 선택 변화·안정성은 자료·실험 필요 미확인으로 남기고 같은 source 감사를 반복하지 않는다. 독립 평가 질문과 기존 실행 gate는 보존한다.
-
-**2026-10-27 AUTH 판정 보존:** [GAP-AUTH](../../01_paper/research/safety_gaps.md#gap-authorization-2026)는 VLA 목표 오선택과 보호 제외의 결합 오류 진단이다. [AUTH4 baseline 심사](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_CONTACT_AUTHORIZATION_BASELINE_REVIEW_2026-10-27.md)에서 공식 YOLOE-11m/ByteTrack 후보와 초기 지시 grounding+identity 고정의 강한 단순 대안을 특정했다. Target identity는 고정하면서 모든 geometry를 갱신해야 공정하다. 그 이후 고유 이득 미확보로 **현재 두 과제의 방법 채택 NO-GO·진단 HOLD**다. AUTH3의 API/state conditioning 구분과 미검증 attention proxy 경계는 보존한다. 새 자연 사례·단순 대안 이후 예측 전 반복하지 않는다. 다른 공백의 GAP-S2 결과는 종료 평가 질문에 반영했다. Native/효과 미검증·기존 후보 보류 유지.
-
-**2026-10-24 GAP-S1 선택 판단:** [중간 종합](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_GAP_SELECTION_REVIEW_2026-10-24.md)에서 DATA-TRANSFER·LATENT·WM을 VLA와 직접 연결해 비교했으나 현재 채택 후보는 없다. 정책에 따른 데이터 가치, action supervision, 후보 선택의 모델 오차는 이미 알려진 현상이다. 어느 조건에서 target 재선택·representation 적응·탐색 제한이 필요한지에 대한 경쟁 예측과 작은 비교가 함께 마련되면 재심사한다. 완성된 공개 데이터나 긍정 효과를 pilot 전에 요구하지 않으며, native 실행·외부 피드백은 여전히 미검증이다. 각 질문과 기존 16개 후보의 판정은 유지한다.
-
-> 일관된 task/model/normalizer/evaluator packet 없는 현재 E2-R1은 WAITING_EVIDENCE다.
-
-> 방법 NO-GO/진단 HOLD.
-
-### vla · C1 재탐색 — 추가 관측을 언제 생략할 수 있는가?
-
-원래 위치: [vla_gaps.md § C1 재탐색 — 추가 관측을 언제 생략할 수 있는가?](../../01_paper/research/vla_gaps.md#c1-재탐색--추가-관측을-언제-생략할-수-있는가)
-
-- **2026-10-28 C1-E1 DONE; 평가·실증 질문 유지·구체화.** [지정 3편과 기존 C1 비교](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/C1_OBSERVATION_COST_REVIEW_2026-10-28.md), [source ledger](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/sources/c1_observation_cost_review_2026-10-28.json). 효과·독립 논문 가치·신규성은 미확인이다. [과거 C1](#c1)의 competence 미확인은 관측 전략의 부정 결과가 아니며 rollout·학습 HOLD는 유지한다.
-
-> 단순 규칙으로 충분하면 RL 도입을 중단한다.
-
-- **현재 배치 — 대안 후보 유지:** [GAP-SELECT-E1](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_EXPLORATION_SELECTION_2026-10-28.md)에서 [HANDOFF](../../01_paper/research/mobility_gaps.md#gap-handoff-2026)를 첫 우선 후보로 선정했다. C1의 효과 반증이나 가치 없음 판정이 아니다. 실제 skip 가치·단순 규칙의 충분성은 **실험 필요·미확인**이며 같은 source 감사를 반복하지 않는다. Endpoint-policy 호환성만 보여 주면 HANDOFF에 통합하고 중복 기여로 세지 않는다. 활성 행동은 [TODO](../TODO.md)를 따른다.
-
-### vla · 지시 실행 가능성과 관측에 따른 행동 선택
-
-원래 위치: [vla_gaps.md § 지시 실행 가능성과 관측에 따른 행동 선택](../../01_paper/research/vla_gaps.md#지시-실행-가능성과-관측에-따른-행동-선택)
-
-> 다만 기본 완료 능력과 개별 성공 보존이 모든 조건에서 확보되지 않았고, 독립적인 논문 기여의 근거가 부족해 **현재 설계의 추가 투자를 중단했다.**
-
-> 이 구분을 충족하는 새 질문과 강한 단순 대조가 있어야 재검토한다.
-
-### vla · 기존 후보와 함께 심사한 VLA + RL 질문
-
-원래 위치: [vla_gaps.md § 기존 후보와 함께 심사한 VLA + RL 질문](../../01_paper/research/vla_gaps.md#기존-후보와-함께-심사한-vla--rl-질문)
-
-11월 5일에는 기존 후보를 VLA·RL 문헌과 함께 검토했다. 11월 17일에는 VRL을 종료하고 시각 피드백을 신뢰성 조사의 출발점으로 삼았다. [당시 비교](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/INTEGRATED_GAP_REVIEW_2026-11-05.md) · [현재 연구 주제](./README.md)
-
-> **시각 피드백의 독립 방법 개발은 보류했다.**
-
-### vla · 단일 VLA의 RL 이득과 대안 설명 — 2026-11-08
-
-원래 위치: [vla_gaps.md § 단일 VLA의 RL 이득과 대안 설명 — 2026-11-08](../../01_paper/research/vla_gaps.md#단일-vla의-rl-이득과-대안-설명--2026-11-08)
-
-> 기존 후보 판정과 사용자 정독 상태는 유지한다.
-
-### vla · 새 직접 선행의 학습 대상과 배포 구조
-
-원래 위치: [vla_gaps.md § 새 직접 선행의 학습 대상과 배포 구조](../../01_paper/research/vla_gaps.md#새-직접-선행의-학습-대상과-배포-구조)
-
-> 이 등록 당시에는 연구 계약·순위를 바꾸지 않았다.
-
-> 현행 유지·폐기는 [주제 index](./README.md)를 따른다.
-
-### vla · 같은 목표의 환경별 RL 적응을 단일 정책에 통합할 수 있는가 — 2026-11-17
-
-원래 위치: [vla_gaps.md § 같은 목표의 환경별 RL 적응을 단일 정책에 통합할 수 있는가 — 2026-11-17](../../01_paper/research/vla_gaps.md#같은-목표의-환경별-rl-적응을-단일-정책에-통합할-수-있는가--2026-11-17)
-
-> **CURATION-HYPOTHESIS / R1 이력, R2 현재 선택에서 제외.**
-
-> R2 재검색에서는 방법 기여가 더 구체적인 [접촉 관계 기반 탐색 분포](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/NEW_FIELD_SCOUT_2026-11-17.md#relation-exploration)를 다음 검토 대상으로 선택했다.
-
-### vla · 물체 자세·3D 추정을 단일 VLA의 행동에 연결하는 조건 — 2026-11-17
-
-원래 위치: [vla_gaps.md § 물체 자세·3D 추정을 단일 VLA의 행동에 연결하는 조건 — 2026-11-17](../../01_paper/research/vla_gaps.md#물체-자세3d-추정을-단일-vla의-행동에-연결하는-조건--2026-11-17)
-
-**2026-11-18 2번 후보 N1:** [TASK-GEOMETRY](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/task_geometry_estimation/%EB%82%B4%EC%9A%A9/README.md#n1-question)는 정책에 중요한 추정 오차를 학습한다는 기존 원리를 새 기여에서 제외했다. 동일 VLA 입력의 통제된 오류 개입을 먼저 검토하며 frozen 진단·geometry adapter 학습·정책 공동 갱신을 구분한다. 실제 효과나 사용자 정독 상태는 승격하지 않았다.
-
-### safety · GAP-SYSID — 파라미터를 더 맞출 것인가, 모델의 상태·구조를 바꿀 것인가?
-
-원래 위치: [safety_gaps.md § GAP-SYSID — 파라미터를 더 맞출 것인가, 모델의 상태·구조를 바꿀 것인가?](../../01_paper/research/safety_gaps.md#gap-sysid--파라미터를-더-맞출-것인가-모델의-상태구조를-바꿀-것인가)
-
-- **현재 판단·재검토:** **REVISE / 진단 후보 HOLD**. [GAP-W2 직접 비교와 계약 초안](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/GAP_W2_COMPARATIVE_REVIEW_2026-10-23.md)에 본문 3편과 SPI-Active의 고정 source/config를 기록했다. 공개 경로는 Isaac Gym/CUDA·controller checkpoint를 요구하고 replay/sim2real release가 일부 미완료다. 같은 관측·probe 예산에서 두 model family를 구분할 구체적 물리 사례가 필요하다. 간단한 lag/history 보정으로 설명되면 독립 method를 중단한다. 작은 반례도 새 Docker 실험에 해당하며 이번에는 실행하지 않았다. Native VLA 현상·자산은 미확보이고 일반 model-validation/dual-control 계보의 신규성 감사도 남는다.
-
-### safety · GAP-WM — VLA 후보 수·분포가 바뀐 뒤에도 world-model 선택을 믿을 수 있는가?
-
-원래 위치: [safety_gaps.md § GAP-WM — VLA 후보 수·분포가 바뀐 뒤에도 world-model 선택을 믿을 수 있는가?](../../01_paper/research/safety_gaps.md#gap-wm--vla-후보-수분포가-바뀐-뒤에도-world-model-선택을-믿을-수-있는가)
-
-> `CURATION-HYPOTHESIS`; **일반 방법 NO-GO / 조건부 진단 REVISE·HOLD**.
-
-> Planner 계보와 frozen VLA의 interface 호환성이 확인되기 전 CEM/gradient를 즉시 구현하지 않는다.
-
-- **재개 조건:** 동일 상태의 후보–모델 점수–독립 실제 결과 packet과 단순 대안 이후 남는 예측이 필요하다. 공개 code 3개 revision을 정적으로 확인했으나 이 packet과 native 실행은 미확보다. Final dWorldEval 본문, robust MPC·선택 후 calibration 계보의 추가 감사도 방법 채택 전에 필요하다. GPU 확보나 같은 metadata 재검색만으로 재개하지 않는다. C4/C6·E2의 기존 판단은 유지한다.
-
-### safety · 2026-10-23 외부 문헌으로 좁힌 범위
-
-원래 위치: [safety_gaps.md § 2026-10-23 외부 문헌으로 좁힌 범위](../../01_paper/research/safety_gaps.md#2026-10-23-외부-문헌으로-좁힌-범위)
-
-> 신규 registry 등록은 없고 C4/C6의 판단도 유지한다.
-
-### safety · GAP-AUTH — 정책의 목표 추정 오류가 보호 대상 설정으로 전파되는가?
-
-원래 위치: [safety_gaps.md § GAP-AUTH — 정책의 목표 추정 오류가 보호 대상 설정으로 전파되는가?](../../01_paper/research/safety_gaps.md#gap-auth--정책의-목표-추정-오류가-보호-대상-설정으로-전파되는가)
-
-- **2026-10-27 GAP-AUTH4:** [로컬 지각·baseline 심사](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_CONTACT_AUTHORIZATION_BASELINE_REVIEW_2026-10-27.md), [source/비교/재개 gate](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/sources/vla_contact_authorization_baseline_review_2026-10-27.json). 공식 YOLOE 20파일·AEGIS 2파일 지정 구간과 checkpoint metadata로 공통 지각 후보를 좁혔다. 초기 지시 grounding+identity 고정+최신 geometry 이후 고유 이득 미확보로 **현재 방법 채택 NO-GO·진단 HOLD**. Packet PARTIAL·native/효과 미검증이며 실험적 반증이 아니다. `CURATION-HYPOTHESIS`와 기존 후보 보류 유지.
-
-- **확인한 연결과 미완료:** 공식 π0.5-LIBERO JAX bundle/quantile norm을 로컬 비교 기준으로 특정했으며 저자 실행 weights와의 동일성은 미확인이다. 선택 config는 state 값을 policy conditioning에 쓰지 않는다. Attention은 camera-only/full-key 정규화를 구분하고 output transform 뒤 별도 export가 필요하다. Contact는 기존 physics forward 직후 기록하도록 명세했으며 step 뒤 정보를 새 state로 잘못 표기하지 않는다. 이들은 정적 확인/계약이지 구현·동일성 검사 결과가 아니다.
-
-> YOLOE/ByteTrack 자산과 기본 interface는 특정했지만 실제 scene 검출·ID 유지·camera/depth 정합·δ·solver/geometry calibration·native reset/equivalence는 미확정/미검증이다.
-
-- **재개 gate:** [TODO](../TODO.md)의 GAP-AUTH-R1은 자연 instance/RGB-D/time/action/contact packet과 validated readout, R-init/I-init/threshold/단순 재평가 이후의 예측이 새로 확보될 때만 심사한다. 현재 비실험 확장은 종료하며 같은 source 감사나 GPU 확보만으로 재개하지 않는다. 별도 [종료 평가 질문](../../01_paper/research/vla_gaps.md#gap-termination-2026)도 [TERM1 심사](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_TERMINATION_CONTRACT_REVIEW_2026-10-27.md)에서 현재 독립 후보 NO-GO·진단 HOLD로 정했으며 AUTH 재개와 구분한다.
-
-> 넓은 방법 NO-GO/진단 HOLD.
-
-> Complete ledger 확보 전 HOLD.
-
-> 현재 독립 신규 방법 NO-GO.
-
-### safety · VLA의 시뮬레이션 RL 업데이트와 접촉·동역학 일반화
-
-원래 위치: [safety_gaps.md § VLA의 시뮬레이션 RL 업데이트와 접촉·동역학 일반화](../../01_paper/research/safety_gaps.md#vla의-시뮬레이션-rl-업데이트와-접촉동역학-일반화)
-
-**11/09 후속:** Robotics 중심 요청에 따라 행동 학습으로 좁힌 [접촉 적응 분기](../../01_paper/research/manipulation_gaps.md#gap-contact-rl-2026)를 먼저 검토한다. 아래 broad physics 진단은 예비 질문으로 보존한다.
-
-- **가치와 부담:** 접촉이 중요한 manipulation의 RL 후학습 신뢰성이라는 행동상의 중요성은 크다. 그러나 강한 선행 실증 연구가 있고 물리 타당성·여러 checkpoint 학습·실물 확인 부담이 높아 이번 두 후보 중 두 번째다. 현재 환경/adapter 확인이나 실험은 수행하지 않았다. 작은 진단 자체를 막지는 않되, 대규모 benchmark·새 강건 RL 방법의 개발은 현상 확인 후 결정한다.
-
-### safety · 시각 실패 정보가 실제 복구 결정을 바꾸는가?
-
-원래 위치: [safety_gaps.md § 시각 실패 정보가 실제 복구 결정을 바꾸는가?](../../01_paper/research/safety_gaps.md#시각-실패-정보가-실제-복구-결정을-바꾸는가)
-
-> 이전 후보 중 7개는 [폐기](RESULTS.md)했고 아래 과거 문헌 질문을 자동 실행 계획으로 해석하지 않는다.
-
-### learning · GAP-DATA-TRANSFER — 좋은 학습 데이터의 선택 기준은 모델과 작업이 바뀌어도 유지되는가?
-
-원래 위치: [learning_gaps.md § GAP-DATA-TRANSFER — 좋은 학습 데이터의 선택 기준은 모델과 작업이 바뀌어도 유지되는가?](../../01_paper/research/learning_gaps.md#gap-data-transfer--좋은-학습-데이터의-선택-기준은-모델과-작업이-바뀌어도-유지되는가)
-
-- **현재 판단·재검토:** **일반 전이 주장 NO-GO / 조건 예측 후보 HOLD**. 직접 비교 5편과 scaling 배경 1편, DataMIL/CUPID/smoothness source를 대조했다. 새로운 조건 예측과 ID·split·target evaluator 구성이 구체화되면 작은 pilot을 검토할 수 있으나 현재 실행 manifest는 없다. GPU 확보만으로 시작하지 않는다. 사용자 읽기 상태와 기존 E1/C2 판정은 유지한다.
-
-> N2는 현재 자산 설계를 REVISE/HOLD로 두고 수정 packet을 요구했다.
-
-**GAP-N3 현재 적용:** [수정 packet과 검사](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/PROXY_OBSERVATION_REPAIR_REVIEW_2026-10-25.md)에서 goal/planner/evaluator·metadata patch와 identity/time/input/mask helper를 만들었다. Docker 계약 17/17과 임시 원본 patch 적용/hash 대조는 통과했다. 실제 HDF5/모델 adapter 연결·관측 equality·native 효과는 미검증이며, 보조 접근 구간 event를 검증된 “첫 선택률”로 취급하지 않는다. **N3-A DONE, 전체 N3 PARTIAL; 일반 방법 NO-GO·연구 채택/수집/학습 HOLD**다. N3-B는 적합한 로컬 Docker의 작은 native fixture qualification 대기이며 현재 GPU allocation은 실패했다. Source/mock PASS로 신규성·실험-supported gap을 주장하지 않는다.
-
-> **진단 REVISE/HOLD, N3 gate NOT_MET 유지**.
-
-> 같은 문헌의 반복 조사 대신 새 증거 또는 N3-B qualification 이후 미결 분석/실행 명세를 채운다.
-
-### learning · GAP-CAUSAL — 편향된 offline data에서 무엇을 알 수 있고, 어떤 추가 정보가 필요한가?
-
-원래 위치: [learning_gaps.md § GAP-CAUSAL — 편향된 offline data에서 무엇을 알 수 있고, 어떤 추가 정보가 필요한가?](../../01_paper/research/learning_gaps.md#gap-causal--편향된-offline-data에서-무엇을-알-수-있고-어떤-추가-정보가-필요한가)
-
-> `CURATION-HYPOTHESIS` 유지; 현재 공개 자료를 쓰는 설계는 문헌 진단으로 종료한다.
-
-- **판정·재심사:** **일반 방법/단순 recipe 비교 NO-GO; 현재 공개 자료 설계 종료·문헌 진단 보존**. 행동 전 정보·원본 join·수집 비용·평가가 연결된 새 자료 또는 정당화된 식별 설계와 단순 대안 이후의 조건 예측이 확보될 때 재심사한다. 이는 causal learning 분야 전체의 NO-GO가 아니다. 같은 metadata 반복·GPU 확보만으로 CF3/학습을 시작하지 않으며 초기 RL 전이·C2·E1/E2 판정도 유지한다.
-
-### learning · 2026 공식 보완: 데이터 구성과 배포 경험의 개입 위치
-
-원래 위치: [learning_gaps.md § 2026 공식 보완: 데이터 구성과 배포 경험의 개입 위치](../../01_paper/research/learning_gaps.md#2026-공식-보완-데이터-구성과-배포-경험의-개입-위치)
-
-> 기존 RL 전이 후보의 판단을 자동 재개하지 않는다.
-
-> 일반 robustness/암기 benchmark는 이번에 채택하지 않았다.
-
-> DATA-TRANSFER/C6는 재개하지 않으며 [종료 평가 질문](../../01_paper/research/vla_gaps.md#gap-termination-2026)은 별도 비교 계약이다.
-
-> 초기 전이 연구는 RETIRED이며 새 승인·qualification 없이 재개하지 않는다.
-
-> 현재 label·coverage와 runtime 미충족으로 NO-GO다.
-
-> ECT의 직접 충돌 때문에 보류하며, 기존 C2/E1 또는 RL 전이 연구를 재개하는 근거로 사용하지 않는다.
-
-### learning · 기반 원전으로 최신 VLA RL의 기여를 구분하기
-
-원래 위치: [learning_gaps.md § 기반 원전으로 최신 VLA RL의 기여를 구분하기](../../01_paper/research/learning_gaps.md#기반-원전으로-최신-vla-rl의-기여를-구분하기)
-
-> 이 등록은 기존 전이 NO-GO/HOLD를 해제하지 않는다.
-
-### learning · 작업 중 변하는 접촉 관계와 VLA의 RL 탐색 — 2026-11-17
-
-원래 위치: [learning_gaps.md § 작업 중 변하는 접촉 관계와 VLA의 RL 탐색 — 2026-11-17](../../01_paper/research/learning_gaps.md#작업-중-변하는-접촉-관계와-vla의-rl-탐색--2026-11-17)
-
-> **CURATION-HYPOTHESIS / N1 선행·N2 입출력 계약 완료.**
-
-> 큰 손–물체 graph를 축소하고, 공개 `lift_pot`·`handover_block`·`pick_dual_bottles`의 평가 범위를 구분했다.
-
-> 설계 REVISE 후 탐색 계속이다.
-
-> N2에서 π₀.₅ state token/quantile inverse·no-grad sampler, RoboTwin RL 경로의 정지 잡음/궤적 축약을 대조해 actor와 controller 효과를 분리하도록 명세했다.
-
-> P0-PREP에서 portable loader/actor·FK/contact logger·launcher를 작성하고 정적 검사했다.
-
-> 현재 launcher는 daemon 연결 실패(exit3)이며 Docker 검사·native 효과·실행·reading status는 승격하지 않았다.
-
-> 다음은 호환 로컬 NVIDIA의 bounded P0다.
-
-### control · GAP-HRI — 협업에서 질문·설명·행동 개입의 가치는 상대에 따라 어떻게 달라지는가?
-
-원래 위치: [control_gaps.md § GAP-HRI — 협업에서 질문·설명·행동 개입의 가치는 상대에 따라 어떻게 달라지는가?](../../01_paper/research/control_gaps.md#gap-hri--협업에서-질문설명행동-개입의-가치는-상대에-따라-어떻게-달라지는가)
-
-- 갱신: 2026-10-23 GAP-H1. `CURATION-HYPOTHESIS`; **일반 방법 NO-GO / 조건부 진단 REVISE·HOLD**. [14편·지정 본문 7편·공개 interface 비교](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/HRI_HELP_RELIABILITY_REVIEW_2026-10-23.md). HRI 전체가 해결됐다는 판정이 아니다.
-
-- **재개 조건·자원:** Question–reply–native outcome과 시점이 연결된 packet, 자연스러운 response 조건의 중요성, 단순 대안 이후의 전이 가능한 예측이 필요하다. 공개 source 정적 검토는 실행 준비도 보장이 아니다. GPU 확보만으로 실제 인간 workload·신뢰를 검증할 수 없고 cloud API로 local Docker 조건을 우회하지 않는다. D3/E2·C4/C6를 자동 재개하지 않는다.
-
-### control · GAP-PLAN — 반응하는 상대가 있는 환경에서 안전 보장은 언제 유지되는가?
-
-원래 위치: [control_gaps.md § GAP-PLAN — 반응하는 상대가 있는 환경에서 안전 보장은 언제 유지되는가?](../../01_paper/research/control_gaps.md#gap-plan--반응하는-상대가-있는-환경에서-안전-보장은-언제-유지되는가)
-
-- 갱신: 2026-10-24 GAP-P4. 일반 연구 가설은 `CURATION-HYPOTHESIS`; **일반 adaptive safety/replanning 방법 NO-GO / 현재 상태 진단 HOLD / native VLA HOLD**. [P1 문헌](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/REACTIVE_NAVIGATION_SAFETY_REVIEW_2026-10-23.md), [P2 정적 심사](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/REACTIVE_NAVIGATION_EXECUTION_REVIEW_2026-10-23.md), [P3 계약 검사](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/experiments/reactive_nav_contract/README.md#results), [P4 bounded pilot](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/experiments/reactive_nav_pilot/RESULTS.md). 좁은 synthetic 반례/부정 근거가 생겼으나 일반 가설을 `EXPERIMENT-SUPPORTED`로 승격하지 않는다.
-
-> 다른 조건에서의 존재를 가정해 계속 sweep하지 않는다.
-
-> Robust MPC·CERT/CoCo 계열 확대는 작은 진단 뒤에 심사한다.
-
-- **실행 근거:** 새 상태 adapter의 로컬 ARM64 Docker 계약 13/13·3개 scene/150 tick 통과. 3,000 prediction ID·2,760 성숙 record를 저장 trace에서 독립 재결합했다. Duplicate-tick hysteresis 허점을 수정했다. 이는 GenSafeNav 재현이나 조건부 위험의 연구 증거가 아니다. M0/M3 반경은 수작업 fixture이고 smoke는 한 reactive/delay/event 설정이다.
-
-- **다음/재개:** 현재 설계의 추가 rollout·학습은 종료/HOLD. Geometry/진행·단순 대안과 갈리는 독립적 조건 예측을 새 protocol로 심사하기 전 재개하지 않는다. 저장 결과는 [Docker 재분석](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/experiments/reactive_nav_pilot/README.md) 가능하다. Native VLA는 별도 연결 packet 확보 전 HOLD. 후속 DE1/DE2와 [GAP-S1 선택 심사](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_GAP_SELECTION_REVIEW_2026-10-24.md)는 완료했다. 현재 인계는 [TODO](../TODO.md)를 따르며 P2 full research 설계의 자동 실행을 뜻하지 않는다.
-
-### manipulation · GAP-DEFORM — 물성·고정 조건의 모호성이 언제 추가 탐색을 필요로 하는가?
-
-원래 위치: [manipulation_gaps.md § GAP-DEFORM — 물성·고정 조건의 모호성이 언제 추가 탐색을 필요로 하는가?](../../01_paper/research/manipulation_gaps.md#gap-deform--물성고정-조건의-모호성이-언제-추가-탐색을-필요로-하는가)
-
-- 갱신: **2026-10-24, GAP-DE2 DONE**. **현재 공개 자산 기반 설계 종료·문헌 진단 HOLD / 일반 방법 NO-GO / native VLA HOLD**. [DE1 문헌 비교](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/DEFORMABLE_IDENTIFICATION_REVIEW_2026-10-24.md) 뒤 [DE2 자료 충분성 심사](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/DEFORMABLE_ASSET_SUFFICIENCY_REVIEW_2026-10-24.md)를 완료했다. 직접 충돌 판단은 지정 본문에 근거하며 조건 예측은 여전히 `CURATION-HYPOTHESIS`다. 실험으로 가설을 반박하거나 읽기 status를 승격한 것은 아니다.
-
-- **종료·재개:** 독립 material/anchor 조건과 행동 전 관측·실제 command/시간/시도 비용·goal evaluator가 함께 있는 비교 구성은 미확보다. [재사용/새 수집 범위](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/DEFORMABLE_ASSET_SUFFICIENCY_REVIEW_2026-10-24.md#6-무엇을-재사용하고-무엇을-새로-만들어야-하는가)를 남기고 현재 설계를 종료했다. 새 source 또는 구체 수집 계획과 단순 대안 이후 차별적 예측이 있을 때 재심사한다. 효과를 미리 입증할 필요는 없지만 GPU·같은 metadata 재조회로 DE3/학습을 자동 시작하지 않는다. [GAP-S1 중간 종합](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_GAP_SELECTION_REVIEW_2026-10-24.md)은 현재 채택 후보 없음으로 완료했다. 현재 인계는 [TODO](../TODO.md)의 GAP-N1 WAITING_EVIDENCE다.
-
-### manipulation · GAP-CONTACT — 접촉 센서가 필요한 조건과 제어 개선으로 충분한 조건
-
-원래 위치: [manipulation_gaps.md § GAP-CONTACT — 접촉 센서가 필요한 조건과 제어 개선으로 충분한 조건](../../01_paper/research/manipulation_gaps.md#gap-contact--접촉-센서가-필요한-조건과-제어-개선으로-충분한-조건)
-
-- 갱신: **2026-10-23 GAP-R2**. 상태: **REVISE / 진단 후보 HOLD / CURATION-HYPOTHESIS**. [직접 비교 완료 기록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/CONTACT_INTERFACE_REVIEW_2026-10-23.md). 문헌 작업 완료이며 새 방법 채택이나 기존 후보 재개가 아니다.
-
-**GAP-R2 판단:** 8편의 지정 본문/부록과 공개 interface를 대조했다. 기존 연구와 다른 예측을 확보하지 못해 새 방법 착수는 보류한다. 문헌상 task 후보인 doorknob variation도 모든 조건에 통하는 보수적 행동을 배제하지 않으면 센서의 필요성을 증명하지 못한다는 것이 **이번 연구자 해석**이다. [검토의 task 계약·기각 조건](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/CONTACT_INTERFACE_REVIEW_2026-10-23.md#6-task-하나를-골라도-곧바로-센서-필요성을-증명할-수는-없다). 충분한 history/proprio·고전 feedback과 달리 미관측 task/기계 조건에서 개입 선택을 예측할 근거가 생길 때만 재검토한다. Hardware·동기화·calibration·공정한 실행 자산도 필요해 GPU만으로 재개하지 않는다. 후속 심사와 현재 인계는 [TODO](../TODO.md)를 따른다.
-
-### manipulation · 접촉 조작에서 VLA RL과 가변 임피던스 제어
-
-원래 위치: [manipulation_gaps.md § 접촉 조작에서 VLA RL과 가변 임피던스 제어](../../01_paper/research/manipulation_gaps.md#접촉-조작에서-vla-rl과-가변-임피던스-제어)
-
-**2026-11-09 / GAP-CONTACT-RL-N2 내부 비실험 설계 완료 / 좁은 탐색 유지 / CURATION-HYPOTHESIS.** [선행 비교·과제·계약](#plug-match)에 상세 내용을 통합했다. N1의 TacCoRL·CompVLA·TORL·ForceRFT·FORGE·ContactBench·Facet-0·CG-RL 지정 본문 대조에 CompliantVLA-adaptor 방법과 RLinf/ContactBench/Newton 선택 source 확인을 더했다. 이력 기반 VLA RL·동작/강성 공동 학습·정책/controller 효과 분리 자체의 신규성은 주장하지 않는다. 원장의 [contact_n1·contact_n2](../../01_paper/work/sources/vla_rl_additional_gaps_2026-11-09.json)에 확인 구간과 계약을 기록했다.
-
-> 단일 학습 actor를 우선하며 고정 servo는 허용한다.
-
-**N2 구체화·반론:** π₀ Flow-SDE/PPO에서 동작만 RL과 동작/관절 강성 배율 공동 RL을 동일 상호작용 비용으로 비교하고, 이득이 있으면 force-rule·7D scoring 대안을 확인한다. Task는 charger block1 삽입/손 떼기의 부분 과제이며 공식 benchmark 전체 성공률이 아니다. 강한 스프링에서 실패하는 원인이 grasp slip·접촉 방식일 수도 있다. Scripted 상단 누르기·정답 object pose/depth를 actor에 넣지 않으며 fingertip force는 모든 actor에 같은 방식으로 준다. [32D state/8D action·gain 동기화](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/contact_adaptation/%EC%9E%AC%ED%98%84%20%EB%B0%A9%EB%B2%95/README.md#n2-interface)를 정적으로 추적했지만 runtime 연결은 미구현이다. 기존 GAP-CONTACT 센서 필요성 진단 HOLD는 유지한다.
-
-**P0-PREP 완료·다음 P0-A:** 현재 Mac ARM64 local Docker의 NVIDIA allocation 실패를 확인하고 physics recipe·bounded sensor/gain probe·launcher를 작성했다. Docker stdlib16검사는 통과했지만 native physics/RGB/gain·정책 효과는 미검증이다. [호환 local NVIDIA 재개 경로](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/contact_adaptation/%EC%9E%AC%ED%98%84%20%EB%B0%A9%EB%B2%95/README.md#resume)를 사용하며 전체 RL 환경·SFT/normalizer는 별도다. 내부 설계·준비 완료를 독립 기여 확인으로 확대하지 않는다. 현행 행동은 [TODO](../TODO.md)를 따른다.
-
-> 이번 일반 방법은 **미채택**이며 E1 좌표/effect 정렬, D2 grasp–transport 질문으로 바뀌면 기존 gate를 따른다.
-
-> 공개 native task·executor가 없는 현재 D2는 HOLD다.
-
-### manipulation · Controller gain과 정책 학습의 기여 분리
-
-원래 위치: [manipulation_gaps.md § Controller gain과 정책 학습의 기여 분리](../../01_paper/research/manipulation_gaps.md#controller-gain과-정책-학습의-기여-분리)
-
-> 기존 physics P0 상한·재개 조건을 유지한다.
-
-### mobility · GAP-THERMAL — 순간적으로 가능한 행동을 장시간 반복할 수 있는가?
-
-원래 위치: [mobility_gaps.md § GAP-THERMAL — 순간적으로 가능한 행동을 장시간 반복할 수 있는가?](../../01_paper/research/mobility_gaps.md#gap-thermal--순간적으로-가능한-행동을-장시간-반복할-수-있는가)
-
-> 현재는 hardware/데이터 확보 전 문헌 보존 대상으로 둔다.
-
-> GPU만으로 재개 가능한 주제가 아니다.
-
-### mobility · 접촉을 유지하는 이동 조작의 단일 VLA 강화학습
-
-원래 위치: [mobility_gaps.md § 접촉을 유지하는 이동 조작의 단일 VLA 강화학습](../../01_paper/research/mobility_gaps.md#접촉을-유지하는-이동-조작의-단일-vla-강화학습)
-
-> 공개 mobile checkpoint/환경/실물 플랫폼은 아직 고정하지 않았으며, 석사 범위의 검증 부담이 커 우선 실행 후보로 올리지 않는다.
-
-### perception · GAP-GEOMETRY — 지도 안에서 안전한 경로가 실제 공간에서도 안전하려면 무엇이 필요한가?
-
-원래 위치: [perception_gaps.md § GAP-GEOMETRY — 지도 안에서 안전한 경로가 실제 공간에서도 안전하려면 무엇이 필요한가?](../../01_paper/research/perception_gaps.md#gap-geometry--지도-안에서-안전한-경로가-실제-공간에서도-안전하려면-무엇이-필요한가)
-
-> C1의 learned observation selector나 D2의 attached-object planning을 자동 재개하는 연구가 아니다.
-
-- **현재 판단·재검토:** **REVISE / 진단 후보 HOLD**. [GAP-W2 결과·비교 계약 초안](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/GAP_W2_COMPARATIVE_REVIEW_2026-10-23.md)에 지정 본문 5편과 공개 interface를 대조했다. 누락과 위치 오차를 분리한 scene–sensor–GT 구성 및 unknown/margin 기준으로 설명되지 않는 구체적 예측이 생기면 재검토한다. 같은 문헌 검색 반복·새 planner 구현은 현재 다음 행동이 아니다. 새로운 가설은 `CURATION-HYPOTHESIS`, 실제 안전 효과는 미검증이다.
-
-### perception · 미지의 손목 카메라 장착 변화와 행동 기반 적응 — 2026-11-17
-
-원래 위치: [perception_gaps.md § 미지의 손목 카메라 장착 변화와 행동 기반 적응 — 2026-11-17](../../01_paper/research/perception_gaps.md#미지의-손목-카메라-장착-변화와-행동-기반-적응--2026-11-17)
-
-> **CURATION-HYPOTHESIS / R1 이력, R2 현재 선택에서 제외.**
-
-> RP-3는 RETIRED이며 history·정보 비용·cause attribution을 다시 갖춰야 한다.
-
-### perception · 물체 pose 모호성과 작업에 필요한 geometry — 2026-11-17
-
-원래 위치: [perception_gaps.md § 물체 pose 모호성과 작업에 필요한 geometry — 2026-11-17](../../01_paper/research/perception_gaps.md#물체-pose-모호성과-작업에-필요한-geometry--2026-11-17)
-
-> N2는 실제 VLA의 4-step 후보, pose 집합과 성공 label, 배치/방향 evaluator를 명세했다.
-
-> [N2 결과](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/pose_active_perception/%EB%82%B4%EC%9A%A9/README.md#n2-result)와 [P0 코드 준비](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/pose_active_perception/%EB%82%B4%EC%9A%A9/README.md#p0-preparation-result)를 마쳤다.
-
-> 현재 local daemon 연결 실패로 native 검증 대기이며, 작성한 evaluator fixture를 실제 pose ambiguity·정책 성공의 증거로 세지 않는다.
-
-> [내용·판정](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/task_geometry_estimation/%EB%82%B4%EC%9A%A9/README.md#n1-result)은 REVISE 후 작은 진단 CONTINUE다.
-
-> [P0 코드·재개 명령](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/task_geometry_estimation/%EC%9E%AC%ED%98%84%20%EB%B0%A9%EB%B2%95/README.md#resume)까지 작성했다.
-
-> Depth 입력 개입은 구현 준비, 기본 조작 능력·native 효과는 미확보다.
-
-> 새 launcher는 daemon 실패로 중단됐으며 실험 결과는 없다.
-
-> 1번보다 어렵다는 판단은 유보하며 C/D/E의 기존 gate·읽기 상태는 유지한다.
-
-### vla_action_space · 여러 연구에서 반복된 한계와 후속 방향
-
-원래 위치: [vla_action_space_gaps.md § 여러 연구에서 반복된 한계와 후속 방향](../../01_paper/research/vla_action_space_gaps.md#여러-연구에서-반복된-한계와-후속-방향)
-
-> 이 비교에서 도출한 [양팔 압축의 관계 보존 후보](./t02/01_contents/README.md)는 진입 기준을 재검토해 소규모 수치 오차 탐색을 진행한다.
-
-> 결과·한계·이전 판정은 해당 문서에 둔다.
-
-### synthesis · 02_learning.md 2026-10-25 top-tier 보완 — 읽기 전 비교 연결
-
-원래 위치: [02_learning.md § 2026-10-25 top-tier 보완 — 읽기 전 비교 연결](../../01_paper/synthesis/02_learning.md#2026-10-25-top-tier-보완--읽기-전-비교-연결)
-
-> GAP-CF·GAP-N의 기존 HOLD와 정보/비용 비교 요건은 유지한다.
-
-### synthesis · 03_manipulation.md Registry 연결 갱신 — 2026-10-25
-
-원래 위치: [03_manipulation.md § Registry 연결 갱신 — 2026-10-25](../../01_paper/synthesis/03_manipulation.md#registry-연결-갱신--2026-10-25)
-
-> 정보 이득이나 예측 오차 감소를 task 성공 개선으로 대체하지 않으며 GAP-DE의 기존 HOLD를 유지한다.
-
-### synthesis · 04_vla.md Registry 연결 갱신 — 2026-10-25
-
-원래 위치: [04_vla.md § Registry 연결 갱신 — 2026-10-25](../../01_paper/synthesis/04_vla.md#registry-연결-갱신--2026-10-25)
-
-> RoboMME를 등록했어도 현재 N3 native 관측 일치는 미검증이며 기존 후보 HOLD는 유지한다.
-
-### synthesis · 04_vla.md 2026-10-25 top-tier 보완 — 읽기 전 비교 연결
-
-원래 위치: [04_vla.md § 2026-10-25 top-tier 보완 — 읽기 전 비교 연결](../../01_paper/synthesis/04_vla.md#2026-10-25-top-tier-보완--읽기-전-비교-연결)
-
-> 이들은 새 방법의 직접 선행이며 기존 memory/latent-action HOLD를 자동 해제하는 근거가 아니다.
-
-### synthesis · 05_safety.md 2026-10-25 top-tier 보완 — 읽기 전 비교 연결
-
-원래 위치: [05_safety.md § 2026-10-25 top-tier 보완 — 읽기 전 비교 연결](../../01_paper/synthesis/05_safety.md#2026-10-25-top-tier-보완--읽기-전-비교-연결)
-
-> GAP-WM·SYSID의 기존 직접 충돌 및 HOLD는 유지한다.
-
-### synthesis · 04_vla.md Ψ₀의 학습·제어 경계 — 2026-11-16
-
-원래 위치: [04_vla.md § Ψ₀의 학습·제어 경계 — 2026-11-16](../../01_paper/synthesis/04_vla.md#ψ₀의-학습제어-경계--2026-11-16)
-
-> 기존 UNIFIED/LANGRET 질문의 통제변수를 보강하며 후보 gate·실행 우선순위는 변경하지 않는다.
+## gap 문서에서 옮긴 과거 판정
+
+2026-12-05에 research/의 gap 문서와 synthesis/에 섞여 있던 규칙 이전의 후보 판정·재개 조건·진행 기록을 옮기고, 같은 날 절마다 한 행으로 줄였다. 판정과 다시 볼 조건은 원문의 표현을 따르며, 질문 링크는 원래 자리(gap 문서의 옮긴 서술)로 간다. 줄이기 전 원문 전체는 [고정 커밋 `b37f49c`의 판본](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/b37f49c104124f92a9fb34ffae9ab32e802c5db7/02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)에 있다. 현재 유효한 판정은 위쪽 결과와 각 토픽 카드를 따른다.
+
+### VLA 정책 (vla)
+
+| 질문 | 판정 | 근거 요지 | 다시 볼 조건 |
+|---|---|---|---|
+| <a id="vla--단일-vla-내부의-rl가치-표현-공동-학습--gap-unified"></a>[GAP-UNIFIED: 단일 VLA 내부에서 RL·가치 표현을 공동 학습하는가](../../01_paper/research/gaps/04_vla_gaps.md#단일-vla-내부의-rl가치-표현-공동-학습--gap-unified) | CURATION-HYPOTHESIS / 우선 탐색 | N1: 초기화 범위·joint clipping 간접 효과 확인. Goal binding·group별 clipping 설계, feasibility·behavior 미검증. Docker stdlib 제어 검사 15개 통과는 PyTorch gradient·robot behavior 검증 아님 [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/unified_vla_rl/%EB%82%B4%EC%9A%A9/README.md#n1-review) | 실제 CUDA build·goal binding·gradient 경로를 P0 재개에서 확인해야 함. 일반 detach 비교 이상의 기여가 필요. |
+| <a id="vla--숨은-시연-정보coverage-연결--gap-cf1cf2"></a>[GAP-CF1/CF2: 숨은 시연 정보와 coverage를 연결할 수 있는가](../../01_paper/research/gaps/04_vla_gaps.md#숨은-시연-정보coverage-연결--gap-cf1cf2) | 일반 deconfounding·cue 대 시연량 비교 NO-GO / 공개 자료 설계 종료(문헌 진단) | GAP-CF2 자료 심사 후 공개 자료 설계 종료. 사후 language annotation·미래 state 차분 action·데이터 통합을 행동 전 시연 정보의 기록으로 해석하지 않음. CIVIL의 비용 기록 코드는 확인했지만 전체 비교 자료 연결은 미확보. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/CAUSAL_DATA_SUFFICIENCY_REVIEW_2026-10-23.md) | 새 증거가 필요. 동일 schema 확인이나 GPU 확보만으로 재개하지 않음. |
+| <a id="vla--반응형-navigation의-계획-변경--gap-p4"></a>[GAP-P4: 반응형 navigation의 계획 변경(GAP-PLAN 소유)](../../01_paper/research/gaps/04_vla_gaps.md#반응형-navigation의-계획-변경--gap-p4) | 진단 HOLD / native VLA HOLD | P4에서 Docker 상태 기반384 branch를 비교했으나 위험·보정 악화 joint gate 미통과. image/language 정책 실행이나 VLA 성능의 부정 결과 아님. ABot loop에 reactive pedestrian·physical clock 연결 미확인. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/experiments/reactive_nav_pilot/RESULTS.md) | 이미지/언어가 route 선택을 바꾸는 task와 checkpoint/controller/time/evaluator packet을 따로 확보해야 함. |
+| <a id="vla--변형체의-task-conditioned-탐색--gap-de1de2"></a>[GAP-DE1/DE2: 변형체에서 task-conditioned 탐색이 필요한가](../../01_paper/research/gaps/04_vla_gaps.md#변형체의-task-conditioned-탐색--gap-de1de2) | 일반 방법 NO-GO / 탐색 필요성 진단 REVISE/HOLD / 공개 자산 설계 종료·문헌 진단 HOLD | GAP-DE2 심사: Scene의 물성 knob, object segmentation text, 목표 PCD, 공개 dynamics checkpoint를 모은 것만으로 native VLA 비교가 성립하지 않음. native VLA를 실행해 얻은 부정 결과가 아님. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/DEFORMABLE_ASSET_SUFFICIENCY_REVIEW_2026-10-24.md) | Task pair·행동 전 정보·단순 feedback·물리 비용·실제 평가를 잇는 새 근거가 생길 때 재심사. |
+| <a id="vla--world-model-후보-선택과의-연결"></a>[World-model 후보 선택과의 연결](../../01_paper/research/gaps/04_vla_gaps.md#world-model-후보-선택과의-연결) | 판정 없음(기록) | 남은 문장은 E2의 chunk timing이나 C4/C6의 과거 판단을 우회하지 않는다는 제약 하나뿐. | — |
+| <a id="vla--rl-후학습에서-지시별-행동-구분-능력의-보존-조건--gap-langret"></a>[GAP-LANGRET: RL 후학습에서 지시별 행동 구분 능력의 보존 조건](../../01_paper/research/gaps/04_vla_gaps.md#rl-후학습에서-지시별-행동-구분-능력의-보존-조건--gap-langret) | 독립 방법 주제 분리 보류 / UNIFIED 후속 보존 분석으로 통합 | 11/12 LANGRET-N1/N2 완료. RL’s Razor·TEMPO 등 직접 선행 대조 후 SimpleVLA-RL 최종본 G.2와 코드의 병렬 이산 토큰 경로 선택. token KL을 실행 명령/궤적 KL로 부르지 않음. GAP-RETENTION 일반 방법 보류 유지. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/unified_vla_rl/%EB%82%B4%EC%9A%A9/README.md#langret-n2) | Native 준비/검증 상태는 전용 재현 문서(LANGRET P0 준비)를 따름. |
+| <a id="vla--gap-retention--올바른-replay로도-남는-지속학습-문제가-있는가"></a>[GAP-RETENTION: 올바른 replay로도 남는 지속학습 문제가 있는가](../../01_paper/research/gaps/04_vla_gaps.md#gap-retention--올바른-replay로도-남는-지속학습-문제가-있는가) | 방법 주제로는 보류 | 알려진 recipe의 적용 경계 확인에 한정. 여러 순서의 반복 학습이 필요해 네 VLA 질문 중 검증 비용이 큼. E1의 cross-robot 보존이나 초기 RL transfer의 RETIRED 판정을 바꾸지 않음. | GPU가 있어도 즉시 재개하지 않음. 기각: 충분한 ER·normalizer 수정으로 현상이 없어지거나 선행 task/phase scaling 분석과 차이가 없으면 종료. |
+| <a id="vla--gap-memory--필요한-기억과-실행-능력-부족을-분리한-평가가-남는가"></a>[GAP-MEMORY: 필요한 기억과 실행 능력 부족을 분리한 평가가 남는가](../../01_paper/research/gaps/04_vla_gaps.md#gap-memory--필요한-기억과-실행-능력-부족을-분리한-평가가-남는가) | 직접 충돌이 강한 보류 | 독립 memory module·새 benchmark로 채택 안 함. N3 source/합성 계약 17/17 PASS는 실제 feature/model 연결·관측 equality 증거 아님(전체 N3 PARTIAL). DATA-TRANSFER가 질문 소유, 채택·수집·학습 HOLD. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/PROXY_OBSERVATION_REPAIR_REVIEW_2026-10-25.md) | 시뮬레이터·checkpoint·타임스탬프·GPU 필요(현재는 source/interface 비교까지). native qualification은 로컬 Docker 자원 대기. |
+| <a id="vla--gap-latent--영상에서-배운-행동-표현의-이득은-어떤-물리-조건까지-전달되는가"></a>[GAP-LATENT: 영상에서 배운 행동 표현 이득은 어떤 물리 조건까지 전달되나](../../01_paper/research/gaps/04_vla_gaps.md#gap-latent--영상에서-배운-행동-표현의-이득은-어떤-물리-조건까지-전달되는가) | 일반 supervision/alignment/proxy 주장 NO-GO / 물리 조건 진단 REVISE / HOLD | GAP-L2 검토 완료. 공개 weight 목록은 확인했지만 payload/호환성/runtime은 미검증이며 GPU만으로 해소되지 않음. 문헌·정적 감사는 완료. | 실제 task·관측 가능한 물리 개입·split·checkpoint/정규화 연결과 선행과 갈리는 예측이 필요. E1 정상 정렬 이후 effect 정보 질문으로 수렴하면 기존 gate로 합침. |
+| <a id="vla--vla-공백-후보의-추가-대조--2026-10-23-gap-v2"></a>[GAP-V2: VLA 공백 후보의 추가 대조 (2026-10-23)](../../01_paper/research/gaps/04_vla_gaps.md#vla-공백-후보의-추가-대조--2026-10-23-gap-v2) | 판정 없음(기록) | 남은 문장은 기존 GAP-DATA·C1–C6·D1–D3·E1/E2의 판정은 그대로라는 것 하나뿐. | — |
+| <a id="vla--gap-data--언어행동-supervision을-언제-어떻게-보완할-것인가"></a>[GAP-DATA: 언어·행동 supervision을 언제 어떻게 보완할 것인가](../../01_paper/research/gaps/04_vla_gaps.md#gap-data--언어행동-supervision을-언제-어떻게-보완할-것인가) | 직접 충돌이 강한 보류 질문 / CURATION-HYPOTHESIS | 갱신 2026-10-23. 현재 새 프로젝트로 채택하지 않음. C2의 실행 경로 제약이나 E1의 로봇 간 action/effect 정렬을 자동 재개하지 않음. GAP-CONTACT는 GAP-R2 직접 비교 후 진단 후보 HOLD로 축소. | — |
+| <a id="vla--gap-term--자율-종료-조건에-따른-정책-선택"></a>[GAP-TERM: 자율 종료 조건에 따른 정책 선택](../../01_paper/research/gaps/04_vla_gaps.md#gap-term--자율-종료-조건에-따른-정책-선택) | 독립 후보 NO-GO·진단 HOLD(TERM1); 방법 NO-GO/진단 HOLD | GAP-TERM1에서 당시 독립 후보 NO-GO·진단 HOLD. GAP-SELECT-E1에서 HANDOFF를 먼저 탐색하기로 하고 TERM의 goal/종료/controller 구별만 사용. AUTH4는 고유 이득 미확보로 방법 채택 NO-GO·진단 HOLD. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_TERMINATION_CONTRACT_REVIEW_2026-10-27.md) | 실제 선택 변화·안정성은 자료·실험 필요 미확인(같은 source 감사 반복 안 함). E2-R1은 일관된 task/model/normalizer/evaluator packet 필요. |
+| <a id="vla--c1-재탐색--추가-관측을-언제-생략할-수-있는가"></a>[C1: 추가 관측을 언제 생략할 수 있는가](../../01_paper/research/gaps/04_vla_gaps.md#c1-재탐색--추가-관측을-언제-생략할-수-있는가) | C1-E1 DONE; 대안 후보 유지(rollout·학습 HOLD 유지) | 지정 3편과 기존 C1 비교에서 효과·독립 논문 가치·신규성 미확인. 과거 C1의 competence 미확인은 관측 전략의 부정 결과가 아님. GAP-SELECT-E1에서 HANDOFF를 첫 우선 후보로 선정했으나 C1의 효과 반증·가치 없음 판정은 아님. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/C1_OBSERVATION_COST_REVIEW_2026-10-28.md) | 실제 skip 가치·단순 규칙의 충분성은 실험 필요·미확인. 단순 규칙으로 충분하면 RL 도입 중단. Endpoint-policy 호환성만 보이면 HANDOFF에 통합. |
+| <a id="vla--지시-실행-가능성과-관측에-따른-행동-선택"></a>[지시 실행 가능성과 관측에 따른 행동 선택](../../01_paper/research/gaps/04_vla_gaps.md#지시-실행-가능성과-관측에-따른-행동-선택) | 현재 설계의 추가 투자 중단 | 기본 완료 능력과 개별 성공 보존이 모든 조건에서 확보되지 않았고, 독립적인 논문 기여의 근거가 부족함. | 이 구분을 충족하는 새 질문과 강한 단순 대조가 있어야 재검토. |
+| <a id="vla--기존-후보와-함께-심사한-vla--rl-질문"></a>[기존 후보와 함께 심사한 VLA + RL 질문](../../01_paper/research/gaps/04_vla_gaps.md#기존-후보와-함께-심사한-vla--rl-질문) | VRL 종료; 시각 피드백 독립 방법 개발 보류 | 11월 5일 기존 후보를 VLA·RL 문헌과 함께 검토. 11월 17일 VRL을 종료하고 시각 피드백을 신뢰성 조사의 출발점으로 삼음. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/INTEGRATED_GAP_REVIEW_2026-11-05.md) | — |
+| <a id="vla--단일-vla의-rl-이득과-대안-설명--2026-11-08"></a>[단일 VLA의 RL 이득과 대안 설명](../../01_paper/research/gaps/04_vla_gaps.md#단일-vla의-rl-이득과-대안-설명--2026-11-08) | 기존 후보 판정 유지 | 남은 문장은 기존 후보 판정과 사용자 정독 상태를 유지한다는 것뿐이며 근거 문장은 없음. | — |
+| <a id="vla--새-직접-선행의-학습-대상과-배포-구조"></a>[새 직접 선행의 학습 대상과 배포 구조](../../01_paper/research/gaps/04_vla_gaps.md#새-직접-선행의-학습-대상과-배포-구조) | 판정 없음(기록) | 등록 당시에는 연구 계약·순위를 바꾸지 않음. 현행 유지·폐기는 주제 index를 따름. | — |
+| <a id="vla--같은-목표의-환경별-rl-적응을-단일-정책에-통합할-수-있는가--2026-11-17"></a>[같은 목표의 환경별 RL 적응을 단일 정책에 통합할 수 있는가](../../01_paper/research/gaps/04_vla_gaps.md#같은-목표의-환경별-rl-적응을-단일-정책에-통합할-수-있는가--2026-11-17) | CURATION-HYPOTHESIS / R1 이력, R2 현재 선택에서 제외 | R2 재검색에서는 방법 기여가 더 구체적인 접촉 관계 기반 탐색 분포를 다음 검토 대상으로 선택함. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/NEW_FIELD_SCOUT_2026-11-17.md#relation-exploration) | — |
+| <a id="vla--물체-자세3d-추정을-단일-vla의-행동에-연결하는-조건--2026-11-17"></a>[물체 자세·3D 추정을 단일 VLA의 행동에 연결하는 조건](../../01_paper/research/gaps/04_vla_gaps.md#물체-자세3d-추정을-단일-vla의-행동에-연결하는-조건--2026-11-17) | 2번 후보 N1(2026-11-18) | TASK-GEOMETRY는 정책에 중요한 추정 오차를 학습한다는 기존 원리를 새 기여에서 제외. 동일 VLA 입력의 통제된 오류 개입을 먼저 검토하며 frozen 진단·geometry adapter 학습·정책 공동 갱신을 구분. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/task_geometry_estimation/%EB%82%B4%EC%9A%A9/README.md#n1-question) | 실제 효과나 사용자 정독 상태는 승격하지 않음(미확인). |
+
+### 세계 모델과 안전 (safety)
+
+| 질문 | 판정 | 근거 요지 | 다시 볼 조건 |
+|---|---|---|---|
+| <a id="safety--gap-sysid--파라미터를-더-맞출-것인가-모델의-상태구조를-바꿀-것인가"></a>[GAP-SYSID: 파라미터를 더 맞출지, 모델 상태·구조를 바꿀지](../../01_paper/research/gaps/05_safety_gaps.md#gap-sysid--파라미터를-더-맞출-것인가-모델의-상태구조를-바꿀-것인가) | REVISE / 진단 후보 HOLD | GAP-W2에 본문 3편·SPI-Active 고정 source/config 기록. 공개 경로는 Isaac Gym/CUDA·controller checkpoint 요구, replay/sim2real release 일부 미완료. 반례 실험 미실행. Native VLA 현상·자산 미확보. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/GAP_W2_COMPARATIVE_REVIEW_2026-10-23.md) | 같은 관측·probe 예산에서 두 model family를 구분할 물리 사례 필요. lag/history 보정으로 설명되면 독립 method 중단. dual-control 계보 신규성 감사 남음. |
+| <a id="safety--gap-wm--vla-후보-수분포가-바뀐-뒤에도-world-model-선택을-믿을-수-있는가"></a>[GAP-WM: 후보 수·분포 변화 뒤 world-model 선택을 믿을 수 있는가](../../01_paper/research/gaps/05_safety_gaps.md#gap-wm--vla-후보-수분포가-바뀐-뒤에도-world-model-선택을-믿을-수-있는가) | CURATION-HYPOTHESIS; 일반 방법 NO-GO / 조건부 진단 REVISE·HOLD | 공개 code 3개 revision을 정적으로 확인했으나 후보–모델 점수–독립 실제 결과 packet과 native 실행은 미확보. Planner 계보와 frozen VLA의 interface 호환성 확인 전 CEM/gradient를 즉시 구현하지 않음. | 동일 상태의 후보–모델 점수–독립 실제 결과 packet과 단순 대안 이후 남는 예측 필요. dWorldEval·robust MPC·calibration 계보 감사 선행. GPU만으로 재개 안 함. |
+| <a id="safety--2026-10-23-외부-문헌으로-좁힌-범위"></a>[2026-10-23 외부 문헌으로 좁힌 범위](../../01_paper/research/gaps/05_safety_gaps.md#2026-10-23-외부-문헌으로-좁힌-범위) | C4/C6 판단 유지 | 신규 registry 등록은 없고 C4/C6의 판단도 유지함. | — |
+| <a id="safety--gap-auth--정책의-목표-추정-오류가-보호-대상-설정으로-전파되는가"></a>[GAP-AUTH: 목표 추정 오류가 보호 대상 설정으로 전파되는가](../../01_paper/research/gaps/05_safety_gaps.md#gap-auth--정책의-목표-추정-오류가-보호-대상-설정으로-전파되는가) | 현재 방법 채택 NO-GO·진단 HOLD | YOLOE 20파일·AEGIS 2파일 지정 구간과 checkpoint metadata로 공통 지각 후보를 좁힘. 초기 지시 grounding+identity 고정+최신 geometry 이후 고유 이득 미확보. Packet PARTIAL·native/효과 미검증이며 실험적 반증이 아님. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_CONTACT_AUTHORIZATION_BASELINE_REVIEW_2026-10-27.md) | 자연 instance/RGB-D/time/action/contact packet·validated readout·R-init/I-init/threshold/단순 재평가 이후 예측 새로 확보 시 심사 |
+| <a id="safety--vla의-시뮬레이션-rl-업데이트와-접촉동역학-일반화"></a>[VLA의 시뮬레이션 RL 업데이트와 접촉·동역학 일반화](../../01_paper/research/gaps/05_safety_gaps.md#vla의-시뮬레이션-rl-업데이트와-접촉동역학-일반화) | 두 후보 중 두 번째; 예비 질문으로 보존 | 접촉이 중요한 manipulation의 RL 후학습 신뢰성은 행동상 중요성이 크나, 강한 선행 실증 연구가 있고 물리 타당성·여러 checkpoint 학습·실물 확인 부담이 높음. 11/09 행동 학습으로 좁힌 접촉 적응 분기를 먼저 검토. 환경/adapter 확인·실험 미수행. | 대규모 benchmark·새 강건 RL 방법의 개발은 현상 확인 후 결정(작은 진단은 막지 않음). |
+| <a id="safety--시각-실패-정보가-실제-복구-결정을-바꾸는가"></a>[시각 실패 정보가 실제 복구 결정을 바꾸는가](../../01_paper/research/gaps/05_safety_gaps.md#시각-실패-정보가-실제-복구-결정을-바꾸는가) | 이전 후보 중 7개 폐기 | 이전 후보 중 7개는 폐기했고(RESULTS.md) 과거 문헌 질문을 자동 실행 계획으로 해석하지 않음. | — |
+
+### 로봇 학습 (learning)
+
+| 질문 | 판정 | 근거 요지 | 다시 볼 조건 |
+|---|---|---|---|
+| <a id="learning--gap-data-transfer--좋은-학습-데이터의-선택-기준은-모델과-작업이-바뀌어도-유지되는가"></a>[GAP-DATA-TRANSFER: 데이터 선택 기준이 모델·작업 변화에도 유지되나](../../01_paper/research/gaps/02_learning_gaps.md#gap-data-transfer--좋은-학습-데이터의-선택-기준은-모델과-작업이-바뀌어도-유지되는가) | 일반 전이 주장 NO-GO / 조건 예측 후보 HOLD; 진단 REVISE/HOLD, N3 gate NOT_MET | 직접 비교 5편·DataMIL/CUPID/smoothness 대조, 실행 manifest 없음. N3-A DONE(Docker 계약 17/17·patch hash 대조 통과), 전체 N3 PARTIAL: HDF5/모델 adapter·관측 equality·native 효과 미검증. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/PROXY_OBSERVATION_REPAIR_REVIEW_2026-10-25.md) | 새 조건 예측과 ID·split·target evaluator 구성이 구체화되면 작은 pilot 검토. 새 증거 또는 N3-B qualification 이후. GPU 확보만으로 시작 안 함. |
+| <a id="learning--gap-causal--편향된-offline-data에서-무엇을-알-수-있고-어떤-추가-정보가-필요한가"></a>[GAP-CAUSAL: 편향된 offline data로 알 수 있는 것과 추가 정보](../../01_paper/research/gaps/02_learning_gaps.md#gap-causal--편향된-offline-data에서-무엇을-알-수-있고-어떤-추가-정보가-필요한가) | 일반 방법/단순 recipe 비교 NO-GO; 현재 공개 자료 설계 종료·문헌 진단 보존(CURATION-HYPOTHESIS 유지) | 현재 공개 자료를 쓰는 설계는 문헌 진단으로 종료. causal learning 분야 전체의 NO-GO가 아님. 초기 RL 전이·C2·E1/E2 판정 유지. | 행동 전 정보·원본 join·수집 비용·평가가 연결된 새 자료 또는 정당화된 식별 설계와 단순 대안 이후의 조건 예측 확보 시 재심사. 같은 metadata 반복·GPU 확보만으로 시작 안 함. |
+| <a id="learning--2026-공식-보완-데이터-구성과-배포-경험의-개입-위치"></a>[데이터 구성과 배포 경험의 개입 위치(2026 공식 보완)](../../01_paper/research/gaps/02_learning_gaps.md#2026-공식-보완-데이터-구성과-배포-경험의-개입-위치) | NO-GO / 보류; 초기 전이 연구 RETIRED, DATA-TRANSFER/C6 재개 안 함 | 현재 label·coverage와 runtime 미충족으로 NO-GO, ECT의 직접 충돌 때문에 보류. 일반 robustness/암기 benchmark는 미채택. 기존 RL 전이 후보 판단을 자동 재개하지 않음. 종료 평가 질문은 별도 비교 계약. | 초기 전이 연구는 새 승인·qualification 필요. label·coverage·runtime 미충족. 보류 항목은 C2/E1·RL 전이 재개 근거로 쓰지 않음. |
+| <a id="learning--기반-원전으로-최신-vla-rl의-기여를-구분하기"></a>[기반 원전으로 최신 VLA RL의 기여를 구분하기](../../01_paper/research/gaps/02_learning_gaps.md#기반-원전으로-최신-vla-rl의-기여를-구분하기) | 기존 전이 NO-GO/HOLD 해제하지 않음 | 기반 원전 등록은 기존 전이 NO-GO/HOLD를 해제하지 않는다는 한 문장만 옮겨짐. | — |
+| <a id="learning--작업-중-변하는-접촉-관계와-vla의-rl-탐색--2026-11-17"></a>[작업 중 변하는 접촉 관계와 VLA의 RL 탐색](../../01_paper/research/gaps/02_learning_gaps.md#작업-중-변하는-접촉-관계와-vla의-rl-탐색--2026-11-17) | 설계 REVISE 후 탐색 계속(CURATION-HYPOTHESIS / N1 선행·N2 입출력 계약 완료) | N2: π₀.₅ state token/quantile inverse·no-grad sampler와 RoboTwin RL 경로의 정지 잡음/궤적 축약을 대조해 actor·controller 효과 분리 명세. P0-PREP은 정적 검사만, launcher daemon 실패(exit3). | 다음은 호환 로컬 NVIDIA의 bounded P0. Docker 검사·native 효과·실행·reading status는 승격하지 않음(미확보). |
+
+### 계획과 제어 (control)
+
+| 질문 | 판정 | 근거 요지 | 다시 볼 조건 |
+|---|---|---|---|
+| <a id="control--gap-hri--협업에서-질문설명행동-개입의-가치는-상대에-따라-어떻게-달라지는가"></a>[GAP-HRI: 협업에서 질문·설명·행동 개입의 가치가 상대에 따라 달라지는가](../../01_paper/research/gaps/01_control_gaps.md#gap-hri--협업에서-질문설명행동-개입의-가치는-상대에-따라-어떻게-달라지는가) | 일반 방법 NO-GO / 조건부 진단 REVISE·HOLD(CURATION-HYPOTHESIS) | 2026-10-23 GAP-H1: 14편·지정 본문 7편·공개 interface 비교. HRI 전체가 해결됐다는 판정 아님. 공개 source 정적 검토는 실행 준비도 보장이 아님. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/HRI_HELP_RELIABILITY_REVIEW_2026-10-23.md) | Question–reply–native outcome과 시점이 연결된 packet, 자연스러운 response 조건의 중요성, 단순 대안 이후 전이 가능한 예측 필요. GPU 확보만으로 검증 불가. |
+| <a id="control--gap-plan--반응하는-상대가-있는-환경에서-안전-보장은-언제-유지되는가"></a>[GAP-PLAN: 반응하는 상대가 있는 환경에서 안전 보장은 언제 유지되는가](../../01_paper/research/gaps/01_control_gaps.md#gap-plan--반응하는-상대가-있는-환경에서-안전-보장은-언제-유지되는가) | 일반 adaptive safety/replanning 방법 NO-GO / 현재 상태 진단 HOLD / native VLA HOLD; 현재 설계 추가 rollout·학습 종료/HOLD | GAP-P4: Docker 계약 13/13·3개 scene/150 tick 통과, 3,000 prediction ID·2,760 성숙 record 재결합. 좁은 synthetic 반례/부정 근거만 생겼고 일반 가설 미승격. GenSafeNav 재현·조건부 위험의 연구 증거 아님. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/experiments/reactive_nav_pilot/RESULTS.md) | Geometry/진행·단순 대안과 갈리는 독립적 조건 예측을 새 protocol로 심사하기 전 재개 안 함. Native VLA는 별도 연결 packet 확보 전 HOLD. |
+
+### 접촉 조작 (manipulation)
+
+| 질문 | 판정 | 근거 요지 | 다시 볼 조건 |
+|---|---|---|---|
+| <a id="manipulation--gap-deform--물성고정-조건의-모호성이-언제-추가-탐색을-필요로-하는가"></a>[GAP-DEFORM: 물성·고정 조건의 모호성이 언제 추가 탐색을 필요로 하는가](../../01_paper/research/gaps/03_manipulation_gaps.md#gap-deform--물성고정-조건의-모호성이-언제-추가-탐색을-필요로-하는가) | 현재 공개 자산 기반 설계 종료·문헌 진단 HOLD / 일반 방법 NO-GO / native VLA HOLD | 2026-10-24 GAP-DE2 DONE: 독립 material/anchor 조건과 행동 전 관측·실제 command/시간/시도 비용·goal evaluator를 함께 갖춘 비교 구성 미확보. 조건 예측은 CURATION-HYPOTHESIS, 실험으로 반박한 것 아님. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/DEFORMABLE_ASSET_SUFFICIENCY_REVIEW_2026-10-24.md) | 새 source 또는 구체 수집 계획과 단순 대안 이후 차별적 예측이 있을 때 재심사. GPU·같은 metadata 재조회로 DE3/학습 자동 시작 안 함. |
+| <a id="manipulation--gap-contact--접촉-센서가-필요한-조건과-제어-개선으로-충분한-조건"></a>[GAP-CONTACT: 접촉 센서가 필요한 조건과 제어 개선으로 충분한 조건](../../01_paper/research/gaps/03_manipulation_gaps.md#gap-contact--접촉-센서가-필요한-조건과-제어-개선으로-충분한-조건) | REVISE / 진단 후보 HOLD / CURATION-HYPOTHESIS | 2026-10-23 GAP-R2: 8편 지정 본문/부록과 공개 interface 대조, 기존 연구와 다른 예측을 확보하지 못해 새 방법 착수 보류. doorknob variation도 보수적 행동을 배제하지 않으면 센서 필요성 증명 불가(연구자 해석). [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/CONTACT_INTERFACE_REVIEW_2026-10-23.md) | 충분한 history/proprio·고전 feedback과 달리 미관측 task/기계 조건에서 개입 선택을 예측할 근거가 생길 때만. Hardware·동기화·calibration·실행 자산 필요. |
+| <a id="manipulation--접촉-조작에서-vla-rl과-가변-임피던스-제어"></a>[접촉 조작 VLA RL에서 동작/관절 강성 공동 RL이 동작만 RL보다 나은가](../../01_paper/research/gaps/03_manipulation_gaps.md#접촉-조작에서-vla-rl과-가변-임피던스-제어) | 좁은 탐색 유지(CURATION-HYPOTHESIS) / 일반 방법 미채택 / D2 HOLD | GAP-CONTACT-RL-N2 내부 비실험 설계 완료(π₀ Flow-SDE/PPO, charger block1 부분 과제). gain 동기화 정적 추적만, runtime 미구현. Docker stdlib16검사 통과, native physics/RGB/gain·정책 효과 미검증. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/contact_adaptation/%EC%9E%AC%ED%98%84%20%EB%B0%A9%EB%B2%95/README.md#n2-interface) | 다음 P0-A: 호환 local NVIDIA 재개 경로(현재 Mac ARM64 Docker NVIDIA allocation 실패). 전체 RL 환경·SFT/normalizer는 별도. |
+| <a id="manipulation--controller-gain과-정책-학습의-기여-분리"></a>[Controller gain과 정책 학습의 기여 분리](../../01_paper/research/gaps/03_manipulation_gaps.md#controller-gain과-정책-학습의-기여-분리) | 판정 없음(기록) | 기존 physics P0 상한·재개 조건을 유지한다는 한 문장만 옮겨짐. | 기존 physics P0 재개 조건을 따름(이 절에는 조건 미기재). |
+
+### 이동과 전신 제어 (mobility)
+
+| 질문 | 판정 | 근거 요지 | 다시 볼 조건 |
+|---|---|---|---|
+| <a id="mobility--gap-thermal--순간적으로-가능한-행동을-장시간-반복할-수-있는가"></a>[GAP-THERMAL: 순간적으로 가능한 행동을 장시간 반복할 수 있는가](../../01_paper/research/gaps/06_mobility_gaps.md#gap-thermal--순간적으로-가능한-행동을-장시간-반복할-수-있는가) | 문헌 보존 대상(hardware/데이터 확보 전) | hardware/데이터 확보 전이며 GPU만으로 재개 가능한 주제가 아님. | hardware/데이터 확보. GPU만으로는 재개 불가. |
+| <a id="mobility--접촉을-유지하는-이동-조작의-단일-vla-강화학습"></a>[접촉을 유지하는 이동 조작의 단일 VLA 강화학습](../../01_paper/research/gaps/06_mobility_gaps.md#접촉을-유지하는-이동-조작의-단일-vla-강화학습) | 우선 실행 후보로 올리지 않음 | 공개 mobile checkpoint/환경/실물 플랫폼을 아직 고정하지 않았고, 석사 범위의 검증 부담이 큼. | 공개 mobile checkpoint/환경/실물 플랫폼 미고정. |
+
+### 3D 인식 (perception)
+
+| 질문 | 판정 | 근거 요지 | 다시 볼 조건 |
+|---|---|---|---|
+| <a id="perception--gap-geometry--지도-안에서-안전한-경로가-실제-공간에서도-안전하려면-무엇이-필요한가"></a>[GAP-GEOMETRY: 지도상 안전 경로가 실제 공간에서도 안전할 조건](../../01_paper/research/gaps/07_perception_gaps.md#gap-geometry--지도-안에서-안전한-경로가-실제-공간에서도-안전하려면-무엇이-필요한가) | REVISE / 진단 후보 HOLD | GAP-W2: 지정 본문 5편과 공개 interface 대조. 새 가설은 CURATION-HYPOTHESIS, 실제 안전 효과 미검증. C1 learned observation selector·D2 attached-object planning 자동 재개 아님. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/GAP_W2_COMPARATIVE_REVIEW_2026-10-23.md) | 누락과 위치 오차를 분리한 scene–sensor–GT 구성 및 unknown/margin 기준으로 설명되지 않는 구체적 예측이 생기면 재검토. 문헌 검색 반복·새 planner 구현은 아님. |
+| <a id="perception--미지의-손목-카메라-장착-변화와-행동-기반-적응--2026-11-17"></a>[미지의 손목 카메라 장착 변화에 행동 기반으로 적응할 수 있는가](../../01_paper/research/gaps/07_perception_gaps.md#미지의-손목-카메라-장착-변화와-행동-기반-적응--2026-11-17) | R2 현재 선택에서 제외; RP-3 RETIRED(CURATION-HYPOTHESIS) | R1 이력만 있고 R2 현재 선택에서 제외, RP-3는 RETIRED. 이 절에 근거 상세는 없음. | history·정보 비용·cause attribution을 다시 갖춰야 함. |
+| <a id="perception--물체-pose-모호성과-작업에-필요한-geometry--2026-11-17"></a>[물체 pose 모호성과 작업에 필요한 geometry 추정](../../01_paper/research/gaps/07_perception_gaps.md#물체-pose-모호성과-작업에-필요한-geometry--2026-11-17) | REVISE 후 작은 진단 CONTINUE; native 검증 대기 | pose: N2에서 실제 VLA 4-step 후보·pose 집합·성공 label·배치/방향 evaluator 명세, P0 코드 준비. geometry: P0 코드·재개 명령 작성, Depth 입력 개입 구현 준비. 둘 다 daemon 실패로 결과 없음, fixture는 증거 아님. [근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/task_geometry_estimation/%EB%82%B4%EC%9A%A9/README.md#n1-result) | local daemon 연결 후 native 검증 필요. 기본 조작 능력·native 효과 미확보. |
+
+### 통합 VLA의 행동 공간 (vla_action_space)
+
+| 질문 | 판정 | 근거 요지 | 다시 볼 조건 |
+|---|---|---|---|
+| <a id="vla_action_space--여러-연구에서-반복된-한계와-후속-방향"></a>[VLA action space 반복 한계에서 도출한 양팔 압축 관계 보존 후보](../../01_paper/research/gaps/04-1_vla_action_space_gaps.md#여러-연구에서-반복된-한계와-후속-방향) | 진입 기준 재검토 후 소규모 수치 오차 탐색 진행 | 이 비교에서 양팔 압축의 관계 보존 후보를 도출. 결과·한계·이전 판정은 t02 문서에 둠. [근거](./t02/01_contents/README.md) | — |
+
+### synthesis 본문 (synthesis)
+
+| 질문 | 판정 | 근거 요지 | 다시 볼 조건 |
+|---|---|---|---|
+| <a id="synthesis--02_learningmd-2026-10-25-top-tier-보완--읽기-전-비교-연결"></a>[learning top-tier 보완 문헌과 GAP-CF·GAP-N의 기존 판정](../../01_paper/synthesis/02_learning.md#2026-10-25-top-tier-보완--읽기-전-비교-연결) | GAP-CF·GAP-N 기존 HOLD 유지 | GAP-CF·GAP-N의 기존 HOLD와 정보/비용 비교 요건을 유지한다는 한 문장만 옮겨짐. | 기존 정보/비용 비교 요건을 따름(이 절에 상세 없음). |
+| <a id="synthesis--03_manipulationmd-registry-연결-갱신--2026-10-25"></a>[manipulation registry 연결 갱신과 GAP-DE의 기존 판정](../../01_paper/synthesis/03_manipulation.md#registry-연결-갱신--2026-10-25) | GAP-DE 기존 HOLD 유지 | 정보 이득이나 예측 오차 감소를 task 성공 개선으로 대체하지 않음. | 정보 이득·예측 오차 감소가 아닌 task 성공 개선 근거 필요. |
+| <a id="synthesis--04_vlamd-registry-연결-갱신--2026-10-25"></a>[RoboMME 등록과 N3 기존 후보의 판정](../../01_paper/synthesis/04_vla.md#registry-연결-갱신--2026-10-25) | 기존 후보 HOLD 유지 | RoboMME를 등록했어도 현재 N3 native 관측 일치는 미검증. | N3 native 관측 일치 검증 필요. |
+| <a id="synthesis--04_vlamd-2026-10-25-top-tier-보완--읽기-전-비교-연결"></a>[VLA top-tier 보완 문헌과 memory/latent-action HOLD](../../01_paper/synthesis/04_vla.md#2026-10-25-top-tier-보완--읽기-전-비교-연결) | 기존 memory/latent-action HOLD 자동 해제 안 함 | 보완 문헌은 새 방법의 직접 선행이며 기존 memory/latent-action HOLD를 자동 해제하는 근거가 아님. | — |
+| <a id="synthesis--05_safetymd-2026-10-25-top-tier-보완--읽기-전-비교-연결"></a>[safety top-tier 보완 문헌과 GAP-WM·SYSID의 기존 판정](../../01_paper/synthesis/05_safety.md#2026-10-25-top-tier-보완--읽기-전-비교-연결) | GAP-WM·SYSID 기존 직접 충돌 및 HOLD 유지 | GAP-WM·SYSID의 기존 직접 충돌 및 HOLD를 유지한다는 한 문장만 옮겨짐. | — |
+| <a id="synthesis--04_vlamd-ψ₀의-학습제어-경계--2026-11-16"></a>[Ψ₀의 학습·제어 경계로 UNIFIED/LANGRET 질문의 통제변수 보강](../../01_paper/synthesis/04_vla.md#ψ₀의-학습제어-경계--2026-11-16) | 판정 없음(기록) | 기존 UNIFIED/LANGRET 질문의 통제변수를 보강하며 후보 gate·실행 우선순위는 변경하지 않음. | — |

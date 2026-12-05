@@ -2,6 +2,7 @@
 
 - Updated: 2026-11-12 KST
 - 절별 근거 수준: [읽는 법](./README.md#절별-근거-수준)
+- 하위 조사: [04-1 행동 공간](./04-1_vla_action_space.md) · [04-2 경량화와 실행 비용](./04-2_vla_efficiency.md) · [04-3 OpenVLA 인용 계보](./04-3_openvla_lineage.md). 각 문서의 gap 서술은 `research/gaps/`의 같은 번호 문서에 있다.
 
 ## Scope
 
@@ -257,7 +258,7 @@ Gato/CLIP/CLIPort → PaLM-E/RT-1/RT-2 → MT-Opt/AutoRT data engine → Open X-
 
 ## Dependency and Evolution
 
-[OpenVLA 인용 계보](./OPENVLA_LINEAGE.md)는 원문 관련 연구와 기준선 표에서 확인한 선행·후속 관계를 모은다. 원본 모델을 미세조정한 경우, OFT를 거친 경우, 원본 성적만 비교에 쓴 경우를 표에서 확인할 수 있다.
+[OpenVLA 인용 계보](./04-3_openvla_lineage.md)는 원문 관련 연구와 기준선 표에서 확인한 선행·후속 관계를 모은다. 원본 모델을 미세조정한 경우, OFT를 거친 경우, 원본 성적만 비교에 쓴 경우를 표에서 확인할 수 있다.
 
 아래 표는 VLA를 하나의 architecture 계보가 아니라 data, representation, planning과 feedback interface의 결합으로 읽기 위한 지도다. 직접 citation 관계는 정독 시 확인한다.
 
@@ -324,36 +325,36 @@ Gato/CLIP/CLIPort → PaLM-E/RT-1/RT-2 → MT-Opt/AutoRT data engine → Open X-
 
 ## Open Questions
 
-질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [VLA 정책 gap 신호](../research/vla_gaps.md)에 있다.
+질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [VLA 정책 gap 신호](../research/gaps/04_vla_gaps.md)에 있다.
 
-- [물체 자세·3D 추정을 단일 VLA의 행동에 연결하는 조건 — 2026-11-17](../research/vla_gaps.md#물체-자세3d-추정을-단일-vla의-행동에-연결하는-조건--2026-11-17)
-- [같은 목표의 환경별 RL 적응을 단일 정책에 통합할 수 있는가 — 2026-11-17](../research/vla_gaps.md#같은-목표의-환경별-rl-적응을-단일-정책에-통합할-수-있는가--2026-11-17)
-- [새 직접 선행의 학습 대상과 배포 구조](../research/vla_gaps.md#새-직접-선행의-학습-대상과-배포-구조)
-- [단일 VLA의 RL 이득과 대안 설명 — 2026-11-08](../research/vla_gaps.md#단일-vla의-rl-이득과-대안-설명--2026-11-08)
-- [Hindsight 목표](../research/vla_gaps.md#hindsight-목표)
-- [기존 후보와 함께 심사한 VLA + RL 질문](../research/vla_gaps.md#기존-후보와-함께-심사한-vla--rl-질문)
-- [Residual 재사용](../research/vla_gaps.md#residual-재사용)
-- [행동 토큰화](../research/vla_gaps.md#행동-토큰화)
-- [2026 문헌 보완: 검색·기억·언어·제어의 구분](../research/vla_gaps.md#2026-문헌-보완-검색기억언어제어의-구분)
-- [시연 검색](../research/vla_gaps.md#시연-검색)
-- [물체 집합 선택](../research/vla_gaps.md#물체-집합-선택)
-- [지시 실행 가능성과 관측에 따른 행동 선택](../research/vla_gaps.md#지시-실행-가능성과-관측에-따른-행동-선택)
-- [C1 재탐색 — 추가 관측을 언제 생략할 수 있는가?](../research/vla_gaps.md#c1-재탐색--추가-관측을-언제-생략할-수-있는가)
-- [GAP-TERM — 자율 종료 조건에 따른 정책 선택](../research/vla_gaps.md#gap-term--자율-종료-조건에-따른-정책-선택)
-- [GAP-DATA — 언어·행동 supervision을 언제 어떻게 보완할 것인가](../research/vla_gaps.md#gap-data--언어행동-supervision을-언제-어떻게-보완할-것인가)
-- [넓은 주제로 다시 제안하지 않을 범위 — 2026-10-23](../research/vla_gaps.md#넓은-주제로-다시-제안하지-않을-범위--2026-10-23)
-- [VLA 공백 후보의 추가 대조 — 2026-10-23 GAP-V2](../research/vla_gaps.md#vla-공백-후보의-추가-대조--2026-10-23-gap-v2)
-- [GAP-LATENT — 영상에서 배운 행동 표현의 이득은 어떤 물리 조건까지 전달되는가?](../research/vla_gaps.md#gap-latent--영상에서-배운-행동-표현의-이득은-어떤-물리-조건까지-전달되는가)
-- [GAP-MEMORY — 필요한 기억과 실행 능력 부족을 분리한 평가가 남는가?](../research/vla_gaps.md#gap-memory--필요한-기억과-실행-능력-부족을-분리한-평가가-남는가)
-- [GAP-RETENTION — 올바른 replay로도 남는 지속학습 문제가 있는가?](../research/vla_gaps.md#gap-retention--올바른-replay로도-남는-지속학습-문제가-있는가)
-- [RL 후학습에서 지시별 행동 구분 능력의 보존 조건 — GAP-LANGRET](../research/vla_gaps.md#rl-후학습에서-지시별-행동-구분-능력의-보존-조건--gap-langret)
-- [World-model 후보 선택과의 연결](../research/vla_gaps.md#world-model-후보-선택과의-연결)
-- [협업 도움 신뢰도와의 연결](../research/vla_gaps.md#협업-도움-신뢰도와의-연결)
-- [변형체의 task-conditioned 탐색 — GAP-DE1/DE2](../research/vla_gaps.md#변형체의-task-conditioned-탐색--gap-de1de2)
-- [반응형 navigation의 계획 변경 — GAP-P4](../research/vla_gaps.md#반응형-navigation의-계획-변경--gap-p4)
-- [숨은 시연 정보·coverage 연결 — GAP-CF1/CF2](../research/vla_gaps.md#숨은-시연-정보coverage-연결--gap-cf1cf2)
-- [단일 VLA 내부의 RL·가치 표현 공동 학습 — GAP-UNIFIED](../research/vla_gaps.md#단일-vla-내부의-rl가치-표현-공동-학습--gap-unified)
-- [Ψ₀의 학습·제어 경계 — 2026-11-16에서 남은 질문](../research/vla_gaps.md#ψ₀의-학습제어-경계--2026-11-16에서-남은-질문)
+- [물체 자세·3D 추정을 단일 VLA의 행동에 연결하는 조건 — 2026-11-17](../research/gaps/04_vla_gaps.md#물체-자세3d-추정을-단일-vla의-행동에-연결하는-조건--2026-11-17)
+- [같은 목표의 환경별 RL 적응을 단일 정책에 통합할 수 있는가 — 2026-11-17](../research/gaps/04_vla_gaps.md#같은-목표의-환경별-rl-적응을-단일-정책에-통합할-수-있는가--2026-11-17)
+- [새 직접 선행의 학습 대상과 배포 구조](../research/gaps/04_vla_gaps.md#새-직접-선행의-학습-대상과-배포-구조)
+- [단일 VLA의 RL 이득과 대안 설명 — 2026-11-08](../research/gaps/04_vla_gaps.md#단일-vla의-rl-이득과-대안-설명--2026-11-08)
+- [Hindsight 목표](../research/gaps/04_vla_gaps.md#hindsight-목표)
+- [기존 후보와 함께 심사한 VLA + RL 질문](../research/gaps/04_vla_gaps.md#기존-후보와-함께-심사한-vla--rl-질문)
+- [Residual 재사용](../research/gaps/04_vla_gaps.md#residual-재사용)
+- [행동 토큰화](../research/gaps/04_vla_gaps.md#행동-토큰화)
+- [2026 문헌 보완: 검색·기억·언어·제어의 구분](../research/gaps/04_vla_gaps.md#2026-문헌-보완-검색기억언어제어의-구분)
+- [시연 검색](../research/gaps/04_vla_gaps.md#시연-검색)
+- [물체 집합 선택](../research/gaps/04_vla_gaps.md#물체-집합-선택)
+- [지시 실행 가능성과 관측에 따른 행동 선택](../research/gaps/04_vla_gaps.md#지시-실행-가능성과-관측에-따른-행동-선택)
+- [C1 재탐색 — 추가 관측을 언제 생략할 수 있는가?](../research/gaps/04_vla_gaps.md#c1-재탐색--추가-관측을-언제-생략할-수-있는가)
+- [GAP-TERM — 자율 종료 조건에 따른 정책 선택](../research/gaps/04_vla_gaps.md#gap-term--자율-종료-조건에-따른-정책-선택)
+- [GAP-DATA — 언어·행동 supervision을 언제 어떻게 보완할 것인가](../research/gaps/04_vla_gaps.md#gap-data--언어행동-supervision을-언제-어떻게-보완할-것인가)
+- [넓은 주제로 다시 제안하지 않을 범위 — 2026-10-23](../research/gaps/04_vla_gaps.md#넓은-주제로-다시-제안하지-않을-범위--2026-10-23)
+- [VLA 공백 후보의 추가 대조 — 2026-10-23 GAP-V2](../research/gaps/04_vla_gaps.md#vla-공백-후보의-추가-대조--2026-10-23-gap-v2)
+- [GAP-LATENT — 영상에서 배운 행동 표현의 이득은 어떤 물리 조건까지 전달되는가?](../research/gaps/04_vla_gaps.md#gap-latent--영상에서-배운-행동-표현의-이득은-어떤-물리-조건까지-전달되는가)
+- [GAP-MEMORY — 필요한 기억과 실행 능력 부족을 분리한 평가가 남는가?](../research/gaps/04_vla_gaps.md#gap-memory--필요한-기억과-실행-능력-부족을-분리한-평가가-남는가)
+- [GAP-RETENTION — 올바른 replay로도 남는 지속학습 문제가 있는가?](../research/gaps/04_vla_gaps.md#gap-retention--올바른-replay로도-남는-지속학습-문제가-있는가)
+- [RL 후학습에서 지시별 행동 구분 능력의 보존 조건 — GAP-LANGRET](../research/gaps/04_vla_gaps.md#rl-후학습에서-지시별-행동-구분-능력의-보존-조건--gap-langret)
+- [World-model 후보 선택과의 연결](../research/gaps/04_vla_gaps.md#world-model-후보-선택과의-연결)
+- [협업 도움 신뢰도와의 연결](../research/gaps/04_vla_gaps.md#협업-도움-신뢰도와의-연결)
+- [변형체의 task-conditioned 탐색 — GAP-DE1/DE2](../research/gaps/04_vla_gaps.md#변형체의-task-conditioned-탐색--gap-de1de2)
+- [반응형 navigation의 계획 변경 — GAP-P4](../research/gaps/04_vla_gaps.md#반응형-navigation의-계획-변경--gap-p4)
+- [숨은 시연 정보·coverage 연결 — GAP-CF1/CF2](../research/gaps/04_vla_gaps.md#숨은-시연-정보coverage-연결--gap-cf1cf2)
+- [단일 VLA 내부의 RL·가치 표현 공동 학습 — GAP-UNIFIED](../research/gaps/04_vla_gaps.md#단일-vla-내부의-rl가치-표현-공동-학습--gap-unified)
+- [Ψ₀의 학습·제어 경계 — 2026-11-16에서 남은 질문](../research/gaps/04_vla_gaps.md#ψ₀의-학습제어-경계--2026-11-16에서-남은-질문)
 
 ## Ψ₀의 학습·제어 경계 — 2026-11-16
 

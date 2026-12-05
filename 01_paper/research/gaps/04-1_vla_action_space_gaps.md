@@ -1,8 +1,8 @@
 # 통합 VLA의 행동 공간 gap 신호
 
-짝 문서(분야 정리): [VLA_ACTION_SPACE.md](../synthesis/VLA_ACTION_SPACE.md)
+짝 문서(분야 정리): [04-1_vla_action_space.md](../../synthesis/04-1_vla_action_space.md)
 
-맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](./README.md#research-vs-synthesis) 4번에 있다.
+맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](../README.md#research-vs-synthesis) 4번에 있다.
 
 ## 신호
 
@@ -11,20 +11,20 @@
 
 ## 옮긴 절 목록
 
-2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
+2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
 
 | 절 | 옮겨 온 곳 |
 |---|---|
-| [논문별 한계와 후속 과제](#논문별-한계와-후속-과제) | VLA_ACTION_SPACE.md |
-| [여러 연구에서 반복된 한계와 후속 방향](#여러-연구에서-반복된-한계와-후속-방향) | VLA_ACTION_SPACE.md |
+| [논문별 한계와 후속 과제](#논문별-한계와-후속-과제) | 04-1_vla_action_space.md |
+| [여러 연구에서 반복된 한계와 후속 방향](#여러-연구에서-반복된-한계와-후속-방향) | 04-1_vla_action_space.md |
 
-## 통합 VLA의 행동 공간과 한계(VLA_ACTION_SPACE.md)에서 옮긴 서술
+## 통합 VLA의 행동 공간과 한계(04-1_vla_action_space.md)에서 옮긴 서술
 
 <a id="paper-limitations"></a>
 
 ### 논문별 한계와 후속 과제
 
-앞의 15편에 이어, 기존 행동 공간 비교 28편과 접촉 관련 보완 문헌 9편, 공통 기반 7편의 원문을 대조했다. 각 행의 마지막 열은 해당 저자가 제안한 방향이다. **평가 범위**·**보장 조건**으로 시작하는 항목은 실험이나 수식에서 확인한 경계다. 시각운동 정책과 벤치마크에는 비교군이라는 역할을 표시했다. [분야별 VLA 비교](../synthesis/04_vla.md)
+앞의 15편에 이어, 기존 행동 공간 비교 28편과 접촉 관련 보완 문헌 9편, 공통 기반 7편의 원문을 대조했다. 각 행의 마지막 열은 해당 저자가 제안한 방향이다. **평가 범위**·**보장 조건**으로 시작하는 항목은 실험이나 수식에서 확인한 경계다. 시각운동 정책과 벤치마크에는 비교군이라는 역할을 표시했다. [분야별 VLA 비교](../../synthesis/04_vla.md)
 
 #### 목표 힘·강성·감쇠
 
@@ -104,7 +104,7 @@
 
 ### 여러 연구에서 반복된 한계와 후속 방향
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#vla_action_space--여러-연구에서-반복된-한계와-후속-방향)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#vla_action_space--여러-연구에서-반복된-한계와-후속-방향)로 옮겼다.
 
 아래는 논문 사이의 **비교 해석**이다. 위 표에서 저자가 직접 제안한 후속 작업이 어떤 실패나 평가 조건과 연결되는지 묶었다.
 
@@ -117,10 +117,10 @@
 | **힘 명령의 근거와 효과** | ACP와 CompVLA는 시연에서 강성을 어떻게 정할지 가정을 두고, Compliance for Free는 시연으로 강성을 식별할 수 있는 축과 시점을 따졌다. FTP-1은 촉각 기반 서보를 후속 과제로 남겼다. ContactBench에서 성공률이 같아도 최대 힘이 달랐다는 결과까지 보면, 힘을 감지하고 목표값을 정하고 실제 힘을 조절하는 능력에는 각각 다른 근거가 필요하다. [ACP](https://arxiv.org/html/2410.09309v2#S3.SS3) · [Compliance for Free](https://arxiv.org/html/2609.19976v1#S7) · [FTP-1](https://arxiv.org/html/2606.13102v4#S6) · [ContactBench 결과](https://arxiv.org/html/2610.24512v2#S5) |
 | **전신 균형과 기체 전이** | HumanVLA는 고정 PD 위에서 전신 관절 목표를 학습했으나 검증은 시뮬레이션의 단일 물체 운반이다. Uni-VLaT와 FWBC-VLA는 실물에서 접촉·전신 행동을 보이지만 관절 목표 또는 균형을 별도 제어기가 맡는다. 이미 입증한 실물 통합과 저자들이 남긴 더 섬세한 접촉·새 기체 전이는 구분할 수 있다. [HumanVLA](https://arxiv.org/html/2406.19972v2#A1) · [Uni-VLaT 배포](https://arxiv.org/html/2609.35450v2#A2.SS3) · [FWBC-VLA 배포](https://arxiv.org/html/2609.03889v2#S4.SS4) |
 | **물리 환경·시연·센서의 편중** | FLaRe와 TacCoRL은 신뢰할 수 있는 접촉 시뮬레이션이 필요한 지점을, Facet-0와 ContactBench는 실물에서도 작업대·부품·표면·마찰 조건이 좁을 수 있음을 보여준다. 후속 작업에는 실물 후속 학습, 물성·센서 조건 다변화, 센서가 없는 플랫폼으로의 증류가 각각 제시됐다. [FLaRe](https://arxiv.org/html/2409.16578v2#S6) · [TacCoRL](https://arxiv.org/html/2606.11743v1#S6) · [Facet-0](https://arxiv.org/html/2609.01596v1#S7) · [ContactBench](https://arxiv.org/html/2610.24512v2#S6) |
-| **상위 행동과 하위 추종기의 공동 설계** | WholeBodyVLA는 정지·이동 의도가 정확히 실행되도록 LMO를 설계하고, QuadArm-VLA는 협응을 배우는 제어기와 VLA 명령을 정밀하게 실행하는 인터페이스를 나눈다. Ψ₀도 하체 변환을 별도 정책에 맡긴다. 이들은 인터페이스의 중요성을 보여주지만 VLA 내부에 균형이 완전히 내재화됐다는 증거는 아니다. [보강 비교](../synthesis/VLA_ACTION_SPACE.md#deployment-update) |
-| **상호작용 데이터로 무엇을 학습하는가** | TORL-VLA·ForceRFT는 촉각·힘을 쓰더라도 고정 VLA 옆의 보정 actor를 학습한다. Real-Time EXPO-FT는 원래 VLA도 갱신하지만 실행 시 editor·critic을 쓴다. 학습 대상과 배포 의사결정을 나눠야 단일 정책 개선과 잔차 시스템의 이득을 비교할 수 있다. [접촉 후속 학습](../synthesis/VLA_ACTION_SPACE.md#접촉-후속-학습과-보정-정책) · [청크 실행](../synthesis/VLA_ACTION_SPACE.md#청크-실행과-반응성) |
-| **물리량과 시간의 결합** | 힘 출력의 유무와 최신 힘을 읽는 시점을 함께 봐야 한다. FLoRe의 목표 힘 제거 비교, ForceRFT의 실행 시점 피드백, RTC의 prefix 보존은 서로 다른 문제를 다룬다. 같은 ‘실시간’ 표현도 센서·정책·하위 제어기 중 어느 경로를 뜻하는지에 따라 해석이 달라진다. [행동의 시간 범위](../synthesis/VLA_ACTION_SPACE.md#action-timing) |
+| **상위 행동과 하위 추종기의 공동 설계** | WholeBodyVLA는 정지·이동 의도가 정확히 실행되도록 LMO를 설계하고, QuadArm-VLA는 협응을 배우는 제어기와 VLA 명령을 정밀하게 실행하는 인터페이스를 나눈다. Ψ₀도 하체 변환을 별도 정책에 맡긴다. 이들은 인터페이스의 중요성을 보여주지만 VLA 내부에 균형이 완전히 내재화됐다는 증거는 아니다. [보강 비교](../../synthesis/04-1_vla_action_space.md#deployment-update) |
+| **상호작용 데이터로 무엇을 학습하는가** | TORL-VLA·ForceRFT는 촉각·힘을 쓰더라도 고정 VLA 옆의 보정 actor를 학습한다. Real-Time EXPO-FT는 원래 VLA도 갱신하지만 실행 시 editor·critic을 쓴다. 학습 대상과 배포 의사결정을 나눠야 단일 정책 개선과 잔차 시스템의 이득을 비교할 수 있다. [접촉 후속 학습](../../synthesis/04-1_vla_action_space.md#접촉-후속-학습과-보정-정책) · [청크 실행](../../synthesis/04-1_vla_action_space.md#청크-실행과-반응성) |
+| **물리량과 시간의 결합** | 힘 출력의 유무와 최신 힘을 읽는 시점을 함께 봐야 한다. FLoRe의 목표 힘 제거 비교, ForceRFT의 실행 시점 피드백, RTC의 prefix 보존은 서로 다른 문제를 다룬다. 같은 ‘실시간’ 표현도 센서·정책·하위 제어기 중 어느 경로를 뜻하는지에 따라 해석이 달라진다. [행동의 시간 범위](../../synthesis/04-1_vla_action_space.md#action-timing) |
 
-**근거의 범위.** 2024~2026년 연구를 중심으로 원장과 기존 행동 공간 비교표를 먼저 대조하고, OpenAlex·학회 논문집·arXiv에서 이동 조작, 시각적·언어적 하위 목표, 공통 행동 디코더, 전신 촉각과 힘 보정까지 검색 범위를 넓혔다. 최초 **59편**에는 역사적 기준선과 비언어 시각운동 정책, 독립 평가 벤치마크도 포함된다. 2026-12-02 보강 문서는 10편을 더해 **69편**의 비교 범위로 확장했다. 추가 10편의 방법·배포·한계는 지정한 원문 절에서 확인했으며, 최초 59편 전체의 최신 판본을 다시 감사했다는 뜻은 아니다. 게재처는 논문집·저자 공개 자료를, 기술적 주장은 표에 연결한 판본의 방법·결과·부록·논의를 따랐다. 수치는 저자 보고값이며 이 작업에서 실험을 재현하지 않았다. [등록 원장](../work/sources/papers.json) · [분야별 합성](../synthesis/04_vla.md) · [경량화 비교](../synthesis/VLA_EFFICIENCY.md)
+**근거의 범위.** 2024~2026년 연구를 중심으로 원장과 기존 행동 공간 비교표를 먼저 대조하고, OpenAlex·학회 논문집·arXiv에서 이동 조작, 시각적·언어적 하위 목표, 공통 행동 디코더, 전신 촉각과 힘 보정까지 검색 범위를 넓혔다. 최초 **59편**에는 역사적 기준선과 비언어 시각운동 정책, 독립 평가 벤치마크도 포함된다. 2026-12-02 보강 문서는 10편을 더해 **69편**의 비교 범위로 확장했다. 추가 10편의 방법·배포·한계는 지정한 원문 절에서 확인했으며, 최초 59편 전체의 최신 판본을 다시 감사했다는 뜻은 아니다. 게재처는 논문집·저자 공개 자료를, 기술적 주장은 표에 연결한 판본의 방법·결과·부록·논의를 따랐다. 수치는 저자 보고값이며 이 작업에서 실험을 재현하지 않았다. [등록 원장](../../work/sources/papers.json) · [분야별 합성](../../synthesis/04_vla.md) · [경량화 비교](../../synthesis/04-2_vla_efficiency.md)
 
 이 문서의 저자 후속 방향을 곧바로 미해결 연구 gap으로 취급하지 않는다.

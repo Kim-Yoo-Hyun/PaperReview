@@ -1,8 +1,8 @@
 # 세계 모델, 안전과 복구 gap 신호
 
-짝 문서(분야 정리): [05_safety.md](../synthesis/05_safety.md)
+짝 문서(분야 정리): [05_safety.md](../../synthesis/05_safety.md)
 
-맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](./README.md#research-vs-synthesis) 4번에 있다.
+맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](../README.md#research-vs-synthesis) 4번에 있다.
 
 ## 신호
 
@@ -11,7 +11,7 @@
 
 ## 옮긴 절 목록
 
-2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
+2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
 
 | 절 | 옮겨 온 곳 |
 |---|---|
@@ -30,7 +30,7 @@
 <a id="reliability-intervention-2026"></a>
 ### 시각 실패 정보가 실제 복구 결정을 바꾸는가?
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#safety--시각-실패-정보가-실제-복구-결정을-바꾸는가)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#safety--시각-실패-정보가-실제-복구-결정을-바꾸는가)로 옮겼다.
 
 **2026-11-17 / 탐색 가설.** [SAFE](https://proceedings.neurips.cc/paper_files/paper/2025/hash/392d0d05e2f514063e6ce6f8b370834c-Abstract-Conference.html)의 VLA 내부 특징, [SFF](https://arxiv.org/abs/2611.11688)의 배포 후 monitor 갱신은 일반 탐지·재보정의 선행이다. [B2FF §5](https://arxiv.org/html/2606.09258v1)는 회복 가능한 이탈과 기존 skill을 가정하고 [AHEAD §6.1](https://arxiv.org/html/2606.02486v1)는 운동 추정의 불확실성 전파를 한계로 둔다. 공식 게재와 2026 preprint, 초록 확인과 지정 절 확인을 구분한다.
 
@@ -40,12 +40,12 @@
 
 **2026-11-12 / 초록 기반 CURATION-HYPOTHESIS.** [Discounted Liveness OPE, RSS 2026](https://www.roboticsproceedings.org/rss22/p154.html)는 recovery 도중 끝나는 데이터의 truncation bias와 manipulation policy 평가를 다룬다. 관측된 실패가 정책 능력 부족인지 관측 기간·종료 규칙의 효과인지 구분할 직접 선행이다. RSS 초록의 두 simulation task 범위를 사용했으며 preprint의 추가 cloth demo를 같은 최종본의 실물 증거로 합치지 않았다. Offline 평가값의 개선은 native closed-loop 성공률의 검증이 아니다.
 
-[Causal World Modeling for Robot Control, RSS 2026](https://www.roboticsproceedings.org/rss22/p016.html)의 공식 초록은 **CauVA**와 MoT·시간 이력 구조를 기술한다. 같은 제목의 arXiv `2601.21998`은 LingBot-VA 명칭·저자·구성 차이가 있어 동일 version 연결을 보류했다. 그 arXiv ID·code를 RSS entry에 전사하지 않았다. 앞으로 재현이나 직접 충돌 심사에서는 정확한 version·관측 이력·action conditioning을 먼저 고정한다. 이 두 등록과 [VLA의 WCM 비교](./vla_gaps.md#foundation-frontier-2026)는 model prediction·critic·offline 평가·정책 실행을 분리하기 위한 보강이며 기존 WM/HOLD 판정을 변경하지 않는다.
+[Causal World Modeling for Robot Control, RSS 2026](https://www.roboticsproceedings.org/rss22/p016.html)의 공식 초록은 **CauVA**와 MoT·시간 이력 구조를 기술한다. 같은 제목의 arXiv `2601.21998`은 LingBot-VA 명칭·저자·구성 차이가 있어 동일 version 연결을 보류했다. 그 arXiv ID·code를 RSS entry에 전사하지 않았다. 앞으로 재현이나 직접 충돌 심사에서는 정확한 version·관측 이력·action conditioning을 먼저 고정한다. 이 두 등록과 [VLA의 WCM 비교](./04_vla_gaps.md#foundation-frontier-2026)는 model prediction·critic·offline 평가·정책 실행을 분리하기 위한 보강이며 기존 WM/HOLD 판정을 변경하지 않는다.
 
 <a id="gap-recoverability-rl-2026"></a>
 ### 복구 행동뿐 아니라 복구 가능성을 보존하는 VLA 강화학습
 
-**2026-11-09 / GAP-RECOVERABILITY-RL / 2순위 예비 탐색 / CURATION-HYPOTHESIS.** [Robotics 중심 비교](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_RL_ADDITIONAL_GAPS_2026-11-09.md#robotics-reorientation), [근거 R12–R16·R21](../work/sources/vla_rl_additional_gaps_2026-11-09.json). C5의 reset 분포/학습 coverage, HINDSIGHT의 목표 재라벨링과 구별하며 기존 HOLD를 자동 해제하지 않는다.
+**2026-11-09 / GAP-RECOVERABILITY-RL / 2순위 예비 탐색 / CURATION-HYPOTHESIS.** [Robotics 중심 비교](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_RL_ADDITIONAL_GAPS_2026-11-09.md#robotics-reorientation), [근거 R12–R16·R21](../../work/sources/vla_rl_additional_gaps_2026-11-09.json). C5의 reset 분포/학습 coverage, HINDSIGHT의 목표 재라벨링과 구별하며 기존 HOLD를 자동 해제하지 않는다.
 
 **질문:** 물체를 작업 공간 밖으로 밀거나 더 깊이 끼우는 행동을 피하도록 단일 VLA를 RL 후학습하면, **원래 지시를 유지하면서** 실패 이후의 회복 여지를 보존하고 전체 자율 성공률을 높일 수 있는가? 실패 뒤 외부 planner를 호출하는 것이 아니라 정상 실행 단계의 행동 선택까지 바꾸는 방향이다. 실패 이후 성공한 다른 목표로 원 목표를 대체하지 않는다.
 
@@ -60,9 +60,9 @@
 <a id="gap-physics-2026"></a>
 ### VLA의 시뮬레이션 RL 업데이트와 접촉·동역학 일반화
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#safety--vla의-시뮬레이션-rl-업데이트와-접촉동역학-일반화)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#safety--vla의-시뮬레이션-rl-업데이트와-접촉동역학-일반화)로 옮겼다.
 
-- **2026-11-09 / GAP-PHYSICS / CURATION-HYPOTHESIS / 조건부 탐색.** [선정·제외 이력](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_RL_ADDITIONAL_GAPS_2026-11-09.md), [근거 S01·S07–S10](../work/sources/vla_rl_additional_gaps_2026-11-09.json). 단일 VLA의 학습 후 행동을 묻는다. Learned world-model의 candidate scoring(GAP-WM), reward audit(C4), online system identification(SYSID), stale/fresh visual feedback(FEEDBACK)과 같은 질문으로 취급하지 않는다.
+- **2026-11-09 / GAP-PHYSICS / CURATION-HYPOTHESIS / 조건부 탐색.** [선정·제외 이력](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_RL_ADDITIONAL_GAPS_2026-11-09.md), [근거 S01·S07–S10](../../work/sources/vla_rl_additional_gaps_2026-11-09.json). 단일 VLA의 학습 후 행동을 묻는다. Learned world-model의 candidate scoring(GAP-WM), reward audit(C4), online system identification(SYSID), stale/fresh visual feedback(FEEDBACK)과 같은 질문으로 취급하지 않는다.
 - **직접 선행과 반대 증거:** [RL4VLA, NeurIPS 2025](https://proceedings.nips.cc/paper_files/paper/2025/hash/8c0fabe372177d2aded596be2d3b4544-Abstract-Conference.html)는 RL/SFT의 실행·시각·의미 일반화를 비교한다. [Grounding Sim-to-Real §4.3–4.4·B.3](https://arxiv.org/html/2603.22876v2)은 물리 왜곡 실험과 RL의 긍정적 실물 전이를 이미 제시한다. [SIMPLER, CoRL 2024/PMLR 2025](https://proceedings.mlr.press/v270/li25c.html)와 [PolaRiS, RSS 2026](https://roboticsproceedings.org/rss22/p062.html)는 simulation의 real-policy 평가 상관을 연구했다. 따라서 physics gap·sim-to-real 평가 자체는 새 공백이 아니며 RL이 전이를 해친다는 방향도 가정하지 않는다.
 - **남은 질문 — 연구자 해석:** 같은 VLA action interface로 RL 업데이트를 진행할 때, 훈련 환경의 성공률 변화와 **실현 가능한 접촉/동역학 변화에 대한 민감도**는 언제 함께 개선되고 언제 분리되는가? Matched-data SFT 및 통상적인 domain randomization 이후에도 업데이트 단계×접촉 regime의 차이가 남는가? 확인한 선행 구간만으로 이 조건부 질문의 답은 결정할 수 없지만, 후속 전체 본문/코드 검토에서 직접 해결된 것으로 드러날 수 있다.
 - **최소 비교 초안:** 원 reward/성공 판정·camera·action scaling·controller·control rate를 고정하고, 공통 초기 checkpoint에서 SFT 유지/동일 수집 데이터 추가 SFT/RL/RL+physics randomization을 비교한다. Visual-only, physics-only, 양쪽 변화, 원 환경의 조건을 나눈다. 처음에는 한 simulator에서 타당한 마찰·접촉 조건 범위를 개발 set으로 정하고 별도 범위/조합을 평가에 남긴다. 데이터 수·interaction·학습 계산의 차이를 기록한다. Task 자체가 불가능해진 조건은 별도 분류한다.
@@ -78,7 +78,7 @@
 <a id="gap-authorization-2026"></a>
 ### GAP-AUTH — 정책의 목표 추정 오류가 보호 대상 설정으로 전파되는가?
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#safety--gap-auth--정책의-목표-추정-오류가-보호-대상-설정으로-전파되는가)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#safety--gap-auth--정책의-목표-추정-오류가-보호-대상-설정으로-전파되는가)로 옮겼다.
 
 - **직접 선행:** [KNOWS §3–4](https://arxiv.org/html/2606.09749v1)는 attention 목표를 보호에서 제외하며 낮은 confidence에는 전부 보호한다. [AEGIS](https://arxiv.org/html/2512.11891v2)는 지시 기반 외부 VLM과 CBF를, [RoboGuard](https://arxiv.org/html/2503.07885v2)는 독립 의미 사양 생성을 다룬다. 모두 같은 방법이라고 묶지 않으며 KNOWS/AEGIS의 공식 conference/journal status는 미확인이다. 독립 guard·의미 제약 자체는 새 기여가 아니다.
 - **남은 질문 — 연구자 해석:** 같은 geometry·tracking·controller·시점에서 **높은 신뢰도의 잘못된 목표**를 정책이 선택할 때, 내부 의도를 사용한 허용 판단도 같은 오선택을 하는가? 원 지시 기반 고정/독립 판단으로 바꾸면 정상 작업을 유지하면서 그 오류를 줄일 수 있는가? 물체 역할은 task contract에서 고정하며 위반을 물리적 손상과 동일시하지 않는다.
@@ -97,7 +97,7 @@
 
 ### 2026-10-23 외부 문헌으로 좁힌 범위
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#safety--2026-10-23-외부-문헌으로-좁힌-범위)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#safety--2026-10-23-외부-문헌으로-좁힌-범위)로 옮겼다.
 
 [WorldEval](https://worldeval.github.io/)·[dWorldEval](https://dworldeval.github.io/)·[RoboWorld](https://arxiv.org/abs/2607.01060)은 world model 기반 policy 평가를, [DreamTrue](https://arxiv.org/abs/2610.12468)는 action fidelity를 직접 다룬다. [Decision-making-centric position](https://arxiv.org/abs/2606.15032)도 행동 중심 평가를 제안한다. 따라서 **video quality 대신 policy ranking을 보자**는 넓은 주장만으로 새 연구를 채택하지 않는다. Position과 project/abstract의 주장, 독립 실험 증거를 구분한다. 후속 [GAP-WM1](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/WORLD_MODEL_SELECTION_REVIEW_2026-10-23.md)에서 아래 직접 경쟁 5편의 지정 본문과 공개 interface를 대조했다.
 
@@ -106,7 +106,7 @@ dWorldEval은 [ICML 2026 공식 proceedings](https://proceedings.mlr.press/v306/
 <a id="gap-wm-2026"></a>
 ### GAP-WM — VLA 후보 수·분포가 바뀐 뒤에도 world-model 선택을 믿을 수 있는가?
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#safety--gap-wm--vla-후보-수분포가-바뀐-뒤에도-world-model-선택을-믿을-수-있는가)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#safety--gap-wm--vla-후보-수분포가-바뀐-뒤에도-world-model-선택을-믿을-수-있는가)로 옮겼다.
 
 - 갱신: 2026-10-23, GAP-WM1. [13편 비교·공개 source·재개 조건](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/WORLD_MODEL_SELECTION_REVIEW_2026-10-23.md). 문헌 작업 완료와 native 효과를 구별한다.
 - **직접 충돌:** [Cosmos Policy, ICLR 2026](https://iclr.cc/virtual/2026/poster/10006732)는 action/future/value 계획을, [VeriVLA §3](https://arxiv.org/html/2610.21985v1)는 adaptive sampling·latent verifier를 이미 다룬다. 고정 policy ranking은 dWorldEval/DreamTrue, 모델 오류 악용은 [planner overfitting](https://arxiv.org/abs/1812.01129)과 [Imperfect World Models](https://arxiv.org/html/2605.15960v2) 계보에 있다. 후보 평가·trigger·LCB 자체를 새 기여로 주장하지 않는다.
@@ -117,7 +117,7 @@ dWorldEval은 [ICML 2026 공식 proceedings](https://proceedings.mlr.press/v306/
 <a id="gap-sysid-2026"></a>
 ### GAP-SYSID — 파라미터를 더 맞출 것인가, 모델의 상태·구조를 바꿀 것인가?
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#safety--gap-sysid--파라미터를-더-맞출-것인가-모델의-상태구조를-바꿀-것인가)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#safety--gap-sysid--파라미터를-더-맞출-것인가-모델의-상태구조를-바꿀-것인가)로 옮겼다.
 
 - 갱신: 2026-10-23. `CURATION-HYPOTHESIS`; system identification·sim-to-real·adaptive control 질문이다. Planning/control·RL·whole-body에서 교차 참조한다.
 - **문제:** 마찰/질량 값이 틀린 경우와 actuator delay·접촉 이력 등 중요한 상태가 모델에서 빠진 경우는 다른 수정이 필요하다. 예측 잔차를 줄였다는 이유로 새 task에서의 control utility까지 확보됐다고 볼 수 없다.

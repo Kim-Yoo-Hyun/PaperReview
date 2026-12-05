@@ -6,7 +6,7 @@
 <a id="keyword-index"></a>
 <a id="alias-index"></a>
 
-분야별 표에서 제목과 태그를 찾을 수 있다. 별칭은 해당 논문의 제목 뒤에 표시한다. 읽기 순서는 등급 CSV의 행 순서를 따른다. [전체 등급](./research/READING_TIERS.csv) · [원장](./work/sources/papers.json)
+분야별 표에서 제목과 태그를 찾을 수 있다. 별칭은 해당 논문의 제목 뒤에 표시한다. 읽기 순서는 등급 CSV의 행 순서를 따른다. [전체 등급](./READING_TIERS.csv) · [원장](./work/sources/papers.json)
 
 ## 3D Generative Modeling
 

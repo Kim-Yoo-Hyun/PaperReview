@@ -1,10 +1,10 @@
 # 통합 VLA의 행동 공간과 한계
 
-2026-12-02 보강·현재 원장 연결 교정. 시각·언어 정책이 이동, 조작, 접촉, 단계 전환 중 무엇을 직접 결정하는지 비교한다. 같은 행동 벡터로 베이스와 팔을 동시에 구동하는 방법, 한 모델이 중간 목표에 이어 동작을 생성하는 방법, 별도 제어기가 전신 균형을 맡는 방법을 배포 경로에 따라 구분했다. 기존 59편은 2026-11-26 검토를 보존하고, 이번에 배포 구조·접촉 후속 학습·실행 시점을 비교하는 10편을 보강했다. **현재 비교 범위는 69편**이며 비언어 정책·외부 제어기 대조군도 포함한다. [문서 내 행동·제어 비교](../research/vla_action_space_gaps.md#shared-limitations)
+2026-12-02 보강·현재 원장 연결 교정. 시각·언어 정책이 이동, 조작, 접촉, 단계 전환 중 무엇을 직접 결정하는지 비교한다. 같은 행동 벡터로 베이스와 팔을 동시에 구동하는 방법, 한 모델이 중간 목표에 이어 동작을 생성하는 방법, 별도 제어기가 전신 균형을 맡는 방법을 배포 경로에 따라 구분했다. 기존 59편은 2026-11-26 검토를 보존하고, 이번에 배포 구조·접촉 후속 학습·실행 시점을 비교하는 10편을 보강했다. **현재 비교 범위는 69편**이며 비언어 정책·외부 제어기 대조군도 포함한다. [문서 내 행동·제어 비교](../research/gaps/04-1_vla_action_space_gaps.md#shared-limitations)
 
 **π0와 π0.5는 핵심 기준선이다.** π0에서는 시각·언어 표현에서 연속 운동을 생성하는 방법을, π0.5에서는 한 모델이 하위 지시를 만들고 이동 베이스와 양팔을 함께 구동하는 방법을 볼 수 있다. 접촉 조작에서도 목표 힘·강성을 생성하는 흐름과 촉각·힘 피드백으로 운동을 수정하는 흐름이 모두 관찰된다. Tactile-VLA는 두 접근을 함께 쓴다. 독립적인 감쇠, 관절 토크 참조, 모터 전류는 각각 근거를 따로 확인해야 할 물리량이다. [π0](https://www.roboticsproceedings.org/rss21/p010.html) · [π0.5](https://proceedings.mlr.press/v305/black25a.html) · [Tactile-VLA](https://arxiv.org/html/2507.09160v1#S2) · [Bi-LAT의 전류 계산](https://arxiv.org/html/2504.01301v2#S3)
 
-[접근별 대표 논문과 기준선 15편](#unified-baselines) · [통합의 판정 기준](#integration-criteria) · [배포·후속 학습 보강 10편](#deployment-update) · [행동의 시간 범위](#action-timing) · [기존 44편의 한계와 후속 과제](../research/vla_action_space_gaps.md#paper-limitations) · [여러 논문에서 반복된 한계](../research/vla_action_space_gaps.md#shared-limitations) · [경량화·실행 비용](./VLA_EFFICIENCY.md)
+[접근별 대표 논문과 기준선 15편](#unified-baselines) · [통합의 판정 기준](#integration-criteria) · [배포·후속 학습 보강 10편](#deployment-update) · [행동의 시간 범위](#action-timing) · [기존 44편의 한계와 후속 과제](../research/gaps/04-1_vla_action_space_gaps.md#paper-limitations) · [여러 논문에서 반복된 한계](../research/gaps/04-1_vla_action_space_gaps.md#shared-limitations) · [경량화·실행 비용](./04-2_vla_efficiency.md)
 
 <a id="unified-baselines"></a>
 
@@ -143,7 +143,7 @@
 
 ### 청크 실행과 반응성
 
-RTC(`pr-1002`), PaceVLA(`pr-1001`), Real-Time EXPO-FT(`pr-1201`)의 방법·평가·저자 한계는 [VLA 경량화와 실행 비용의 실행 시간 배분](./VLA_EFFICIENCY.md#5-실행-시간과-추론-시간의-배분)에 한 번만 정리했다. 행동 공간 관점에서 덧붙일 점은 세 가지다. RTC는 청크 연결과 지연 처리를 바꾸며 힘·토크 차원을 추가하는 방법이 아니다. PaceVLA의 quantization은 시간적 행동 병합이고, 실물 ALLEX 평가는 상체 조작이라 보행 균형 내재화의 근거가 아니다. Real-Time EXPO-FT는 VLA를 함께 학습해도 배포 때 editor·critic이 남으므로 단일 actor로 적지 않는다. [RTC v2 §3–4·6](https://arxiv.org/html/2506.07339v2#S3) · [PaceVLA v2 §3·부록 C–D](https://arxiv.org/html/2610.25961v2#S3) · [Real-Time EXPO-FT v1 §IV-B·VI](https://arxiv.org/html/2609.18207v1#S4.SS2)
+RTC(`pr-1002`), PaceVLA(`pr-1001`), Real-Time EXPO-FT(`pr-1201`)의 방법·평가·저자 한계는 [VLA 경량화와 실행 비용의 실행 시간 배분](./04-2_vla_efficiency.md#5-실행-시간과-추론-시간의-배분)에 한 번만 정리했다. 행동 공간 관점에서 덧붙일 점은 세 가지다. RTC는 청크 연결과 지연 처리를 바꾸며 힘·토크 차원을 추가하는 방법이 아니다. PaceVLA의 quantization은 시간적 행동 병합이고, 실물 ALLEX 평가는 상체 조작이라 보행 균형 내재화의 근거가 아니다. Real-Time EXPO-FT는 VLA를 함께 학습해도 배포 때 editor·critic이 남으므로 단일 actor로 적지 않는다. [RTC v2 §3–4·6](https://arxiv.org/html/2506.07339v2#S3) · [PaceVLA v2 §3·부록 C–D](https://arxiv.org/html/2610.25961v2#S3) · [Real-Time EXPO-FT v1 §IV-B·VI](https://arxiv.org/html/2609.18207v1#S4.SS2)
 
 ## 수치로 본 효과와 한계
 
@@ -159,7 +159,7 @@ RTC(`pr-1002`), PaceVLA(`pr-1001`), Real-Time EXPO-FT(`pr-1201`)의 방법·평�
 
 ## 행동의 시간 범위와 실행 비용
 
-행동 벡터가 풍부해져도 **새 접촉 관측이 언제 다음 명령에 반영되는지**는 별도로 확인해야 한다. H는 예측 청크 길이, E는 새 계획을 반영하기 전 실행하는 길이, N은 diffusion/flow 생성 반복 수로 구분한다. 모델의 행동 시간 간격이 Δt이면 HΔt는 예측 범위지만, 실제 관측 갱신 간격은 추론·통신·스케줄링에 따라 달라진다. 처리량 H/T와 servo 주파수도 같은 값이 아니다. [경량화 문서의 측정 범위](./VLA_EFFICIENCY.md#비용의-측정-범위)
+행동 벡터가 풍부해져도 **새 접촉 관측이 언제 다음 명령에 반영되는지**는 별도로 확인해야 한다. H는 예측 청크 길이, E는 새 계획을 반영하기 전 실행하는 길이, N은 diffusion/flow 생성 반복 수로 구분한다. 모델의 행동 시간 간격이 Δt이면 HΔt는 예측 범위지만, 실제 관측 갱신 간격은 추론·통신·스케줄링에 따라 달라진다. 처리량 H/T와 servo 주파수도 같은 값이 아니다. [경량화 문서의 측정 범위](./04-2_vla_efficiency.md#비용의-측정-범위)
 
 | 시간에 관한 주장 | 원문에서 구분되는 실행 경로 | 비교에 주는 의미 |
 |---|---|---|
@@ -169,11 +169,11 @@ RTC(`pr-1002`), PaceVLA(`pr-1001`), Real-Time EXPO-FT(`pr-1201`)의 방법·평�
 | **추론 중 계속 움직이기** | RTC는 실행 확정 prefix를 보존해 다음 청크를 잇는다. Real-Time EXPO-FT는 추가로 최신 관측을 받는 editor·critic으로 후보를 수정·선택한다. [RTC v2 §3](https://arxiv.org/html/2506.07339v2#S3) · [Real-Time EXPO-FT v1 §IV-B](https://arxiv.org/html/2609.18207v1#S4.SS2) | 대기 제거, 청크 연속성, 새 관측에 대한 보정은 각각 다른 기능이다. 비동기 실행만으로 청크 내부의 모든 행동이 최신 관측을 사용하지는 않는다. |
 | **더 빠른 작업 완료** | PaceVLA는 행동을 시간적으로 병합하며, 실물 제어기의 강성·속도 설정을 함께 사용한다. [v2 부록 C.4](https://arxiv.org/html/2610.25961v2#A3.SS4) | 모델 연산 감소와 움직임 자체의 가속을 분리하고, 접촉력·정밀도·실패를 함께 비교한다. |
 
-**비용과 물리 기능의 연결은 아직 확인할 항목이 많다.** 경량화 문헌의 메모리·지연·일반 조작 성공률은 유용하지만, 그 자체로 목표 힘·강성·발 접촉·균형의 보존을 입증하지 않는다. 토큰 pruning·양자화·생성 반복 감소를 통합 VLA에 적용한 결과를 읽을 때는 같은 정책의 원래 행동 차원, 힘 오차·최대 힘·접촉 손실, 외란 뒤 최초 수정 시각을 함께 확인해야 한다. 이는 문헌 간 **비교 해석**이며 새로운 실험 결과가 아니다. [비용·기능·한계 비교 32편](./VLA_EFFICIENCY.md) · [보정 주기와 추가 비용](./VLA_EFFICIENCY.md#feedback-cost)
+**비용과 물리 기능의 연결은 아직 확인할 항목이 많다.** 경량화 문헌의 메모리·지연·일반 조작 성공률은 유용하지만, 그 자체로 목표 힘·강성·발 접촉·균형의 보존을 입증하지 않는다. 토큰 pruning·양자화·생성 반복 감소를 통합 VLA에 적용한 결과를 읽을 때는 같은 정책의 원래 행동 차원, 힘 오차·최대 힘·접촉 손실, 외란 뒤 최초 수정 시각을 함께 확인해야 한다. 이는 문헌 간 **비교 해석**이며 새로운 실험 결과가 아니다. [비용·기능·한계 비교 32편](./04-2_vla_efficiency.md) · [보정 주기와 추가 비용](./04-2_vla_efficiency.md#feedback-cost)
 
 ## 열린 질문
 
-한계·후속 과제·공백 서술은 [통합 VLA의 행동 공간 gap 신호](../research/vla_action_space_gaps.md)로 옮겼다.
+한계·후속 과제·공백 서술은 [통합 VLA의 행동 공간 gap 신호](../research/gaps/04-1_vla_action_space_gaps.md)로 옮겼다.
 
-- [논문별 한계와 후속 과제](../research/vla_action_space_gaps.md#논문별-한계와-후속-과제)
-- [여러 연구에서 반복된 한계와 후속 방향](../research/vla_action_space_gaps.md#여러-연구에서-반복된-한계와-후속-방향)
+- [논문별 한계와 후속 과제](../research/gaps/04-1_vla_action_space_gaps.md#논문별-한계와-후속-과제)
+- [여러 연구에서 반복된 한계와 후속 방향](../research/gaps/04-1_vla_action_space_gaps.md#여러-연구에서-반복된-한계와-후속-방향)

@@ -166,7 +166,7 @@
   "priority_reviewed_on": "2026-11-24",
   "external_coverage": {
     "as_of": "2026-11-19",
-    "report": "work/update/EXTERNAL_COVERAGE.md",
+    "report_archive": "https://github.com/Kim-Yoo-Hyun/PaperReview/blob/b37f49c104124f92a9fb34ffae9ab32e802c5db7/01_paper/work/update/EXTERNAL_COVERAGE.md",
     "titles": "work/sources/coverage_titles.jsonl.gz",
     "candidates": "work/sources/batches/missing_candidates_2026.yaml",
     "source_count": 25,
@@ -182,7 +182,7 @@
     {
       "batch": "gapfill-2026-11",
       "path": "work/sources/batches/gapfill_2026_11.yaml",
-      "report": "work/update/GAPFILL.md",
+      "report_archive": "https://github.com/Kim-Yoo-Hyun/PaperReview/blob/b37f49c104124f92a9fb34ffae9ab32e802c5db7/01_paper/work/update/GAPFILL.md",
       "groups": {
         "A": 23,
         "B": 9,
@@ -194,7 +194,7 @@
   "source_audit": {
     "verified_on": "2026-11-25",
     "path": "work/sources/batches/source_audit_2026_11.jsonl",
-    "report": "research/SOURCE_AUDIT.md",
+    "report_archive": "https://github.com/Kim-Yoo-Hyun/PaperReview/blob/b37f49c104124f92a9fb34ffae9ab32e802c5db7/01_paper/research/SOURCE_AUDIT.md",
     "paper_count": 1252,
     "batch_size": 100,
     "baseline_commit": "76a2c37c00a509041be7ed66e11eb667af2e79d1",

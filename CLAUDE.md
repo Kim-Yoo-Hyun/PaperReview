@@ -23,7 +23,7 @@
 
 ## 연구 3층 지도
 
-작업 공간의 폴더 구조는 [README의 디렉토리](./README.md#디렉토리) 한 곳에 그린다. 층 안의 파일은 [L1 안내](./01_paper/research/README.md)(`goal_tree.md`, `blindspots/`, `<키워드>_gaps.md`, `candidates.md`)와 [토픽·연구 규칙](./02_research/CLAUDE.md)(`tNN/`, `NN_rN/`)에 있다.
+작업 공간의 폴더 구조는 [README의 디렉토리](./README.md#디렉토리) 한 곳에 그린다. 층 안의 파일은 [L1 안내](./01_paper/research/README.md)(`goal_tree.md`, `blindspots/`, `gaps/`, `candidates.md`)와 [토픽·연구 규칙](./02_research/CLAUDE.md)(`tNN/`, `NN_rN/`)에 있다.
 
 | 층 | 위치 | 하는 일 | 다음 층으로 넘어가는 기준 |
 |---|---|---|---|

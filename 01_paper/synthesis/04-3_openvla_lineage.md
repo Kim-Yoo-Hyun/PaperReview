@@ -57,10 +57,10 @@ Prismatic VLMs · DINOv2 · LoRA                  ┘ 시각언어 백본과 적
 
 ## 열린 질문
 
-한계·후속 과제·공백 서술은 [VLA 정책 gap 신호](../research/vla_gaps.md)로 옮겼다.
+한계·후속 과제·공백 서술은 [OpenVLA 인용 계보 gap 신호](../research/gaps/04-3_openvla_lineage_gaps.md)로 옮겼다.
 
-- [여러 후속이 지적한 한계](../research/vla_gaps.md#여러-후속이-지적한-한계)
-- [후속 근거가 희박한 지점](../research/vla_gaps.md#후속-근거가-희박한-지점)
+- [여러 후속이 지적한 한계](../research/gaps/04-3_openvla_lineage_gaps.md#여러-후속이-지적한-한계)
+- [후속 근거가 희박한 지점](../research/gaps/04-3_openvla_lineage_gaps.md#후속-근거가-희박한-지점)
 
 ## 검색과 판정 범위
 

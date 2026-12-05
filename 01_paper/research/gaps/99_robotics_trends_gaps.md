@@ -1,8 +1,8 @@
 # 로보틱스 분야 전반(2024~2026 동향 조사) gap 신호
 
-짝 문서(분야 정리): [ROBOTICS_TRENDS.md](../synthesis/ROBOTICS_TRENDS.md)
+짝 문서(분야 정리): [99_robotics_trends.md](../../synthesis/99_robotics_trends.md)
 
-맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](./README.md#research-vs-synthesis) 4번에 있다.
+맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](../README.md#research-vs-synthesis) 4번에 있다.
 
 ## 신호
 
@@ -11,36 +11,36 @@
 
 ## 옮긴 절 목록
 
-2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
+2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
 
 | 절 | 옮겨 온 곳 |
 |---|---|
-| [검증 원장에서 찾은 연구 공백](#검증-원장에서-찾은-연구-공백) | ROBOTICS_TRENDS.md |
-| [실물 장비를 기준으로 다시 찾은 연구 공백](#실물-장비를-기준으로-다시-찾은-연구-공백) | ROBOTICS_TRENDS.md |
-| [1. 접촉 조작과 촉각](#1-접촉-조작과-촉각) | ROBOTICS_TRENDS.md |
-| [2. 시연 수집과 실세계 학습](#2-시연-수집과-실세계-학습) | ROBOTICS_TRENDS.md |
-| [3. 시뮬레이션, 시스템 식별과 실기 전이](#3-시뮬레이션-시스템-식별과-실기-전이) | ROBOTICS_TRENDS.md |
-| [4. 휴머노이드와 이동 조작](#4-휴머노이드와-이동-조작) | ROBOTICS_TRENDS.md |
-| [5. 상태 추정, 지도와 관측 선택](#5-상태-추정-지도와-관측-선택) | ROBOTICS_TRENDS.md |
-| [6. 계획, 제어와 안전](#6-계획-제어와-안전) | ROBOTICS_TRENDS.md |
-| [7. 지상 현장 로봇](#7-지상-현장-로봇) | ROBOTICS_TRENDS.md |
-| [8. 다중 로봇과 통신 제약](#8-다중-로봇과-통신-제약) | ROBOTICS_TRENDS.md |
-| [9. 변형체 조작](#9-변형체-조작) | ROBOTICS_TRENDS.md |
-| [10. 하드웨어, 소프트 로봇과 공동 설계](#10-하드웨어-소프트-로봇과-공동-설계) | ROBOTICS_TRENDS.md |
-| [11. 사람과 로봇의 협업, 보조와 의료](#11-사람과-로봇의-협업-보조와-의료) | ROBOTICS_TRENDS.md |
-| [12. 공중·수중 및 특수 플랫폼](#12-공중수중-및-특수-플랫폼) | ROBOTICS_TRENDS.md |
+| [검증 원장에서 찾은 연구 공백](#검증-원장에서-찾은-연구-공백) | 99_robotics_trends.md |
+| [실물 장비를 기준으로 다시 찾은 연구 공백](#실물-장비를-기준으로-다시-찾은-연구-공백) | 99_robotics_trends.md |
+| [1. 접촉 조작과 촉각](#1-접촉-조작과-촉각) | 99_robotics_trends.md |
+| [2. 시연 수집과 실세계 학습](#2-시연-수집과-실세계-학습) | 99_robotics_trends.md |
+| [3. 시뮬레이션, 시스템 식별과 실기 전이](#3-시뮬레이션-시스템-식별과-실기-전이) | 99_robotics_trends.md |
+| [4. 휴머노이드와 이동 조작](#4-휴머노이드와-이동-조작) | 99_robotics_trends.md |
+| [5. 상태 추정, 지도와 관측 선택](#5-상태-추정-지도와-관측-선택) | 99_robotics_trends.md |
+| [6. 계획, 제어와 안전](#6-계획-제어와-안전) | 99_robotics_trends.md |
+| [7. 지상 현장 로봇](#7-지상-현장-로봇) | 99_robotics_trends.md |
+| [8. 다중 로봇과 통신 제약](#8-다중-로봇과-통신-제약) | 99_robotics_trends.md |
+| [9. 변형체 조작](#9-변형체-조작) | 99_robotics_trends.md |
+| [10. 하드웨어, 소프트 로봇과 공동 설계](#10-하드웨어-소프트-로봇과-공동-설계) | 99_robotics_trends.md |
+| [11. 사람과 로봇의 협업, 보조와 의료](#11-사람과-로봇의-협업-보조와-의료) | 99_robotics_trends.md |
+| [12. 공중·수중 및 특수 플랫폼](#12-공중수중-및-특수-플랫폼) | 99_robotics_trends.md |
 
-## 로보틱스 연구 동향(ROBOTICS_TRENDS.md)에서 옮긴 서술
+## 로보틱스 연구 동향(99_robotics_trends.md)에서 옮긴 서술
 
 <a id="verified-gap-analysis"></a>
 
 ### 검증 원장에서 찾은 연구 공백
 
-2026-11-19 기준. 아래는 실험실 장비를 구체화하기 전에 제안했던 다섯 질문의 조사 근거다. 장비 조건을 반영한 [당시 재판정·새 검색](#lab-gap-screen)과 [당시 후보](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/README.md#robotics-gap-candidates)를 함께 참조한다. 당시 원장 1,250편 중 본문 확인 표시는 991편, 초록 확인은 259편이다. 본문 표시는 확인한 절의 범위를 포함한다. 현재 후보의 진행 여부는 [연구 주제](../../02_research/00_topics/README.md), 최신 등록 현황은 [원장](../work/sources/papers.json)에서 확인한다.
+2026-11-19 기준. 아래는 실험실 장비를 구체화하기 전에 제안했던 다섯 질문의 조사 근거다. 장비 조건을 반영한 [당시 재판정·새 검색](#lab-gap-screen)과 [당시 후보](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/README.md#robotics-gap-candidates)를 함께 참조한다. 당시 원장 1,250편 중 본문 확인 표시는 991편, 초록 확인은 259편이다. 본문 표시는 확인한 절의 범위를 포함한다. 현재 후보의 진행 여부는 [연구 주제](../../../02_research/00_topics/README.md), 최신 등록 현황은 [원장](../../work/sources/papers.json)에서 확인한다.
 
 #### 태그 교차 집계
 
-아래 표의 공백 분석 표본은 11월 19일 당시 첫 정규화 배치와 등록 배치의 합집합 **73편**이다. `registry_id` 중복은 없고 64편이 당시 본문 확인 991편과 겹친다. 모두 레코드 단위로 `부분확인`이어서 개별 축에서 확인한 값으로 집계했다. 다른 필드를 사용하는 CORE 심화 17편과는 12편이 겹친다. [첫 배치](../work/sources/batches/core_next_01.yaml) · [등록 배치 A](../work/sources/batches/gapfill_2026_11.yaml) · [CORE 심화](../work/sources/batches/tier1_vla_humanoid.yaml) · [현재 태그 범위](../work/update/REGISTRY.md#taxonomy-batches)
+아래 표의 공백 분석 표본은 11월 19일 당시 첫 정규화 배치와 등록 배치의 합집합 **73편**이다. `registry_id` 중복은 없고 64편이 당시 본문 확인 991편과 겹친다. 모두 레코드 단위로 `부분확인`이어서 개별 축에서 확인한 값으로 집계했다. 다른 필드를 사용하는 CORE 심화 17편과는 12편이 겹친다. [첫 배치](../../work/sources/batches/core_next_01.yaml) · [등록 배치 A](../../work/sources/batches/gapfill_2026_11.yaml) · [CORE 심화](../../work/sources/batches/tier1_vla_humanoid.yaml) · [현재 태그 범위](../../work/REGISTRY.md#taxonomy-batches)
 
 | 표준 태그 조합 | 본문 확인 64편 중 교집합 / 두 축 확인 | 73편 전체 중 교집합 / 두 축 확인 | 73편 중 두 축 중 하나 이상 미확인 |
 |---|---:|---:|---:|
@@ -98,11 +98,11 @@ arXiv Atom API를 2026-11-19에 검색했다. 최초 제출일 범위는 2026-08
 
 2026-11-19 KST. 학교의 RTX 5090·로봇팔·Unitree G1과 6개월~1년의 연구 기간을 반영했다. 과거 검색의 다섯 주제와 새 질문을 모두 직접 선행에 대조했다. 아래는 이 날짜에 공개된 문헌을 대상으로 한 탐색이다. [새 후보별 가장 가까운 연구·파일럿·중단 조건](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/research_topics/README.md#robotics-gap-candidates)
 
-다섯 제안의 투자 판정은 연구 후보 기록이라 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#trend-candidates)로 옮겼다. 아래는 그 판정의 문헌 근거다.
+다섯 제안의 투자 판정은 연구 후보 기록이라 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#trend-candidates)로 옮겼다. 아래는 그 판정의 문헌 근거다.
 
 #### 검증 원장에서 얼마나 보이는가
 
-`papers.json` 1,250편 중 `provenance.content_evidence == FULL_TEXT_CHECKED`인 991편의 기존 `tags`만 사용했다. 아래 영문 표기는 소문자화하고 공백·하이픈·밑줄을 공백 하나로 바꾼 뒤 태그 전체와 비교한 값이다. 한 칸의 여러 표기는 OR이며 논문별로 한 번 센다. A·B 열은 각 집합의 크기다. 같은 연구가 제목 또는 본문에서 확인되는데도 교집합이 0인 사례가 아래에 있다. 정규화 배치 1의 별도 축으로 집계한 통계는 [검증 표본](#verified-gap-analysis)에 있다. [원장](../work/sources/papers.json)
+`papers.json` 1,250편 중 `provenance.content_evidence == FULL_TEXT_CHECKED`인 991편의 기존 `tags`만 사용했다. 아래 영문 표기는 소문자화하고 공백·하이픈·밑줄을 공백 하나로 바꾼 뒤 태그 전체와 비교한 값이다. 한 칸의 여러 표기는 OR이며 논문별로 한 번 센다. A·B 열은 각 집합의 크기다. 같은 연구가 제목 또는 본문에서 확인되는데도 교집합이 0인 사례가 아래에 있다. 정규화 배치 1의 별도 축으로 집계한 통계는 [검증 표본](#verified-gap-analysis)에 있다. [원장](../../work/sources/papers.json)
 
 | 제안 | 태그 A | 태그 B | A | B | A ∩ B |
 |---|---|---|---:|---:|---:|
@@ -140,7 +140,7 @@ arXiv 최초 제출 2026-08-19~2026-11-19를 기준으로 제목·초록의 동�
 
 ### 3. 시뮬레이션, 시스템 식별과 실기 전이
 
-**공백과 후속 연구.** 실기 측정 예산이 작을 때 오차를 어느 순서로 보정해야 시뮬레이션에서 좋은 정책을 올바르게 고를 수 있는가? 비교 단위를 영상 유사도에서 **보지 않은 과제의 정책 순위와 실패 사건**으로 옮긴다. 외관·물성·지연 중 두 가지를 교차 개입하고, 지연만 보정하는 단순 기준과 domain randomization을 같은 정책·데이터에서 비교한다. 실기에서 순위 역전이 지속되면 파라미터 재조정으로 해결되는 경우와 누락된 물리 상태가 필요한 경우를 나눠 볼 수 있다. [RE3SIM, §IV](https://arxiv.org/html/2502.08645) · [기존 시스템 식별 비교](./safety_gaps.md#gap-sysid-2026)
+**공백과 후속 연구.** 실기 측정 예산이 작을 때 오차를 어느 순서로 보정해야 시뮬레이션에서 좋은 정책을 올바르게 고를 수 있는가? 비교 단위를 영상 유사도에서 **보지 않은 과제의 정책 순위와 실패 사건**으로 옮긴다. 외관·물성·지연 중 두 가지를 교차 개입하고, 지연만 보정하는 단순 기준과 domain randomization을 같은 정책·데이터에서 비교한다. 실기에서 순위 역전이 지속되면 파라미터 재조정으로 해결되는 경우와 누락된 물리 상태가 필요한 경우를 나눠 볼 수 있다. [RE3SIM, §IV](https://arxiv.org/html/2502.08645) · [기존 시스템 식별 비교](./05_safety_gaps.md#gap-sysid-2026)
 
 ### 4. 휴머노이드와 이동 조작
 
@@ -148,7 +148,7 @@ arXiv 최초 제출 2026-08-19~2026-11-19를 기준으로 제목·초록의 동�
 
 ### 5. 상태 추정, 지도와 관측 선택
 
-**공백과 후속 연구.** 위치 드리프트, 물체 가림, 오래된 점유 정보는 같은 평균 오차에서도 서로 다른 행동을 요구한다. 같은 지도·planner에서 업데이트 지연과 위치 오차를 각각 바꿔, 관측 시각·미관측 여부를 분리할 때 위험 구간의 감속이 달라지는지 확인한다. 고정 여유, unknown-space 회피, 지도 나이만 쓰는 단순 기준으로 충분하다면 추가 학습보다 진단 결과가 중심이다. 공개 로그는 후보 사건을 선정하는 데 쓰고, 다른 행동의 결과는 로봇이 반응할 수 있는 환경에서 평가한다. [관련 3D 지도 공백](./perception_gaps.md#gap-geometry-2026)
+**공백과 후속 연구.** 위치 드리프트, 물체 가림, 오래된 점유 정보는 같은 평균 오차에서도 서로 다른 행동을 요구한다. 같은 지도·planner에서 업데이트 지연과 위치 오차를 각각 바꿔, 관측 시각·미관측 여부를 분리할 때 위험 구간의 감속이 달라지는지 확인한다. 고정 여유, unknown-space 회피, 지도 나이만 쓰는 단순 기준으로 충분하다면 추가 학습보다 진단 결과가 중심이다. 공개 로그는 후보 사건을 선정하는 데 쓰고, 다른 행동의 결과는 로봇이 반응할 수 있는 환경에서 평가한다. [관련 3D 지도 공백](./07_perception_gaps.md#gap-geometry-2026)
 
 ### 6. 계획, 제어와 안전
 

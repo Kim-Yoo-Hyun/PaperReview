@@ -1,5 +1,5 @@
 # 부록 A · 템플릿 4 | CORE 30편 · NEXT 20편 | 2026-11-19
-# 매핑·검증 범위는 work/update/REGISTRY.md의 첫 배치 태그 매핑을 따른다.
+# 매핑·검증 범위는 첫 배치 태그 매핑(고정 커밋 6aa75b2의 work/update/REGISTRY.md#taxonomy-batches)을 따른다.
 - id: 2021-radford-clip
   registry_id: pr-0005
   title: Learning Transferable Visual Models From Natural Language Supervision

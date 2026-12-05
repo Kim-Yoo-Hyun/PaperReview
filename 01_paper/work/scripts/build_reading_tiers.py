@@ -19,8 +19,7 @@ except ModuleNotFoundError:
 ROOT = Path(__file__).resolve().parents[2]
 REGISTRY = ROOT / "PAPER.md"
 WORK_MANIFEST = ROOT / "work" / "sources" / "papers.json"
-RESEARCH = ROOT / "research"
-INDEX = RESEARCH / "READING_TIERS.csv"
+INDEX = ROOT / "READING_TIERS.csv"
 SYNTHESIS = ROOT / "synthesis"
 
 

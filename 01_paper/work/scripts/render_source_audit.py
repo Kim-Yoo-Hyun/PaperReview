@@ -12,7 +12,6 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "work/sources/batches/source_audit_2026_11.jsonl"
-REPORT = ROOT / "research/SOURCE_AUDIT.md"
 FIELDS = {
     "link": "링크", "title": "제목", "authors": "저자", "year": "연도",
     "venue": "발표처·게재", "summary": "요약·기여", "code": "코드",
@@ -646,7 +645,7 @@ def render(rows, meta):
                   f"{len(transcriptions)}편의 표준 노트 {len(notes)}개에서 {n_lines}줄의 글꼴 전용 문자 "
                   f"{n_glyphs}개를 인쇄된 수식·그림과 대조해 복원했다. 원장에는 대조한 PDF의 SHA-256, "
                   f"근거 쪽과 절, 교정 전 노트의 줄 번호를 기록했다. [논문별 근거]({ledger}) · "
-                  "[교정 내용](../work/update/REGISTRY.md#note-review)", ""]
+                  "[교정 내용](../work/REGISTRY.md#note-review)", ""]
     source_changes = [r for r in rows if r.get("summary_review", {}).get("source_identity_correction")]
     if source_changes:
         lines += ["### 원문과 판본 교정", "", "| 논문 | 게재본과 대조한 결과 |", "|---|---|"]
@@ -673,7 +672,7 @@ def render(rows, meta):
         lines += ["## 다축 태그와 공개 자료", "",
                   "코드·가중치·데이터의 배포 범위를 항목별로 집계했다. "
                   "기존 검색 태그 판정은 원문의 방법·평가와 대조한 논문에만 반영했다. "
-                  "[배치별 분류와 미확인 범위](../work/update/REGISTRY.md#taxonomy-batches)", "",
+                  "[배치별 분류와 미확인 범위](../work/REGISTRY.md#taxonomy-batches)", "",
                   "| 배치 | 공개 근거를 갱신한 논문 | 배포 파일 | 저자의 미공개·공개 예정 안내 | 배포 미확인으로 교정 | 기존 검색 태그 대조 |",
                   "|---|---:|---:|---:|---:|---:|"]
         for batch in sorted({review["batch"] for review in taxonomy_reviews}):
@@ -838,7 +837,8 @@ def render(rows, meta):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--write", action="store_true", help="write the dated Markdown report")
+    parser.add_argument("--markdown", action="store_true",
+                        help="print the full Markdown report; it is not kept as a file (removed 2026-12-05)")
     parser.add_argument("--paper", metavar="ID", help="display the current decisions and source evidence for one paper")
     parser.add_argument("--verify-corrections", action="store_true",
                         help="compare this audit's effective corrections with the current manifest and notes")
@@ -864,10 +864,9 @@ def main():
         print(f"Matched {summaries} source-checked summaries, {artifact_fields} initial artifact checks, "
               f"{rechecked_fields} rechecks and {taxonomy_fields} taxonomy artifact checks")
     text = render(rows, meta)
-    if args.write:
-        REPORT.write_text(text)
-    elif not REPORT.exists() or REPORT.read_text() != text:
-        raise SystemExit("Source audit Markdown is out of date. Run with --write.")
+    if args.markdown:
+        print(text)
+        return
     print(f"{len(rows)} paper records, {len(FIELDS)} checks per paper")
 
 

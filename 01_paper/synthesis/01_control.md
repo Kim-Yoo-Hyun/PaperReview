@@ -138,8 +138,8 @@ Kalman filtering → A* heuristic search → POMDP belief-state planning → Hyb
 
 ## Open Questions
 
-질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [계획과 제어 gap 신호](../research/control_gaps.md)에 있다.
+질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [계획과 제어 gap 신호](../research/gaps/01_control_gaps.md)에 있다.
 
-- [질문 표 (열린 질문 절 첫머리)](../research/control_gaps.md#질문-표-열린-질문-절-첫머리)
-- [GAP-PLAN — 반응하는 상대가 있는 환경에서 안전 보장은 언제 유지되는가?](../research/control_gaps.md#gap-plan--반응하는-상대가-있는-환경에서-안전-보장은-언제-유지되는가)
-- [GAP-HRI — 협업에서 질문·설명·행동 개입의 가치는 상대에 따라 어떻게 달라지는가?](../research/control_gaps.md#gap-hri--협업에서-질문설명행동-개입의-가치는-상대에-따라-어떻게-달라지는가)
+- [질문 표 (열린 질문 절 첫머리)](../research/gaps/01_control_gaps.md#질문-표-열린-질문-절-첫머리)
+- [GAP-PLAN — 반응하는 상대가 있는 환경에서 안전 보장은 언제 유지되는가?](../research/gaps/01_control_gaps.md#gap-plan--반응하는-상대가-있는-환경에서-안전-보장은-언제-유지되는가)
+- [GAP-HRI — 협업에서 질문·설명·행동 개입의 가치는 상대에 따라 어떻게 달라지는가?](../research/gaps/01_control_gaps.md#gap-hri--협업에서-질문설명행동-개입의-가치는-상대에-따라-어떻게-달라지는가)

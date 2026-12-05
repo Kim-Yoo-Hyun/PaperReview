@@ -1,8 +1,8 @@
 # VLA 경량화와 실행 비용 gap 신호
 
-짝 문서(분야 정리): [VLA_EFFICIENCY.md](../synthesis/VLA_EFFICIENCY.md)
+짝 문서(분야 정리): [04-2_vla_efficiency.md](../../synthesis/04-2_vla_efficiency.md)
 
-맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](./README.md#research-vs-synthesis) 4번에 있다.
+맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](../README.md#research-vs-synthesis) 4번에 있다.
 
 ## 신호
 
@@ -11,13 +11,13 @@
 
 ## 옮긴 절 목록
 
-2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
+2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
 
 | 절 | 옮겨 온 곳 |
 |---|---|
-| [한계와 후속 방향의 종합](#한계와-후속-방향의-종합) | VLA_EFFICIENCY.md |
+| [한계와 후속 방향의 종합](#한계와-후속-방향의-종합) | 04-2_vla_efficiency.md |
 
-## VLA 경량화와 실행 비용(VLA_EFFICIENCY.md)에서 옮긴 서술
+## VLA 경량화와 실행 비용(04-2_vla_efficiency.md)에서 옮긴 서술
 
 ### 한계와 후속 방향의 종합
 
@@ -35,7 +35,7 @@
 | 빠른 보정의 언어·분포 밖 일반화와 추가 정책의 부담 | [A²C² §7][E30], [Real-Time EXPO-FT §IV-B·VI][E32] | 보정 주기·관측 시각·보정 및 후보 선택 비용을 맞춘다. 별도 actor의 효과를 단일 VLA의 능력으로 옮기지 않는다. |
 | 사람 리셋·학습 연산·접촉 정보 확보 비용 | [EXPO-FT §6][E23], [FD-VLA §III·V][E24], [Real-Time EXPO-FT §VI][E32] | 온라인 데이터 시간 외에 리셋·성공 검출기 구축을 포함하고, 학습 때 필요한 센서와 배포 때 필요한 센서를 나눈다. |
 
-통합 VLA의 물리 행동 공간과 연결할 때에는 **무엇을 압축했는가**와 **무엇을 보존했는가**를 함께 적는 편이 유용하다. 예를 들어 QVLA의 행동 민감도는 힘·강성 출력을 포함하는 정책에도 검토할 수 있는 개념이지만, 이 논문이 그 출력을 실제 평가했다는 뜻은 아니다. FD-VLA의 배포 센서 절감도 실측 힘 피드백을 쓰는 정책과 관측 조건이 다르다. 이러한 적용 가능성과 이미 입증된 결과를 구분해 [행동 공간 비교](./vla_action_space_gaps.md#shared-limitations)에 연결한다.
+통합 VLA의 물리 행동 공간과 연결할 때에는 **무엇을 압축했는가**와 **무엇을 보존했는가**를 함께 적는 편이 유용하다. 예를 들어 QVLA의 행동 민감도는 힘·강성 출력을 포함하는 정책에도 검토할 수 있는 개념이지만, 이 논문이 그 출력을 실제 평가했다는 뜻은 아니다. FD-VLA의 배포 센서 절감도 실측 힘 피드백을 쓰는 정책과 관측 조건이 다르다. 이러한 적용 가능성과 이미 입증된 결과를 구분해 [행동 공간 비교](./04-1_vla_action_space_gaps.md#shared-limitations)에 연결한다.
 
 [E01]: https://arxiv.org/html/2506.01844v1
 [E02]: https://arxiv.org/html/2409.12514v5

@@ -29,10 +29,11 @@ L3 본격 연구   02_research/NN_rN/       P0 셋업 → P1 본 실험 → P2 r
 ├── 01_paper/                  [L1] 논문 근거와 연구 공백
 │   ├── CLAUDE.md              레지스트리·문헌 규칙
 │   ├── PAPER.md               분야별 전체 논문 목록
+│   ├── READING_TIERS.csv      전체 읽기 등급(생성물)
 │   ├── 1960-2010/ … 2026/     논문 폴더: 연도/행사/논문/ 아래 표준 노트 다섯 개
-│   ├── synthesis/             분야가 어디까지 왔는가: 7개 분야 비교, 주제별 계보·동향
-│   ├── research/              아직 안 된 것과 그 원인: gap 신호, 목표 트리, 블라인드 스팟
-│   └── work/                  원장(sources/), 생성·감사 도구(scripts/), 변경 기록(update/)
+│   ├── synthesis/             분야가 어디까지 왔는가: 7개 분야 비교(01–07), VLA 하위 조사(04-1–04-3), 동향(99)
+│   ├── research/              아직 안 된 것과 그 원인: gap 신호(gaps/), 목표 트리, 블라인드 스팟
+│   └── work/                  원장(sources/), 생성·감사 도구(scripts/), 변경 기록(REGISTRY.md)
 └── 02_research/               [L2·L3] 토픽과 본격 연구
     ├── CLAUDE.md              토픽·연구 규칙과 실험 실행 환경(Docker, run_meta.json)
     ├── README.md              토픽·연구 목록 (ID·상태·링크)
@@ -50,11 +51,11 @@ L3 본격 연구   02_research/NN_rN/       P0 셋업 → P1 본 실험 → P2 r
 |---|---|
 | 연구를 이어서 하기 | [다음 작업](./02_research/TODO.md) → [토픽·연구 목록](./02_research/README.md) |
 | 분야가 어디까지 왔는지 보기 | [분야별 비교와 주제별 조사](./01_paper/synthesis/README.md) |
-| 논문 찾기·읽기 우선순위 | [분야별 목록](./01_paper/PAPER.md) · [읽기 등급](./01_paper/research/READING_TIERS.csv) · [검색 지도](./01_paper/research/SEARCH_MAP.md) |
+| 논문 찾기·읽기 우선순위 | [분야별 목록](./01_paper/PAPER.md) · [읽기 등급](./01_paper/READING_TIERS.csv) · [검색 지도](./01_paper/research/search_map.md) |
 | 연구 공백 찾기 | [L1 안내](./01_paper/research/README.md) → `/goal-tree init` → `/blindspot <노드ID>` |
 | 토픽 세우기·본격 연구 | [토픽·연구 규칙](./02_research/CLAUDE.md) · [연구 설계](./02_research/RESEARCH_GUIDE.md) |
 | 결과의 근거 확인 | 연구 README의 주장–근거 표 → 그 연구의 `02_reproducibility/README.md` |
-| 원문 확인 범위·등록 기준 | [원문 감사](./01_paper/research/SOURCE_AUDIT.md) · [레지스트리 변경](./01_paper/work/update/REGISTRY.md) |
+| 원문 확인 범위·등록 기준 | 논문별 근거 `python3 01_paper/work/scripts/render_source_audit.py --paper pr-XXXX` · [01_paper 변경 기록](./01_paper/work/REGISTRY.md) |
 
 ## 재현
 

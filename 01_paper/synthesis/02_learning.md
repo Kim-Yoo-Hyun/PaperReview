@@ -265,17 +265,17 @@ TD → Q-Learning → REINFORCE/Policy-Gradient Theorem → PILCO/TRPO/PPO/SAC/M
 
 ## Open Questions
 
-질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [로봇 학습과 데이터 gap 신호](../research/learning_gaps.md)에 있다.
+질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [로봇 학습과 데이터 gap 신호](../research/gaps/02_learning_gaps.md)에 있다.
 
-- [작업 중 변하는 접촉 관계와 VLA의 RL 탐색 — 2026-11-17](../research/learning_gaps.md#작업-중-변하는-접촉-관계와-vla의-rl-탐색--2026-11-17)
-- [기반 원전으로 최신 VLA RL의 기여를 구분하기](../research/learning_gaps.md#기반-원전으로-최신-vla-rl의-기여를-구분하기)
-- [RL 적응과 기존 행동 보존 — 2026-11-12 등록 연결](../research/learning_gaps.md#rl-적응과-기존-행동-보존--2026-11-12-등록-연결)
-- [학습 예산 배분](../research/learning_gaps.md#학습-예산-배분)
-- [Reward·critic·탐색의 기여 분리 — 2026-11-08](../research/learning_gaps.md#rewardcritic탐색의-기여-분리--2026-11-08)
-- [2026 공식 보완: 데이터 구성과 배포 경험의 개입 위치](../research/learning_gaps.md#2026-공식-보완-데이터-구성과-배포-경험의-개입-위치)
-- [GAP-CAUSAL — 편향된 offline data에서 무엇을 알 수 있고, 어떤 추가 정보가 필요한가?](../research/learning_gaps.md#gap-causal--편향된-offline-data에서-무엇을-알-수-있고-어떤-추가-정보가-필요한가)
-- [GAP-DATA-TRANSFER — 좋은 학습 데이터의 선택 기준은 모델과 작업이 바뀌어도 유지되는가?](../research/learning_gaps.md#gap-data-transfer--좋은-학습-데이터의-선택-기준은-모델과-작업이-바뀌어도-유지되는가)
-- [인간·휴머노이드 자료의 역할 구분 — 2026-11-16에서 남은 질문](../research/learning_gaps.md#인간휴머노이드-자료의-역할-구분--2026-11-16에서-남은-질문)
+- [작업 중 변하는 접촉 관계와 VLA의 RL 탐색 — 2026-11-17](../research/gaps/02_learning_gaps.md#작업-중-변하는-접촉-관계와-vla의-rl-탐색--2026-11-17)
+- [기반 원전으로 최신 VLA RL의 기여를 구분하기](../research/gaps/02_learning_gaps.md#기반-원전으로-최신-vla-rl의-기여를-구분하기)
+- [RL 적응과 기존 행동 보존 — 2026-11-12 등록 연결](../research/gaps/02_learning_gaps.md#rl-적응과-기존-행동-보존--2026-11-12-등록-연결)
+- [학습 예산 배분](../research/gaps/02_learning_gaps.md#학습-예산-배분)
+- [Reward·critic·탐색의 기여 분리 — 2026-11-08](../research/gaps/02_learning_gaps.md#rewardcritic탐색의-기여-분리--2026-11-08)
+- [2026 공식 보완: 데이터 구성과 배포 경험의 개입 위치](../research/gaps/02_learning_gaps.md#2026-공식-보완-데이터-구성과-배포-경험의-개입-위치)
+- [GAP-CAUSAL — 편향된 offline data에서 무엇을 알 수 있고, 어떤 추가 정보가 필요한가?](../research/gaps/02_learning_gaps.md#gap-causal--편향된-offline-data에서-무엇을-알-수-있고-어떤-추가-정보가-필요한가)
+- [GAP-DATA-TRANSFER — 좋은 학습 데이터의 선택 기준은 모델과 작업이 바뀌어도 유지되는가?](../research/gaps/02_learning_gaps.md#gap-data-transfer--좋은-학습-데이터의-선택-기준은-모델과-작업이-바뀌어도-유지되는가)
+- [인간·휴머노이드 자료의 역할 구분 — 2026-11-16에서 남은 질문](../research/gaps/02_learning_gaps.md#인간휴머노이드-자료의-역할-구분--2026-11-16에서-남은-질문)
 
 ## 인간·휴머노이드 자료의 역할 구분 — 2026-11-16
 

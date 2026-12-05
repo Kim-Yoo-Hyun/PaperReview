@@ -160,8 +160,8 @@ Robo-ABC는 contact correspondence를 실제 manipulation에 연결하는 참조
 
 ## Open Questions
 
-질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [3D 인식 gap 신호](../research/perception_gaps.md)에 있다.
+질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [3D 인식 gap 신호](../research/gaps/07_perception_gaps.md)에 있다.
 
-- [물체 pose 모호성과 작업에 필요한 geometry — 2026-11-17](../research/perception_gaps.md#물체-pose-모호성과-작업에-필요한-geometry--2026-11-17)
-- [미지의 손목 카메라 장착 변화와 행동 기반 적응 — 2026-11-17](../research/perception_gaps.md#미지의-손목-카메라-장착-변화와-행동-기반-적응--2026-11-17)
-- [GAP-GEOMETRY — 지도 안에서 안전한 경로가 실제 공간에서도 안전하려면 무엇이 필요한가?](../research/perception_gaps.md#gap-geometry--지도-안에서-안전한-경로가-실제-공간에서도-안전하려면-무엇이-필요한가)
+- [물체 pose 모호성과 작업에 필요한 geometry — 2026-11-17](../research/gaps/07_perception_gaps.md#물체-pose-모호성과-작업에-필요한-geometry--2026-11-17)
+- [미지의 손목 카메라 장착 변화와 행동 기반 적응 — 2026-11-17](../research/gaps/07_perception_gaps.md#미지의-손목-카메라-장착-변화와-행동-기반-적응--2026-11-17)
+- [GAP-GEOMETRY — 지도 안에서 안전한 경로가 실제 공간에서도 안전하려면 무엇이 필요한가?](../research/gaps/07_perception_gaps.md#gap-geometry--지도-안에서-안전한-경로가-실제-공간에서도-안전하려면-무엇이-필요한가)

@@ -40,70 +40,70 @@ CoRL 2026은 공식 목록에서 제목과 OpenReview ID를 확인했다. 초록
 
 ## 열린 질문
 
-한계·후속 과제·공백 서술은 [로보틱스 분야 전반(2024~2026 동향 조사) gap 신호](../research/robotics_trends_gaps.md)로 옮겼다.
+한계·후속 과제·공백 서술은 [로보틱스 분야 전반(2024~2026 동향 조사) gap 신호](../research/gaps/99_robotics_trends_gaps.md)로 옮겼다.
 
-- [검증 원장에서 찾은 연구 공백](../research/robotics_trends_gaps.md#검증-원장에서-찾은-연구-공백)
-- [실물 장비를 기준으로 다시 찾은 연구 공백](../research/robotics_trends_gaps.md#실물-장비를-기준으로-다시-찾은-연구-공백)
+- [검증 원장에서 찾은 연구 공백](../research/gaps/99_robotics_trends_gaps.md#검증-원장에서-찾은-연구-공백)
+- [실물 장비를 기준으로 다시 찾은 연구 공백](../research/gaps/99_robotics_trends_gaps.md#실물-장비를-기준으로-다시-찾은-연구-공백)
 
 ## 1. 접촉 조작과 촉각
 
 **흐름.** 손의 자유도가 늘면서 좋은 파지 자세를 생성하는 연구와 파지 이후 접촉을 유지하는 연구가 나뉜다. GraspQP는 힘 폐쇄를 최적화하고, Dexonomy와 DexEvolve는 서로 다른 파지 유형과 초기 자세를 확보하려 한다. CGP는 미래 촉각·로봇 상태를 순응 제어 목표에 연결한다. FARM은 자세·폭·힘을 함께 출력한다. Minimalist Compliance Control은 전류·전압으로 외력을 추정하는 비교 기준을 제시한다. [GraspQP, CoRL 2025](https://proceedings.mlr.press/v305/zurbrugg25a.html) · [Dexonomy, RSS 2025](https://roboticsproceedings.org/rss21/p105.html) · [DexEvolve, RSS 2026](https://roboticsproceedings.org/rss22/p059.html) · [CGP, RSS 2026](https://roboticsproceedings.org/rss22/p005.html) · [FARM, ICRA 2026](https://ieeexplore.ieee.org/abstract/document/11695850) · [Minimalist Compliance Control, RSS 2026](https://roboticsproceedings.org/rss22/p123.html)
 
-**공백과 후속 연구.** [gap 신호](../research/robotics_trends_gaps.md#1-접촉-조작과-촉각)
+**공백과 후속 연구.** [gap 신호](../research/gaps/99_robotics_trends_gaps.md#1-접촉-조작과-촉각)
 
 ## 2. 시연 수집과 실세계 학습
 
 **흐름.** UMI와 DexUMI는 사람의 움직임을 로봇이 학습할 수 있는 형식으로 기록하며, EgoVerse와 BiDemoSyn은 각각 여러 기관의 수집과 적은 초기 시연에서 파생 시연을 만드는 비용을 다룬다. HIL-SERL과 Sirius는 배포·훈련 중 사람의 개입을 학습 자료로 활용한다. 자율 수집을 더 많이 돌리는 접근이 같은 노력의 추가 사람 시연보다 항상 유리하지 않다는 CoRL 초기 비교도 있다. [UMI, RSS 2024](https://roboticsproceedings.org/rss20/p045.html) · [DexUMI, CoRL 2025](https://proceedings.mlr.press/v305/xu25b.html) · [EgoVerse, RSS 2026](https://roboticsproceedings.org/rss22/p092.html) · [BiDemoSyn, RSS 2026](https://roboticsproceedings.org/rss22/p001.html) · [HIL-SERL, Science Robotics 2025](https://doi.org/10.1126/scirobotics.ads5033) · [Sirius, IJRR](https://doi.org/10.1177/02783649241273901) · [Autonomous Robot Data Collection, CoRL 2024](https://proceedings.mlr.press/v270/mirchandani25a.html)
 
-**공백과 후속 연구.** [gap 신호](../research/robotics_trends_gaps.md#2-시연-수집과-실세계-학습)
+**공백과 후속 연구.** [gap 신호](../research/gaps/99_robotics_trends_gaps.md#2-시연-수집과-실세계-학습)
 
 ## 3. 시뮬레이션, 시스템 식별과 실기 전이
 
 **흐름.** 시뮬레이션의 사실성에는 외관, 접촉, 구동계, 제어 지연이 포함된다. RE3SIM은 장면 재구성과 물리 시뮬레이션을 결합한다. ASAP은 구동 동역학 차이를 보완하고, SPI-Active는 어떤 실기 동작을 수행해야 파라미터가 잘 식별되는지 다룬다. Tune to Learn은 위치 제어 gain의 선호 조건이 학습 및 전이 방식에 따라 달라짐을 보여준다. SPiDR는 시뮬레이션 파라미터 불확실성을 안전 제약에 반영한다. [RE3SIM, ICRA 2026](https://ieeexplore.ieee.org/abstract/document/11695858) · [ASAP, RSS 2025](https://roboticsproceedings.org/rss21/p066.html) · [SPI-Active, CoRL 2025](https://proceedings.mlr.press/v305/sobanbabu25a.html) · [Tune to Learn, RSS 2026](https://roboticsproceedings.org/rss22/p139.html) · [SPiDR, NeurIPS 2025](https://proceedings.neurips.cc/paper_files/paper/2025/hash/82eb7f4f7377fc5dc81ca85fc90fa735-Abstract-Conference.html)
 
-**공백과 후속 연구.** [gap 신호](../research/robotics_trends_gaps.md#3-시뮬레이션-시스템-식별과-실기-전이)
+**공백과 후속 연구.** [gap 신호](../research/gaps/99_robotics_trends_gaps.md#3-시뮬레이션-시스템-식별과-실기-전이)
 
 ## 4. 휴머노이드와 이동 조작
 
 **흐름.** WoCoCo의 순차 접촉, HugWBC의 전신 명령, X-Loco의 이동·넘어짐 회복 통합이 이어진다. FALCON은 외력과 토크 제한을 고려하고, FT-WBC는 특정 구동기 고장을 포함한 전신 제어를 비교했다. PADP와 같이 학습된 이동 행동을 접촉 제약을 만족하는 전신 동역학 변수로 바꿔 기존 제어와 연결하는 흐름도 있다. [WoCoCo, CoRL 2024 행사](https://proceedings.mlr.press/v270/zhang25a.html) · [HugWBC, RSS 2025](https://roboticsproceedings.org/rss21/p067.html) · [X-Loco, RSS 2026](https://roboticsproceedings.org/rss22/p022.html) · [FALCON, L4DC 2026](https://proceedings.mlr.press/v331/zhang26a.html) · [FT-WBC, CoRL 2026](https://openreview.net/forum?id=mjvsJNQuFV) · [PADP, RA-L 2026](https://ieeexplore.ieee.org/abstract/document/11692614/) · [HWC-Loco, ICLR 2026](https://iclr.cc/virtual/2026/poster/10011640)
 
-**공백과 후속 연구.** [gap 신호](../research/robotics_trends_gaps.md#4-휴머노이드와-이동-조작)
+**공백과 후속 연구.** [gap 신호](../research/gaps/99_robotics_trends_gaps.md#4-휴머노이드와-이동-조작)
 
 ## 5. 상태 추정, 지도와 관측 선택
 
 **흐름.** MASt3R-SLAM이 3D prior를 dense SLAM에 사용했고 DROID-SLAM in the Wild는 불확실성으로 동적 장면을 다룬다. Dr-BA는 레이더 측정에서 직접 최적화하고, 2Fast-2Lamaa는 연속 거리장으로 대규모 LiDAR 기록을 평가한다. Boreas-RT는 더 어려운 실제 경로에서 기존 위치 추정 성능이 저하되는 사례를 제공한다. 위치 추정 정확도와 안전 행동을 직접 연결하는 지도 연구도 이미 있다. [MASt3R-SLAM, CVPR 2025](https://openaccess.thecvf.com/content/CVPR2025/html/Murai_MASt3R-SLAM_Real-Time_Dense_SLAM_with_3D_Reconstruction_Priors_CVPR_2025_paper.html) · [DROID-SLAM in the Wild, CVPR 2026](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DROID-SLAM_in_the_Wild_CVPR_2026_paper.html) · [Dr-BA, RSS 2026](https://roboticsproceedings.org/rss22/p046.html) · [2Fast-2Lamaa, IJRR](https://doi.org/10.1177/02783649261451003) · [Certifiably-Correct Mapping, RSS 2025](https://roboticsproceedings.org/rss21/p007.html)
 
-**공백과 후속 연구.** [gap 신호](../research/robotics_trends_gaps.md#5-상태-추정-지도와-관측-선택)
+**공백과 후속 연구.** [gap 신호](../research/gaps/99_robotics_trends_gaps.md#5-상태-추정-지도와-관측-선택)
 
 ## 6. 계획, 제어와 안전
 
 **흐름.** Neural CBF와 MPC를 연결해 짧은 예측 지평 너머의 안전을 다루는 연구, 분포 변화와 반응형 환경을 포함하는 conformal 계획, 사건 기반 재계획이 있다. CERT-Replan은 위험을 신호로 재계획 시점을 정하고 실기에서 계산 가능성을 확인했다. 원문의 보장 범위는 평가한 유한 지평이며, 시뮬레이션의 장애물은 서로를 피하지만 로봇 행동에는 반응하지 않는다. 다른 L4DC 연구는 이미 반응형 환경을 직접 대상으로 삼는다. [Safe Beyond the Horizon, RSS 2025](https://roboticsproceedings.org/rss21/p112.html) · [Crowd Navigation, CoRL 2025](https://proceedings.mlr.press/v305/yao25a.html) · [Interactive Safe Planning, L4DC 2026](https://proceedings.mlr.press/v331/mirzaeedodangeh26a.html) · [CERT-Replan, §6·부록 G](https://arxiv.org/html/2610.09302)
 
-**공백과 후속 연구.** [gap 신호](../research/robotics_trends_gaps.md#6-계획-제어와-안전)
+**공백과 후속 연구.** [gap 신호](../research/gaps/99_robotics_trends_gaps.md#6-계획-제어와-안전)
 
 ## 7. 지상 현장 로봇
 
 **흐름.** 지형의 표면 모양을 추정하는 것에서 마찰·통과 비용·차량 동역학을 계획 입력으로 쓰는 방향이 보인다. TravSUITE와 AnyNav는 이 연결을 각각 지도와 마찰 학습으로 다뤘다. 현장 응용에서는 건설 현장 지게차 ADAPT, 서로 다른 유압 장비에서 비교한 굴착기 제어처럼 실제 작업 조건을 포함하는 경우가 있다. 오프로드 동역학 연구는 어려운 장면을 따로 발굴했으며 지도를 조회하는 계산 비용도 보고했다. [TravSUITE, RSS 2026](https://roboticsproceedings.org/rss22/p070.html) · [AnyNav, IJRR](https://doi.org/10.1177/02783649261496456) · [ADAPT, Journal of Field Robotics](https://doi.org/10.1002/rob.70321) · [Off-road Dynamics, CoRL 2026 §5–6](https://arxiv.org/html/2610.22900) · [T-CBF, IROS 2025](https://ieeexplore.ieee.org/abstract/document/11247669)
 
-**공백과 후속 연구.** [gap 신호](../research/robotics_trends_gaps.md#7-지상-현장-로봇)
+**공백과 후속 연구.** [gap 신호](../research/gaps/99_robotics_trends_gaps.md#7-지상-현장-로봇)
 
 ## 8. 다중 로봇과 통신 제약
 
 **흐름.** 비동기 조립 APEX-MR, 달 표면·용암 동굴을 모사한 이종 로봇 협업, 제한된 네트워크에서의 Commerge가 각각 작업 순서, 플랫폼 역할, 지도 전송을 다룬다. Science Robotics의 swarm 연구에는 작은 구조화 정책이 연속 행동 기준보다 실기 전이에서 유리한 비교도 있다. 복잡한 다중 로봇 정책이 필요하다는 가설을 세울 때 간단한 분산 규칙이 중요한 대안이다. [APEX-MR, RSS 2025](https://roboticsproceedings.org/rss21/p098.html) · [Planetary Skylight and Lava Cave, Science Robotics 2025](https://doi.org/10.1126/scirobotics.adj9699) · [Commerge, IJRR](https://doi.org/10.1177/02783649261464202) · [Structural Bias for Robot Swarms, Science Robotics 2026](https://doi.org/10.1126/scirobotics.adw4624) · [Fault-Tolerant Multimodal Localization, T-RO 2026](https://ieeexplore.ieee.org/abstract/document/11551518)
 
-**공백과 후속 연구.** [gap 신호](../research/robotics_trends_gaps.md#8-다중-로봇과-통신-제약)
+**공백과 후속 연구.** [gap 신호](../research/gaps/99_robotics_trends_gaps.md#8-다중-로봇과-통신-제약)
 
 ## 9. 변형체 조작
 
 **흐름.** AdaptiGraph는 몇 번의 상호작용으로 물성을 적응시키고 JIGGLE은 고정 경계의 능동 추정을 다룬다. PGND와 생성 동역학 기반 MPC는 부분 관측을 다룬다. 단순 줄 모형 기반 작업 오차 보정도 실기에서 성립한다. CORD-SLS는 줄과 천에서 강건 MPC와 불확실성 보정을 결합한다. 모델이 정교해질수록 적은 시도나 낮은 손상으로 이어지는지 같은 작업에서 비교할 필요가 있다. [AdaptiGraph, RSS 2024](https://arxiv.org/html/2407.07889) · [JIGGLE, RSS 2024](https://roboticsproceedings.org/rss20/p007.html) · [PGND, RSS 2025](https://roboticsproceedings.org/rss21/p036.html) · [Task-Level ILC, RSS 2026](https://roboticsproceedings.org/rss22/p126.html) · [CORD-SLS, CoRL 2026](https://arxiv.org/html/2606.14188)
 
-**공백과 후속 연구.** [gap 신호](../research/robotics_trends_gaps.md#9-변형체-조작)
+**공백과 후속 연구.** [gap 신호](../research/gaps/99_robotics_trends_gaps.md#9-변형체-조작)
 
 ## 10. 하드웨어, 소프트 로봇과 공동 설계
 
 **흐름.** 파라미터화한 손 설계, 능동 손바닥, 기저부 힘을 이용한 연속체 상태 추정은 센싱·구동을 기구 구조에서 바꾸는 예다. 부서지기 쉬운 식품에서는 말단 장치와 제어를 함께 최적화했고, motion-conditioned co-design은 제한된 시제품 실험까지 했다. 부품을 추가해 얻는 안정성·정확도와 제어 복잡도·제작 비용을 함께 측정해야 비교가 가능하다. [Open Parametric Hand Design, Science Robotics 2025](https://doi.org/10.1126/scirobotics.ads6437) · [Active Palm, Science Robotics 2026](https://doi.org/10.1126/scirobotics.aei2046) · [Continuum State Estimation, IJRR](https://doi.org/10.1177/02783649261483674) · [Latent Diffeomorphic Co-Design, RSS 2026](https://roboticsproceedings.org/rss22/p195.html) · [Transformer Transformer, CoRL 2026](https://arxiv.org/html/2607.25798)
 
-**공백과 후속 연구.** [gap 신호](../research/robotics_trends_gaps.md#10-하드웨어-소프트-로봇과-공동-설계)
+**공백과 후속 연구.** [gap 신호](../research/gaps/99_robotics_trends_gaps.md#10-하드웨어-소프트-로봇과-공동-설계)
 
 ## 11. 사람과 로봇의 협업, 보조와 의료
 
@@ -111,13 +111,13 @@ CoRL 2026은 공식 목록에서 제목과 OpenReview ID를 확인했다. 초록
 
 ACM THRI에서도 보조 급식 연구의 신뢰도·수용성 증가와 행성 탐사 협업 연구의 신뢰도 조건 차이 미검출이 함께 나타난다. 과제별 사용성과 실제 작업 안전, 자기보고 신뢰도를 분리할 이유다. [Assistive Feeding, ACM THRI 2025](https://doi.org/10.1145/3758103) · [Planetary Exploration Teaming, ACM THRI 2026](https://doi.org/10.1145/3822499)
 
-**공백과 후속 연구.** [gap 신호](../research/robotics_trends_gaps.md#11-사람과-로봇의-협업-보조와-의료)
+**공백과 후속 연구.** [gap 신호](../research/gaps/99_robotics_trends_gaps.md#11-사람과-로봇의-협업-보조와-의료)
 
 ## 12. 공중·수중 및 특수 플랫폼
 
 **흐름.** 작은 비행체의 실시간 LiDAR 계획, 공중 플랫폼과 로봇 팔의 결합을 조사하는 AM-Bench, 수상 환경의 예측 계획, 수중 다중 SLAM이 대표적이다. 특수 플랫폼에서는 같은 팔이라도 기체와 하중 사이의 동역학, 센서의 거리·시야, 통신이 바뀐다. AM-Bench는 단일 멀티로터의 강체 팔이 중심이며 협업 운반이나 연성 기구는 별도 문제로 남긴다. [Safety-Assured MAV Navigation, Science Robotics 2025](https://doi.org/10.1126/scirobotics.ado6187) · [AM-Bench, CoRL 2026 §4.4·6](https://arxiv.org/html/2609.00641) · [Predictive USV Navigation, Journal of Field Robotics](https://doi.org/10.1002/rob.22612) · [Cooperative UAV Field Evaluation, Journal of Field Robotics 2026](https://onlinelibrary.wiley.com/doi/10.1002/rob.70248) · [Electro-SLAM, IJRR](https://doi.org/10.1177/02783649251414426)
 
-**공백과 후속 연구.** [gap 신호](../research/robotics_trends_gaps.md#12-공중수중-및-특수-플랫폼)
+**공백과 후속 연구.** [gap 신호](../research/gaps/99_robotics_trends_gaps.md#12-공중수중-및-특수-플랫폼)
 
 ## 본문에서 확인한 비교 경계
 

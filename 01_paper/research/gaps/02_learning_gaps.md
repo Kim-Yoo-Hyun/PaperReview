@@ -1,8 +1,8 @@
 # 로봇 학습과 데이터 gap 신호
 
-짝 문서(분야 정리): [02_learning.md](../synthesis/02_learning.md)
+짝 문서(분야 정리): [02_learning.md](../../synthesis/02_learning.md)
 
-맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](./README.md#research-vs-synthesis) 4번에 있다.
+맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](../README.md#research-vs-synthesis) 4번에 있다.
 
 ## 신호
 
@@ -11,7 +11,7 @@
 
 ## 옮긴 절 목록
 
-2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
+2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
 
 | 절 | 옮겨 온 곳 |
 |---|---|
@@ -30,16 +30,16 @@
 <a id="relation-exploration-2026"></a>
 ### 작업 중 변하는 접촉 관계와 VLA의 RL 탐색 — 2026-11-17
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#learning--작업-중-변하는-접촉-관계와-vla의-rl-탐색--2026-11-17)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#learning--작업-중-변하는-접촉-관계와-vla의-rl-탐색--2026-11-17)로 옮겼다.
 
-[StructRL](https://arxiv.org/html/2608.15139v1)의 학습 scale·시간 상관, [Lattice](https://proceedings.neurips.cc/paper_files/paper/2023/hash/b0ca717599b7ba84d5e4f4c8b1ef6657-Abstract-Conference.html)의 state-dependent full covariance, [RL-SCT](https://link.springer.com/article/10.1007/s10514-024-10164-6)의 phase별 제약 전환은 기존 기여다. 남길 질문은 같은 VLA feature로 양팔 상대 운동의 결합 weight를 학습할 필요가 generic covariance·수작업 phase rule 이후에도 남는가다. [내용·likelihood·비교 설계](../../02_research/00_topics/RESULTS.md#donor-retreat) / [source·명령/측정 상태·재개 조건](../../02_research/00_topics/RESULTS.md#donor-retreat).
+[StructRL](https://arxiv.org/html/2608.15139v1)의 학습 scale·시간 상관, [Lattice](https://proceedings.neurips.cc/paper_files/paper/2023/hash/b0ca717599b7ba84d5e4f4c8b1ef6657-Abstract-Conference.html)의 state-dependent full covariance, [RL-SCT](https://link.springer.com/article/10.1007/s10514-024-10164-6)의 phase별 제약 전환은 기존 기여다. 남길 질문은 같은 VLA feature로 양팔 상대 운동의 결합 weight를 학습할 필요가 generic covariance·수작업 phase rule 이후에도 남는가다. [내용·likelihood·비교 설계](../../../02_research/00_topics/RESULTS.md#donor-retreat) / [source·명령/측정 상태·재개 조건](../../../02_research/00_topics/RESULTS.md#donor-retreat).
 
-**2026-11-18 등록 연결 / CURATION-HYPOTHESIS.** [Colored Noise PPO](../2024/AAAI/2024_AAAI_Colored-Noise-in-PPO-Improved-Exploration-and-Performance/01_overview.md)의 시간 상관, [StructRL](../2026/arXiv/2026_arXiv_StructRL-Structured-Action-Space-Exploration-for-Flow-Base/01_overview.md)의 action-space 구조, [SOE](../2026/ICRA/2026_ICRA_SOE-Sample-Efficient-Robot-Policy-Self-Improvement-via-On/01_overview.md)의 on-manifold 탐색을 관계 조건 actor의 대안으로 등록했다. [AAWR](../2025/NeurIPS/2025_NeurIPS_Real-World-Reinforcement-Learning-of-Active-Perception-Beh/01_overview.md)의 privileged critic 기반 능동 관측과는 훈련 정보·보상·행동 공간을 맞춰야 비교할 수 있다. 외부 탐색 모듈의 성과를 단일 VLA 가중치 공동 갱신의 근거로 사용하지 않는다. Publication 미확인 preprint와 공식 논문을 구별한 [REG-R17](../work/update/REGISTRY.md#reg-r18)을 참조한다.
+**2026-11-18 등록 연결 / CURATION-HYPOTHESIS.** [Colored Noise PPO](../../2024/AAAI/2024_AAAI_Colored-Noise-in-PPO-Improved-Exploration-and-Performance/01_overview.md)의 시간 상관, [StructRL](../../2026/arXiv/2026_arXiv_StructRL-Structured-Action-Space-Exploration-for-Flow-Base/01_overview.md)의 action-space 구조, [SOE](../../2026/ICRA/2026_ICRA_SOE-Sample-Efficient-Robot-Policy-Self-Improvement-via-On/01_overview.md)의 on-manifold 탐색을 관계 조건 actor의 대안으로 등록했다. [AAWR](../../2025/NeurIPS/2025_NeurIPS_Real-World-Reinforcement-Learning-of-Active-Perception-Beh/01_overview.md)의 privileged critic 기반 능동 관측과는 훈련 정보·보상·행동 공간을 맞춰야 비교할 수 있다. 외부 탐색 모듈의 성과를 단일 VLA 가중치 공동 갱신의 근거로 사용하지 않는다. Publication 미확인 preprint와 공식 논문을 구별한 [REG-R17](../../work/REGISTRY.md#reg-r18)을 참조한다.
 
 <a id="foundation-frontier-2026"></a>
 ### 기반 원전으로 최신 VLA RL의 기여를 구분하기
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#learning--기반-원전으로-최신-vla-rl의-기여를-구분하기)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#learning--기반-원전으로-최신-vla-rl의-기여를-구분하기)로 옮겼다.
 
 **2026-11-12 / CURATION-HYPOTHESIS.** [REG-R15 등록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/FOUNDATION_FRONTIER_SUPPLEMENT_2026-11-12.md)의 초록·공식 출처에 기반한 비교 질문이다. 화살표는 개념 연결이며 직접 인용 관계나 실험 결과를 뜻하지 않는다.
 
@@ -58,15 +58,15 @@
 
 ### RL 적응과 기존 행동 보존 — 2026-11-12 등록 연결
 
-[RL’s Razor](../2026/ICLR/2026_ICLR_RL-s-Razor-Why-Online-Reinforcement-Learning-Forgets-Less/01_overview.md)는 신규 과제 성능을 맞췄을 때 RL의 보존 이점과 정책 분포 변화의 관계를 보고한다. 따라서 RL이 망각을 일으킨다고 전제하지 않는다. 기존 과제의 초기 능력·학습률·KL·replay·같은 적응 비용을 확인한 뒤, 학습 관측에서의 작은 변화가 다른 유효 목표의 실제 행동도 설명하는지 묻는다. 이것은 초록 기반 비교 질문이며 일반적인 보존 법칙이나 새 기여의 입증이 아니다.
+[RL’s Razor](../../2026/ICLR/2026_ICLR_RL-s-Razor-Why-Online-Reinforcement-Learning-Forgets-Less/01_overview.md)는 신규 과제 성능을 맞췄을 때 RL의 보존 이점과 정책 분포 변화의 관계를 보고한다. 따라서 RL이 망각을 일으킨다고 전제하지 않는다. 기존 과제의 초기 능력·학습률·KL·replay·같은 적응 비용을 확인한 뒤, 학습 관측에서의 작은 변화가 다른 유효 목표의 실제 행동도 설명하는지 묻는다. 이것은 초록 기반 비교 질문이며 일반적인 보존 법칙이나 새 기여의 입증이 아니다.
 
-VLA에서의 구체적인 지시쌍·추정 대상과 단순 대안은 [지시별 행동 보존](./vla_gaps.md#gap-instruction-retention-2026), 실행 조건은 해당 주제의 재현 문서가 소유한다.
+VLA에서의 구체적인 지시쌍·추정 대상과 단순 대안은 [지시별 행동 보존](./04_vla_gaps.md#gap-instruction-retention-2026), 실행 조건은 해당 주제의 재현 문서가 소유한다.
 
 <a id="gap-allocation-2026"></a>
 
 ### 학습 예산 배분
 
-Episode 수, GPU 시간, 환경 상호작용 비용을 따로 보고한다. [검토 결과](../../02_research/00_topics/RESULTS.md#task_allocation)
+Episode 수, GPU 시간, 환경 상호작용 비용을 따로 보고한다. [검토 결과](../../../02_research/00_topics/RESULTS.md#task_allocation)
 
 ### Reward·critic·탐색의 기여 분리 — 2026-11-08
 
@@ -76,11 +76,11 @@ Episode 수, GPU 시간, 환경 상호작용 비용을 따로 보고한다. [검
 
 ### 2026 공식 보완: 데이터 구성과 배포 경험의 개입 위치
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#learning--2026-공식-보완-데이터-구성과-배포-경험의-개입-위치)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#learning--2026-공식-보완-데이터-구성과-배포-경험의-개입-위치)로 옮겼다.
 
-[A Systematic Study of Data Modalities and Strategies for Co-training Large Behavior Models for Robot Manipulation](../2026/RSS/2026_RSS_A-Systematic-Study-of-Data-Modalities-and-Strategies-for-C/01_overview.md)와 [Emergence of Human to Robot Transfer in Vision-Language-Action Models](../2026/RSS/2026_RSS_Emergence-of-Human-to-Robot-Transfer-in-Vision-Language-Ac/01_overview.md)는 이종 자료의 학습 단계·다양성 조건을, [Dejavu](../2026/CVPR/2026_CVPR_Dejavu-Towards-Experience-Feedback-Learning-for-Embodied-I/01_overview.md)는 검색 경험을 이용하는 RL residual을 비교할 근거다. 모두 abstract/project 기반 연결이다. 같은 robot-data/compute에서 modality 효과를 분리하고, 성공 경험만 쌓는 bank의 이득과 residual 학습의 이득을 구분해야 한다. Frozen backbone을 전체 시스템 무학습으로 표현하지 않는다.
+[A Systematic Study of Data Modalities and Strategies for Co-training Large Behavior Models for Robot Manipulation](../../2026/RSS/2026_RSS_A-Systematic-Study-of-Data-Modalities-and-Strategies-for-C/01_overview.md)와 [Emergence of Human to Robot Transfer in Vision-Language-Action Models](../../2026/RSS/2026_RSS_Emergence-of-Human-to-Robot-Transfer-in-Vision-Language-Ac/01_overview.md)는 이종 자료의 학습 단계·다양성 조건을, [Dejavu](../../2026/CVPR/2026_CVPR_Dejavu-Towards-Experience-Feedback-Learning-for-Embodied-I/01_overview.md)는 검색 경험을 이용하는 RL residual을 비교할 근거다. 모두 abstract/project 기반 연결이다. 같은 robot-data/compute에서 modality 효과를 분리하고, 성공 경험만 쌓는 bank의 이득과 residual 학습의 이득을 구분해야 한다. Frozen backbone을 전체 시스템 무학습으로 표현하지 않는다.
 
-2026-11-01 curation 연결: [Diagnosing Compositional Generalization](../2026/CoRL/2026_CoRL_Diagnosing-Compositional-Generalization-in-Sequential-Robo/01_overview.md)은 지시 공간 coverage와 단계 의존성을 데이터 구성 문제로 읽을 NEXT 선행이다. 같은 demonstration 예산에서 구성만 바꾼 결과와 policy 입력·분해를 바꾼 결과를 구별해야 한다. [집합·수량 질문](./vla_gaps.md#gap-object-set-2026)의 반복 대조와 연결하되 동일 모델 재현이나 사용자 정독으로 표시하지 않는다.
+2026-11-01 curation 연결: [Diagnosing Compositional Generalization](../../2026/CoRL/2026_CoRL_Diagnosing-Compositional-Generalization-in-Sequential-Robo/01_overview.md)은 지시 공간 coverage와 단계 의존성을 데이터 구성 문제로 읽을 NEXT 선행이다. 같은 demonstration 예산에서 구성만 바꾼 결과와 policy 입력·분해를 바꾼 결과를 구별해야 한다. [집합·수량 질문](./04_vla_gaps.md#gap-object-set-2026)의 반복 대조와 연결하되 동일 모델 재현이나 사용자 정독으로 표시하지 않는다.
 
 **2026-10-27 GAP-S2 평가 경계:** 학습 action 재사용·test 데이터 누출·OOD 성능 저하는 동의어가 아니다. [ALT, ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/122ea6470232ee5e79a2649243348005-Abstract-Conference.html)의 희소 데이터 retrieval 결과를 반대 설명으로 포함하고 그룹 split·task validity·nearest-neighbor/BC 이후 남는 질문부터 확인한다. [GAP-S2 근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/VLA_GAP_RESELECTION_2026-10-27.md).
 
@@ -88,16 +88,16 @@ Episode 수, GPU 시간, 환경 상호작용 비용을 따로 보고한다. [검
 |---|---|---|---|
 | E1 effect-aware replay | 정상 frame·rotation·time/mask 보정 후 controller/contact 정보가 held-out retention을 추가 설명하는가? | Frozen prompt·balanced replay·MIR를 같은 sharing/data/step 조건에서 비교한다. 정상 residual로 전부 설명되면 새 replay 방법을 기각한다. | [검토 근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/research_candidates/2026-10-22_e1_buildup/R1_REVIEW.md) |
 | C3 국소성 | 다른 checkpoint와 첫 7개 gripper slot에도 실질적인 alias mass가 있는가? | 현재 전체 chunk head score 감소는 T=1.6에서 약 0.4962%이며 제거량의 약 99.622%가 마지막 slot이다. 실제 advantage/backbone·학습 효과는 미측정이다. | [검토 근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/research_candidates/2026-10-21_execution_interface/README.md) |
-| RL 전이 대 imitation | 같은 성공/실패 데이터·interaction 예산에서 RL 이득이 selection/return-weighted imitation을 넘는가? | Native base competence를 먼저 확인한다. | [검토 근거](../../02_research/00_topics/RESULTS.md#cross-embodiment) |
+| RL 전이 대 imitation | 같은 성공/실패 데이터·interaction 예산에서 RL 이득이 selection/return-weighted imitation을 넘는가? | Native base competence를 먼저 확인한다. | [검토 근거](../../../02_research/00_topics/RESULTS.md#cross-embodiment) |
 | C1 관측의 선택 가치 | Look/wait/immediate의 순위가 상태에 따라 교차하고 가용 cue로 예측되는가? | 동일 물리 시간·자세의 one-step predictor/규칙 대조가 필요하다. 관측 개선만으로 RL 필요성을 주장하지 않는다. | [검토 근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/research_candidates/2026-10-20_vla_rl/C1_REVIEW.md) |
 | C2 지시 coverage | 동일 reward label/data의 execution triple에서 RL의 추가 가치가 있는가? | 부분 route negative를 완전한 supervision으로 확대하지 않는다. | [검토 근거](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/research_candidates/2026-10-20_vla_rl/C2_BUILDUP_RESULT.md) |
 
-2026-10-23 추가 조사에서 data selection·counterfactual supervision·시연 다양성 자체의 선행이 확인됐다. DataMIL·CAST·ECT와 비교한 **데이터 보완 종류의 선택** 질문은 [VLA Open Questions](./vla_gaps.md#gap-data-2026)에 통합한다.
+2026-10-23 추가 조사에서 data selection·counterfactual supervision·시연 다양성 자체의 선행이 확인됐다. DataMIL·CAST·ECT와 비교한 **데이터 보완 종류의 선택** 질문은 [VLA Open Questions](./04_vla_gaps.md#gap-data-2026)에 통합한다.
 
 <a id="gap-causal-2026"></a>
 ### GAP-CAUSAL — 편향된 offline data에서 무엇을 알 수 있고, 어떤 추가 정보가 필요한가?
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#learning--gap-causal--편향된-offline-data에서-무엇을-알-수-있고-어떤-추가-정보가-필요한가)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#learning--gap-causal--편향된-offline-data에서-무엇을-알-수-있고-어떤-추가-정보가-필요한가)로 옮겼다.
 
 - 갱신: 2026-10-23, **GAP-CF1·CF2 DONE**. [14편 비교·반례](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/CAUSAL_INFORMATION_COVERAGE_REVIEW_2026-10-23.md) · [DROID/Bridge/OXE/CIVIL 자료 충분성](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/CAUSAL_DATA_SUFFICIENCY_REVIEW_2026-10-23.md) · [CF2 source/code ledger](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/8303fdd74fedbd456c0ab94230bde5cfd64c40ba/work/sources/causal_data_sufficiency_review_2026-10-23.json).
 - **이미 알려진 답:** [Kausik, AISTATS 2024](https://proceedings.mlr.press/v238/kausik24a.html)의 구조별 식별, [Two-way Deconfounder, NeurIPS 2024](https://proceedings.neurips.cc/paper_files/paper/2024/hash/8ecf25e3a462e9bb1e29662dfe7258fe-Abstract-Conference.html)의 latent 구조, [DML-IL, ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4415e8cb0741bc0beb79b316f0856108-Abstract-Conference.html)의 history IV, [CFQL, ICML 2026](https://proceedings.mlr.press/v306/li26ja.html)의 연속 flow 정책이 있다. 일반 deconfounding/VLA 적용 자체를 기여로 삼지 않는다. [CIVIL, Autonomous Robots 2026 §7](https://link.springer.com/article/10.1007/s10514-026-10266-3)은 추가 학습용 cue와 더 많은 시연을 같은 수집 시간에서 이미 비교한다.
@@ -110,7 +110,7 @@ Episode 수, GPU 시간, 환경 상호작용 비용을 따로 보고한다. [검
 <a id="gap-data-transfer-2026"></a>
 ### GAP-DATA-TRANSFER — 좋은 학습 데이터의 선택 기준은 모델과 작업이 바뀌어도 유지되는가?
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#learning--gap-data-transfer--좋은-학습-데이터의-선택-기준은-모델과-작업이-바뀌어도-유지되는가)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#learning--gap-data-transfer--좋은-학습-데이터의-선택-기준은-모델과-작업이-바뀌어도-유지되는가)로 옮겼다.
 
 - 갱신: 2026-10-26, GAP-N4 비실험 심사 반영. `CURATION-HYPOTHESIS`; data-centric ML·IL·generalization 질문. 기존 GAP-DATA의 relabel/collect 선택과 별개로 **이미 있는 데이터의 선택 효과가 다른 policy로 전달되는가**를 묻는다.
 - **이미 알려진 답:** [Data Scaling Laws, ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/88b7b2c896506daabc8d3fd587055167-Abstract-Conference.html)은 다양성과 시연량의 관계를 분석하고, [What Matters, ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/16466b6c95c5924784486ac5a3feeb65-Abstract-Conference.html)은 dataset 구성과 retrieval을 다룬다. [DataMIL, ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/033d9e8dbbbc0ad90e59222cf1db0fc2-Abstract-Conference.html)은 policy 성능을 반영하는 선택의 직접 기준이다. 따라서 “quality filtering”, “diversity”, “성능 기반 선택” 자체는 기여 후보가 아니다.

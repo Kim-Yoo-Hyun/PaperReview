@@ -1,8 +1,8 @@
 # 계획과 제어 gap 신호
 
-짝 문서(분야 정리): [01_control.md](../synthesis/01_control.md)
+짝 문서(분야 정리): [01_control.md](../../synthesis/01_control.md)
 
-맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](./README.md#research-vs-synthesis) 4번에 있다.
+맨 위 신호 표가 이 문서의 기준이다. 형식과 채우는 시점은 [research/와 synthesis/의 역할](../README.md#research-vs-synthesis) 4번에 있다.
 
 ## 신호
 
@@ -11,7 +11,7 @@
 
 ## 옮긴 절 목록
 
-2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
+2026-12-05에 짝 문서의 열린 질문·한계·공백 절을 원문 그대로 옮겼다. 연구자 해석(`CURATION-HYPOTHESIS`)이며 재개 승인이 아니다. 그 안의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#moved-verdicts-2026-12-05)로 다시 옮기고 절 머리에 링크를 남겼다. 서술 안의 TODO·주제 index·후보 번호 참조는 고정 커밋 `1c58a04`의 [TODO](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/TODO.md)와 [연구 주제 목록](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/1c58a041a604e035beaa8e2175caa43efc008385/work/research_topics/README.md) 기준이다.
 
 | 절 | 옮겨 온 곳 |
 |---|---|
@@ -32,7 +32,7 @@
 <a id="gap-plan-2026"></a>
 ### GAP-PLAN — 반응하는 상대가 있는 환경에서 안전 보장은 언제 유지되는가?
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#control--gap-plan--반응하는-상대가-있는-환경에서-안전-보장은-언제-유지되는가)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#control--gap-plan--반응하는-상대가-있는-환경에서-안전-보장은-언제-유지되는가)로 옮겼다.
 
 - **직접 선행:** [GenSafeNav, CoRL 2025](https://proceedings.mlr.press/v305/yao25a.html)는 uncertainty-aware CRL뿐 아니라 부록의 robot visibility 교차 평가도 포함한다. [Who Moved My Distribution? §4](https://arxiv.org/html/2511.11567v1)는 내생적 shift를 직접 다루며 trajectory-max calibration·Lipschitz/contraction 조건을 사용한다. [Fb-CP, NeurIPS 2025](https://papers.nips.cc/paper_files/paper/2025/hash/ee1331338cdf0e4d1055304d875548df-Abstract-Conference.html)의 mission risk, [CERT-Replan, CoRL 2026](https://openreview.net/forum?id=xyRbF93MWh)의 위험 기반 mode 교체도 기존 결과다. 단순 reactive 비교·위험 trigger를 새 기여로 주장하지 않는다.
 - **보장 경계:** trajectory/mission 보장이 있는 선행을 framewise 방법으로 낮춰 해석하지 않는다. 한편 [CoCoNav §IV](https://arxiv.org/html/2608.07751v1)의 실행 첫 step·미검출/미인증 fallback 빈도와 [CERT §6](https://arxiv.org/html/2610.09302v1)의 robot-responsive 반응 제외 조건은 episode 무충돌·교착 해소와 구별한다. CoCoNav·Who Moved·PopNavShift의 공식 채택은 미확인이다.
@@ -44,7 +44,7 @@
 <a id="gap-hri-2026"></a>
 ### GAP-HRI — 협업에서 질문·설명·행동 개입의 가치는 상대에 따라 어떻게 달라지는가?
 
-> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../02_research/00_topics/RESULTS.md#control--gap-hri--협업에서-질문설명행동-개입의-가치는-상대에-따라-어떻게-달라지는가)로 옮겼다.
+> 이 절의 과거 후보 판정·아이디어는 [종료·보류 결과](../../../02_research/00_topics/RESULTS.md#control--gap-hri--협업에서-질문설명행동-개입의-가치는-상대에-따라-어떻게-달라지는가)로 옮겼다.
 
 - **직접 선행:** [RCIP, RSS 2024](https://www.roboticsproceedings.org/rss20/p027.html)·[UPS, RSS 2026](https://roboticsproceedings.org/rss22/p142.html)는 help routing을, [Ask-to-Clarify](https://arxiv.org/html/2509.15061v3)는 dialogue–manipulation 연결을 다룬다. [Failing Robot Ask §III-C·IV-C](https://arxiv.org/html/2609.21942v1)는 noisy scripted answerer와 비용을 이미 비교한다. [PACT §4–5](https://arxiv.org/html/2605.24350v1)는 partner/scene 변화, [UUPL, RSS 2025](https://www.roboticsproceedings.org/rss21/p091.html)은 user calibration을 다룬다. Noise·비용·개인화 하나를 추가하는 것만으로 차별화하지 않는다.
 - **확인한 경계:** RCIP의 도움 후 정확 행동 가정과 low-level 실행 한계, UPS의 diffusion-policy 실험·faithful WM/narration·학습 후 재보정, PARTNR의 실제 참가자/simulator 평가와 재시도 집계, LLawCo의 통신 baseline 대비 주장을 구별했다. [CoRI](https://proceedings.mlr.press/v305/wang25e.html)의 communication clarity는 도움 선택의 task utility와 별도다. 특정 논문의 미평가 조건을 분야 공백으로 단정하지 않는다.

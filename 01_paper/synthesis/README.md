@@ -14,18 +14,18 @@
 
 <a id="주제별-조사"></a>
 
-주제별 조사는 분야를 가로지르는 계보·비교·동향이다. 2026-12-05에 research/에서 옮겼고, 한계·공백 서술은 짝 gap 문서로 나누었다.
+주제별 조사는 한 분야를 깊이 보거나 분야를 가로지르는 계보·비교·동향이다. 2026-12-05에 research/에서 옮겼고, 한계·공백 서술은 짝 gap 문서로 나누었다. 파일 번호는 분야 문서를 따른다: `04-1`–`04-3`은 VLA 정책(04)의 하위 조사, `99`는 분야를 가로지르는 동향이다. 짝 gap 문서는 같은 이름에 `_gaps`를 붙여 `research/gaps/`에 둔다.
 
 | 조사 | 묻는 것 | 짝 gap 문서 |
 |---|---|---|
-| [OpenVLA 인용 계보](./OPENVLA_LINEAGE.md) | OpenVLA(`pr-0051`)의 선행·후속 연구가 어디를 바꾸었는가. 2026-11-19 | [vla](../research/vla_gaps.md) |
-| [통합 VLA의 행동 공간](./VLA_ACTION_SPACE.md) | 시각·언어 정책이 이동·조작·접촉·단계 전환 중 무엇을 직접 결정하는가(69편). 2026-12-02 | [vla_action_space](../research/vla_action_space_gaps.md) |
-| [VLA 경량화와 실행 비용](./VLA_EFFICIENCY.md) | 모델 크기·추론·행동 실행·학습 비용을 어떻게 줄이고 무엇을 잃는가(32편). 실행 시간 방법(RTC·PaceVLA·Real-Time EXPO-FT)의 상세는 이 문서에 둔다. 2026-12-02 | [vla_efficiency](../research/vla_efficiency_gaps.md) |
-| [로보틱스 연구 동향](./ROBOTICS_TRENDS.md) | 2024~2026년 분야별 흐름과 최근 경쟁 연구. 2026-11-19 | [robotics_trends](../research/robotics_trends_gaps.md) |
+| [통합 VLA의 행동 공간](./04-1_vla_action_space.md) | 시각·언어 정책이 이동·조작·접촉·단계 전환 중 무엇을 직접 결정하는가(69편). 2026-12-02 | [vla_action_space](../research/gaps/04-1_vla_action_space_gaps.md) |
+| [VLA 경량화와 실행 비용](./04-2_vla_efficiency.md) | 모델 크기·추론·행동 실행·학습 비용을 어떻게 줄이고 무엇을 잃는가(32편). 실행 시간 방법(RTC·PaceVLA·Real-Time EXPO-FT)의 상세는 이 문서에 둔다. 2026-12-02 | [vla_efficiency](../research/gaps/04-2_vla_efficiency_gaps.md) |
+| [OpenVLA 인용 계보](./04-3_openvla_lineage.md) | OpenVLA(`pr-0051`)의 선행·후속 연구가 어디를 바꾸었는가. 2026-11-19 | [openvla_lineage](../research/gaps/04-3_openvla_lineage_gaps.md) |
+| [로보틱스 연구 동향](./99_robotics_trends.md) | 2024~2026년 분야별 흐름과 최근 경쟁 연구. 2026-11-19 | [robotics_trends](../research/gaps/99_robotics_trends_gaps.md) |
 
 벤치마크의 실물 성능 상관 근거·포화 정도·실행 비용은 처음 필요할 때 `BENCHMARKS.md` 표 한 장으로 만들고, 목표 트리·블라인드 스팟·연구 P0에서 그 행을 링크한다([검증 단계 규칙](../../CLAUDE.md#검증-단계-시뮬레이션-우선-실물-로봇은-마지막)).
 
-비교표는 각 논문의 설정과 근거 수준을 따른다. 자동 생성된 읽기 목록의 순서와 근거는 [전체 등급](../research/READING_TIERS.csv)을 참조한다. 열린 질문은 각 문서에 한 줄로 두고 research/의 `<키워드>_gaps.md`에 링크한다. 규칙 이전에 쓴 열린 질문 절의 서술은 2026-12-05에 gap 문서로 원문 그대로 옮겼다. 과거 후보 판단은 [종료·보류 결과](../../02_research/00_topics/RESULTS.md)에 있다.
+비교표는 각 논문의 설정과 근거 수준을 따른다. 자동 생성된 읽기 목록의 순서와 근거는 [전체 등급](../READING_TIERS.csv)을 참조한다. 열린 질문은 각 문서에 한 줄로 두고 `research/gaps/`의 짝 gap 문서에 링크한다. 규칙 이전에 쓴 열린 질문 절의 서술은 2026-12-05에 gap 문서로 원문 그대로 옮겼다. 과거 후보 판단은 [종료·보류 결과](../../02_research/00_topics/RESULTS.md)에 있다.
 
 <a id="공통-비교-규약과-질문-분류"></a>
 
@@ -49,7 +49,7 @@
 
 | 절 | 읽는 법 |
 |---|---|
-| Reading Path | 현재 읽기 우선순위는 [전체 등급](../research/READING_TIERS.csv)을 따른다. 계보는 비교 탐색용이며 전체 선행 완독 의무가 아니다. |
+| Reading Path | 현재 읽기 우선순위는 [전체 등급](../READING_TIERS.csv)을 따른다. 계보는 비교 탐색용이며 전체 선행 완독 의무가 아니다. |
 | 2026-10-19 추가 논문 비교 | 등록된 abstract/project 근거에서 만든 **정독 전 비교 질문**이다. 직접 citation이나 실험 결론으로 취급하지 않으며, 읽기 순서와 tier는 READING_TIERS의 최신 값을 따른다. |
 | Comparison Matrix | `CURATION-SEED`는 읽기 전 비교 가설이며 `READ`를 의미하지 않는다. `Paper` 링크는 local overview를 가리키고, official paper/project/code URL은 해당 note header에서 확인한다. 한 행은 한 registry paper이다. `State / action / objective / timing`은 고정 순서로 기록하고, `Evaluation`은 `setup; data/split; metric; real/trials` 순서를 따른다. `Evidence / source`가 `CURATION-SEED`이면 수치나 세부 조건을 아직 주장하지 않는다. 문서별 성숙도는 절 첫 줄의 `Matrix maturity`에 있다. |
 | Relation type index | label은 바로 다음 계보 표의 chain anchor에 적용한다. `formulation`, `method`, `data`, `evaluation`, `deployment`는 개념적 연결의 종류이며 citation 또는 직접 영향 관계를 뜻하지 않는다. |

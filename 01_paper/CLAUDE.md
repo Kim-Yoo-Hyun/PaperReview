@@ -11,10 +11,10 @@
 | `<1960-2010·2011-2020·연도>/<행사>/<논문>/` | 수동 영역의 분석·원문 근거를 보존한다. |
 | `PAPER.md` | 생성기가 갱신한다. |
 | `work/sources/papers.json` | 신규 등록은 `work/scripts/register_papers.py`. 식별자·게재 상태는 원장과 해당 노트를 함께 고친다. |
-| `work/sources/batches/core_next_*.yaml`, `work/sources/registry_meta.json` | 판정 기준·변경은 `work/update/REGISTRY.md`에 남긴다. |
-| `work/sources/batches/source_audit_2026_11.jsonl` | `research/SOURCE_AUDIT.md`는 `render_source_audit.py --write`로 만든다. |
+| `work/sources/batches/core_next_*.yaml`, `work/sources/registry_meta.json` | 판정 기준·변경은 `work/REGISTRY.md`에 남긴다. |
+| `work/sources/batches/source_audit_2026_11.jsonl` | 감사 원장. 보고서 파일은 두지 않는다: 논문별 근거는 `render_source_audit.py --paper <ID>`, 전체 보고서는 `--markdown`으로 출력해 본다. |
 | `work/sources/benchmark_catalog.json`, `metric_catalog.json`, `resources.json` | 생성물이다. 손으로 고치지 않고 생성기를 다시 돌린다. |
-| `work/update/` | 날짜별 기록은 당시 원장 기준으로 둔다. |
+| `work/REGISTRY.md` | 폴더·파일을 옮기거나 정리한 뒤 날짜 목록·경로 표·복원 경로 표에 한 줄씩 더한다. 과거 행은 당시 기준으로 둔다. |
 | `research/` | [역할 규칙](./research/README.md#research-vs-synthesis)과 각 스킬을 따른다. |
 | `synthesis/` | 수동 영역만 고친다. `READING_QUEUE` 표시 사이는 생성기가 관리한다. 절별 근거 수준 표기는 [synthesis/README.md](./synthesis/README.md#절별-근거-수준)에 한 번만 둔다. |
 

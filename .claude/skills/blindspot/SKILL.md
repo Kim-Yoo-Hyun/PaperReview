@@ -26,7 +26,7 @@ argument-hint: "<노드ID> | --resume BS-XXX"
 - `--resume BS-XXX`로 부르면 그 파일을 읽고 노드는 파일의 `노드`를 쓴다. `status: motivation`이면 §8에서 통과하지 못한 항목부터 이어서 진행하고, `diagnosed`이면 갱신 기록만 덧붙인다.
 - `01_paper/research/goal_tree.md`에서 노드와 상위 경로, Tier 1 성공 기준을 읽는다.
 - 그 노드에 매핑된 논문 목록을 확인한다. `[관측]` 근거의 기준은 공통 규칙의 근거 표기를 따른다(원장 `provenance.content_evidence`가 `ABSTRACT_CHECKED`인 논문은 쓰지 않는다).
-- 노드 키워드의 `01_paper/research/<키워드>_gaps.md`가 있으면 신호 표와 옮긴 서술(규칙 이전 열린 질문·한계)을 먼저 읽는다. research/와 synthesis/의 역할은 `01_paper/research/README.md#research-vs-synthesis`를 따른다.
+- 노드 키워드의 짝 gap 문서(`01_paper/research/gaps/NN_<키워드>_gaps.md`)가 있으면 신호 표와 옮긴 서술(규칙 이전 열린 질문·한계)을 먼저 읽는다. research/와 synthesis/의 역할은 `01_paper/research/README.md#research-vs-synthesis`를 따른다.
 - 근거가 될 논문이 3편 미만이면 분석을 멈추고, 먼저 읽을 논문을 `02_research/TODO.md` 후보로 제안한다.
 
 ### 1. Where — 어디서 못하는가 (motivation 수집)
@@ -45,7 +45,7 @@ argument-hint: "<노드ID> | --resume BS-XXX"
 
 ### 2. 분류와 새로움 검증
 후보마다 다음 중 하나로 분류한다. 저자가 직접 적은 limitation·future work는 블라인드 스팟 자체가 아니라 신호다.
-- `addressed`: 후속 연구가 이미 해결함 → 그 논문을 기록하고 종료. 신호가 `<키워드>_gaps.md`의 신호 표에 있으면 그 행의 상태를 `해결됨 pr-XXXX`로 고치고, 옮긴 서술에만 있으면 신호 표에 행을 추가해 적는다.
+- `addressed`: 후속 연구가 이미 해결함 → 그 논문을 기록하고 종료. 신호가 짝 gap 문서의 신호 표에 있으면 그 행의 상태를 `해결됨 pr-XXXX`로 고치고, 옮긴 서술에만 있으면 신호 표에 행을 추가해 적는다.
 - `known-limitation`: 저자가 한계·future work로 적었고 후속 연구가 아직 해결하지 않음 → 저자가 원인을 진단하지 않았거나 틀리게 진단했으면 절차 3(Why)으로 진행한다. 원인까지 이미 진단되어 있으면 기록하고 종료한다.
 - `candidate`: 저자가 언급하지 않은 실패 → 다음 단계로.
 
