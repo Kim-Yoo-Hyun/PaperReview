@@ -1,7 +1,6 @@
 ---
 name: blindspot
 description: 목표 트리의 한 노드에서 기존 방법이 어디서 실패하는지 찾고, 그 실패가 왜 일어나는지를 원리 수준으로 진단한다. 저자가 언급하지 않았거나 원인을 진단하지 않은 실패를 찾는 것이 목적이며 해결책은 만들지 않는다. 사용자가 블라인드 스팟·연구 공백·실패 원인 분석을 요청할 때 쓴다.
-disable-model-invocation: true
 argument-hint: "<노드ID> | --resume BS-XXX"
 ---
 

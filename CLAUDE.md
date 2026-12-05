@@ -83,6 +83,6 @@
 
 ## 실행 환경
 
-- 실험(시뮬레이션, 정책 추론·학습, 성능 측정)과 그 의존성 설치는 로컬 Docker 안에서만 한다. 재개 확인, 실행 기록, mount, container 관리는 [토픽·연구 규칙의 실행 환경](./02_research/CLAUDE.md#실행-환경)에 있다.
+- 실험(시뮬레이션, 정책 추론·학습, 성능 측정)과 그 의존성 설치는 사용자가 선택한 컴퓨터의 로컬 Docker 안에서만 한다. 재개 확인, 실행 기록, mount, container 관리는 [토픽·연구 규칙의 실행 환경](./02_research/CLAUDE.md#실행-환경)에 있다.
 - Host에는 실험·테스트·재현에 쓰는 코드(baseline, 시뮬레이터, 학습·평가 코드)와 그 의존성을 설치하지 않는다: pip/conda/apt install, editable install, ROS/colcon build, CUDA/native extension compile, baseline entry-point 실행을 하지 않는다. Claude Code가 쓰는 외부 MCP 서버·skill 도구는 대상이 아니며 Host에서 `uvx`·`npx`로 실행하거나 `uv tool install`로 설치할 수 있다.
 - 안전망으로 `.claude/hooks/host_install_guard.py`(PreToolUse hook)가 Host의 pip·conda·apt 설치와 colcon·catkin 빌드를 막는다. 정규식 검사라 격리를 대신하지 않는다.

@@ -1,7 +1,6 @@
 ---
 name: goal-tree
 description: 최종 연구 목표(Tier 1)를 필요 능력(Tier 2)과 구체적 기술 문제(Tier 3 이하)로 분해하고, 말단 노드에 레지스트리 논문을 매핑해 상태와 병목을 판정한다. 사용자가 목표 트리를 만들거나 확장·갱신하자고 할 때 쓴다.
-disable-model-invocation: true
 argument-hint: "[init | expand <노드ID> | map <노드ID> | status]"
 ---
 

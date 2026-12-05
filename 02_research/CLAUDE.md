@@ -54,9 +54,8 @@
 
 ## 실행 환경
 
-Host 설치 금지와 hook은 [공통 규칙](../CLAUDE.md#실행-환경)에 있다.
+Docker 안에서만 실행한다는 원칙, Host 설치 금지와 hook은 [공통 규칙](../CLAUDE.md#실행-환경)에 있다. 여기에는 실행할 때의 세부만 둔다.
 
-- 시뮬레이션, 정책 추론·학습, 성능 측정과 그 의존성 설치는 사용자가 선택한 컴퓨터의 로컬 Docker 안에서만 수행한다.
 - 재개할 때 endpoint·daemon·아키텍처·메모리, 필요한 GPU·CUDA·EGL, 모델과 자산 버전을 실제로 확인한다.
 - 실험 근거에는 배치·자세·시드·시간·비교 단위와 저장 명령의 재생 조건을 적는다. 환경·명령·검산은 해당 연구의 `02_reproducibility/README.md`(토픽은 `smoke/`)에 둔다.
 - 실행 기록은 실행마다 결과 옆의 `run_meta.json` 파일 하나에 둔다: 커밋과 dirty 여부, 이미지 digest, config, 시드, 시작·종료 시각, exit code, GPU 시간. 에피소드별 결과에는 시드·초기 조건·성공 기준 판본·실패 코드(`01_paper/research/failure_codes.md`, 첫 블라인드 스팟 진단에서 만든다)를 남긴다.
