@@ -171,9 +171,58 @@ RTC(`pr-1002`), PaceVLA(`pr-1001`), Real-Time EXPO-FT(`pr-1201`)의 방법·평�
 
 **비용과 물리 기능의 연결은 아직 확인할 항목이 많다.** 경량화 문헌의 메모리·지연·일반 조작 성공률은 유용하지만, 그 자체로 목표 힘·강성·발 접촉·균형의 보존을 입증하지 않는다. 토큰 pruning·양자화·생성 반복 감소를 통합 VLA에 적용한 결과를 읽을 때는 같은 정책의 원래 행동 차원, 힘 오차·최대 힘·접촉 손실, 외란 뒤 최초 수정 시각을 함께 확인해야 한다. 이는 문헌 간 **비교 해석**이며 새로운 실험 결과가 아니다. [비용·기능·한계 비교 32편](./04-2_vla_efficiency.md) · [보정 주기와 추가 비용](./04-2_vla_efficiency.md#feedback-cost)
 
+## 2026-12-05 추가 조사
+
+### 범위와 검색
+
+- 기간: 2026-12-02 보강 이후. arXiv 공개·갱신 2026-11-20~12-05를 중심으로 하고, 그 이전 공개라도 CoRL 2026 채택이 OpenReview에서 확인된 미수록 논문을 더했다. 조사일 2026-12-05.
+- arXiv API(제출일 2026-11-20~12-05): `(abs:"vision-language-action" OR abs:VLA) AND (abs:humanoid OR abs:"whole-body" OR abs:"loco-manipulation" OR abs:"mobile manipulation" OR abs:legged)` 28건, 같은 앞부분 `AND (abs:"cross-embodiment" OR abs:"action space" OR abs:"action representation" OR abs:tokenizer OR abs:embodiment)` 103건(100건 확인), `AND (abs:force OR abs:tactile OR abs:impedance OR abs:compliance OR abs:torque)` 22건. cs.RO 목록(2026-11 전체, 2026-11-30~12-04)의 제목도 훑었다.
+- OpenReview 검색(각 25건): `humanoid vision-language-action whole-body`·`cross-embodiment action space`·`action tokenizer vision-language-action`·`vision-language-action latency humanoid`, 그리고 본문 외부 문헌(PanoVLA·UniWAM·ABot-M0.5·Uni-VLaT·FWBC-VLA·QuadArm-VLA·Opt2VLA·CompVLA·N₀-VTLA·Facet-0·ContactBench·Compliance for Free·ForceVLA2·PaCo-VLA)의 이름별 게재 상태. Humanoids 2026 채택 목록은 찾지 못했다. arXiv MCP와 Semantic Scholar는 rate limit으로 쓰지 못했다.
+- 아래 arXiv ID·제목은 export API `id_list`로 대조했다. 모두 원장 미등록 [외부]이며, 수치는 초록 기준이다.
+
+### 새로 확인한 흐름
+
+- **휴머노이드 VLA는 하위 전신 제어기를 유지한 채, 그 실행 특성을 상위 정책 학습에 넣는 쪽으로 움직였다.** DiffGR00T는 학습한 world model을 거쳐 고정 SONIC의 실행 손실을 GR00T N1.7 행동 헤드로 역전파해 HumanoidArena 4과제를 59.2%에서 71.7%로 올렸다(초록, 시뮬레이션). CHAMP는 대상 제어기로 생성한 replay 자료로 action expert를 학습해 G1 실물 7과제 91.4%를 보고했다(초록). DQ-Flow는 RL이 몸통·무릎·발목 기준을 추종하고 허리·팔·그리퍼는 직접 명령하는 혼합 인터페이스를 비동기 재계획에서 동기화한다(초록, 비언어 비교군). [외부] [DiffGR00T](https://arxiv.org/abs/2611.32665) · [CHAMP](https://arxiv.org/abs/2611.30449) · [DQ-Flow](https://arxiv.org/abs/2612.01427)
+- **전신 행동을 한 번에 내지 않고 몸의 부분별로 차례로 생성하는 설계가 나왔다.** HAF-VLA는 π₀.₅ 가중치에서 시작해 같은 전신 행동 공간을 이동·머리, 허리, 전신 조작 순으로 denoise하고 앞 단계 행동을 KV cache로 넘긴다(초록, CoRL 2026). OpenHLM은 관절 기반 전신 원격조작과, 고정·바퀴형 양팔 기체에서 사전학습한 VLA를 휴머노이드 전체 행동 공간으로 옮기는 recipe로 GR00T N1.6·Ψ₀를 시연 시간 절반 이하로 앞섰다고 보고했다(초록, CoRL 2026 Spotlight). [외부] [HAF-VLA](https://arxiv.org/abs/2610.26584) · [OpenHLM](https://arxiv.org/abs/2606.22174)
+- **하위 추종기도 힘과 기체 차이를 직접 다루기 시작했다.** Thor2는 동작–손 힘 정렬 시연으로 학습한 force-aware WBC로 G1 시뮬레이션 부하 추종 85.3%를 보고했고, VLA 아래에 두면 카트 밀기·당기기 성공률이 최대 50%p 올랐다(초록, 시뮬레이션). Zero-Tracker는 관절 setpoint 대신 동작–wrench 이중 공간 임피던스로 상용 휴머노이드 33종을 zero-shot 추종한다(초록, 시뮬레이션). [추론] 같은 VLA 출력이라도 하위 추종기 선택이 성공률을 바꾸는 축이 커졌다. [외부] [Thor2](https://arxiv.org/abs/2612.05666) · [Zero-Tracker](https://arxiv.org/abs/2612.05294)
+- **기체 간 행동 표현은 운동학 구조를 정책 입력으로 넣는 방향으로 갔다.** OmniAct는 장면 속 운동학 그래프에 조건화해 노드별 상대 관절 운동을 생성하고, 절차 생성한 기체 100만 개로 학습해 held-out 2,000회에서 63.0%(π₀.₅ 17.8%)를 보고했다(초록). HoloBrain-0.5는 URDF의 관절 축·좌표계·TCP를 표준화한 공유 행동 공간을 쓰고, 시뮬레이션 6설정에서 이산 정책이 연속 정책보다 높았다(56.77% 대 49.71%, 초록). Being-H0.5는 사람 손 동작과 로봇 30종의 제어를 의미가 정렬된 슬롯에 매핑한다(초록, CoRL 2026 Oral). [외부] [OmniAct](https://arxiv.org/abs/2611.33158) · [HoloBrain-0.5](https://arxiv.org/abs/2611.34449) · [Being-H0.5](https://arxiv.org/abs/2601.12993)
+- **행동 토크나이저가 기체와 사람 자료를 잇는 공통 인터페이스로 쓰인다.** NAT는 49k시간 자료로 학습한 인과 토크나이저가 미관측 기체에서 FAST보다 낫고, 사람 손 동작만으로 학습해도 로봇 자료 토크나이저에 가깝다고 보고했다(초록). X-Tokenizer는 첫 잔차 단계를 의미 학습에 쓰는 토크나이저를 VLA 사전학습의 감독으로 썼다(초록, CoRL 2026). [외부] [NAT](https://arxiv.org/abs/2611.28873) · [X-Tokenizer](https://arxiv.org/abs/2606.14752)
+- **새 기체 전이 실패의 원인을 분리하는 진단이 나왔다.** Robot-to-Robot Transfer는 공개 VLA 체크포인트 5종에서 그리퍼의 외형과 물리를 따로 바꿔 정책별 주원인을 찾았고, 기저 좌표계를 15° 돌리면 상대 행동 정책 성공이 120회 중 18–74회였다가 probe 동작 6개로 보정하면 87–114회가 됐다(초록). How Force Enters Matters는 손목 wrench를 상태에 넣어도 BC 미세조정 VLA가 힘에 행동을 묶지 못하고 접촉 뒤에도 계속 누르는 실패를 보고했다(초록). [외부] [Robot-to-Robot Transfer](https://arxiv.org/abs/2611.41730) · [How Force Enters Matters](https://arxiv.org/abs/2611.36786)
+
+### 기존 서술의 보완·정정
+
+- [추가 조사](#추가-조사) 표의 Tune to Learn 행: 원장에 `pr-1197`(FULL_TEXT_CHECKED, RSS 2026)로 등록돼 있다. 행에 안정 ID가 없고, 짝 gap 신호 표의 "[외부] Tune to Learn"도 이 ID로 읽는다.
+- [정책이 결정하는 물리량](#정책이-결정하는-물리량)과 [통합의 판정 기준](#integration-criteria)의 CompVLA는 OpenReview에서 CoRL 2026 Poster로, ForceVLA2(arXiv:2603.15169)는 CVPR 2026으로 표기된다. 본문에는 게재처가 없다. [CompVLA](https://openreview.net/forum?id=9SnXCYklB0) · [ForceVLA2](https://openreview.net/forum?id=UcpJvt4fkj)
+- [전신 행동과 외부 추종기](#전신-행동과-외부-추종기)의 QuadArm-VLA(arXiv:2611.40244): 같은 시스템(Go2와 ARX X5)이 OpenReview에 ICLR 2027 desk-rejected 제출본 "Bridging Vision-Language-Action Models and Whole-Body Controller via Structured Action Interfaces"로도 있다. 두 제목을 별개 문헌으로 세지 않는다. [OpenReview](https://openreview.net/forum?id=zcdBoTcon2)
+
+### 추가 비교표
+
+| 논문 | 공개·게재 | 바꾼 것 | 평가 조건 | 근거 |
+|---|---|---|---|---|
+| OpenHLM | arXiv 2606.22174v2 · CoRL 2026 Spotlight(OpenReview) | 관절 기반 전신 원격조작, 양팔 기체 사전학습 VLA를 휴머노이드 전체 행동 공간으로 전이, HuMI 공동 학습 | 실물 휴머노이드 장기 과제, GR00T N1.6·Ψ₀ 대비 | [외부] [초록](https://arxiv.org/abs/2606.22174) |
+| HAF-VLA | arXiv 2610.26584 · CoRL 2026 poster(OpenReview) | 공유 전신 행동 공간을 이동·머리→허리→전신 조작 순으로 단계 denoise | 실물 휴머노이드 이동 조작 6과제 | [외부] [초록](https://arxiv.org/abs/2610.26584) |
+| CHAMP | arXiv 2611.30449 | 사람·로봇 2,298시간으로 VLM이 몸·손 동작을 예측하도록 사전학습하고, 대상 제어기 replay 자료로 action expert 학습 | 시뮬레이션 7과제 84.8%, G1 실물 7과제 91.4% | [외부] [초록](https://arxiv.org/abs/2611.30449) |
+| DiffGR00T | arXiv 2611.32665v2 | world model을 거쳐 고정 SONIC의 실행 손실을 VLA 행동 헤드로 역전파 | HumanoidArena 시뮬레이션 4과제 | [외부] [초록](https://arxiv.org/abs/2611.32665) |
+| HumiAct | arXiv 2611.37799 | 상위 계획기와 GR00T 기반 공유 VLA·WBC로 내비게이션과 조작을 한 정책에 | 같은 경로 짝 시행 시뮬레이션, 실물 휴머노이드 | [외부] [초록](https://arxiv.org/abs/2611.37799) |
+| DQ-Flow · 비언어 비교군 | arXiv 2612.01427 | RL 하체 기준 추종과 상체 직접 명령을 섞은 실행 인터페이스, 학습 때만 깊이 감독 | 27자유도 실물 4과제, 과제당 시연 100개, 61/80(기준 36/80) | [외부] [초록](https://arxiv.org/abs/2612.01427) |
+| Thor2 | arXiv 2612.05666 | 동작–손 힘 정렬 시연으로 force-aware WBC 학습, 배포 때 손 힘 센서 없음 | G1 시뮬레이션·실물 zero-shot, VLA 아래 카트 과제(시뮬레이션) | [외부] [초록](https://arxiv.org/abs/2612.05666) |
+| Zero-Tracker | arXiv 2612.05294 | 관절 setpoint 예측을 동작–wrench 이중 공간 임피던스 추종으로 교체 | 시뮬레이션 상용 휴머노이드 33종, zero-shot 76.2% | [외부] [초록](https://arxiv.org/abs/2612.05294) |
+| OmniAct | arXiv 2611.33158v2 | 장면 속 운동학 그래프 조건, 노드별 상대 관절 운동을 flow로 생성 | 절차 생성 기체 100만, held-out 2,000회, 미관측 실물 1종 | [외부] [초록](https://arxiv.org/abs/2611.33158) |
+| HoloBrain-0.5 | arXiv 2611.34449 | URDF 표준화 운동학 그래프의 공유 행동 공간, 연속(diffusion)·이산(잔차 FSQ와 지연 AR) 두 정책 | 시뮬레이션 6설정, 실물 7과제 | [외부] [초록](https://arxiv.org/abs/2611.34449) |
+| Being-H0.5 | arXiv 2601.12993 · CoRL 2026 Oral(OpenReview) | 사람 손과 로봇 30종 제어를 의미 정렬 슬롯에, Mixture-of-Flow | LIBERO·RoboCasa, 실물 5종 | [외부] [초록](https://arxiv.org/abs/2601.12993) |
+| NAT | arXiv 2611.28873 | 생성 중 실행 가능한 인과 신경 행동 토크나이저를 49k시간으로 학습 | 시뮬레이션 4벤치마크, 실물 1과제 | [외부] [초록](https://arxiv.org/abs/2611.28873) |
+| X-Tokenizer | arXiv 2606.14752v2 · CoRL 2026 poster(OpenReview) | 의미 잔차 양자화 토크나이저를 사전학습 감독 신호로 | RoboTwin 2.0, 실물 | [외부] [초록](https://arxiv.org/abs/2606.14752) |
+| Robot-to-Robot Transfer | arXiv 2611.41730 | 그리퍼 외형·물리 분리 교체, 기저 회전의 probe 보정 | LIBERO 공개 체크포인트 5종, 조건당 120회 | [외부] [초록](https://arxiv.org/abs/2611.41730) |
+| How Force Enters Matters | arXiv 2611.36786 | 접촉·힘·흡착 조건 벡터를 FiLM으로 주입 | 실물 흡착 집기(접촉력 상한) | [외부] [초록](https://arxiv.org/abs/2611.36786) |
+| Think Less, Act Better(AWARE) | arXiv 2612.05733 | 자기 증류로 언제·무엇을·얼마나 추론할지 학습 | 시뮬레이션, 실물 WidowX에서 추론 primitive 40.85% 감소 | [외부] [초록](https://arxiv.org/abs/2612.05733) |
+
 ## 열린 질문
 
 한계·후속 과제·공백 서술은 [통합 VLA의 행동 공간 gap 신호](../research/gaps/04-1_vla_action_space_gaps.md)로 옮겼다.
 
 - [논문별 한계와 후속 과제](../research/gaps/04-1_vla_action_space_gaps.md#논문별-한계와-후속-과제)
 - [여러 연구에서 반복된 한계와 후속 방향](../research/gaps/04-1_vla_action_space_gaps.md#여러-연구에서-반복된-한계와-후속-방향)
+- 하위 WBC를 고정한 채 실행 손실을 상위 VLA로 되돌리는 학습은 실물 G1과 1B 이하 정책에서도 이득을 내는가? [vla_action_space 신호](../research/gaps/04-1_vla_action_space_gaps.md#신호) (2026-12-05)
+- 같은 VLA 출력에서 하위 추종기(SONIC·AMO·force-aware WBC)만 바꾸면 이동 조작 성공률은 얼마나 달라지는가? [vla_action_space 신호](../research/gaps/04-1_vla_action_space_gaps.md#신호) (2026-12-05)
+- 운동학 그래프·URDF에 조건화한 행동 표현은 바퀴 베이스·보행 기체의 이동 축까지 넣어도 새 기체의 시연 수를 줄이는가? [vla_action_space 신호](../research/gaps/04-1_vla_action_space_gaps.md#신호) (2026-12-05)
+- 기저 좌표계·그리퍼 물리가 바뀔 때 상대 행동과 절대 행동 중 어느 쪽이 적은 보정으로 전이되는가? [vla_action_space 신호](../research/gaps/04-1_vla_action_space_gaps.md#신호) (2026-12-05)

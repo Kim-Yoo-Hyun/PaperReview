@@ -169,6 +169,55 @@ World-model policy ranking, 센서 결손 대비, 군중 예측 보정의 적용
 
 로봇에 옮길 때는 같은 관측 이력으로 구별할 수 없는 환경 쌍과 행동 선택에 필요한 질의를 먼저 정한다. WorldTest의 grid-world 결과를 로봇 안전/제어의 검증으로 승격하지 않는다.
 
+## 2026-12-05 추가 조사
+
+### 범위와 검색
+
+- 기간: 마지막 날짜 절(2026-10-25 top-tier 보완) 이후 2026-10-25~2026-12-05의 공개·갱신분. 창 직전 공개지만 기존 절에 없던 Backtrack(10-23)·MERL(10-12)도 넣었다. 이 트랙은 T1 직접 범위 밖이지만 전 범위를 보고, 목표 트리 [T3-D1](../research/goal_tree.md#t3-d1-vlm-기반-1b-이하-vla를-자기-경험-rl로-붕괴-없이-bc-위로-올린다)([BS-001](../research/blindspots/BS-001.md))과 [T3-D2](../research/goal_tree.md#t3-d2-배포-때도-쓸-수-있는-보상성공-판정)에 닿는 VLA world-model RL과 실패 감지·복구를 우선했다.
+- Semantic Scholar bulk search(2026 이후, 날짜 역순, 2026-12-05): ① `("world model" | "world models") + ("vision-language-action" | VLA) + ("reinforcement learning" | "policy optimization" | "post-training")` 65건 ② `("failure detection" | "failure recovery" | "runtime monitor" | "failure prediction" | "error recovery") + ("vision-language-action" | VLA | "robot policy" | "robot manipulation")` 107건 ③ `("safety filter" | "control barrier" | "safe reinforcement learning" | "safety constraint" | shield) + ("vision-language-action" | VLA)` 42건 ④ `("reward model" | "success detector" | "success detection" | "progress estimation" | "value model") + (robot | VLA | manipulation) + ("reinforcement learning" | "real-world")` 95건.
+- WebSearch(2026-12-05): `NeurIPS 2026 poster robot world model policy optimization VLA site:neurips.cc`, `openreview CoRL 2026 conference accepted oral poster list`. 공식 목록·OpenReview에서 새 논문의 게재를 확인하지 못해 워크숍 표기는 저자 표기로만 적는다. 등록 논문의 게재는 원장을 따른다.
+- 서지·초록은 arXiv abs 페이지와 export API로 대조했다. 아래 `[외부]` 수치는 모두 초록이다.
+
+### 새로 확인한 흐름
+
+- **VLA world-model RL의 쟁점이 "상상 안에서 학습"에서 "상상을 얼마나 믿을지 보정"으로 옮겨 갔다.** [외부] [ReCal-VLA](https://arxiv.org/abs/2611.41252)는 WM만으로 학습하면 시각·동역학 예측 오차를 악용한다고 보고, 기록한 환경 행동을 WM으로 재생해 WM advantage 가중치와 다음 단계 환경 rollout 비율을 회귀로 정한다(LIBERO 4종 WM 단독 대비 평균 +7.6, 실물 천 접기에서 로봇 에피소드 72% 적게 로봇 단독의 2점 이내). [MERL](https://arxiv.org/abs/2610.16517)은 시뮬레이터 신뢰도로 상상 자료 비율·rollout 길이를, 청크 신뢰도로 replay 가중치를 조절한다(LIBERO-PRO 79.7%). [GroundedDream](https://arxiv.org/abs/2611.36926)은 화소 대신 예측 잠재 공간 critic으로 다중 청크 rollout을 정렬해 실물 성공률을 SFT 대비 +20.0pp, [LS-MBPO](https://arxiv.org/abs/2611.27645)는 잠재 WM과 동결 VLA 위 잔차 정책으로 계산비를 줄인다. 모두 (초록). 등록 근거로 DRILL pr-1106은 화소 예측 품질과 control utility의 차이를 직접 다루며 시뮬레이션 한정이다(§6) [관측].
+- **상상한 보상·진척 추정을 그대로 감독 신호로 쓰지 않고 감사하는 흐름이 생겼다.** [외부] [TIF](https://arxiv.org/abs/2611.04873)는 video WM에서 높은 예측 보상이 실행 품질이 나쁜 궤적을 고를 수 있다고 보고, 상상 영상과 실제 실행 쌍에서 과대평가 패턴을 배운 감사기를 통과한 후보만 BC 감독으로 받는다(LIBERO 4종·3 seed 76.25%, 같은 궤적 수 대비 +3.00pp, 감사 단독 +1.47pp). [D&A](https://arxiv.org/abs/2611.03622)는 VLM 진척 추정이 실패 실행에서 진척을 환각하고 단순 prompting은 이진 성공 감지기로 붕괴한다고 보고한다. 모두 (초록). 판정기의 과대평가가 정책 개선으로 전파되는 경로는 T3-D2의 직접 위험이다 [추론].
+- **실패 감지가 외부 VLM 감시에서 VLA 내부 표현을 읽는 가벼운 probe로 옮겨 갔다.** [외부] [P²](https://arxiv.org/abs/2610.31613)는 시연에서 학습한 진척 선형 probe(π0.5)로 VLM 기반 감시기와 대등 이상을, [VLA-Tug](https://arxiv.org/abs/2611.08425)는 실패 직전 구간 감독으로 같은 오경보율에서 조기 감지 최대 +30%, 미지 과제에서 미감지·오경보 한계 유지 최대 86% run(기준 21% 이하)을 보고하고 주석 에피소드 3,180개를 공개했다. [CASC](https://arxiv.org/abs/2612.04466)는 VLM KV cache로 action expert 실패 분포를 예측해 후보 1개 추가로 실패 15% 감소(주행 VLA). [CoMP](https://arxiv.org/abs/2611.26855)는 flow·diffusion ODE에서 BayesDiff 총분산이 Euler step 수 T에 대해 O(1/T)로 줄어드는 붕괴를 증명하고 교정한다. 모두 (초록). 등록 근거로 VLA-FAIL pr-1239(CoRL 2026)는 정책 특징 거리·청크 일관성·기존 감지기를 비교한다 [관측].
+- **감지 다음 행동(되감기·전환·재계획)을 따로 평가하기 시작했다.** [외부] [Backtrack](https://arxiv.org/abs/2610.32941)은 동결 VLA 내부 표현을 읽는 실패 예측 head(파라미터 0.48–0.88%)로 정지·최근 경로 되감기·재시도를 해 LIBERO-Long에서 SmolVLA·π0.5·π0-FAST의 실패율을 19–48% 줄인다(성공 최대 +7.4pp, 짧은 suite는 효과 작음). [VLA Handover](https://arxiv.org/abs/2611.08987)는 실패 가능성이 높을 때만 로봇 위 SmolVLA에서 서버 π0.5로 넘겨 SmolVLA 단독 대비 +11–22pp, 서버 전용 대비 요청 49–77% 절감(성공 2–4pp 낮음). 모두 (초록). 등록 근거로 RESCUE pr-1032는 같은 체크포인트의 반사실 분기 128,340건으로 개입 가치를 재고 [관측], Familiar Future pr-1238(CoRL 2026)은 실패 주입 시점에 맞춘 복구 수치가 독립 감지 성능을 포함하지 않는다고 구분한다 [관측].
+- **WM 안전 필터의 병목은 위험 감지가 아니라 같은 상태에서 후보 고르기라는 진단이 나왔다.** [외부] [Detecting Is Not Choosing](https://arxiv.org/abs/2611.29553)은 시뮬레이터를 정확한 WM으로 쓴 lookahead 필터가 LIBERO 3개 VLA와 LIBERO-Plus π0.5의 안전율을 +11.5–25.7점 올리지만, 학습 critic은 위험 상태를 감지하면서도(pooled AUROC 최대 0.864) 한 상태 안 후보 순위는 우연 수준(0.551–0.560)이고, 중앙 위치 오차 3.18 mm가 LIBERO-Spatial 이득의 70%를 지운다고 보고한다(초록).
+- **테스트 시점 안전 필터가 VLA를 학습 분포 밖으로 민다는 문제가 명시됐다.** [외부] [InteR-VLA](https://arxiv.org/abs/2611.28289)는 필터 개입이 시연이 덮지 않는 상태로 로봇을 보내 nominal 정책의 실물 Safe Success가 0%였고 같은 자료 예산의 다양한 시연으로 최대 90%를 보고한다. [Route-Guided CBF-QP](https://arxiv.org/abs/2611.01713)는 CBF-QP 투영이 학습 궤적에서 멀어져 복귀 방향을 잃는다고 보고, [NSC](https://arxiv.org/abs/2612.03665)는 행동 대신 noise를 noise-space CBF-QP로 고쳐 청크 의존성과 학습 행동 근접성을 지킨다. 모두 (초록).
+- **시각 표현은 접촉 시점은 잡지만 힘 크기는 못 잡는다.** [외부] [Can Visual World Models See Force?](https://arxiv.org/abs/2611.34422)는 동결 image·video·world·policy model 표현을 동기화된 힘 측정으로 probe해 대부분 접촉 시점은 잡지만 힘 크기는 못 잡고, 로봇 사후학습도 이를 개선하지 않는다고 보고한다(초록). 접촉이 많은 과제에서 video WM 상상 RL의 동역학·보상 신뢰도와 이어지는 경계다 [추론].
+
+### 기존 서술의 보완·정정
+
+- [2026-10-23 근거 통합](#2026-10-23-근거-통합)의 "Recovery의 행동 가치" 행은 SafeLoop을 "(2026 arXiv)"로 적었다. 원장 pr-1013의 게재는 IROS 2026이다(링크 폴더도 `2026/IROS/`). 정정한다.
+- [Relation type index](#relation-type-index) 아래 표의 "DDPM/action diffusion → Unified World Models → WMPO" 행이 남긴 경계("video likelihood가 action ranking과 real policy improvement에 충분한가; model exploitation을 어떻게 제한하는가")에 대해, 후속은 화소 품질과 정책 효용의 불일치(DRILL pr-1106 [관측]), 환경 rollout 혼합 비율·청크 신뢰도로 악용을 제한하는 방법(ReCal-VLA, MERL), 학습 동역학·video 모델의 한 상태 안 후보 순위가 우연 수준이라는 보고(Detecting Is Not Choosing)를 냈다. 뒤의 셋은 [외부] 초록이다.
+- 같은 표의 "CBF-QP → Recovery RL → FAIL-Detect/SAFE → FLARE/FaultEval" 행과 [Comparison Matrix](#comparison-matrix) CBF-QP 행의 "learned policy와 hard safety layer를 분리" 서술은 분리의 대가를 다루지 않는다. 필터 개입이 VLA를 시연 분포 밖으로 보내 과제 성공을 잃는다는 보고(InteR-VLA, Route-Guided CBF-QP, NSC; [외부] 초록)가 생겨 보완이 필요하다.
+
+### 추가 비교표
+
+| 논문 | 공개·게재 | 바꾼 것 | 평가 조건 | 근거 |
+|---|---|---|---|---|
+| [ReCal-VLA](https://arxiv.org/abs/2611.41252) | arXiv 2026-11-30 | 환경·WM group advantage 분리 정규화, WM 가중치·환경 비율을 재생 회귀로 결정 | LIBERO 4종, 실물 천 접기 | [외부] 초록 |
+| [MERL](https://arxiv.org/abs/2610.16517) | arXiv 2026-10-12 | 시뮬레이터·청크 신뢰도로 상상 비율·horizon·replay 가중 조절 | LIBERO-PRO 교란, 3 seed, 실물 2과제 | [외부] 초록 |
+| [GroundedDream](https://arxiv.org/abs/2611.36926) | arXiv 2026-11-27 | video WM을 잠재 critic(Wasserstein)으로 다중 청크 물리 정렬 | 시뮬레이션·실물 4과제, VLA·WAM 모델 기반 RL | [외부] 초록 |
+| [LS-MBPO](https://arxiv.org/abs/2611.27645) | arXiv 2026-11-20 | 잠재 WM + 동결 VLA 청크 위 잔차 정책 subchunk rollout | LIBERO·RoboTwin·실물 ALOHA | [외부] 초록 |
+| [TIF](https://arxiv.org/abs/2611.04873) | arXiv 2026-11-03 | 상상 보상의 과대평가를 실행 피드백 감사기로 걸러 BC 감독 선택 | LIBERO 4종·3 seed, 실물 기록 영상 60 후보 풀 | [외부] 초록 |
+| [D&A](https://arxiv.org/abs/2611.03622) | arXiv 2026-11-02 | VLM 진척 추정을 서술·rubric 평가 두 단계로 분리 | 여러 과제·기체·벤치마크, 하류 RL | [외부] 초록 |
+| [P²](https://arxiv.org/abs/2610.31613) | arXiv 2026-10-22 (v2 11-10) | VLA 활성의 진척 선형 probe로 이탈 감지 | π0.5, 시뮬레이션·실물 | [외부] 초록 |
+| [VLA-Tug](https://arxiv.org/abs/2611.08425) | arXiv 2026-11-05 | 실패 직전 구간 감독 잠재 probe, 보정된 오경보·미감지 한계, 실패 유형 예측 | 미지 과제 이동, 주석 에피소드 3,180개 | [외부] 초록 |
+| [CASC](https://arxiv.org/abs/2612.04466) | arXiv 2026-12-02 | VLM KV cache cross-attention으로 실패 분포·후보 안전값 예측 | 주행 VLA, 후보 1개 추가 | [외부] 초록 |
+| [CoMP](https://arxiv.org/abs/2611.26855) | arXiv 2026-11-19 | 상태–가중치 교차공분산을 넘기는 모멘트 전파로 flow 정책 인식 불확실성 교정 | 조작 벤치마크 3종, 실패 감지·시연 선택 | [외부] 초록 |
+| [Backtrack](https://arxiv.org/abs/2610.32941) | arXiv 2026-10-23 | 동결 VLA 실패 예측 head + 최근 경로 되감기 재시도 | LIBERO 4종(SmolVLA·π0.5·π0-FAST), MetaWorld 12 설정 | [외부] 초록 |
+| [VLA Handover](https://arxiv.org/abs/2611.08987) | arXiv 2026-11-06 (저자 표기 ICC 2027 투고) | 실패 예측 기반 소형 온보드 → 서버 대형 VLA 전환 | SmolVLA·π0.5, LIBERO 3종, 네트워크 지연 | [외부] 초록 |
+| [Detecting Is Not Choosing](https://arxiv.org/abs/2611.29553) | arXiv 2026-11-22 (저자 표기 CoRL 2026 워크숍) | WM 안전 필터를 감지와 한 상태 안 순위로 분리 평가, 상태 오차 주입 | LIBERO·LIBERO-Plus·RoboCasa, VLA 3종+π0.5 | [외부] 초록 |
+| [InteR-VLA](https://arxiv.org/abs/2611.28289) | arXiv 2026-11-20 | 같은 예산에서 다양한 과제 완수 시연으로 필터 개입 아래 상태 범위 확대 | 실물 ID·OOD, VLA 2종 | [외부] 초록 |
+| [Route-Guided CBF-QP](https://arxiv.org/abs/2611.01713) | arXiv 2026-11-01 | VLA 청크로 우회 경로를 만들어 CBF-QP 목적의 soft 항으로 추가 | SafeLIBERO, AEGIS 대비 | [외부] 초록 |
+| [NSC](https://arxiv.org/abs/2612.03665) | arXiv 2026-12-02 | 행동 대신 noise를 noise-space CBF-QP로 반복 보정 | 시뮬레이션 3종·실물 | [외부] 초록 |
+| [Can Visual World Models See Force?](https://arxiv.org/abs/2611.34422) | arXiv 2026-11-25 | 동결 표현의 힘 인식(접촉 시점·변화·크기) probe | 동기화 영상·힘 조작 데이터셋 2종 | [외부] 초록 |
+| [DRILL](../2026/NeurIPS/2026_NeurIPS_DRILL-Training-World-Models-to-Improve-Policies-Not-Predic/01_overview.md) (pr-1106) | NeurIPS 2026 (원장) | WM을 화소 예측이 아니라 정책 개선 목적으로 학습 | 시뮬레이터·VLA backbone 비교, 시뮬레이션 한정 | [관측] [평가 노트](../2026/NeurIPS/2026_NeurIPS_DRILL-Training-World-Models-to-Improve-Policies-Not-Predic/04_evaluation.md) |
+| [RESCUE](../2026/arXiv/2026_arXiv_RESCUE-Is-This-Alarm-Worth-Acting-On-Counterfactual-Evalua/01_overview.md) (pr-1032) | arXiv 2026 (원장) | 경보를 같은 체크포인트 반사실 분기로 개입 가치 평가 | LIBERO 원 에피소드 1,562개, 분기 128,340건 | [관측] [평가 노트](../2026/arXiv/2026_arXiv_RESCUE-Is-This-Alarm-Worth-Acting-On-Counterfactual-Evalua/04_evaluation.md) |
+
 ## Open Questions
 
 질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [세계 모델, 안전과 복구 gap 신호](../research/gaps/05_safety_gaps.md)에 있다.
@@ -182,3 +231,7 @@ World-model policy ranking, 센서 결손 대비, 군중 예측 보정의 적용
 - [2026-10-23 외부 문헌으로 좁힌 범위](../research/gaps/05_safety_gaps.md#2026-10-23-외부-문헌으로-좁힌-범위)
 - [GAP-WM — VLA 후보 수·분포가 바뀐 뒤에도 world-model 선택을 믿을 수 있는가?](../research/gaps/05_safety_gaps.md#gap-wm--vla-후보-수분포가-바뀐-뒤에도-world-model-선택을-믿을-수-있는가)
 - [GAP-SYSID — 파라미터를 더 맞출 것인가, 모델의 상태·구조를 바꿀 것인가?](../research/gaps/05_safety_gaps.md#gap-sysid--파라미터를-더-맞출-것인가-모델의-상태구조를-바꿀-것인가)
+- [WM 안전 필터를 위험 감지가 아니라 한 상태 안 후보 순위로 평가하면 학습 WM은 쓸 만한가? (2026-12-05)](../research/gaps/05_safety_gaps.md#신호)
+- [안전 필터 개입이 만든 분포 이동은 VLA의 과제 성공을 얼마나, 어떤 조건에서 잃게 하는가? (2026-12-05)](../research/gaps/05_safety_gaps.md#신호)
+- [WM 상상 RL에서 예측 오차 악용과 보상 과대평가는 어떤 조건에서 실제 정책을 나쁘게 하는가? (2026-12-05)](../research/gaps/05_safety_gaps.md#신호)
+- [시각 표현이 힘 크기를 못 잡는 한계는 접촉 과제의 상상 RL과 실패 판정을 어디까지 제한하는가? (2026-12-05)](../research/gaps/05_safety_gaps.md#신호)

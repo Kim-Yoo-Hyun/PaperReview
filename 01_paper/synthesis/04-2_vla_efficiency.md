@@ -151,11 +151,62 @@
 
 **배포 비교에서는 FP 기준선도 같은 엔진·컴파일 조건으로 맞춘다.** 학습 없는 pruning·PTQ·one-step도 calibration, 임계값 선택, 커널 변환·컴파일 비용은 별도로 남을 수 있다. 지연에는 전처리·전송 포함 여부를, 작업 효율에는 실패 시행·timeout·리셋 포함 여부를 명시한다. 메모리 감소율이나 이론 연산량에서 지연·전력·금액을 바로 환산하지 않는다는 것이 배포 분석 세 편을 함께 읽은 결론이다. [LoopQ §6–9][E25] · [병목 분석 §3–6][E26] · [Jetson 분석 §3–5][E27]
 
+## 2026-12-05 추가 조사
+
+### 범위와 검색
+
+- 기간: 2026-12-02 정리 이후. arXiv 공개·갱신 2026-11-20~12-05를 중심으로 하고, 그 이전 공개라도 NeurIPS·CoRL 2026 채택이 OpenReview에서 확인된 미수록 논문을 더했다. 조사일 2026-12-05.
+- arXiv API(제출일 2026-11-20~12-05): `(abs:"vision-language-action" OR abs:VLA) AND (abs:quantization OR abs:pruning OR abs:distillation OR abs:lightweight OR abs:efficient OR abs:compact OR abs:edge)` 93건, 같은 앞부분 `AND (abs:asynchronous OR abs:"real-time" OR abs:latency OR abs:streaming OR abs:"action chunk")` 86건, `AND (abs:"reinforcement learning" OR abs:RL) AND (abs:online OR abs:"real-world" OR abs:GPU OR abs:"on-robot")` 28건. cs.RO 목록(2026-11 전체, 2026-11-30~12-04)의 제목도 훑었다.
+- OpenReview 검색(각 25건): `vision-language-action quantization`·`pruning`·`distillation efficient`·`lightweight VLA`·`asynchronous vision-language-action`·`real-time chunking`·`VLA inference latency`, 그리고 본문 외부 문헌의 이름별 게재 상태. arXiv ID는 WebSearch로 대응시켰다. CoRL 2026 공식 채택 페이지는 내장 문서라 읽지 못해 OpenReview 표기를 따랐다. arXiv MCP와 Semantic Scholar는 rate limit으로 쓰지 못했다.
+- 아래 arXiv ID·제목은 export API `id_list`로 대조했다. 모두 원장 미등록 [외부]이며, 따로 적지 않은 수치는 초록 기준이다.
+
+### 새로 확인한 흐름
+
+- **작은 VLA의 성능 차이를 크기 대신 학습 조건으로 나눠 보는 통제 연구가 늘었다.** SimVLA는 한 번에 한 변수만 바꾼 절제에서 학습 동역학이 성능을 Δ≈54–94% 흔들고 구조 효과는 작으며, 작은 백본으로 LIBERO 98.6%를 보고했다(초록). What Makes an Efficient VLA는 백본 계열을 고정하고 행동 헤드를 바꿨을 때 언어 백본 마지막 층을 헤드에 복사하는 초기화가 가장 큰 요인이고, 규모 확장의 수익이 π 계열 크기 근처에서 급감한다고 보고했다(초록). When Does a Small VLA Pay Off는 PushT에서 같은 step이면 SmolVLA가 42% 대 10%로 앞서지만 같은 연산이면 Diffusion Policy와 같고, 기본 설정의 동결 시각 인코더가 픽셀 잡음·지시 제거에서 무너진다고 보고했다(초록). [외부] [SimVLA](https://arxiv.org/abs/2602.18224) · [What Makes an Efficient VLA](https://arxiv.org/abs/2609.13984) · [When Does a Small VLA Pay Off](https://arxiv.org/abs/2612.05650) · [SimVLA 2.0](https://arxiv.org/abs/2611.39682)
+- **양자화는 2 bit 이하에서의 회복과 폐루프 calibration으로 옮겨 갔다.** ActQuant는 backbone 가중치만 3.0 bpw로 낮춰 OFT 95.0%·π₀.₅ 94.8%를 유지했고 projector·행동 헤드는 고정밀로 둔다(초록). Quantizing in the Loop는 양자화된 정책 자신의 rollout 상태로 calibration해 2 bit GR00T N1.7이 LIBERO-Plus 60.4%(FP 61.8%)라고 보고했다(초록). Two Bits per Weight는 W2A4 OFT를 RTX 3090 한 장 13.9시간, 과제당 시연 1개로 36.50%에서 74.67%까지 회복했다(초록). 반대로 [LoopQ][E25] 초록은 4 bit에서 RTN·AWQ·GPTQ가 VLA 전용 PTQ와 같거나 높다고 보고한다. [외부] [ActQuant](https://arxiv.org/abs/2605.24011) · [Quantizing in the Loop](https://arxiv.org/abs/2611.30178) · [Two Bits per Weight](https://arxiv.org/abs/2611.41603)
+- **압축 대상을 정하는 기준이 오프라인 점수에서 폐루프 짝 시행으로 바뀌고 있다.** PruneCheck는 LLM 가지치기에서 가져온 Block Influence 선택이 한 과제군의 성공률을 100%에서 0%로 떨어뜨렸다고 보고하고, 같은 초기 상태의 짝 시행 검정으로 남길 연결을 고른다(초록). MOSAIC-VLA는 토큰 병합이 남은 시각 정보의 attention 질량을 줄이는 readout dilution을 분리했다. π₀.₅에서 카메라당 16토큰으로 균일 병합하면 12.0%이고, 병합 수의 로그를 attention logit에 더하면 67.5%였다(초록). [외부] [PruneCheck](https://arxiv.org/abs/2611.40453) · [MOSAIC-VLA](https://arxiv.org/abs/2611.40787)
+- **청크를 하나씩 따로 디코딩하지 않는 스트리밍 실행이 등장했다.** FlashVLA는 노이즈 수준이 다른 청크 여러 개를 버퍼에 두고 함께 디코딩해, 한 step 비동기 지연에서 π₀.₅ 성공률을 유지하거나 높이며 소비자 GPU에서 30 Hz를 유지한다고 보고했다(초록, CoRL 2026). Realtime-VLA FLASH는 draft 모델과 행동 전문가 병렬 검증으로 평균 추론 58.0 ms를 19.1 ms로 줄였다(초록, NeurIPS 2026). Reflex는 KV cache를 정적·슬라이딩·동적 영역으로 나눠 50 Hz와 반응 지연 최대 54% 감소를 보고했다(초록). [외부] [FlashVLA](https://arxiv.org/abs/2608.27384) · [Realtime-VLA FLASH](https://arxiv.org/abs/2605.13778) · [Reflex](https://arxiv.org/abs/2607.14695)
+- **개방루프 청크의 실패 위치가 접촉·분기 경계로 좁혀졌다.** Boundary Fragility는 매끄러운 구간보다 접촉 경계와 결정 분기 경계에서 실패가 몰린다고 보고했다. 경계에서만 개입해 비동기 완료율을 41.4%에서 90.6%로, 최대 반력을 452.9 N에서 183.6 N으로 바꿨다(초록). SPINDLE은 고정 VLA를 다시 부르지 않고 고유감각 오차로 다음 명령을 보정하며 step당 CPU 0.4 ms를 쓴다(초록). 두 방법 모두 VLA 밖의 실행 계층이다. [외부] [Boundary Fragility](https://arxiv.org/abs/2611.35684) · [SPINDLE](https://arxiv.org/abs/2611.41225)
+- **실물 온라인 RL 시스템은 rollout과 학습을 겹치지만, GPU 한 장을 공유한 VLA 사례는 여전히 없다.** RAPolicy는 rollout과 학습을 동시에 돌려 1–2시간 안에 다과제 성공률을 52%에서 88%로 올렸지만(초록), 배치는 RTX 3090 8장 중 rollout 1장·학습 7장이다(HTML §IV-A3). D-VLA는 다중 GPU 비동기 RL 프레임워크다. ARISE는 고정 VLA 위에 작은 actor-critic을 두는 공개 RL Token 구현이 critic hacking으로 학습에 실패할 수 있다고 보고했다(초록). [외부] [RAPolicy](https://arxiv.org/abs/2609.22888) · [D-VLA](https://arxiv.org/abs/2605.13276) · [ARISE](https://arxiv.org/abs/2612.05720)
+
+### 기존 서술의 보완·정정
+
+- [판본과 레지스트리 연결](#판본과-레지스트리-연결)의 E12 BitVLA "arXiv 2025, 사용 판본 2026": OpenReview에 CoRL 2026 Spotlight로 표기돼 있다. [OpenReview](https://openreview.net/forum?id=mHCqiRUiHi)
+- 같은 표의 E20 PaceVLA와 E18 VLA-SSD: 둘 다 OpenReview에 ICLR 2027 심사 중 제출본이 있어 게재처는 arXiv로 둔다. VLA-SSD의 제출본 제목은 "Stochastic Self-Distillation for Vision-Language-Action Models"로 arXiv 제목과 다르다. [PaceVLA](https://openreview.net/forum?id=aL4SasjCZg) · [VLA-SSD](https://openreview.net/forum?id=agAYrWnnN9)
+- [§7](#7-실제-배포-비용의-검증)의 E25 LoopQ: 이름이 같은 별개 논문이 2026-11-23 공개됐다. arXiv:2611.30178 "Quantizing in the Loop"는 방법 이름이 LoopQ인 on-policy 2 bit 양자화이며 E25 벤치마크와 합치지 않는다. E25 행에는 4 bit에서 일반 PTQ가 VLA 전용 PTQ와 같거나 높다는 초록 결론이 빠져 있다. [E25 초록](https://arxiv.org/abs/2611.05093)
+
+### 추가 비교표
+
+| 논문 | 공개·게재 | 바꾼 것 | 평가 조건 | 근거 |
+|---|---|---|---|---|
+| SimVLA | arXiv 2602.18224v3 · NeurIPS 2026 poster(OpenReview) | 작은 VLM과 경량 연속 행동 헤드에서 한 번에 한 변수만 바꾼 절제 | LIBERO·CALVIN·WidowX·Google Robot, 실물 held-out 장면 | [외부] [초록](https://arxiv.org/abs/2602.18224) |
+| What Makes an Efficient VLA? | arXiv 2609.13984v2 | SigLIP2·Qwen2.5 백본과 학습 파이프라인을 고정하고 행동 헤드 설계·모듈 규모를 장치 지연과 짝지어 비교 | LIBERO·LIBERO-Plus, 실물 SO-ARM101 | [외부] [초록](https://arxiv.org/abs/2609.13984) |
+| When Does a Small VLA Pay Off? | arXiv 2612.05650 | SmolVLA(450M)와 Diffusion Policy를 같은 step·같은 연산으로 비교, 시각 인코더만 적응 | PushT 고정 시작 100회, 학습 시드 3, 소비자 GPU | [외부] [초록](https://arxiv.org/abs/2612.05650) |
+| SimVLA 2.0 | arXiv 2611.39682v2 | 언어 모델·텍스트 인코더를 싣지 않고 지시를 학습 임베딩으로만 조건화 | LIBERO-PRO 의미 지시 교란 96.5%, RoboTwin 2.0 Easy/Hard 94.0/87.2% | [외부] [초록](https://arxiv.org/abs/2611.39682) |
+| HR-AH | arXiv 2611.29813 | 소형 VLA에 갱신 주기가 다른 두 잠재 상태의 22.5M 순환 행동 헤드 | LIBERO 97.0%, CALVIN ABC→D 4.40 | [외부] [초록](https://arxiv.org/abs/2611.29813) |
+| ActQuant | arXiv 2605.24011v4 · NeurIPS 2026 poster(OpenReview) | 행동 기여로 tensor별 bit를 배분하고 블록 scale을 조정, C/C++ 저비트 런타임 | LIBERO, UR3 실물 단팔·양팔 | [외부] [초록](https://arxiv.org/abs/2605.24011) |
+| Quantizing in the Loop | arXiv 2611.30178 | 양자화 정책의 rollout 상태로 calibration하고 backbone readout만 정렬 | LIBERO·LIBERO-Plus, Jetson AGX Thor 정수 커널, AgileX Piper 3과제 | [외부] [초록](https://arxiv.org/abs/2611.30178) |
+| Two Bits per Weight | arXiv 2611.41603v2 | W2A4에 저랭크 보정을 접어 넣고 W4A4 교사로 행동 정렬, 융합 커널 | LIBERO, RTX 3090 13.9시간, peak 15.83→4.99 GB | [외부] [초록](https://arxiv.org/abs/2611.41603) |
+| PruneCheck | arXiv 2611.40453 | 가지치기 후보를 점수 대신 사전 등록한 짝 시행 검정으로 선택 | VLA-Adapter 공개 체크포인트 8개, 500회, 체크포인트당 6–9 GPU-시간 | [외부] [초록](https://arxiv.org/abs/2611.40453) |
+| MOSAIC-VLA | arXiv 2611.40787 | 병합 토큰 수의 로그를 모든 시각 readout 경로의 attention logit에 더함 | π₀.₅·OpenVLA-OFT, LIBERO, 시각 토큰 75% 감소 | [외부] [초록](https://arxiv.org/abs/2611.40787) |
+| FlashVLA | arXiv 2608.27384 · CoRL 2026 poster(OpenReview) | 청크 단위 인과 attention으로 여러 청크를 함께 디코딩 | LIBERO·RoboTwin 2.0·실물, 한 step 비동기 지연 | [외부] [초록](https://arxiv.org/abs/2608.27384) |
+| Realtime-VLA FLASH | arXiv 2605.13778 · NeurIPS 2026 poster(OpenReview) | draft 모델 제안과 행동 전문가 병렬 검증, 단계 인식 fallback | LIBERO, 실물 컨베이어 분류 | [외부] [초록](https://arxiv.org/abs/2605.13778) |
+| Reflex | arXiv 2607.14695v2(저자 표기 ICML 2026, 공식 미확인) | KV cache 영역 분할, AdaRMSNorm, 시각 인코딩과 행동 생성의 비동기 분리 | LIBERO·Kinetix | [외부] [초록](https://arxiv.org/abs/2607.14695) |
+| Boundary Fragility | arXiv 2611.35684 | 접촉·분기 경계에서만 이득 제한·재계획·감독 절단 | LIBERO-SelfTest, 실물 | [외부] [초록](https://arxiv.org/abs/2611.35684) |
+| SPINDLE | arXiv 2611.41225 | 고정 VLA 아래에서 명령–운동 모델과 0.18M 잔차로 다음 명령 보정 | LIBERO-Object 300 문맥, myCobot 320 실물 240회 | [외부] [초록](https://arxiv.org/abs/2611.41225) |
+| RAPolicy | arXiv 2609.22888 | rollout·학습 동시 실행, replay 기반 critic, one-step flow actor | 실물 단일 과제 4개·다과제 1개, 온라인 1–2시간, 사람 교정 포함 | [외부] [초록](https://arxiv.org/abs/2609.22888) · [HTML §IV-A3](https://arxiv.org/html/2609.22888v1) |
+| ARISE | arXiv 2612.05720 | RL Token의 실패(critic hacking, 능력 계승 실패)를 분리하고 학습 기법 5개를 더함 | 정밀 조작 벤치마크 3개 | [외부] [초록](https://arxiv.org/abs/2612.05720) |
+| CRC | arXiv 2612.00984 | 서버 VLM이 압축한 잠재 토큰을 로봇 위 소형 VLA에 주고 지연을 넣어 함께 학습 | LIBERO-Long, 네트워크 지연 에뮬레이션, 초당 1회 질의 91% | [외부] [초록](https://arxiv.org/abs/2612.00984) |
+
 ## 열린 질문
 
 한계·후속 과제·공백 서술은 [VLA 경량화와 실행 비용 gap 신호](../research/gaps/04-2_vla_efficiency_gaps.md)로 옮겼다.
 
 - [한계와 후속 방향의 종합](../research/gaps/04-2_vla_efficiency_gaps.md#한계와-후속-방향의-종합)
+- 학습 동역학·행동 헤드 초기화·시각 인코더 동결을 맞추면 1B 이하 VLA와 대형 VLA의 성공률 차이는 얼마나 남는가? [vla_efficiency 신호](../research/gaps/04-2_vla_efficiency_gaps.md#신호) (2026-12-05)
+- 2 bit 이하 회복 학습과 전용 커널 비용까지 넣으면 저비트 VLA는 batch 1 로봇 추론에서 BF16보다 빨라지는가? [vla_efficiency 신호](../research/gaps/04-2_vla_efficiency_gaps.md#신호) (2026-12-05)
+- 개방루프 청크의 실패가 접촉·분기 경계에 몰린다면, 경계 밖의 긴 청크는 지연 아래에서도 성공률을 지키는가? [vla_efficiency 신호](../research/gaps/04-2_vla_efficiency_gaps.md#신호) (2026-12-05)
+- 같은 GPU에서 VLA를 갱신하는 동안 관측 갱신 주기와 반응 지연 p95는 얼마나 나빠지는가? [vla_efficiency 신호](../research/gaps/04-2_vla_efficiency_gaps.md#신호) (2026-12-05)
 
 ## 기준선의 읽기 묶음
 

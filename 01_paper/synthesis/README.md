@@ -18,12 +18,12 @@
 
 | 조사 | 묻는 것 | 짝 gap 문서 |
 |---|---|---|
-| [통합 VLA의 행동 공간](./04-1_vla_action_space.md) | 시각·언어 정책이 이동·조작·접촉·단계 전환 중 무엇을 직접 결정하는가(69편). 2026-12-02 | [vla_action_space](../research/gaps/04-1_vla_action_space_gaps.md) |
-| [VLA 경량화와 실행 비용](./04-2_vla_efficiency.md) | 모델 크기·추론·행동 실행·학습 비용을 어떻게 줄이고 무엇을 잃는가(32편). 실행 시간 방법(RTC·PaceVLA·Real-Time EXPO-FT)의 상세는 이 문서에 둔다. 2026-12-02 | [vla_efficiency](../research/gaps/04-2_vla_efficiency_gaps.md) |
-| [OpenVLA 인용 계보](./04-3_openvla_lineage.md) | OpenVLA(`pr-0051`)의 선행·후속 연구가 어디를 바꾸었는가. 2026-11-19 | [openvla_lineage](../research/gaps/04-3_openvla_lineage_gaps.md) |
-| [로보틱스 연구 동향](./99_robotics_trends.md) | 2024~2026년 분야별 흐름과 최근 경쟁 연구. 2026-11-19 | [robotics_trends](../research/gaps/99_robotics_trends_gaps.md) |
+| [통합 VLA의 행동 공간](./04-1_vla_action_space.md) | 시각·언어 정책이 이동·조작·접촉·단계 전환 중 무엇을 직접 결정하는가(69편). 2026-12-02, 추가 조사 2026-12-05 | [vla_action_space](../research/gaps/04-1_vla_action_space_gaps.md) |
+| [VLA 경량화와 실행 비용](./04-2_vla_efficiency.md) | 모델 크기·추론·행동 실행·학습 비용을 어떻게 줄이고 무엇을 잃는가(32편). 실행 시간 방법(RTC·PaceVLA·Real-Time EXPO-FT)의 상세는 이 문서에 둔다. 2026-12-02, 추가 조사 2026-12-05 | [vla_efficiency](../research/gaps/04-2_vla_efficiency_gaps.md) |
+| [OpenVLA 인용 계보](./04-3_openvla_lineage.md) | OpenVLA(`pr-0051`)의 선행·후속 연구가 어디를 바꾸었는가. 2026-11-19, 추가 조사 2026-12-05 | [openvla_lineage](../research/gaps/04-3_openvla_lineage_gaps.md) |
+| [로보틱스 연구 동향](./99_robotics_trends.md) | 2024~2026년 분야별 흐름과 최근 경쟁 연구. 2026-11-19, 추가 조사 2026-12-05 | [robotics_trends](../research/gaps/99_robotics_trends_gaps.md) |
 
-벤치마크의 실물 성능 상관 근거·포화 정도·실행 비용은 처음 필요할 때 `BENCHMARKS.md` 표 한 장으로 만들고, 목표 트리·블라인드 스팟·연구 P0에서 그 행을 링크한다([검증 단계 규칙](../../CLAUDE.md#검증-단계-시뮬레이션-우선-실물-로봇은-마지막)).
+벤치마크의 실물 성능 상관 근거·포화 정도·실행 비용은 [벤치마크 선택 근거](./BENCHMARKS.md) 표 한 장에 두고, 목표 트리·블라인드 스팟·연구 P0에서 그 행을 링크한다([검증 단계 규칙](../../CLAUDE.md#검증-단계-시뮬레이션-우선-실물-로봇은-마지막)).
 
 비교표는 각 논문의 설정과 근거 수준을 따른다. 자동 생성된 읽기 목록의 순서와 근거는 [전체 등급](../READING_TIERS.csv)을 참조한다. 열린 질문은 각 문서에 한 줄로 두고 `research/gaps/`의 짝 gap 문서에 링크한다. 규칙 이전에 쓴 열린 질문 절의 서술은 2026-12-05에 gap 문서로 원문 그대로 옮겼다. 과거 후보 판단은 [종료·보류 결과](../../02_research/00_topics/RESULTS.md)에 있다.
 
@@ -56,4 +56,5 @@
 | 2026-10-23 근거 통합 | 2026-10-22까지의 registry/source 감사와 후보 검토를 연결한 연구자 해석이다. 새 정독·효과 검증·직접 citation 관계의 확인을 뜻하지 않는다. Paper별 본문 확인 범위는 overview 및 연결된 dossier를 따른다. |
 | Registry 연결 갱신 — 2026-10-25 | `ABSTRACT_CHECKED` 수준의 비교 연결이다. 기존 정독 matrix·reading status·연구 판단을 승격하지 않는다. [등록 범위와 source 경계](https://github.com/Kim-Yoo-Hyun/PaperReview/blob/cb650415f47a2a45ad883dabe5bd20c382b5c183/work/update/REGISTRY_REFRESH_2026-10-25.md) |
 | 2026-10-25 top-tier 보완 | Researcher interpretation / `CURATION-HYPOTHESIS`. 신규 노트는 abstract/project 기반이며 연결은 정독·실험 결과나 직접 citation 관계의 확인이 아니다. |
+| 2026-12-05 추가 조사 | 문서마다 한 번씩 한 외부 조사다. `[외부]` 항목은 등록 전 근거(arXiv 판본, `(초록)`이면 초록만 확인)이며 정독·재현을 뜻하지 않는다. `기존 서술의 보완·정정`은 원문을 고치지 않고 그 절에만 적는다. 찾은 미등록 논문은 [candidates.md](../research/candidates.md)에, 새 공백 신호는 짝 gap 문서의 신호 표에 있다. |
 | Open Questions | 질문 한 줄과 gap 문서 링크만 둔다. 링크한 서술은 `CURATION-HYPOTHESIS`이며 재개 승인이 아니다. 후보 판정은 [종료·보류 결과](../../02_research/00_topics/RESULTS.md)를 따른다. |

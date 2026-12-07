@@ -55,12 +55,55 @@ Prismatic VLMs · DINOv2 · LoRA                  ┘ 시각언어 백본과 적
 | [STARE-VLA: Progressive Stage-Aware Reinforcement for Fine-Tuning Vision-Language-Action Models](https://arxiv.org/abs/2512.05107) | Xu · arXiv 2025 | `pr-1203` | 직접 후학습 | OpenVLA-7B 계열에서 시연 미세조정 후 단계별 강화학습을 비교한다. SimplerEnv·ManiSkill3의 시뮬레이션 결과이며 π0.5 실험군은 별도로 제시한다. | [표 1](https://arxiv.org/pdf/2512.05107#page=11) · [기반 모델·비교 조건](https://arxiv.org/pdf/2512.05107#page=9) |
 | [SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cbfbcb4da14235bd69b134070898ae9d-Abstract-Conference.html) | Li · ICLR 2026 | `pr-0957` | OFT 경유 후학습 | 원본은 LIBERO 표의 비교 행이다. 실제 RL 대상은 저자가 구현을 변경한 OpenVLA-OFT이며 여러 행동을 병렬 생성한다. | [표 3·구현 차이](https://proceedings.iclr.cc/paper_files/paper/2026/file/cbfbcb4da14235bd69b134070898ae9d-Paper-Conference.pdf#page=6) · [Backbones](https://proceedings.iclr.cc/paper_files/paper/2026/file/cbfbcb4da14235bd69b134070898ae9d-Paper-Conference.pdf#page=5) |
 
+## 2026-12-05 추가 조사
+
+### 범위와 검색
+
+- 기간: 직전 조사(2026-11-19) 뒤 2026-11-20–2026-12-05. 대상은 OpenVLA(`pr-0051`) 또는 OpenVLA-OFT(`pr-0750`)를 직접 바꾸거나 비교 행으로 쓴 새 연구다.
+- Semantic Scholar bulk(2026-12-05): `OpenVLA OR "OpenVLA-OFT"`, 2026년 이후 190건 중 arXiv 2611 이후 37건을 arXiv 초록으로 대조했다. 같은 날 [VLA 정책 조사](./04_vla.md#2026-12-05-추가-조사)의 네 검색식 결과에서 초록에 OpenVLA·OFT를 쓴 논문을 더했다. ID·제목은 arXiv export API로 확인했다.
+- 공식 목록: CoRL 2026 채택 목록과 NeurIPS 2026 목록에서 기존 표·gap 행 논문의 게재 상태를 확인했다.
+- 관계 판정은 기존 기준을 따르되, 초록에서 OpenVLA·OFT 사용을 확인한 경우만 표에 넣었다. 새 논문은 모두 원장 밖이라 `[외부]`이고, 수치는 `(초록)` 또는 `(본문)`으로 표시했다.
+
+### 새로 확인한 흐름
+
+- **후속의 출발점이 원본에서 OFT로 옮겨졌다.** 아래 표 11편 중 9편이 OFT 체크포인트를 직접 바꾸거나 비교군으로 썼다. 원본 OpenVLA는 비교 행(PACE-Bench)과 공개 체크포인트 감사(arXiv:2611.41730)에만 나온다 [추론].
+- **OFT 위에 경량화 가지가 생겼다.** W2A4(2-bit 가중치·4-bit 활성) 양자화에서 기존 최강 보정은 LIBERO 36.50%로 BF16의 97.33%에 크게 못 미쳤다. 과제당 시연 1개와 RTX 3090 13.9시간으로 74.67%(시연 4개 86.33%)까지 회복했고, 지연은 BF16의 12% 이내, peak 메모리는 15.83→4.99 GB였다(초록) [외부 [arXiv:2611.41603](https://arxiv.org/abs/2611.41603)]. 시각 토큰 축소도 OFT에서 출발한다: 좁은 시각 상태 경로 96.35%(dense 96.95%, 전체 정책 1.34배 가속, 초록) [외부 [arXiv:2612.05230](https://arxiv.org/abs/2612.05230)], 토큰 90% 제거에서 79.9%(초록) [외부 [arXiv:2612.03186](https://arxiv.org/abs/2612.03186)]. 실물 확인은 토큰 병합 보정의 두 과제 100시행(85 대 무압축 81, 초록) [외부 [arXiv:2611.40787](https://arxiv.org/abs/2611.40787)]뿐이다.
+- **RL 후학습 가지에서 성공률과 행동 다양성이 맞바뀌는 현상이 측정됐다.** 7B OFT를 GRPO 자기 개선 루프로 12라운드 갱신하면 학습·선택에 쓰지 않은 새 배치 1,000개에서 고정 초기 정책 자료 루프보다 7.3–8.6점 높았다. BC 프로그램의 갱신을 모두 받아들이면 성능이 떨어졌고, 검증 gate가 6라운드 뒤 8.4–15.5점 차이를 지켰다(초록) [외부 [arXiv:2611.36868](https://arxiv.org/abs/2611.36868)]. 같은 OFT를 RIPT-VLA LoRA로 RL 후학습하면 교란 초기 상태 400 rollout에서 3D 접근 경로 coverage가 0.314에서 0.227로 줄었다(본문 §VI-B) [외부 [arXiv:2611.35684](https://arxiv.org/abs/2611.35684)].
+- **공개 체크포인트의 평가 설정 차이가 정량화됐다.** 공개 VLA 체크포인트 다섯을 LIBERO에서 시험한 연구는 문서화되지 않은 OpenVLA 평가 설정 두 가지가 함께 성공률을 20%p 바꾼다고 보고한다(초록) [외부 [arXiv:2611.41730](https://arxiv.org/abs/2611.41730)]. 정책당 380개 짝지은 에피소드에서 OpenVLA 71.1%, UniVLA 90.8%, π0.5 97.4%였고, UniVLA–OpenVLA 차이의 60%가 잡기 전 실패에서 왔다(초록) [외부 [arXiv:2611.36256](https://arxiv.org/abs/2611.36256)].
+- **지시·의도 접지 보정에서 OFT가 약한 비교 기준으로 쓰인다.** 양팔·다물체 RoboTwin 2.0 4과제에서 OFT는 11.25%였고 의도 접지 후학습으로 21.50%가 됐다(초록) [외부 [arXiv:2611.39515](https://arxiv.org/abs/2611.39515)]. 물체 셋이 섞인 실물 장면에서 OFT는 16.7%였고 대조적 지시 접지로 75.0%가 됐다(초록) [외부 [arXiv:2612.03293](https://arxiv.org/abs/2612.03293)].
+
+### 기존 서술의 보완·정정
+
+- 서두의 "가중치를 바꾼 논문, 배포 때 출력만 재선택한 논문, 원본 성적을 평가표에 인용한 논문" 세 유형에, 이번 기간에는 OFT 가중치를 압축한 논문(양자화·시각 토큰 축소)과 공개 체크포인트의 기체·평가 설정을 감사한 논문이 더해졌다.
+- `선행 → 기준 → 후속` 트리의 다섯 가지(행동 표현, 관측, 추론, 행동 선택, RL)에는 경량화 가지가 없다. arXiv:2611.41603·2612.05230·2611.40787·2612.03186이 OFT에서 출발한다. RL 가지의 `OpenVLA → OpenVLA-OFT → SimpleVLA-RL` 옆에는 OFT를 GRPO 자기 개선 루프로 갱신한 arXiv:2611.36868이 더해진다.
+- `검색과 판정 범위`의 "판본과 재실행 여부"는 표 사이 차이를 전사 차이로 보고, 정책 이름만 있는 행은 재실행 여부를 미확인으로 둔다. arXiv:2611.41730은 같은 공개 체크포인트도 문서화되지 않은 설정에 따라 20%p 달라진다고 보고해(초록), 논문 사이 원본 OpenVLA 수치 차이가 설정 차이일 수 있다.
+- 게재 상태: [OpenVLA 계보 gap](../research/gaps/04-3_openvla_lineage_gaps.md#신호)의 sim–real RL 행이 인용한 arXiv:2602.12628(Beyond Imitation)은 CoRL 2026 채택 목록에 있다. 위 후속 표 15편의 게재 정보는 바뀌지 않았다.
+
+### 추가 비교표
+
+| 논문 | 공개·게재 | 바꾼 것 | 평가 조건 | 근거 |
+|---|---|---|---|---|
+| Two Bits per Weight, One Demo per Task | arXiv v2 2026-12-02 | OFT 백본 W2A4 양자화, 저랭크 보정을 2-bit 코드에 접어 넣음 | LIBERO. 과제당 시연 1개 74.67%(BF16 97.33%), peak 메모리 15.83→4.99 GB(초록) | [외부 arXiv:2611.41603](https://arxiv.org/abs/2611.41603) |
+| Gated Recursive Self-Improvement | arXiv 2026-11-27 | 7B OFT 자기 연습 루프에 검증 gate·학습 프로그램 수정 | LIBERO-Goal·Spatial 새 배치 1,000개. GRPO 고정 루프 대비 +7.3–8.6점(초록) | [외부 arXiv:2611.36868](https://arxiv.org/abs/2611.36868) |
+| Boundary Fragility in Chunked Robot Manipulation and Post-Training | arXiv 2026-11-26 | 청크 실행 실패를 접촉·분기 경계로 진단, OFT의 RL 전후 비교 | LIBERO-Spatial 교란 400 rollout. 접근 경로 coverage 0.314→0.227(본문 §VI-B) | [외부 arXiv:2611.35684](https://arxiv.org/abs/2611.35684) |
+| Teaching Vision-Language-Action Models to Stop Safely | arXiv 2026-11-19 | 금지 과제에 정지·파지 유지 목표를 넣어 OFT를 공동 적응 | LIBERO·BadLIBERO. 중간 인계 뒤 금지 과제 성공 1.3%(초록) | [외부 arXiv:2611.26239](https://arxiv.org/abs/2611.26239) |
+| CLOSURE-VLA | arXiv 2026-12-03 | 시각 위치 64개만 넓게 두고 나머지는 128차원 좁은 상태로 처리 | LIBERO. OFT 96.35%(dense 96.95%), 전체 정책 1.34배 가속(초록) | [외부 arXiv:2612.05230](https://arxiv.org/abs/2612.05230) |
+| Language-Guided Vision-Token Selection for Split Inference | arXiv 2026-12-02 | 지시와 관련된 시각 토큰만 전송하는 분할 추론 | LIBERO 4개 과제군. 토큰 90% 제거에서 OFT 79.9%(무작위 최대 0.4%)(초록) | [외부 arXiv:2612.03186](https://arxiv.org/abs/2612.03186) |
+| MOSAIC-VLA | arXiv 2026-11-30 | 병합 토큰의 attention에 개수 보정을 더한 학습 없는 압축 | LIBERO 토큰 75% 축소에서 0.8점 이내, 실물 두 과제 100시행 85(무압축 81)(초록) | [외부 arXiv:2611.40787](https://arxiv.org/abs/2611.40787) |
+| Robot-to-Robot Transfer of Public VLA Checkpoints | arXiv 2026-11-30 | 공개 체크포인트 다섯의 그리퍼 외형·물리, 베이스 회전 교란 | LIBERO. 15° yaw에서 보정 후 120회 중 18–74→87–114, OpenVLA 평가 설정 두 개가 20%p 차이(초록) | [외부 arXiv:2611.41730](https://arxiv.org/abs/2611.41730) |
+| PACE-Bench | arXiv 2026-11-26 | 성공률을 접근·접촉·파지·유지·완료 단계로 분해 | LIBERO 4개 과제군, 정책당 380 에피소드. OpenVLA 71.1%, UniVLA 90.8%, π0.5 97.4%(초록) | [외부 arXiv:2611.36256](https://arxiv.org/abs/2611.36256) |
+| Sight | arXiv 2026-11-29 | 실행 팔·목표 물체 할당을 언어 조건과 attention 감독으로 고정 | RoboTwin 2.0 4과제. OFT 11.25%→21.50%(초록) | [외부 arXiv:2611.39515](https://arxiv.org/abs/2611.39515) |
+| RCVA | arXiv 2026-12-02 | 행동 궤적을 보존한 이미지 편집 증강과 대조적 지시 접지 | 실물. 물체 셋 장면 OFT 16.7%→75.0%(초록) | [외부 arXiv:2612.03293](https://arxiv.org/abs/2612.03293) |
+
 ## 열린 질문
 
 한계·후속 과제·공백 서술은 [OpenVLA 인용 계보 gap 신호](../research/gaps/04-3_openvla_lineage_gaps.md)로 옮겼다.
 
 - [여러 후속이 지적한 한계](../research/gaps/04-3_openvla_lineage_gaps.md#여러-후속이-지적한-한계)
 - [후속 근거가 희박한 지점](../research/gaps/04-3_openvla_lineage_gaps.md#후속-근거가-희박한-지점)
+- [원본 OpenVLA의 문서화되지 않은 평가 설정 차이(20%p)를 통제한 비교 기준은 무엇인가](../research/gaps/04-3_openvla_lineage_gaps.md#신호) (2026-12-05)
+- [OFT의 RL 후학습이 접근 경로 다양성을 줄이는 현상이 1B 이하 VLA에서도 나타나는가](../research/gaps/04-3_openvla_lineage_gaps.md#신호) (2026-12-05)
+- [W2A4 OFT의 성공률 회복이 실물 폐루프와 대기·비대기 제어에서도 유지되는가](../research/gaps/04-3_openvla_lineage_gaps.md#신호) (2026-12-05)
 
 ## 검색과 판정 범위
 

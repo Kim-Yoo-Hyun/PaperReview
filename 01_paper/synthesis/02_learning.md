@@ -263,6 +263,60 @@ TD → Q-Learning → REINFORCE/Policy-Gradient Theorem → PILCO/TRPO/PPO/SAC/M
 
 [Delphic](../2024/ICLR/2024_ICLR_Delphic-Offline-Reinforcement-Learning-under-Nonidentifiab/01_overview.md)과 [DML-IL](../2026/ICLR/2026_ICLR_Causal-Imitation-Learning-under-Expert-Observable-and-Expe/01_overview.md)은 숨은 정보 문제의 서로 다른 가정을 제공한다. 관측과 양립하는 모델 간 불확실성을 다루는 것과 유효한 history instrument로 식별하는 것을 구분한다. 의료/연속 제어 결과를 VLA 전이 효과로 옮겨 적지 않는다.
 
+## 2026-12-05 추가 조사
+
+### 범위와 검색
+
+- 기간: 마지막 전 범위 보완(2026-10-25) 이후 2026-12-05까지. 인간·휴머노이드 자료는 2026-11-16 절 이후를 중심으로 보고, 그 절에 없던 2026년 대형 egocentric 연구(2026-02·06)를 함께 확인했다. 우선순위는 목표 트리 T2-D(T3-D2–D5)와 [BS-001](../research/blindspots/BS-001.md)이다.
+- arXiv(cs.RO·cs.LG, 날짜순, 2026-12-05 검색): `abs:"reinforcement learning" AND (abs:VLA OR abs:"vision-language-action")`(48건), real-world/online RL × VLA·generalist(8건), reward model·success detector × robot RL(2건), VLM·video reward × 실물 조작(34건), `reset-free OR non-episodic OR self-improv*` × robot(36건), forgetting·continual × VLA(16건), held-out·forgetting × RL × VLA(7건), `offline-to-online OR diffusion/flow policy OR action chunking` × RL(49건), egocentric·human video × VLA·humanoid(2026-11-16 이후 42건), scaling law·data mixture × robot(24건).
+- 공식 채택 목록: NeurIPS 2026은 neurips.cc 공개 목록(9,275행)의 제목으로 확인했다. CoRL 2026은 corl.org 목록이 동적 로딩이고 OpenReview API가 challenge로 막혀 확인하지 못했다. IROS·Humanoids 2026과 RA-L/T-RO는 확인하지 못했다. ICLR 2027 투고작은 preprint로 다룬다.
+- 보조: WebSearch(CoRL 2026 VLA RL, NeurIPS 2026 flow policy RL, egocentric VLA scaling, 개별 제목). Semantic Scholar는 공용 한도로 결과가 없었다. arXiv ID·제목은 모두 export.arxiv.org API로 대조했고, 아래 외부 논문의 수치는 모두 초록 기준이다.
+
+### 새로 확인한 흐름
+
+- **단일 과제 개선에서 다과제·generalist 온라인 개선으로.** [외부] [arXiv:2611.06905](https://arxiv.org/abs/2611.06905)는 여러 과제를 동시에 온라인 개선할 때 학습 과제 분포와 value 기반 RL이 미학습 과제의 이득을 가른다고 보고했다(초록, 실물·로봇 수 미확인). pr-0627의 value 기반 RL > 필터링 IL 관측과 같은 방향이다. 다과제를 한 정책으로 모으는 경로로는 RL 전문가를 critic 가중 후보로 flow VLA에 증류하는 REPAIR([외부] [arXiv:2611.02777](https://arxiv.org/abs/2611.02777), 실물 6과제 각 30회 100%(초록))와 중간 ODE 상태까지 라벨하는 on-policy 증류 VLA-MOPD([외부] [arXiv:2611.12286](https://arxiv.org/abs/2611.12286))가 pr-0886(RLDG)의 후속으로 나왔다.
+- **보상·성공 판정: 과제별 분류기에서 범용 판정기 경쟁으로.** SOLE-R1([외부] [arXiv:2603.28730](https://arxiv.org/abs/2603.28730), NeurIPS 2026)은 video-language 추론 진행도 하나만 보상으로 써 시뮬레이션 4개·실물 1개 환경의 미학습 24과제를 무작위 초기화부터 학습했고, Robometer(pr-1021, ABSTRACT_CHECKED)·RoboReward(pr-1022, ABSTRACT_CHECKED)·ReWiND(pr-1130, ABSTRACT_CHECKED)·GPT-5·Gemini-3-Pro보다 낫고 reward hacking에 강하다고 보고했다(초록). 같은 시기에 서술과 평가를 나눠 zero-shot 확증 편향을 줄이는 D&A([외부] [arXiv:2611.03622](https://arxiv.org/abs/2611.03622)), 전역 진행도 대신 단계 완료 검증을 쓰는 RoboStep([외부] [arXiv:2611.39097](https://arxiv.org/abs/2611.39097)), 실패 자료 출처 4종을 실물 5과제·사람 주석 rollout 250개로 비교한 연구([외부] [arXiv:2611.36563](https://arxiv.org/abs/2611.36563))가 나왔다(초록). 판정기 오류를 과제별 위양성·위음성으로 낸 등록 근거는 여전히 pr-0875 하나다.
+- **리셋 없는 연습과 평가가 측정 대상이 되었다.** CRONOS([외부] [arXiv:2611.05080](https://arxiv.org/abs/2611.05080))는 사전학습 VLA의 RL 미세조정을 비에피소드 공유 장면 다과제에서 재는 시뮬레이션 벤치마크로, 단순 미세조정이 물체 배치·말단 자세 이동 때문에 실패하고 리셋 할당과 사전학습 편향 보정으로 줄어든다고 보고했다(초록). ScaleEvals([외부] [arXiv:2611.28411](https://arxiv.org/abs/2611.28411))는 reset-free 자율 놀이 평가로 DROID에서 수동 평가와 r=0.94, 사람 노동 98% 감소를 보고했다(초록, 로봇 군단 조건). Reset Dependence([외부] [arXiv:2611.29518](https://arxiv.org/abs/2611.29518), NeurIPS 2026 E&D)는 낙상 리셋 규칙만 바꿔도 결과 순위 상관이 0.21로 떨어진다고 보였다(시드 잡음만이면 약 0.89, 초록). 등록 기준선은 EARL(pr-1023)과 후진 정책(pr-0875)이다.
+- **표본 효율: world model 혼합과 chunk 수준 적응.** ReCal-VLA([외부] [arXiv:2611.41252](https://arxiv.org/abs/2611.41252))는 환경·WM rollout의 GRPO advantage를 따로 정규화하고 replay로 WM 가중치를 맞춰, LIBERO에서 시뮬레이터 궤적을 43% 줄이고 실물 천 접기에서 로봇만 학습한 결과와 2점 이내를 72% 적은 에피소드로 냈다(초록). LS-MBPO([외부] [arXiv:2611.27645](https://arxiv.org/abs/2611.27645))는 잠재 WM의 subchunk rollout, ExRL([외부] [arXiv:2611.13482](https://arxiv.org/abs/2611.13482))은 chunk 실행 길이만 off-policy로 학습, SEAR([외부] [arXiv:2603.01891](https://arxiv.org/abs/2603.01891), NeurIPS 2026)는 chunk 접두사마다 학습 신호를 주는 다중 horizon critic을 쓴다. CHORD([외부] [arXiv:2612.02746](https://arxiv.org/abs/2612.02746))는 병렬 환경 10개에서 0.05로 무너진 DPPO(pr-0951, ABSTRACT_CHECKED)를 denoising chain off-policy 재사용으로 0.52까지 올렸다(초록). 등록 기준은 pr-1094(과제당 평균 온라인 자료 19.1분, 사람 개입)다.
+- **offline 자료를 들고 가지 않는 offline-to-online.** ANCHOR([외부] [arXiv:2611.02177](https://arxiv.org/abs/2611.02177))는 offline replay 없이 미세조정하면 온라인 초기에 급락하고 critic 쪽 안정화만으로는 막지 못한다고 했고, Freeze, Don't Clone([외부] [arXiv:2610.36247](https://arxiv.org/abs/2610.36247))은 같은 조건에서 계속하는 BC가 사전 분포를 지워 행동 다양성이 사라지는 actor 쪽 원인을 OGBench 7영역·FQL(pr-0952, ABSTRACT_CHECKED)·QC 계열에서 보고했다(초록). NeurIPS 2026에는 model-based O2O의 낙관·비관 균형([외부] [arXiv:2611.22172](https://arxiv.org/abs/2611.22172))이 채택되었다. 성공 기준 5의 "배포 중 수집한 자기 경험만으로 갱신"은 이 no-retention 조건과 구조가 같다 [추론].
+- **flow/diffusion VLA RL의 분화와 과제 간 신호 불균형.** Outcome-Balanced PPO([외부] [arXiv:2611.22878](https://arxiv.org/abs/2611.22878))는 희소 다과제 rollout이 과제별·advantage 부호별로 고르지 않은 학습 신호를 낸다고 진단했다(초록, 수치 없음). JKO-GRPO([외부] [arXiv:2611.29646](https://arxiv.org/abs/2611.29646))는 표본 간 Wasserstein 근접 단계, Prompt Driven Exploration([외부] [arXiv:2607.08837](https://arxiv.org/abs/2607.08837), NeurIPS 2026)은 행동 노이즈 대신 프롬프트 공간 탐색, LARBRID([외부] [arXiv:2611.07275](https://arxiv.org/abs/2611.07275), NeurIPS 2026)는 초기 노이즈 조종의 noise aliasing을 다룬다. π0.5·LEAP 손 연구([외부] [arXiv:2611.23676](https://arxiv.org/abs/2611.23676))는 SFT 성공률이 DSRL(pr-0955, ABSTRACT_CHECKED) 뒤 성공률과 잘 맞지 않고, VLM 동결·action expert 전체 학습이 가장 조종하기 쉽고 LoRA가 가장 어렵다고 보고했다(시뮬레이션 2과제, 초록). 비교 기준은 πRL(pr-1171, ABSTRACT_CHECKED)과 pr-1261이다.
+- **보존: ID 망각이 없다는 것만으로는 부족하다.** 사전학습 VLA가 replay로 망각에 강하다는 결과(pr-0991, ABSTRACT_CHECKED)에 대해, [외부] [arXiv:2611.31511](https://arxiv.org/abs/2611.31511)은 π0+experience replay가 LIBERO ID 평가에서는 거의 잊지 않지만 LIBERO-Plus 교란에서는 이전 과제 성능이 빠르게 무너지고 표류가 multimodal·action 특징에 몰린다고 보고했다(초록). 7B VLA를 학습 파라미터 8–384개로 GRPO 조종하면 갱신 배율로 스타일 이득과 능력 보존을 맞바꿀 수 있고([외부] [arXiv:2611.00522](https://arxiv.org/abs/2611.00522)), VLA-MOPD의 기준 정책 항은 Object suite 하락을 13.2점에서 3.0점으로 줄였다(초록). 온라인 RL 적응 중 held-out 보존을 시드와 함께 잰 결과는 여전히 없다.
+- **인간 자료: 규모 확장, 성분별 한계, 휴머노이드 전신 자료.** EgoScale([외부] [arXiv:2602.16710](https://arxiv.org/abs/2602.16710), egocentric 20,854시간, 검증 손실과 log-linear, 22-DoF 손 +54%), HumanScale([외부] [arXiv:2606.20521](https://arxiv.org/abs/2606.20521), 같은 양에서 실물 ID +52.5%·OOD +90%), AIRoA-0([외부] [arXiv:2611.03815](https://arxiv.org/abs/2611.03815), 휴대 그리퍼 16,151시간·로봇 자료 없음, 10과제 78% 대 27%)가 로봇 자료 없는 사전학습을 밀었다(모두 초록). 통제 연구 EgoStudy([외부] [arXiv:2611.30490](https://arxiv.org/abs/2611.30490))는 확장 이득이 손가락 움직임보다 말단 이동 예측에 크고, egocentric 자료가 적으면 WAM, 많으면 VLA가 낫다고 보고했다(초록). 휴머노이드에서는 Awaken-HI([외부] [arXiv:2611.26420](https://arxiv.org/abs/2611.26420), 약 5만 시간 egocentric+전신 동작, 실물 8과제 평균 93.75%)와 LocoMan([외부] [arXiv:2612.01678](https://arxiv.org/abs/2612.01678), 121과제·전신 원격조작 42.37시간)이 나왔다. 등록 기준은 pr-1205(EgoDex)·pr-1206(HE)·pr-1085(모두 ABSTRACT_CHECKED)와 pr-1204(Ψ₀)다.
+
+### 기존 서술의 보완·정정
+
+- **Reading Path · 2026-10-19 추가 논문 비교(DPPO ↔ FQL ↔ DSRL 행):** "동일 pretrained policy, demonstration·interaction budget"에 병렬 환경 수와 출발 checkpoint도 더해 맞춰야 한다. DPPO는 병렬 환경 10개에서 TRANSPORT 0.05로 무너졌고([외부] [arXiv:2612.02746](https://arxiv.org/abs/2612.02746)), DSRL 이득은 SFT checkpoint와 미세조정 범위(VLM 동결 대 LoRA)에 따라 달랐다([외부] [arXiv:2611.23676](https://arxiv.org/abs/2611.23676))(모두 초록).
+- **Reading Path · 2026-10-19 초점(RLPD/SERL/HIL-SERL 및 RLDG 연결):** RLDG(pr-0886)식으로 전문가 rollout을 직접 모방하면 행동 떨림이 옮겨지고 VLA 자신의 실행 상태가 덮이지 않는다는 후속 보고가 있다([외부] [arXiv:2611.02777](https://arxiv.org/abs/2611.02777), 초록). RLDG 계열을 비교할 때 on-policy 정제 단계의 유무를 따로 적는다.
+- **2026-10-23 근거 통합 · E1(continual learning):** pr-0991의 "망각에 강함"은 ID 평가 기준이다. π0+replay 설정의 교란(OOD) 평가는 빠르게 무너졌다([외부] [arXiv:2611.31511](https://arxiv.org/abs/2611.31511), 초록). "망각의 존재를 먼저 확인"할 때 ID와 교란 평가를 나눠 잰다.
+- **2026-10-23 근거 통합 · C5(reset-free learning):** "Reset 비용·분포 변화는 이미 문제화되어 있다"의 선행은 처음부터 학습한 소형 정책 기준이다. 사전학습 VLA를 비에피소드로 미세조정할 때의 실패는 2026-11에 벤치마크로 처음 측정되었다([외부] [arXiv:2611.05080](https://arxiv.org/abs/2611.05080), 초록). 리셋 규칙이 결과 순위 자체를 바꾼다는 근거도 생겼다([외부] [arXiv:2611.29518](https://arxiv.org/abs/2611.29518), NeurIPS 2026 E&D, 보행 형태 공동설계 조건).
+- **인간·휴머노이드 자료의 역할 구분 — 2026-11-16:** "손 예측과 robot closed-loop 성공을 같은 지표로 해석하지 않는다"는 유지한다. 다만 EgoScale은 검증 손실이 실물 성능과 강하게 상관한다고 주장했고([외부] [arXiv:2602.16710](https://arxiv.org/abs/2602.16710), 초록), EgoStudy는 확장 이득이 손가락보다 말단 이동 예측에 몰린다고 보고했다([외부] [arXiv:2611.30490](https://arxiv.org/abs/2611.30490), 초록). 손 궤적 예측 지표가 좋아져도 손가락 수준 행동은 따로 확인해야 한다 [추론].
+
+### 추가 비교표
+
+| 논문 | 공개·게재 | 바꾼 것 | 평가 조건 | 근거 |
+|---|---|---|---|---|
+| [RL Enables Scaling Generalist Robot Policy Improvement](https://arxiv.org/abs/2611.06905) | arXiv 2026-11 | 단일 과제 개선 → 다과제 동시 온라인 개선; value 추정·policy 추출·자원 배분 비교 | 구조화한 generalist 개선 평가, 미학습 과제 포함 | [외부] 초록 |
+| [REPAIR](https://arxiv.org/abs/2611.02777) | arXiv 2026-11 | RL 전문가 → flow VLA 증류(critic 가중 후보, offline 뒤 on-policy) | 실물 6과제·과제당 30회, 전 과제 100%, jerk 감소 | [외부] 초록 |
+| [ReFocus](https://arxiv.org/abs/2611.32639) | arXiv 2026-11 | 하위 과제 DAG 진행 보상으로 병목 구간에 연습 배분 | LIBERO-Long 97.8 대 π0.5 90.6, RoboCasa365 51.3 대 39.3, 실물 BreadBaker 95 대 30 | [외부] 초록 |
+| [VLA-MOPD](https://arxiv.org/abs/2611.12286) | arXiv 2026-11 | 전문가 → 학생 on-policy 증류, 중간 ODE 상태 라벨, 기준 정책 항 | LIBERO 75.4→98.9, RoboTwin 2.0 73.0→89.3, Piper 실물 70→90 | [외부] 초록 |
+| [SOLE-R1](https://arxiv.org/abs/2603.28730) | NeurIPS 2026(공식 목록) | video-language 추론 진행도를 유일한 보상으로 | 시뮬레이션 4·실물 1 환경, 미학습 24과제, GT 보상·시연 없음 | [외부] 초록 |
+| [D&A](https://arxiv.org/abs/2611.03622) | arXiv 2026-11 | 서술·평가를 나눈 프롬프트 기반 zero-shot 진행도 | 초록에 수치 없음 | [외부] 초록 |
+| [The Right Kind of Wrong](https://arxiv.org/abs/2611.36563) | arXiv 2026-11 | 보상 학습용 실패 자료 출처 4종 비교 | 실물 5과제, 사람 주석 rollout 250개, π0 RL 후학습 | [외부] 초록 |
+| [CRONOS](https://arxiv.org/abs/2611.05080) | arXiv 2026-11 | 비에피소드 공유 장면 VLA RL 벤치마크 | 시뮬레이션 다과제, 초록에 수치 없음 | [외부] 초록 |
+| [ScaleEvals](https://arxiv.org/abs/2611.28411) | arXiv 2026-11 | reset-free 자율 놀이 평가(VLM 과제 생성·채점) | DROID·YAM 실물 3,000+ rollout, 채점 일치 90.7%, DROID 수동 평가와 r=0.94 | [외부] 초록 |
+| [Reset Dependence Is Embodied](https://arxiv.org/abs/2611.29518) | NeurIPS 2026 E&D(공식 목록) | 낙상 리셋 임계값(20%·50%·없음) | UNIMAL 100개체 PPO, 순위 상관 0.21(시드 잡음만 ≈0.89) | [외부] 초록 |
+| [ReCal-VLA](https://arxiv.org/abs/2611.41252) | arXiv 2026-11 | 환경·WM GRPO advantage 분리 정규화와 replay 보정 | LIBERO 4 suite: WM만 대비 +7.6점, 시뮬레이터 궤적 −43%; 실물 천 접기 −72% 에피소드로 2점 이내 | [외부] 초록 |
+| [CHORD](https://arxiv.org/abs/2612.02746) | arXiv 2026-12(저자 표기 AAAI 2027) | DPPO denoising chain의 off-policy 재사용 | robomimic TRANSPORT 병렬 환경 10개 0.05→0.52, 벽시계 1.24배 | [외부] 초록 |
+| [SEAR](https://arxiv.org/abs/2603.01891) | NeurIPS 2026(공식 목록) | chunk 접두사별 다중 horizon critic, receding horizon | Metaworld; OGBench cube-triple(QC에 적용) | [외부] 초록 |
+| [ANCHOR](https://arxiv.org/abs/2611.02177) | arXiv 2026-11(저자 표기 CoRL 2026 워크숍) | offline replay 없는 O2O에서 actor를 사전 정책에 KL 고정 후 완화 | FrankaKitchen·AntMaze·Adroit, 초록에 수치 없음 | [외부] 초록 |
+| [Freeze, Don't Clone](https://arxiv.org/abs/2610.36247) | arXiv 2026-10 | offline 자료 없는 미세조정에서 온라인 BC를 멈추고 사전 분포 동결 | OGBench 7영역, IFQL·FQL·QC | [외부] 초록 |
+| [Outcome-Balanced PPO](https://arxiv.org/abs/2611.22878) | arXiv 2026-11 | 과제 성공률로 양의 advantage 재가중, flow 재정류 | 시뮬레이션 조작, Real2Sim2Real 1과제, 초록에 수치 없음 | [외부] 초록 |
+| [The Right Checkpoint Is All You Need](https://arxiv.org/abs/2611.23676) | arXiv 2026-11(저자 표기 CoRL 2026 워크숍) | SFT recipe 5종 × DSRL | π0.5·LEAP 손, 시뮬레이션 2과제, 시연 소수 | [외부] 초록 |
+| [Near-Zero Forgetting Is Not Enough](https://arxiv.org/abs/2611.31511) | arXiv 2026-11(저자 표기 CoRL 2026 워크숍) | replay 지속 학습의 ID·OOD 보존 분리 | π0, LIBERO·LIBERO-Plus, 초록에 수치 없음 | [외부] 초록 |
+| [EgoStudy](https://arxiv.org/abs/2611.30490) | arXiv 2026-11 | 로봇 자료를 고정하고 egocentric 규모·다양성·처리·공동학습을 바꿈 | VLA·WAM 비교, 행동 성분별 예측 | [외부] 초록 |
+| [AIRoA-0](https://arxiv.org/abs/2611.03815) | arXiv 2026-11 | 휴대 그리퍼 자료만(16,151시간), 로봇 자료·RL 없음 | 10과제 평균 78% 대 다른 VLA 최고 27%, 기체 4종 | [외부] 초록 |
+| [Awaken-HI](https://arxiv.org/abs/2611.26420) | arXiv 2026-11 | 약 5만 시간 egocentric+전신 동작으로 공유 action expert를 직접 지도 | 실물 8과제 평균 93.75%, GR00T N1.7·π0.5와 비교 | [외부] 초록 |
+
 ## Open Questions
 
 질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [로봇 학습과 데이터 gap 신호](../research/gaps/02_learning_gaps.md)에 있다.
@@ -276,6 +330,12 @@ TD → Q-Learning → REINFORCE/Policy-Gradient Theorem → PILCO/TRPO/PPO/SAC/M
 - [GAP-CAUSAL — 편향된 offline data에서 무엇을 알 수 있고, 어떤 추가 정보가 필요한가?](../research/gaps/02_learning_gaps.md#gap-causal--편향된-offline-data에서-무엇을-알-수-있고-어떤-추가-정보가-필요한가)
 - [GAP-DATA-TRANSFER — 좋은 학습 데이터의 선택 기준은 모델과 작업이 바뀌어도 유지되는가?](../research/gaps/02_learning_gaps.md#gap-data-transfer--좋은-학습-데이터의-선택-기준은-모델과-작업이-바뀌어도-유지되는가)
 - [인간·휴머노이드 자료의 역할 구분 — 2026-11-16에서 남은 질문](../research/gaps/02_learning_gaps.md#인간휴머노이드-자료의-역할-구분--2026-11-16에서-남은-질문)
+- [offline 자료 없이 자기 경험만으로 갱신할 때의 초기 급락과 사전 분포 소거가 1B 이하 VLA에서도 같은 조건으로 나타나는가](../research/gaps/02_learning_gaps.md#신호) (2026-12-05)
+- [리셋 규칙·리셋 할당을 바꾸면 시뮬레이션에서 얻은 RL 적응 이득과 방법 순위가 유지되는가](../research/gaps/02_learning_gaps.md#신호) (2026-12-05)
+- [zero-shot 범용 보상 판정기의 과제별 위양성·위음성은 얼마이며, 자기 경험 RL의 과제별 붕괴와 어떻게 이어지는가](../research/gaps/02_learning_gaps.md#신호) (2026-12-05)
+- [ID 망각이 없어도 교란 평가에서 무너지는 보존 실패를 RL 적응 중 held-out 평가가 잡아내는가](../research/gaps/02_learning_gaps.md#신호) (2026-12-05)
+- [SFT checkpoint의 성공률 대신 무엇이 RL 적응 뒤 성능을 예측하는가](../research/gaps/02_learning_gaps.md#신호) (2026-12-05)
+- [egocentric 인간 자료 확장의 이득이 손가락 수준 행동과 closed-loop 성공까지 이어지는가](../research/gaps/02_learning_gaps.md#신호) (2026-12-05)
 
 ## 인간·휴머노이드 자료의 역할 구분 — 2026-11-16
 

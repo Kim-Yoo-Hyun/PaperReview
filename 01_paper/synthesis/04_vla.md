@@ -323,6 +323,55 @@ Gato/CLIP/CLIPort → PaLM-E/RT-1/RT-2 → MT-Opt/AutoRT data engine → Open X-
 
 [Gen2Act](../2025/CoRL/2025_CoRL_Gen2Act-Human-Video-Generation-in-Novel-Scenarios-enables/01_overview.md)는 생성 인간 영상에서 robot action으로 이어지는 interface, [Mobility VLA](../2024/CoRL/2024_CoRL_Mobility-VLA-Multimodal-Instruction-Navigation-with-Long-C/01_overview.md)는 tour video에서 goal frame·graph·navigation으로 이어지는 interface를 제공한다. Video prior의 이득은 정지 semantic cue와, 긴 문맥의 이득은 같은 tour를 받는 retrieval baseline과 비교한다. 이들은 새 방법의 직접 선행이다.
 
+## 2026-12-05 추가 조사
+
+### 범위와 검색
+
+- 기간: 직전 조사 절(2026-10-25 top-tier 보완) 뒤 2026-10-26–2026-12-05에 arXiv에 올라오거나 공식 게재된 연구. [목표 트리](../research/goal_tree.md)의 T2-A(같은 데이터의 소형–대형 비교)·T2-C(기체 전이)·T2-D(RL 적응)와 벤치마크 포화를 우선했다.
+- Semantic Scholar bulk(2026-12-05, 2026년 이후, 날짜순): `"vision-language-action" + (lightweight OR compact OR small OR tiny)` 604건, `("vision-language-action" OR VLA) + ("reinforcement learning" OR RL OR PPO OR GRPO)` 395건, `("vision-language-action" OR VLA OR "generalist policy" OR "robot foundation model") + ("cross-embodiment" OR humanoid OR "mobile manipulation" OR "mobile manipulator" OR "Unitree G1")` 282건, `(LIBERO OR RoboTwin OR SimplerEnv OR "LIBERO-PRO" OR "LIBERO-Plus") + (benchmark OR saturat* OR evaluation OR robustness)` 946건. 이 중 arXiv 2610.3xxxx 이후를 골라 arXiv 초록을 읽고, ID·제목은 arXiv export API로 확인했다(arXiv MCP는 429).
+- 공식 목록: [CoRL 2026 채택 목록](https://2026.corl.org/program/accepted-papers)(779편), NeurIPS 2026 포스터·구두 목록(VLA 제목 89편). WebSearch: `GR00T N2 OR "GR00T N1.7"`, `Physical Intelligence π0.7`, `vision-language-action model release November 2026 open weights`. IROS 2026·Humanoids 2026·RA-L/T-RO 목록은 대조하지 못했다.
+- 새 논문은 모두 원장 밖이라 `[외부]`다. 수치 뒤 `(초록)`은 초록 값, `(본문)`은 arXiv HTML에서 확인한 값이다.
+
+### 새로 확인한 흐름
+
+- **공개 모델의 크기가 양쪽으로 벌어졌다.** ScaleVLA는 2B–552B VLM 백본을 같은 학습 설정으로 비교해, 552B가 시연 10개로 2B의 시연 50개보다 높고(87.8% 대 85.6%) LIBERO-PRO 45.1%(작은 백본 최대 31.3%)를 냈다고 보고한다(초록) [외부 [arXiv:2611.21607](https://arxiv.org/abs/2611.21607)]. GR00T 계열은 N1.7(3B, Cosmos-Reason2-2B 백본, 2026-07 공개)을 거쳐 2026-11 GR00T 2에서 영상과 행동을 함께 생성하는 world-action model(WAM)로 바뀌었다 [외부 [GR00T 2](https://research.nvidia.com/labs/gear/gr00t-2) · [GR00T 개발자 문서](https://developer.nvidia.com/isaac/gr00t/llm-info.md)]. 소형 쪽에서는 0.21B RageVLA(LIBERO-PRO 0.72 대 기존 최고 0.53, 초록) [외부 [arXiv:2611.23517](https://arxiv.org/abs/2611.23517)]와 22.5M 행동 head의 HR-AH(LIBERO 97.0%, CALVIN ABC→D 4.40, 초록) [외부 [arXiv:2611.29813](https://arxiv.org/abs/2611.29813)]처럼 사전학습 규모 대신 증강·구조화 입력·head 설계로 점수를 올린 보고가 나왔다.
+- **크기 효과를 학습 조건과 떼어 보는 통제 비교가 늘었다.** NeurIPS 2026에 실린 SimVLA는 한 변수씩 바꾼 절제에서 학습 동역학이 가장 큰 요인(Δ≈54–94%)이고, 작은 백본으로 LIBERO 98.6%를 낸다고 보고한다(초록) [외부 [arXiv:2602.18224](https://arxiv.org/abs/2602.18224)]. CoRL 2026의 벤치마크 감사는 언어 인코더 없는 0.09B probe가 LIBERO SOTA 근처에 이른다고 보고했다(초록) [외부 [arXiv:2606.04233](https://arxiv.org/abs/2606.04233)]. 사전학습 원천도 크기만큼 크게 작용한다. 손에 들고 쓰는 그리퍼로 모은 시연 16,151시간만으로 학습한 AIRoA-0가 10과제 평균 78%였고, 같은 과제 시연으로 후학습한 다른 VLA 넷 중 최고는 27%였다(초록) [외부 [arXiv:2611.03815](https://arxiv.org/abs/2611.03815)].
+- **표준 벤치마크의 포화가 정량화됐다.** 정책 44개·시행 395,092회를 하나의 Elo 척도로 이은 메타분석은 LIBERO·SimplerEnv·RoboTwin 2.0이 이미 포화했고 RoboDojo만 남았으며, 공개 때 어려웠던 벤치마크도 7–21개월 뒤 포화했다고 추정한다(초록) [외부 [arXiv:2611.37509](https://arxiv.org/abs/2611.37509)]. RoboTwin 2.0 Clean2Clean은 92.70%, Clean2Random은 84.60%까지 올랐다(초록) [외부 [arXiv:2611.06817](https://arxiv.org/abs/2611.06817)]. [pr-1054](../2025/arXiv/2025_arXiv_LIBERO-PRO-Towards-Robust-and-Fair-Evaluation-of-Vision-La/01_overview.md)의 교란 하락과 함께, 표준 LIBERO 점수로는 크기별 능력을 가를 수 없다는 근거가 쌓였다 [추론].
+- **성공률 자체의 측정 타당성이 문제로 올라왔다.** 같은 모델에서 초기 상태·지시 문자열·실행 horizon만 바꿔도 모델 간 순위가 뒤집힌다. LIBERO-Object 표준 초기 상태에서 둘 다 약 98%인 X-VLA와 π0.5가 표준 밖 배치에서는 22.1%와 89.5%였고, LIBERO-Plus가 덧붙인 지시 매개변수를 빼면 SmolVLA 두 모델만 최대 51.7%p 올랐다(초록) [외부 [arXiv:2611.38676](https://arxiv.org/abs/2611.38676)]. 시뮬레이터 오류도 정책 실패로 집계된다. PhysX 접촉 임계값 때문에 놓인 물체가 튀어나가는 실패가 LIBERO·RoboTwin·RoboCasa·RoboDojo·RoboLab에서 잦고, 고친 엔진에서 다섯 모델의 순위는 실물 순위를 따랐다(초록) [외부 [arXiv:2610.41857](https://arxiv.org/abs/2610.41857)]. 성공 판정기 감사는 RoboTwin 2.0·RoboCasa365·RoboDojo 49과제에서 결함 61개를 찾았다(초록) [외부 [arXiv:2611.25179](https://arxiv.org/abs/2611.25179)].
+- **지시 따르기는 크기와 별개로 약하다.** RoboTwin 2.0 시연으로 학습한 체크포인트 12개 중 10개는 같은 초기 상태에서 목표만 바꾼 1,000개 상태의 3.9%에서만 모든 지시를 따랐다. 지시를 보지 않는 선택기의 16%보다 낮다(초록) [외부 [arXiv:2611.27305](https://arxiv.org/abs/2611.27305)]. CoRL 2026의 APT는 행동 전문가를 시각–행동 사전으로 먼저 학습해 π·GR00T형 구조의 미관측 지시 일반화를 높였다고 보고한다(초록) [외부 [arXiv:2606.12366](https://arxiv.org/abs/2606.12366)].
+- **VLA RL 후학습은 상호작용과 갱신 범위를 줄이는 쪽으로 움직였다.** World model과 환경 rollout의 이점 가중을 보정한 ReCal-VLA는 LIBERO에서 시뮬레이터 궤적을 43% 덜 썼다(초록) [외부 [arXiv:2611.41252](https://arxiv.org/abs/2611.41252)]. π0.5 행동 전문가 한 층만 온라인 RL로 갱신해도 전체 블록 갱신과 비슷했고(초록) [외부 [arXiv:2611.37735](https://arxiv.org/abs/2611.37735)], 고정 VLA 위 잔차 RL을 정규화해 3시간 예산 안에 실물 양팔 조립을 33.3%→80.0%로 올렸다(초록) [외부 [arXiv:2612.01035](https://arxiv.org/abs/2612.01035)]. 3B 이상에서도 이득이 없는 조건이 보고됐다. SO-101 체스에서 π0.5를 자기 rollout으로 갱신한 네 방법은 BC보다 낫지 않았고(초록) [외부 [arXiv:2611.12676](https://arxiv.org/abs/2611.12676)], 시작 성공률이 0인 과제에서 novelty 보상은 GR00T N1.7의 성공을 올리지 못했다(p=0.12, 초록) [외부 [arXiv:2611.41235](https://arxiv.org/abs/2611.41235)]. 1B 이하 VLM 기반 VLA의 RL 성공 사례는 이번 기간에도 찾지 못했다([pr-1261](../2026/arXiv/2026_arXiv_Uncertainty-Gated-Exploration-Noise-Suppresses-Task-Collap/01_overview.md) · [BS-001](../research/blindspots/BS-001.md)).
+- **humanoid·이동 조작 전이는 사람 데이터 사전학습과 별도 전신 제어기 위에서 진행된다.** HoloBrain-0.5는 15개 기체 범주 10,000시간 사전학습에 G1 자료가 없는데도, 제한된 G1 시연 후학습으로 세 과제 평균 진행률 70.24%(π0.5 11.00%)를 보고한다(초록) [외부 [arXiv:2611.34449](https://arxiv.org/abs/2611.34449)]. 분산 실물 평가 RoboColosseum에서는 과제당 같은 시연 100개로 미세조정한 VLA 다섯(GR00T N1.7·π0.5·MolmoAct2·G0.5·LingBot-VLA v2)이 모두 G1 다섯 과제를 25시행 중 한 번도 끝내지 못했다(진행률 13.3–23.2%, 본문 표 2) [외부 [arXiv:2611.02497](https://arxiv.org/abs/2611.02497)]. 이동 조작에서는 HSR 56대로 모은 80,000시간 원격조작 자료로 π0.5를 연속 사전학습한 체크포인트가 공개됐다(실물 60/70, 초록) [외부 [arXiv:2611.40310](https://arxiv.org/abs/2611.40310)].
+
+### 기존 서술의 보완·정정
+
+- `Reading Path`의 계보 한 줄은 Gemini Robotics/GR00T N1에서 멈춘다. GR00T는 N1.5·N1.6([pr-0917](../2025/Technical-Report/2025_Technical-Report_GR00T-N1.5-An-Improved-Open-Foundation-Model-for-Generalis/01_overview.md) · [pr-0918](../2025/Technical-Report/2025_Technical-Report_GR00T-N1.6-An-Improved-Open-Foundation-Model-for-Generalis/01_overview.md))과 N1.7(3B)을 거쳐 GR00T 2에서 VLA가 아닌 WAM으로 바뀌었다 [외부 위 NVIDIA 문서].
+- `Dependency and Evolution`의 마지막 relation 행(generalist benchmarks → LIBERO/CALVIN/FurnitureBench → VLA-Arena)은 clean success가 stress 평가로 확장된다고만 적는다. 이제 LIBERO·CALVIN이 shortcut·통계 유의성 진단에 실패하고 [외부 arXiv:2606.04233, CoRL 2026], RoboDojo를 뺀 표준 벤치마크는 포화했다 [외부 arXiv:2611.37509]. 다음 고리는 sim–real을 함께 묶은 RoboDojo [외부 [arXiv:2607.04434](https://arxiv.org/abs/2607.04434)]·RoboLab-120 [외부 [arXiv:2604.09860](https://arxiv.org/abs/2604.09860)]과 평가 조건 진단(arXiv:2611.38676)이다.
+- `2026-10-25 top-tier 보완`은 RoboArena의 분산 pairwise 순위를 실환경 정책 순위로 읽는다. RoboColosseum은 미세조정 없는 open track 순위가 미세조정 뒤 순위를 잘 예측하지 못하고 기체별 순위 일치도도 낮다고 보고한다(Kendall W 0.24, 초록) [외부 arXiv:2611.02497]. 분산 pairwise 순위를 미세조정 뒤 성능의 대리 지표로 읽지 않는다.
+- `Reading Path`의 VLA+RL 계보(OpenVLA/OFT·π0·FAST → ConRFT·RLDG)에 world model 혼합 RL(arXiv:2611.41252), 층 단위 국소 갱신(arXiv:2611.37735), 정규화 잔차 RL(arXiv:2612.01035) 가지가 더해졌다. 셋 다 3B 이상이거나 초록에 모델 크기가 없다.
+- `2026-10-23 근거 통합` E1 행의 "VLM 의미 보존·로봇 skill retention·cross-embodiment transfer는 별도 outcome"은 지속학습에서도 맞다. Experience replay로 미세조정한 π0는 분포 내 망각이 거의 없어도 LIBERO-Plus 분포 밖 성능이 무너졌다(초록) [외부 [arXiv:2611.31511](https://arxiv.org/abs/2611.31511)].
+
+### 추가 비교표
+
+| 논문 | 공개·게재 | 바꾼 것 | 평가 조건 | 근거 |
+|---|---|---|---|---|
+| ScaleVLA | arXiv 2026-11-16 | 552B VLM 백본+학습 가능한 행동 DiT, 2B–552B를 같은 설정으로 비교 | LIBERO-PRO 45.1%(작은 백본 최대 31.3%), 실물 충전기 삽입 4/10→9/10, 청크당 중앙 지연 216 ms(초록) | [외부 arXiv:2611.21607](https://arxiv.org/abs/2611.21607) |
+| RageVLA | arXiv 2026-11-17 | 0.21B, LIBERO 시연 재배치·지시 바꿔쓰기 증강+동결 DINOv3 물체 목록 입력 | LIBERO-PRO 0.72(기존 최고 0.53), 목표 28 cm 이동 시 0.865(π0.5 0.105)(초록) | [외부 arXiv:2611.23517](https://arxiv.org/abs/2611.23517) |
+| HR-AH | arXiv 2026-11-22 | 소형 백본 위 22.5M 행동 head에 빠른·느린 잠재 상태 두 개 | LIBERO 97.0%, CALVIN ABC→D 평균 길이 4.40, 비교 방법 중 최저 지연(초록) | [외부 arXiv:2611.29813](https://arxiv.org/abs/2611.29813) |
+| SimVLA | NeurIPS 2026(공식 목록), v3 2026-12-03 | 최소 VLA로 한 변수씩 바꾼 절제 | LIBERO·CALVIN·WidowX·Google Robot. 학습 동역학 Δ≈54–94%, LIBERO 98.6%(초록) | [외부 arXiv:2602.18224](https://arxiv.org/abs/2602.18224) |
+| What Are We Actually Benchmarking in Robot Manipulation? | CoRL 2026(공식 목록) | 벤치마크 실패 유형 넷과 진단 넷 | LIBERO·CALVIN·SimplerEnv·RoboCasa·RoboTwin 2.0. LIBERO에서 언어 인코더 없는 0.09B probe가 SOTA 근처(초록) | [외부 arXiv:2606.04233](https://arxiv.org/abs/2606.04233) |
+| How Much Has Embodied AI Progressed? | arXiv 2026-11-27 | 공유 정책으로 벤치마크를 Elo 척도에 연결 | 정책 44개, 시행 395,092회, 숨긴 벤치마크 예측 오차 6.8점. RoboDojo 외 포화(초록) | [외부 arXiv:2611.37509](https://arxiv.org/abs/2611.37509) |
+| Success Rates Are Not Model Properties | arXiv v2 2026-12-01 | 모델은 고정하고 초기 상태·지시·실행 horizon만 바꿈 | LIBERO·LIBERO-Plus·SimplerEnv. X-VLA 22.1% 대 π0.5 89.5%(표준 밖 배치), SmolVLA 최대 +51.7%p(초록) | [외부 arXiv:2611.38676](https://arxiv.org/abs/2611.38676) |
+| SimuGuard | arXiv v2 2026-11-22 | 물리 step별 접촉 감사·재실행 | 10개 이상 VLA·WAM, 벤치마크 5개. 임계값 수정 뒤 LingBot-VA 89→98/100(초록) | [외부 arXiv:2610.41857](https://arxiv.org/abs/2610.41857) |
+| ManipScope | arXiv 2026-11-20 | RoboTwin 2.0 자원으로 목표만 바꾼 진단 장면 48개 | 체크포인트 12개, 13,200 에피소드. 10개가 3.9% 상태에서만 지시 준수, GPT-6 agent 88%(초록) | [외부 arXiv:2611.27305](https://arxiv.org/abs/2611.27305) |
+| RoboColosseum | arXiv 2026-11-02 | 124개 사이트 분산 실물 평가, 같은 시연 100개 미세조정 track | SO-101·Franka·양팔 YAM·G1, 과제당 25시행. G1 성공 0, 진행률 13.3–23.2%(본문 표 2) | [외부 arXiv:2611.02497](https://arxiv.org/abs/2611.02497) |
+| HoloBrain-0.5 | arXiv 2026-11-25 | URDF 기구 그래프의 공유 3D 행동 공간, 15개 기체 범주 10,000시간 사전학습 | 7과제 94.52%(π0.5 86.25%), G1 자료 없이 제한 시연 후 3과제 진행률 70.24%(π0.5 11.00%)(초록) | [외부 arXiv:2611.34449](https://arxiv.org/abs/2611.34449) |
+| AIRoA MoMa | arXiv 2026-11-30 | HSR 56대 80,000시간 이동 조작 자료, π0.5 연속 사전학습 체크포인트 공개 | 5과제 14단계 실물 60/70(85.7%)(초록) | [외부 arXiv:2611.40310](https://arxiv.org/abs/2611.40310) |
+| GR00T 2 | NVIDIA 백서 2026-11 | 사람 영상 402,730시간 사전학습 WAM, 기체별 작은 출력 head | 새 과제 시연 1개 71%·5개 95%(RTX 5090 한 장 30분 LoRA), G1 탑재 Turbo 2B 예측 124 ms | [외부 NVIDIA](https://research.nvidia.com/labs/gear/gr00t-2) |
+| Reinforcement Learning for VLAs Requires Updating Only a Single Layer | arXiv 2026-11-27 | 온라인 RL에서 π0.5 행동 전문가 한 층만 갱신 | LIBERO 5과제에서 전체 블록 갱신과 비슷, 실물 정밀 3과제 각 30/30(초록) | [외부 arXiv:2611.37735](https://arxiv.org/abs/2611.37735) |
+| ReCal-VLA | arXiv 2026-11-30 | World model·환경 GRPO 그룹의 이점을 따로 정규화하고 가중을 회귀로 정함 | LIBERO 4개 과제군 world model 단독 대비 +7.6점, 시뮬레이터 궤적 43% 절감, 실물 천 접기 로봇 에피소드 45% 절감(초록) | [외부 arXiv:2611.41252](https://arxiv.org/abs/2611.41252) |
+| VLA Adaptation with Real and Simulated Data | CoRL 2026 workshop(arXiv 주석) | π0.5를 SO-101 체스에 미세조정, 자기 rollout 갱신 네 방법 | 실물 정책 10개×25시행. 자기 rollout 갱신이 BC보다 측정 가능한 개선 없음(초록) | [외부 arXiv:2611.12676](https://arxiv.org/abs/2611.12676) |
+| RRL-AC | arXiv 2026-12-01 | 고정 VLA 위 잔차 RL에 보수적 critic·비동기 실행 | DexJoCo 6과제 3시간 예산, 실물 580차원 청크 양팔 조립 33.3%→80.0%(초록) | [외부 arXiv:2612.01035](https://arxiv.org/abs/2612.01035) |
+
 ## Open Questions
 
 질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [VLA 정책 gap 신호](../research/gaps/04_vla_gaps.md)에 있다.
@@ -355,6 +404,10 @@ Gato/CLIP/CLIPort → PaLM-E/RT-1/RT-2 → MT-Opt/AutoRT data engine → Open X-
 - [숨은 시연 정보·coverage 연결 — GAP-CF1/CF2](../research/gaps/04_vla_gaps.md#숨은-시연-정보coverage-연결--gap-cf1cf2)
 - [단일 VLA 내부의 RL·가치 표현 공동 학습 — GAP-UNIFIED](../research/gaps/04_vla_gaps.md#단일-vla-내부의-rl가치-표현-공동-학습--gap-unified)
 - [Ψ₀의 학습·제어 경계 — 2026-11-16에서 남은 질문](../research/gaps/04_vla_gaps.md#ψ₀의-학습제어-경계--2026-11-16에서-남은-질문)
+- [포화된 표준 점수 대신 초기 상태·지시 문자열·실행 horizon·시뮬레이터 결함 중 무엇을 고정해야 소형–대형 비교가 성립하는가](../research/gaps/04_vla_gaps.md#신호) (2026-12-05)
+- [목표만 바꾼 같은 장면에서 지시를 따르지 않는 실패는 모델 크기와 무관한가](../research/gaps/04_vla_gaps.md#신호) (2026-12-05)
+- [3B 이상에서도 자기 경험 RL이 BC를 넘지 못하는 조건과 1B 이하의 과제 붕괴를 어떻게 구분하는가](../research/gaps/04_vla_gaps.md#신호) (2026-12-05)
+- [G1에서 시연 100개로 미세조정해도 과제를 끝내지 못하는 원인은 정책인가 하위 제어기인가](../research/gaps/04_vla_gaps.md#신호) (2026-12-05)
 
 ## Ψ₀의 학습·제어 경계 — 2026-11-16
 

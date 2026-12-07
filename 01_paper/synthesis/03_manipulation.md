@@ -189,6 +189,50 @@ Attachment와 material adaptation의 직접 선행을 연결한다. 정보 이�
 
 [Process-centric tactile skill taxonomy](../2025/Nature-Machine-Intellige/2025_Nature-Machine-Intellige_A-process-centric-manipulation-taxonomy-for-the-organizati/01_overview.md)는 전문가 공정 명세가 주어진 skill/controller 비교 기준이다. 센서 추가, 명시적 성공/실패 조건, controller 개선을 모두 language model의 기여로 합치지 않는다. 같은 정보를 가진 단순 skill 조건·point-estimate control 이후 남는 효과를 먼저 검토한다. GAP-CONTACT·GAP-DE의 재개 조건은 바뀌지 않는다.
 
+## 2026-12-05 추가 조사
+
+### 범위와 검색
+
+- 기간: 직전 조사 절(2026-10-25) 이후 ~ 2026-12-05. 출처: arXiv MCP(cs.RO), Crossref(IEEE DOI로 IROS 2026·RA-L·T-RO 2026 게재 확인), NeurIPS 2026 공식 채택 목록(neurips.cc 가상 사이트 자료), Semantic Scholar(요청 한도로 1회만 성공), WebSearch. 레지스트리 신규 등록분(이 트랙의 pr-1149–pr-1256)과 대조했다.
+- 검색어(모두 2026-12-05): arXiv `(abs:tactile OR abs:"force feedback" OR abs:"force-aware" OR abs:visuotactile) AND (abs:"vision-language-action" OR abs:VLA)`(2026-10-25~12-05, 18건)·arXiv `(abs:"contact-rich" OR abs:dexterous OR abs:"in-hand") AND (abs:"vision-language-action" OR abs:VLA OR abs:"diffusion policy" OR abs:visuomotor)`(같은 기간, 76건 중 최신 50건 제목 검토); Crossref IROS 2026 `tactile vision-language-action`·`force contact-rich insertion policy`·`dexterous hand manipulation reinforcement learning`, RA-L·T-RO 2026 `tactile vision-language-action manipulation`·`force contact-rich policy learning`; NeurIPS 2026 제목 필터(tactile·force·dexter·contact·VLA); S2 "tactile vision-language-action contact-rich manipulation"(2026~).
+- CoRL 2026 공식 목록은 OpenReview가 자동 요청에 확인 절차를 요구해 받지 못했고, Humanoids 2026 proceedings는 검색되지 않았다. 아래 수치는 모두 초록 기준이며 `[관측]` 근거가 아니다.
+
+### 새로 확인한 흐름
+
+- **촉각 VLA의 쟁점이 "채널 추가"에서 "chunk 실행 중 언제·어떻게 고치는가"로 옮겨 갔다.** [T-Rex](../2026/CoRL/2026_CoRL_T-Rex-Tactile-Reactive-Dexterous-Manipulation/01_overview.md)(`pr-1233`, CoRL 2026)의 다주기 구조 뒤에, RT²C는 동결 백본 위 반사 촉각 모듈이 매 제어 단계 다음 행동 창을 다시 잡고 새 chunk가 놓친 보정을 이어받게 하며(실물 양팔 10과제), MXI-ReTac은 계획 유지·잔차 보정·조기 재계획을 고른다(UniVTAC 6과제 87.8%, 실물 UMI 4과제 63.8%) [외부] [arXiv:2611.38170](https://arxiv.org/abs/2611.38170) · [arXiv:2611.37034](https://arxiv.org/abs/2611.37034)(초록). NeurIPS 2026 채택 FAVLA는 예측한 힘 변화로 action expert 실행 주기를 정한다 [외부] [arXiv:2602.23648](https://arxiv.org/abs/2602.23648).
+- **촉각을 정책 입력이 아니라 학습 목표나 정책 밖 검증기로 쓰는 갈래가 늘었다.** TacInno는 시각·실행 행동으로 설명되지 않는 촉각 변화만 학습 목표로 쓰고 배포 때 모듈을 더하지 않는다(시뮬레이션 6과제 87.5%, 실물 4과제 70.5%, 가장 강한 시각·촉각 기준 대비 +10.7·+9.0pp, 초록). TACMI는 정책이 촉각을 읽지 않고 후보 행동만 촉각 기억으로 재정렬한다(peg-in-hole 65.6→84.4%, 기억에 없는 형상 18.8→75.0%, 초록). 추론 때 촉각을 쓰지 않는 HapticVLA는 IROS 2026에 실렸다 [외부] [arXiv:2611.26405](https://arxiv.org/abs/2611.26405) · [arXiv:2612.05625](https://arxiv.org/abs/2612.05625) · [arXiv:2603.15257](https://arxiv.org/abs/2603.15257). 레지스트리의 [FD-VLA](../2026/ICRA/2026_ICRA_FD-VLA-Force-Distilled-Vision-Language-Action-Model-for-Co/01_overview.md)(`pr-0185`) 힘 증류와 같은 축이다.
+- **"정책이 힘·촉각을 실제로 쓰는가"를 따지는 진단이 나왔다.** TacInno 초록은 그리퍼 닫힘 중 젤 변형처럼 촉각 변화 대부분이 시각·행동으로 예측돼 일부 시각·촉각 VLA가 촉각에 거의 기대지 않는다고 쓰고, FORTH는 대리 손실 최소화가 물리적 힘 근거를 뜻하지 않는다고 주장한다 [외부] [arXiv:2611.26744](https://arxiv.org/abs/2611.26744). IROS 2026의 Beyond Implicit Force는 리더–팔로워 원격조작의 추종 지연이 ACT에 암묵적 힘 단서를 준다고 보고한다 [외부] [arXiv:2607.14578](https://arxiv.org/abs/2607.14578). [ContactBench](../2026/arXiv/2026_arXiv_ContactBench-1.0-A-Benchmark-for-Everyday-Contact-Rich-Rob/01_overview.md)(`pr-1167`, ABSTRACT_CHECKED)의 비일관 이득과 함께, 개선이 센서 정보·학습 supervision·실행 controller 중 어디서 오는지의 문제를 다른 방향에서 보여 준다.
+- **촉각을 3D 기하와 같은 좌표계에 두는 시도.** 3DTouch는 RGB-D 점과 5지 촉각(taxel 위치·힘 벡터)을 로봇 기준 좌표에 두고 손–물체 관계를 함께 조건화해 VLA 기준선보다 평균 +42pp(UR7e+XHand 실물 5과제, 초록) [외부] [arXiv:2611.23961](https://arxiv.org/abs/2611.23961).
+- **촉각 정책의 RL 후학습이 시뮬레이션 상호작용으로 넓어졌다.** VTLA-RL은 실물·시뮬레이션 시연으로 초기화한 뒤 시뮬레이션 상호작용만으로 하중 변화 파지를 후학습하며, 표현·후학습 경로마다 RL 이득이 다르다고 보고한다(초록) [외부] [arXiv:2611.28752](https://arxiv.org/abs/2611.28752). 레지스트리의 [TORL-VLA](../2026/arXiv/2026_arXiv_TORL-VLA-Tactile-Guided-Online-Reinforcement-Learning-for/01_overview.md)(`pr-1164`)·[ForceRFT](../2026/arXiv/2026_arXiv_ForceRFT-Refining-VLA-Actions-through-Force-Guided-Residua/01_overview.md)(`pr-1165`)·[TacCoRL](../2026/CoRL/2026_CoRL_TacCoRL-Integrating-Tactile-Feedback-into-VLA-via-Simulati/01_overview.md)(`pr-1162`)은 모두 ABSTRACT_CHECKED다.
+- **게재 확인(공식 출처).** IROS 2026(IEEE DOI): HapticVLA(10.1109/IROS61738.2026.11777360)·TacVLA(…11776873)·ResTacVLA(…11777310)·Beyond Implicit Force. T-RO 2026: TaF-VLA(10.1109/TRO.2026.3744515). RA-L: DT-TacVLA(10.1109/LRA.2026.3748688)·VLA-Touch(10.1109/LRA.2026.3692345). NeurIPS 2026 채택 목록: FAVLA·ForceLDM·Semantics-to-Contact·METIS·DexMirror. 모두 레지스트리 밖이다.
+- **새 감지 채널을 넣어도 정책이 무시하거나, 표현이 힘의 크기를 담지 못한다는 진단.** In-hand 근접(ToF) 센서를 넣은 VLA는 표준 미세조정에서 ToF를 무시했고, 프롬프트에서 관절각을 빼고 ToF 인코더를 사전학습·동결하고 작업공간 가장자리 시연을 늘린 뒤에야 처음 보는 16개 위치에서 16회 모두 파지했다(카메라 전용 VLA는 접근 3회·파지 0회, 초록) [외부] [arXiv:2611.36143](https://arxiv.org/abs/2611.36143). 동결한 이미지·비디오·world·policy model 표현은 접촉 시점은 읽히지만 힘의 크기는 읽히지 않고, 로봇 후학습도 이를 개선하지 않았다(초록) [외부] [arXiv:2611.34422](https://arxiv.org/abs/2611.34422).
+- **동적 dexterity와 다지 손 적응에서 VLA의 한계가 수치로 나왔다.** PhyDEX(던지기 기반 extrinsic dexterity 9과제)에서 GR00T N1.7·DynamicVLA·ForceVLA는 모두 3% 미만이고, 물성 참값을 주면 성공률이 약 두 배가 된다(초록) [외부] [arXiv:2611.26565](https://arxiv.org/abs/2611.26565). π0.5+LEAP hand 시뮬레이션 2과제에서는 SFT 성공률이 DSRL 후 성공률과 거의 상관이 없고, VLM 동결·action expert 전체 학습이 가장 잘 조향되며 LoRA가 가장 나빴다(저자 표기 CoRL 2026 workshop, 초록) [외부] [arXiv:2611.23676](https://arxiv.org/abs/2611.23676).
+
+### 기존 서술의 보완·정정
+
+- **Reading Path와 Dependency and Evolution의 `GelSight → … → AT-VLA/ForceVLA2` 행:** frontier가 AT-VLA·ForceVLA2(CVPR 2026)에 멈춰 있다. 2026-11 기준 촉각 VLA는 chunk 실행 중 보정(RT²C·MXI-ReTac·FAVLA)과 촉각의 학습 전용·정책 밖 사용(TacInno·HapticVLA·TACMI)으로 갈렸고, IROS 2026·T-RO 2026에 게재된 촉각 VLA가 생겼다. 그 행의 "반응 속도·force-quality를 어떤 공통 protocol로 비교할 것인가"라는 경계는 그대로 남는다. 근거: 위 흐름 1·2·6.
+- **Comparison Matrix의 Reactive Diffusion Policy 행("slow semantic policy와 fast contact loop 분리"):** 비동기 실시간 chunking에서는 빠른 보정이 다음 계획의 조건 prefix와 어긋나 chunk 경계 불연속이 생길 수 있다는 추가 조건이 보고됐다(RT²C 초록). 분리 자체로 충분하다고 읽지 않는다.
+- **2026-10-25 top-tier 보완의 "Visuotactile estimation/control이 tactile VLA를 제안할 때 직접 대안" 서술:** 이제 게재된 촉각 VLA(IROS 2026 TacVLA·ResTacVLA·HapticVLA, T-RO 2026 TaF-VLA)도 직접 대안이다. 근거: 위 흐름 6의 DOI.
+
+### 추가 비교표
+
+| 논문 | 공개·게재 | 바꾼 것 | 평가 조건 | 근거 |
+|---|---|---|---|---|
+| RT²C | arXiv 2026-11-27 | 동결 VLA 백본 + 반사 촉각 모듈이 매 단계 행동 창을 다시 denoise, Feedback Replay로 chunk 인계 | 실물 양팔 다지 10과제, 신선한 촉각·Replay ablation | [외부] [arXiv:2611.38170](https://arxiv.org/abs/2611.38170)(초록) |
+| MXI-ReTac | arXiv 2026-11-27 | 연속 계획 간 불일치를 보정 목표로 증류, 신뢰도로 유지·보정·재계획 선택 | UniVTAC 6과제 87.8%, OpenViTac 3과제 64.2%, 실물 UMI 4과제 63.8%(초록) | [외부] [arXiv:2611.37034](https://arxiv.org/abs/2611.37034) |
+| TacInno | arXiv 2026-11-19 | 시각·실행 행동으로 설명되지 않는 촉각 변화를 이산 코드로 압축해 학습 목표로만 사용 | 시뮬레이션 6과제 87.5%, 실물 4과제 70.5%(초록) | [외부] [arXiv:2611.26405](https://arxiv.org/abs/2611.26405) |
+| TACMI | arXiv 2026-12-03 | 정책은 촉각을 읽지 않고, 촉각 기억 최근접 거리로 후보 행동 재정렬 | 실물 peg-in-hole, 시연 수십 개, 기억에 없는 형상 18.8→75.0%(초록) | [외부] [arXiv:2612.05625](https://arxiv.org/abs/2612.05625) |
+| 3DTouch | arXiv 2026-11-18 | RGB-D 점과 taxel 힘 벡터를 로봇 기준 좌표에 함께 두고 손–물체·물체–물체 관계 조건화 | UR7e+XHand 실물 5과제, VLA 기준선 대비 +42pp(초록) | [외부] [arXiv:2611.23961](https://arxiv.org/abs/2611.23961) |
+| FORTH | arXiv 2026-11-19 | 역전파 없는 촉각 인코더·영차 adapter·미끄러짐 게이트로 대리 손실과 물리 관측량을 짝지음 | LIBERO 3 suite 97.6%, 탄소성 shell 파지력(초록) | [외부] [arXiv:2611.26744](https://arxiv.org/abs/2611.26744) |
+| Beyond Implicit Force | IROS 2026 | ACT에서 리더–팔로워 추종 지연 단서를 제거하고 관절 토크 대리 신호를 명시 입력으로 대조 | 실물 4과제(표면 추종·삽입·강성 구별·힘 기반 정지) | [외부] [arXiv:2607.14578](https://arxiv.org/abs/2607.14578) |
+| VTLA-RL | arXiv 2026-11-21 | 촉각 이력·RGB 공유 인코더로 동작·양측 힘 목표 출력, 시뮬레이션 전용 다과제 RL 후학습 | 하중 변화·배치 교란 실물 파지(초록) | [외부] [arXiv:2611.28752](https://arxiv.org/abs/2611.28752) |
+| HapticVLA | IROS 2026 | 안전 가중 flow matching과 촉각 증류로 추론 때 촉각 없이 실행 | 실물 접촉 조작 평균 86.7%, 추론 때 촉각을 받은 기준 VLA보다 높음(초록) | [외부] [arXiv:2603.15257](https://arxiv.org/abs/2603.15257) · DOI 10.1109/IROS61738.2026.11777360 |
+| FAVLA | NeurIPS 2026 | 저주기 VLM이 힘 변화를 예측하고 고주기 action expert가 최신 힘으로 chunk를 보정, 실행 주기 적응 | 실물 고정밀 접촉 과제(수치 본문 미확인) | [외부] [arXiv:2602.23648](https://arxiv.org/abs/2602.23648) |
+| In-Hand Proximity VPLA | arXiv 2026-11-26 | 손 안 ToF 근접 신호를 VLA 입력에 추가하고, 관절각 제거·인코더 사전학습/동결·가장자리 시연으로 신호 의존을 강제 | 어두운 환경 Pringles 캔 실물 파지, 미시연 16위치 blinded 시험·두 대조군(초록) | [외부] [arXiv:2611.36143](https://arxiv.org/abs/2611.36143) |
+| Can Visual World Models See Force? | arXiv 2026-11-25 | 동결 표현에 가벼운 readout을 붙여 접촉 여부·힘 변화·힘 크기를 따로 probe | 영상–힘 동기화 조작 데이터셋 2종(초록) | [외부] [arXiv:2611.34422](https://arxiv.org/abs/2611.34422) |
+| PhyDEX | arXiv 2026-11-19 | 질량·형상·목적지를 바꾼 던지기 기반 동적 dexterity benchmark, 자동 생성 35K 궤적 | VLA 3종 <3%, 물성 참값 제공 시 약 2배, 휴머노이드·실물에서 같은 실패 양상(초록) | [외부] [arXiv:2611.26565](https://arxiv.org/abs/2611.26565) |
+| Right Checkpoint (dexterous VLA SFT→DSRL) | arXiv 2026-11-18(저자 표기 CoRL 2026 workshop) | SFT 방식 5종과 DSRL 조향성의 관계 비교 | π0.5+LEAP hand 시뮬레이션 2과제, 소수 시연(초록) | [외부] [arXiv:2611.23676](https://arxiv.org/abs/2611.23676) |
+
 ## Open Questions
 
 질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [조작과 접촉 gap 신호](../research/gaps/03_manipulation_gaps.md)에 있다.
@@ -197,3 +241,5 @@ Attachment와 material adaptation의 직접 선행을 연결한다. 정보 이�
 - [접촉 조작에서 VLA RL과 가변 임피던스 제어](../research/gaps/03_manipulation_gaps.md#접촉-조작에서-vla-rl과-가변-임피던스-제어)
 - [GAP-CONTACT — 접촉 센서가 필요한 조건과 제어 개선으로 충분한 조건](../research/gaps/03_manipulation_gaps.md#gap-contact--접촉-센서가-필요한-조건과-제어-개선으로-충분한-조건)
 - [GAP-DEFORM — 물성·고정 조건의 모호성이 언제 추가 탐색을 필요로 하는가?](../research/gaps/03_manipulation_gaps.md#gap-deform--물성고정-조건의-모호성이-언제-추가-탐색을-필요로-하는가)
+- [촉각·힘 VLA의 이득이 촉각 정보에서 오는가, 시각·행동으로 예측되는 변화나 원격조작의 암묵적 힘 단서에서 오는가 (2026-12-05)](../research/gaps/03_manipulation_gaps.md#신호)
+- [chunk 실행 중 촉각 보정이 비동기 실행·1B 이하 백본에서도 같은 이득을 내는가 (2026-12-05)](../research/gaps/03_manipulation_gaps.md#신호)

@@ -38,12 +38,60 @@ RSS 2024–2026의 전체 proceedings와 CoRL 2024–2025 PMLR 목록 및 CoRL 2
 
 CoRL 2026은 공식 목록에서 제목과 OpenReview ID를 확인했다. 초록이 표시된 공개 목록을 두 값으로 대조하고, 연결된 arXiv에서 동일 제목의 저자 초록을 확보한 경우 원출처를 사용했다. 초록 사본은 독립적인 공식 초록으로 세지 않고 별도 출처 표기를 붙였다. IEEE 회의의 전체 논문 일괄 수집은 차단·제한 응답으로 이어져 개별 IEEE Xplore 초록을 사용했다. RA-L·T-RO의 대량 집계는 주로 제목이며 논문 내용 분석은 개별 확인 자료에 한정한다. 2026년은 11월 18일까지이며 학회별 공개 시점과 초록 확보율이 다르다. 아래의 흐름은 서로 다른 출처의 연구에서 반복된 방향을 설명한다. 연도별 성장률이나 분야별 중요도 순서로 읽을 수 있는 표본은 아니다.
 
+## 2026-12-05 추가 조사
+
+### 범위와 검색
+
+- 기간은 2026-10-01~12-05다(직전 수집은 11-18까지). 이 기간에 열렸거나 채택이 공개된 CoRL 2026(11-09~12, Austin), IROS 2026(09-27~10-01, Pittsburgh), NeurIPS 2026, Humanoids 2026(12-06~09, Santa Clara)의 로보틱스 논문을 봤다. 검색일은 모두 2026-12-05다.
+- 공식 채택: OpenReview API로 CoRL 2026(`humanoid loco-manipulation`·`whole-body controller VLA`·`mobile manipulation`)과 NeurIPS 2026(`humanoid whole-body control`·`humanoid vision-language-action`·`mobile manipulation`·`legged locomotion`)의 venue 표기를 확인했다. IROS 2026은 공식 목록을 얻지 못했고, Humanoids 2026 [공식 사이트](https://2026.ieee-humanoids.org/)는 투고 382편과 잠정 프로그램만 공개해 두 행사는 저자 arXiv comment로만 적는다.
+- arXiv cs.RO: 짝 분야 문서 [이동과 전신 제어](./06_mobility.md#2026-12-05-추가-조사)의 휴머노이드·이동 조작 검색식 6개, `(co:"IROS 2026" OR co:"Humanoids 2026" OR co:"IEEE-RAS Humanoids") AND (abs:humanoid OR abs:"loco-manipulation" OR abs:"mobile manipulation" OR abs:"whole-body")`(03-01~, 37건), 고장 내성 검색 1개(0건). CoRL 2026 규모(투고 2,094편 중 687편 채택, oral 21편)는 [UT Austin CS 소식](https://www.cs.utexas.edu/news/2026/ut-computer-science-puts-austin-center-global-robotics-corl-2026)에서 확인했다 [외부].
+- 아래 논문은 모두 레지스트리 밖이라 `[외부]`·초록 수준이다. 휴머노이드·이동 조작·VLA 후학습 쪽에 치우친 표본이며 분야 전체의 비중을 뜻하지 않는다.
+
+### 새로 확인한 흐름
+
+- **CoRL 2026의 oral·spotlight에 휴머노이드 이동 조작이 많고, 질문이 "되는가"에서 "어떤 인터페이스와 자료로"로 옮겨 갔다.** oral GRAIL·SuperMimic, spotlight OpenHLM·TANGO·CMP·LadderMan·PHUMA·TactileStep·SMPC 시연 기반 offline-to-online RL이 휴머노이드 논문이다(OpenReview 표기) [외부]. OpenHLM은 관절 기반 전신 VLA가 상·하체 분리보다 낫다는 한 변수 비교를 냈다(초록) [arXiv:2606.22174](https://arxiv.org/abs/2606.22174). 상세는 [06_mobility.md](./06_mobility.md#2026-12-05-추가-조사)에 있다.
+- **원격조작 없이 만든 자료가 실물 시연과 경쟁한다는 보고가 여러 학회에서 함께 나왔다.** LEGS·SIMPLE(CoRL 2026)과 Zero-HLM(arXiv)은 재구성 장면·자동 궤적으로 G1 정책을 학습했다 [외부] [arXiv:2606.01458](https://arxiv.org/abs/2606.01458) · [arXiv:2606.08278](https://arxiv.org/abs/2606.08278) · [arXiv:2610.35075](https://arxiv.org/abs/2610.35075). NeurIPS 2026의 ManipSynth는 사람 시연 없이 합성한 자료로 학습한 HOI 추종 정책이 mocap 학습보다 일반화가 낫다고 하고(초록) [외부] [OpenReview](https://openreview.net/forum?id=mQGMIJEWTN), SUGAR는 RGB-D 사람 영상을 배포 가능한 휴머노이드 skill로 바꾼다 [외부] [OpenReview](https://openreview.net/forum?id=pgPiH1SLrT).
+- **배포 후 개선이 실물 가중치 RL을 우회한다.** video world model 안 RL(WEVO: 실물 RL 48.3% 대 75.0%, 초록), 가중치 없는 SFT API 반복(CLIFT, CoRL 2026), 가중치 갱신 없는 기억·skill 축적(WB-RSI, CoRL 2026 MobiAgent), 동결 정책 위 잔차 RL(HiRe-MoMa, CoRL 2026), 증류 뒤 사람 교정 IQL(RAPID)이 같은 시기에 나왔다 [외부] [arXiv:2611.25251](https://arxiv.org/abs/2611.25251) · [arXiv:2607.29172](https://arxiv.org/abs/2607.29172) · [arXiv:2611.41697](https://arxiv.org/abs/2611.41697) · [OpenReview](https://openreview.net/forum?id=w3g5PWur7i) · [arXiv:2610.20607](https://arxiv.org/abs/2610.20607) · [arXiv:2611.41658](https://arxiv.org/abs/2611.41658). 위 UT Austin 소식도 CoRL 2026 주제로 지속 자기 개선·기억·교정 학습을 든다.
+- **힘이 전신 제어의 명령 채널로 올라왔다.** Ctrl-F(접촉 부위별 3D 힘 명령), Thor2(동기화 동작–힘 시연), NeurIPS 2026 spotlight Whole-Body Compliant Control(PD 목표만으로 임피던스형 순응), VOFA(저자 표기 IROS 2026, 질량·마찰을 모르는 물체 밀기), TMA(G1 손가락 촉각으로 둥근 손잡이 zero-shot)가 있다 [외부] [arXiv:2611.05507](https://arxiv.org/abs/2611.05507) · [arXiv:2612.05666](https://arxiv.org/abs/2612.05666) · [OpenReview](https://openreview.net/forum?id=GlpxwFNGx2) · [arXiv:2605.01518](https://arxiv.org/abs/2605.01518) · [arXiv:2611.18976](https://arxiv.org/abs/2611.18976). 4절의 FALCON·FT-WBC 흐름이 상위 정책과의 인터페이스로 넓어진 것이다.
+- **기억이 이동 조작 벤치마크의 독립 축이 됐다.** MIKASA-Robo-MMM(최고 VLA 10.7%, 기억 없는 대조 1.8%, 초록), RoboCasa-Mem(기억 의존 9과제, 행동 조건 평가), CoRL 2026의 MessyMem·SERF(spotlight, 제목만) [외부] [arXiv:2611.41642](https://arxiv.org/abs/2611.41642) · [arXiv:2611.06475](https://arxiv.org/abs/2611.06475) · [OpenReview](https://openreview.net/forum?id=GqqwqejrTq) · [OpenReview](https://openreview.net/forum?id=nIbnBCtz79).
+- **데이터 출처와 관행이 연구 대상이 됐다.** NeurIPS 2026의 "Who Moved the Robot?"은 재표적화한 G1 궤적에서 조작자 재식별 Top-1 97.2%를 보고해 재표적화가 조작자 특성을 지우지 못함을 보였다(초록) [외부] [OpenReview](https://openreview.net/forum?id=BL9nPUqhvi). AIRoA MoMa는 HSR 56대·80,000시간 수집에서 단계별 순서·결과 기록을 공개해 선별 과정을 재현 대상으로 삼았다(초록) [외부] [arXiv:2611.40310](https://arxiv.org/abs/2611.40310).
+- **IROS 2026·Humanoids 2026은 저자 표기만 확인했다.** ULTRA는 저자 표기로 IROS 2026 Best Mobile Manipulation Paper 최종 후보이며 희소 의도에서 전신 이동 조작을 생성한다 [외부] [arXiv:2603.03279](https://arxiv.org/abs/2603.03279). 저자 표기 Humanoids 2026 채택으로 확률적 motion tokenization 전신 제어 [arXiv:2610.36452](https://arxiv.org/abs/2610.36452), 좁은 공간 기어가기 REACH [arXiv:2610.36546](https://arxiv.org/abs/2610.36546), 무거운 상자 pivot 보행 [arXiv:2611.33828](https://arxiv.org/abs/2611.33828)이 있다 [외부].
+
+### 기존 서술의 보완·정정
+
+- `조사 범위와 읽기 수준`의 "ICRA, IROS, IEEE 저널 및 ECCV·ICLR·NeurIPS는 관련 개별 논문을 보완 대조했다"와 "2026년은 11월 18일까지": NeurIPS 2026 채택 표기가 OpenReview에 공개돼 개별 대조가 아니라 채택 표기 검색이 가능해졌다(2026-12-05 확인). CoRL 2026은 11-09~12에 열렸다.
+- `4. 휴머노이드와 이동 조작`: 흐름이 전신 제어기(WoCoCo·HugWBC·X-Loco·FALCON·FT-WBC)에 머물러 있고, 같은 시기 CoRL 2026 채택작의 주된 축인 휴머노이드 VLA·합성 자료·제어기 경계가 빠져 있다. 위 흐름과 06_mobility.md의 2026-12-05 절로 보완한다.
+- `본문에서 확인한 비교 경계`의 HumanoidMimicGen 행(수동 skill 분절이 파생 시연을 제한): 그 제약을 줄이려는 후속(LEGS의 절차적 primitive, HuScale arXiv:2611.36260의 원자 skill, ManipSynth의 합성)이 초록 수준으로 나왔다. 본문 대조 전이라 제약이 풀렸다고 보지 않는다.
+- `2. 시연 수집과 실세계 학습`의 "자율 수집을 더 많이 돌리는 접근이 … 항상 유리하지 않다": 휴머노이드에서는 같은 초기 정책의 실물 RL(48.3%)이 world model 안 RL(75.0%)보다 낮았다는 비교가 더해졌다(WEVO 초록). 두 환경의 상호작용 예산이 같은지는 미확인이다.
+
+### 추가 비교표
+
+| 논문 | 공개·게재 | 바꾼 것 | 평가 조건 | 근거 |
+|---|---|---|---|---|
+| OpenHLM | arXiv v2 · CoRL 2026 spotlight | 관절 기반 전신 원격조작·전신 VLA·HuMI 공동학습을 한 변수씩 | 넓은 수직 범위 장기 과제, GR00T N1.6·Ψ₀ 대비(초록) | [외부] [arXiv:2606.22174](https://arxiv.org/abs/2606.22174) |
+| ManipSynth | NeurIPS 2026 poster | 희소 전신 동작·물체 중심 grasp anchor·접촉 전이를 조합한 합성 | OMOMO 대비 접촉 범위 약 5배, 같은 궤적 수에서 mocap 학습보다 일반화(초록) | [외부] [OpenReview](https://openreview.net/forum?id=mQGMIJEWTN) |
+| SUGAR | NeurIPS 2026 poster | RGB-D 사람 영상→운동학 상호작용 prior→물리 정제→배포 정책 증류 | 추론 때 참조 동작 없음(초록, 수치 미확인) | [외부] [OpenReview](https://openreview.net/forum?id=pgPiH1SLrT) |
+| Whole-Body Compliant Control | NeurIPS 2026 spotlight | PD 위치 목표만으로 임피던스형 순응을 근사하는 잔차 actor–critic 모듈 | 27자유도 이족 Sprout, 서기·웅크리기·걷기 중 순응 상호작용(초록) | [외부] [OpenReview](https://openreview.net/forum?id=GlpxwFNGx2) |
+| Who Moved the Robot? | NeurIPS 2026 poster | 재표적화 궤적에서 조작자 신원·신체 정보 복원 측정 | BONES-SEED 조작자 522명, G1 재식별 97.2%, 미지 조작자 성별 83.4%(초록) | [외부] [OpenReview](https://openreview.net/forum?id=BL9nPUqhvi) |
+| CLIFT | arXiv · CoRL 2026 poster | 배포 보상을 SFT API용 지도 자료로 바꾸는 반복 미세조정 | 실물 휴머노이드, 같은 시연의 공개 VLA보다 높고 2회 반복 뒤 거의 완벽(초록) | [외부] [arXiv:2607.29172](https://arxiv.org/abs/2607.29172) |
+| MobiAgent | CoRL 2026 poster | VLM 계획·반성 내부 고리+롤아웃 분할·검증으로 skill 라이브러리를 계속 미세조정하는 외부 고리 | 장기 이동 조작(초록, 수치 미확인) | [외부] [OpenReview](https://openreview.net/forum?id=w3g5PWur7i) |
+| X-WBC | arXiv v2 · CoRL 2026 poster | 기체 무관 동작 표현과 기체별 실행 모듈로 나눈 교차 기체 WBC | 시뮬레이션 휴머노이드 9종, 실물 여러 기체(초록) | [외부] [arXiv:2609.15213](https://arxiv.org/abs/2609.15213) |
+| TRACE | arXiv(2026-10-13) | 사전학습 SONIC을 저랭크 RL·인코더 증류로 다른 기체에 이식 | G1→H2, RTX PRO 6000 1장 약 8시간, 평가 동작 96.08%(초록) | [외부] [arXiv:2610.17999](https://arxiv.org/abs/2610.17999) |
+| Ctrl-F | arXiv(2026-11-03) | 동작 추종에 접촉 부위별 3D 힘 명령 추가, 상위 힘 계획기 | 실물 20 kg 상자 밀기·차기, 작업 중 추가 하중 적응(초록) | [외부] [arXiv:2611.05507](https://arxiv.org/abs/2611.05507) |
+| VOFA | arXiv v4 · IROS 2026(저자 표기) | 시각 목표 조건 상위 정책+힘 적응 WBC | 질량·마찰 모르는 물체 밀기, 시뮬레이션·실물 Booster 휴머노이드(초록) | [외부] [arXiv:2605.01518](https://arxiv.org/abs/2605.01518) |
+| ULTRA | arXiv v3 · IROS 2026 최종 후보(저자 표기) | 물리 기반 신경 재표적화와 조밀·희소 명령을 함께 받는 통합 제어기 | 테스트 때 참조 동작 없이 희소 의도로 전신 이동 조작(초록) | [외부] [arXiv:2603.03279](https://arxiv.org/abs/2603.03279) |
+| AIRoA MoMa | arXiv(2026-11-30) | HSR 56대·8개 장소 수집의 단계 기록과 변환 도구 공개 | π0.5 계속 사전학습 15,952시간, 실물 60/70(초록) | [외부] [arXiv:2611.40310](https://arxiv.org/abs/2611.40310) |
+| HumiAct | arXiv(2026-11-27) | 상위 계획기+공유 VLA+WBC로 내비게이션과 조작을 한 정책에 묶고 짝 경로 평가 | 이미지 외관만 바꿔도 성능 저하, latent action guidance로 완화(초록, 수치 미확인) | [외부] [arXiv:2611.37799](https://arxiv.org/abs/2611.37799) |
+
 ## 열린 질문
 
 한계·후속 과제·공백 서술은 [로보틱스 분야 전반(2024~2026 동향 조사) gap 신호](../research/gaps/99_robotics_trends_gaps.md)로 옮겼다.
 
 - [검증 원장에서 찾은 연구 공백](../research/gaps/99_robotics_trends_gaps.md#검증-원장에서-찾은-연구-공백)
 - [실물 장비를 기준으로 다시 찾은 연구 공백](../research/gaps/99_robotics_trends_gaps.md#실물-장비를-기준으로-다시-찾은-연구-공백)
+- [재표적화한 원격조작 자료에 남는 조작자 특성이 학습한 전신 정책의 조작자 불변성을 깨는가](../research/gaps/99_robotics_trends_gaps.md#신호) (2026-12-05)
+- [가중치를 열지 않는 적응(SFT API 반복·기억 축적)이 접촉 많은 휴머노이드 과제에서 가중치 RL과 같은 숙련에 이르는가](../research/gaps/99_robotics_trends_gaps.md#신호) (2026-12-05)
+- [이미지 외관만 바뀌어도 휴머노이드 전신 내비게이션이 흔들리는 장면 단서 의존을 어떻게 측정하는가](../research/gaps/99_robotics_trends_gaps.md#신호) (2026-12-05)
 
 ## 1. 접촉 조작과 촉각
 

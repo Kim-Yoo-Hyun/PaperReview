@@ -136,6 +136,50 @@ Kalman filtering → A* heuristic search → POMDP belief-state planning → Hyb
 | D2: attachment를 포함한 실행 가능성 | [Geometric Fabrics](../2025/RA-L/2025_RA-L_Globally-Guided-Geometric-Fabrics-for-Reactive-Mobile-Mani/01_overview.md) (2025 RA-L); [WBAG](../2026/arXiv/2026_arXiv_WBAG-A-Whole-Body-and-Attached-Geometry-Safety-Framework-f/01_overview.md) (2026 arXiv) | Geometry를 유지한 planner·grasp ranking으로 충분한지 먼저 비교한다. VLA의 추가 선택이 필요한지는 미확보다. |
 | D3: 사건 이후 새 목표 | [VoLo](../2026/CoRL/2026_CoRL_VoLo-A-Physical-Orchestrator-for-Open-Vocabulary-Long-Hori/01_overview.md) (2026 CoRL); [RePlan-Bot](../2026/CVPR-Workshop/2026_CVPR-Workshop_RePlan-Bot-Multi-Level-Replanning-for-Embodied-Instruction/01_overview.md) (2026 CVPR-Workshop) | 지시 교체·queue 취소·새 goal evaluator를 분리한다. 단순 predicate planner의 실패를 먼저 확인해야 한다. |
 
+## 2026-12-05 추가 조사
+
+### 범위와 검색
+
+- 기간: 마지막 날짜 절(2026-10-19 추가 논문 비교·2026-10-23 근거 통합) 이후 2026-10-15~2026-12-05의 공개·갱신분. 창 직전 공개지만 기존 절에 없던 FreeBar(10-10)·PHRetune(10-05, v3 10-09)와 게재가 새로 확인된 arXiv:2603.16218도 넣었다. 목표 트리 [T3-B1·B2](../research/goal_tree.md#t3-b1-관측부터-첫-수정-명령까지의-지연-p95를-정의하고-잰다)(관측–명령 지연, 비동기·청크 실행)와 [T3-C2](../research/goal_tree.md#t3-c2-g1-하위-제어기wbc-경계와-제어-이득-의존)(하위 제어기·이득 경계)를 우선했다.
+- arXiv MCP(cs.RO, 날짜순, 2026-12-05): ① `("action chunking" OR "action chunk") AND (asynchronous OR "real-time" OR latency OR delay)` 49건 ② `("low-level controller" OR "impedance control" OR "controller gains" OR "PD gains" OR "stiffness") AND ("vision-language-action" OR VLA OR "visuomotor policy" OR "imitation learning")` 10건 ③ `("model predictive control" OR MPC OR MPPI OR "whole-body control" OR "quadratic program") AND ("vision-language-action" OR VLA OR "learned policy" OR "diffusion policy" OR "foundation model")` 25건. 명령 주기·이득 보조 질의 2건(`"control frequency" OR "command rate" …`, `"controller gain" OR "PD gains" OR "impedance gains" …`)은 arXiv 429로 결과를 받지 못했다.
+- WebSearch(2026-12-05): `CoRL 2026 accepted papers action chunking real-time control VLA`, `arXiv 2026 "controller gains" robot policy learning stiffness imitation learning November 2026`. 게재는 Crossref(IEEE DOI)로 확인했다. CoRL 2026 공식 목록 페이지와 OpenReview API는 본문을 받지 못해 CoRL 표기는 저자 표기로만 적는다.
+- 서지·초록은 arXiv abs 페이지와 export API로 대조했다. 아래 `[외부]` 수치는 모두 초록이다. 실행 시간 방법의 비용 상세는 [VLA 경량화](./04-2_vla_efficiency.md)에 두고, 여기서는 제어 루프와 하위 제어기 경계만 본다.
+
+### 새로 확인한 흐름
+
+- **비동기 청크 실행의 초점이 지연 숨기기에서 청크 경계 정합과 실행 지평 선택으로 옮겨 갔다.** [외부] [FreeBar](https://arxiv.org/abs/2610.14997)는 연속 청크의 일관성을 CBF식 제약으로 두고 닫힌 형태로 보정해 단순 비동기 대비 성공률 +10–15%, RTC 대비 청크당 지연 45% 이상 감소를 보고한다. [PACT-VLA](https://arxiv.org/abs/2610.28019)는 추론 지연 중 도착한 관측으로 후보 청크를 고르고(실물 3과제 60→82%), [SAVE-WAM](https://arxiv.org/abs/2611.36361)은 비동기 청크를 동기 궤적 대비 이탈로 검증한다(Hanging Mug 2→42%). [AnyH](https://arxiv.org/abs/2612.04360)는 실행 지평을 런타임 입력으로 바꿔 고정 지평의 성공 0 구간(컨베이어 속도·지연 변화)을 없앴다고 한다(지연 주입 실물 59/60). 모두 (초록). 등록 근거로는 재학습 없는 가속이 이동 표적에서는 개선되지 않은 pr-1177 [관측]과 RTC pr-1002(`ABSTRACT_CHECKED`)가 있다.
+- **반응성은 정책만큼 실행 파이프라인에서 갈린다는 통제 비교가 나왔다.** [외부] π0.5로 예측·실행 지평과 동기·비동기를 바꾼 [What Makes a VLA Reactive?](https://arxiv.org/abs/2611.15491)는 최적 예측 지평이 약 1초이고, 궤적 연속성을 지키는 방법이 지연만 줄이는 방법보다 낫고, 컨베이어 과제에서는 실행 지평 변경이 정책 적응(잠재 공간 RL)만큼의 이득을 냈다고 보고한다(초록). [Refinement vs. Replanning](https://arxiv.org/abs/2611.19034)은 동결 SmolVLA(동기 LIBERO, K=50)에서 실행 지평 2일 때 denoising 2회가 5회보다 139/160 대 122/160(+10.6pp)이었다고 한다(초록). 생성 반복보다 관측 갱신 빈도가 성공을 좌우하는 조건이 있다는 해석이다 [추론].
+- **오프라인 비교에서 실행 지연과 청크 경계를 빼면 정책 순위가 바뀐다.** [외부] [Imagination Needs the Right History](https://arxiv.org/abs/2611.37173)는 같은 자료·행동 공간의 flow VLA와 video-diffusion WAM(양팔+20자유도 손, 9단계)을 비교했다. 조밀한 시각 이력에서는 WAM이 1.9 mm 앞서지만, 측정 지연(100 대 308 ms) 뒤 실제 실행되는 행동으로 채점하면 VLA가 4.0 mm 앞서고, 두 정책 모두 청크 경계에서 약 19 mm(자연 프레임 이동의 약 3배) 튄다(초록, 오프라인 held-out).
+- **하위 제어기 경계의 오차를 정책 재학습 없이 실행층에서 보정하는 갈래가 생겼다.** [외부] [SPINDLE](https://arxiv.org/abs/2611.41225)은 동결 VLA 아래에서 국소 선형 명령–운동 모델과 0.18M 잔차로 고유감각 부족분을 역산해 다음 행동에 더한다(LIBERO-Object 감쇠·마찰 주입 +17.7–33.3pp, myCobot 실물 240회 +6.7–13.3pp, 단계당 CPU 0.4 ms). [Control-Aware Command Generation](https://arxiv.org/abs/2611.11089)은 불연속 예측에서 연속 목표를 만드는 일을 추적 제어 문제로 둔다(ACT·OpenVLA-OFT 양팔). [PHRetune](https://arxiv.org/abs/2610.05755)은 동결 정책의 임피던스 이득 배율을 시연에서 닫힌 형태로 구해 LIBERO에서 Diffusion Policy 최대 +9.4pp, SmolVLA·OpenVLA-OFT 모든 과제 개선을 보고한다. 모두 (초록). 저주기 자세만 내는 VLA가 높은 강성에 의존한다는 [속도 feedforward](https://arxiv.org/abs/2603.16218)는 Crossref에서 IROS 2026 게재를 확인했다. 기준점은 이득 선택이 BC 성공률을 바꾼다는 pr-1197 [관측]이다.
+- **빠른 감각을 청크 사이에 넣는 2층 구조가 늘었다.** [외부] [T-WLA](https://arxiv.org/abs/2610.28814)는 시각 메모리를 캐시한 촉각 편집기로 미실행 행동을 보정해 실물 4과제 51.0% 대 23.0%를, [RT²C](https://arxiv.org/abs/2611.38170)는 동결 백본 위 촉각 모듈과 Feedback Replay를, [PEACH](https://arxiv.org/abs/2612.05027)는 수백 fps 영상과 약 100 Hz 행동 전문가로 컨베이어 파지 86.9% 대 15.0%(시뮬레이션 예비, 실물 미검증)를 보고한다. 모두 (초록).
+- **계획·MPC와 학습 정책의 결합은 "제어기가 도달할 수 있는 계획"과 "planner 반복 감소"로 모인다.** [외부] [SWAN](https://arxiv.org/abs/2611.28616)은 MPPI 제안 전체를 청크 정책으로 학습·개선해 31개 연속 제어 과제에서 MPPI 반복을 50% 줄이고 Go2 실물로 옮겼다. [VQ-WM](https://arxiv.org/abs/2610.25600)은 이산 잠재 탐색과 시각 피드백 제어기를 제어기 도달 시간 기반 거리로 잇고, 기존 VLA·WAM은 해답 궤적이 학습 자료에 있을 때만 하노이 탑을 풀었다고 보고한다. [REA](https://arxiv.org/abs/2610.42053)는 "실행 중인 정책은 상위 모델을 기다리지 않는다"를 런타임 규칙으로 둔다(LIBERO-Pro 95.9%, G1 실물 이전). 모두 (초록).
+
+### 기존 서술의 보완·정정
+
+- [Reading Path](#reading-path)의 계보(Kalman → … → Whole-Body NMPC → contact-aware planning)는 학습 정책의 실행 타이밍(청크 길이·비동기 실행·관측 갱신)을 다루지 않는다. 위 첫 세 흐름은 이 시간 축을 제어 루프 설계 문제로 다루므로 보완이 필요하다. 해당 등록 논문(pr-1002, pr-1086, pr-1177, pr-1201)은 VLA 트랙에 있어 이 문서 queue에는 없다.
+- [Dependency and Evolution](#dependency-and-evolution) 마지막 행(force control → contact optimization → ForceVLA2)의 "상위 정책과 고주파 안정성의 책임을 어디서 나눌 것인가"에 대해, 2026-10~12 후속은 정책을 고정하고 실행층(이득 재조정·명령 생성·고유감각 보정)이 책임지는 쪽으로 간다(PHRetune, SPINDLE, Control-Aware Command Generation, 속도 feedforward; 모두 [외부]). 정책 기여와 실행층 기여를 같은 예산에서 분리한 비교는 찾지 못했다 [추론].
+- [Relation type index](#relation-type-index)의 "MuJoCo → Information-Theoretic MPC → learned model" 행은 learned dynamics를 MPC에 넣는 방향만 적는다. SWAN([외부] arXiv:2611.28616, 초록)은 반대로 MPPI 제안을 정책이 흡수해 planner 반복을 줄이는 방향을 보인다.
+- 사실 오류로 정정할 서술은 없음.
+
+### 추가 비교표
+
+| 논문 | 공개·게재 | 바꾼 것 | 평가 조건 | 근거 |
+|---|---|---|---|---|
+| [FreeBar](https://arxiv.org/abs/2610.14997) | arXiv 2026-10-10 (저자 표기 CoRL 2026, 공식 미확인) | 연속 청크 일관성을 CBF식 제약으로 닫힌 형태 보정 | Kinetix·RoboCasa·실물 여러 기체, 여러 VLA | [외부] 초록 |
+| [PACT-VLA](https://arxiv.org/abs/2610.28019) | arXiv 2026-10-20 | 추론 지연 중 도착한 관측으로 후보 청크 선택 | Kinetix(4-step 지연)·LIBERO(GR00T N1.7)·실물 3과제(π0.5) | [외부] 초록 |
+| [SAVE-WAM](https://arxiv.org/abs/2611.36361) | arXiv 2026-11-26 | 비동기 청크를 동기 궤적 이탈로 검증해 재계획 | LingBot-VA+FDM, 시뮬레이션·실물 | [외부] 초록 |
+| [AnyH](https://arxiv.org/abs/2612.04360) | arXiv 2026-12-02 | 실행 지평을 런타임 입력으로(한 번 생성) | A2A·Consistency Policy·π0.5, 컨베이어 속도·지연, Franka 실물 60회 | [외부] 초록 |
+| [What Makes a VLA Reactive?](https://arxiv.org/abs/2611.15491) | arXiv 2026-11-11 (CoRL 2026 워크숍) | 예측·실행 지평, 동기·비동기, 잠재 RL 적응을 통제 비교 | π0.5, 동적 시뮬레이션 2종·실물 3과제 | [외부] 초록 |
+| [Refinement vs. Replanning](https://arxiv.org/abs/2611.19034) | arXiv 2026-11-14 (NeurIPS 2026 워크숍) | denoising 횟수 대 재계획 빈도의 연산 배분 | 동결 SmolVLA, 동기 LIBERO, K=50, 조건당 160회 | [외부] 초록 |
+| [Imagination Needs the Right History](https://arxiv.org/abs/2611.37173) | arXiv 2026-11-27 | 측정 지연 뒤 실행 행동으로 VLA·WAM 채점 | 양팔+20자유도 손 9단계, 시연 2,932개, 오프라인 held-out | [외부] 초록 |
+| [SPINDLE](https://arxiv.org/abs/2611.41225) | arXiv 2026-11-30 | 동결 VLA 아래 고유감각 부족분 역산 보정 | LIBERO-Object 300 맥락(감쇠·마찰 주입), myCobot 320 실물 240회 | [외부] 초록 |
+| [Control-Aware Command Generation](https://arxiv.org/abs/2611.11089) | arXiv 2026-11-08 (NeurIPS 2026 워크숍) | 불연속 예측 → 연속 목표를 추적 제어로 생성, 적응적 행동 건너뛰기 | ACT·OpenVLA-OFT, 양팔 실물 | [외부] 초록 |
+| [Velocity Feedforward for VLA](https://arxiv.org/abs/2603.16218) | IROS 2026 (Crossref DOI 10.1109/IROS61738.2026.11777054) | 자세 청크에 속도 feedforward(유한차분·B-spline) 추가 | π0.5 미세조정, 접촉 큐브 삽입 1과제 | [외부] 초록 |
+| [PHRetune](https://arxiv.org/abs/2610.05755) | arXiv 2026-10-05 (v3 10-09) | 동결 정책의 임피던스 이득 배율을 시연 기반 port-Hamiltonian 모델로 도출 | LIBERO(Diffusion Policy), SmolVLA·OpenVLA-OFT, 실물 4과제 | [외부] 초록 |
+| [SWAN](https://arxiv.org/abs/2611.28616) | arXiv 2026-11-21 | MPPI 제안을 혼합 인자분석 청크 정책으로 표현하고 advantage로 개선 | DMControl·HumanoidBench·MyoSuite 31과제, Go2 실물 | [외부] 초록 |
+| [VQ-WM](https://arxiv.org/abs/2610.25600) | arXiv 2026-10-19 (v3 11-23) | 이산 잠재 탐색 + 시각 피드백 제어기, 도달 시간 quasi-metric | 하노이 탑 실물, 조작·이동 시뮬레이션 | [외부] 초록 |
+| [Same Path, Less Time](../2026/arXiv/2026_arXiv_Same-Path-Less-Time-Training-Free-Fast-Execution-of-Vision/01_overview.md) (pr-1177) | arXiv 2026-11-01 | 재학습 없이 지연 아래 실행 가속 | π0.5·SmolVLA, LIBERO·LIBERO-Dynamic, 조합당 100회 | [관측] [평가 노트](../2026/arXiv/2026_arXiv_Same-Path-Less-Time-Training-Free-Fast-Execution-of-Vision/04_evaluation.md) |
+
 ## Open Questions
 
 질문마다 한 줄이다. 근거·서술과 후속 연구 확인은 [계획과 제어 gap 신호](../research/gaps/01_control_gaps.md)에 있다.
@@ -143,3 +187,6 @@ Kalman filtering → A* heuristic search → POMDP belief-state planning → Hyb
 - [질문 표 (열린 질문 절 첫머리)](../research/gaps/01_control_gaps.md#질문-표-열린-질문-절-첫머리)
 - [GAP-PLAN — 반응하는 상대가 있는 환경에서 안전 보장은 언제 유지되는가?](../research/gaps/01_control_gaps.md#gap-plan--반응하는-상대가-있는-환경에서-안전-보장은-언제-유지되는가)
 - [GAP-HRI — 협업에서 질문·설명·행동 개입의 가치는 상대에 따라 어떻게 달라지는가?](../research/gaps/01_control_gaps.md#gap-hri--협업에서-질문설명행동-개입의-가치는-상대에-따라-어떻게-달라지는가)
+- [실행 지연과 청크 경계를 반영해 채점하면 오프라인 정책 비교의 순위가 바뀌는가? (2026-12-05)](../research/gaps/01_control_gaps.md#신호)
+- [학습 때 고정한 실행 지평은 지연·장면 속도가 바뀔 때 어디서 무너지는가? (2026-12-05)](../research/gaps/01_control_gaps.md#신호)
+- [저가 매니퓰레이터의 구동기 오차와 정책 오차를 같은 예산에서 분리해 잴 수 있는가? (2026-12-05)](../research/gaps/01_control_gaps.md#신호)
