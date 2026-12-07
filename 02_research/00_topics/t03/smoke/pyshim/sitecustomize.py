@@ -1,0 +1,204 @@
+# t03 smoke runtime shim, loaded via PYTHONPATH (inside.sh). Nothing in the image
+# or in the RLinf checkout is modified; the patches below are applied when the
+# target modules are imported.
+#
+# 1) The image's flash-attn 2.8.3 has kernels for sm_80/sm_90 only; the RTX 5090
+#    is sm_120. A None entry in sys.modules makes `import flash_attn` raise
+#    ModuleNotFoundError and importlib.util.find_spec("flash_attn") return None,
+#    so Evo-1 (flash_attn_is_available) and transformers both see it as missing
+#    and InternVL3 loads its standard ("eager") attention path.
+#
+# 2) That path is not equivalent for Evo-1. Evo-1 pads the prompt to 1024 tokens
+#    and masks empty camera slots, and its action head reads every position of
+#    the LLM output without a mask. With flash-attn (how the checkpoint was
+#    trained), masked query positions get a zero attention output (unpad/pad);
+#    with eager attention they attend to earlier tokens and get non-zero values.
+#    The Qwen2 patch zeroes the eager attention output at masked query positions
+#    (a query is masked when its own key is masked, i.e. the mask diagonal), so
+#    each layer matches flash-attn's varlen semantics.
+#
+# 3) Memory only, numerically lossless. RLinf's Evo-1 wrapper keeps the replay
+#    images as float32 [B, 3 slots, 3, 448, 448] (about 7 MB per env step), which
+#    filled the 62 GB host RAM after about 3 rollout epochs. The images are the
+#    env's uint8 frames divided by 255 on CPU (LIBERO renders at 448, no resize),
+#    so the Evo-1 patch stores round(x * 255) as uint8 and converts back with the
+#    same CPU float32 division at replay. Every packed batch is checked to round-trip
+#    exactly; a mismatch raises instead of training on altered inputs.
+#
+# 4) Memory only, same update. In the actor's replay forward the frozen VLM is
+#    run with autograd on: FSDP (use_orig_params) hands it views of a flat
+#    parameter that requires grad, so ViT and LLM activations are kept for a
+#    backward that produces nothing used (one sample took 12.7 GB; micro batch
+#    4 and 16 ran out of the 32 GB GPU). 20261207-graddebug1 showed that frozen
+#    parameters never get .grad, so the optimizer and clip_grad_norm_ see only
+#    the 114 trainable (action head) tensors. No trainable parameter is upstream
+#    of the fused VLM tokens, so computing the VLM part under no_grad leaves every
+#    trainable gradient unchanged. Module modes (train/eval, dropout) are
+#    untouched. The FSDP-manager patch checks, before the first optimizer step is
+#    applied, that no trainable parameter is inside the VLM (evo1.embedder) and
+#    that frozen parameters carry no gradient; otherwise it raises.
+import importlib.abc
+import importlib.util
+import os
+import sys
+
+sys.modules["flash_attn"] = None
+
+
+def _patch_qwen2(mod):
+    import torch
+
+    orig = mod.eager_attention_forward
+
+    def eager_attention_forward_varlen_like(module, query, key, value, attention_mask, *args, **kwargs):
+        out, weights = orig(module, query, key, value, attention_mask, *args, **kwargs)
+        if attention_mask is not None and attention_mask.dim() == 4:
+            q_len = query.shape[-2]
+            if attention_mask.shape[-2] == q_len and attention_mask.shape[-1] >= q_len:
+                diag = torch.diagonal(attention_mask[..., :q_len, -q_len:], dim1=-2, dim2=-1)
+                masked_q = ~diag if diag.dtype == torch.bool else diag < -1.0  # (B, 1|H, Q)
+                out = out.masked_fill(masked_q[:, 0, :, None, None], 0.0)  # out: (B, Q, H, D)
+        return out, weights
+
+    mod.eager_attention_forward = eager_attention_forward_varlen_like
+    print("[t03 pyshim] qwen2 eager attention: masked query outputs set to zero", file=sys.stderr)
+
+
+def _patch_evo1(mod):
+    import torch
+
+    cls = mod.Evo1ForRLActionPrediction
+    orig_pack = cls._pack_forward_inputs
+    orig_forward = cls.default_forward
+
+    # On CPU, as in RLinf's _to_chw_float. CUDA computes a scalar division as a
+    # reciprocal multiply and differs in the last bit for 126 of the 256 values.
+    def _to_float(u8):
+        return u8.cpu().float().div_(255.0)
+
+    def _pack_forward_inputs_uint8(self, **kwargs):
+        out = orig_pack(self, **kwargs)
+        pv = out["pixel_values"]
+        u8 = torch.round(pv * 255.0).clamp_(0, 255).to(torch.uint8)
+        if not torch.equal(_to_float(u8), pv.cpu()):
+            raise RuntimeError("[t03 pyshim] pixel_values are not uint8/255; uint8 replay storage would be lossy")
+        out["pixel_values"] = u8
+        return out
+
+    calls = [0]
+
+    def _memdebug(model, pv):
+        # Diagnostic only (T03_MEMDEBUG=1): GPU memory per replay call.
+        import gc
+        import os
+
+        calls[0] += 1
+        n = calls[0]
+        gb = 1024**3
+        with open(f"/out/memdebug_pid{os.getpid()}.txt", "a") as f:
+            f.write(f"call={n} grad={torch.is_grad_enabled()} train={model.training} pv={tuple(pv.shape)} "
+                    f"alloc={torch.cuda.memory_allocated() / gb:.2f}GB max={torch.cuda.max_memory_allocated() / gb:.2f}GB\n")
+            if n in (1, 41, 201):
+                big = []
+                for o in gc.get_objects():
+                    try:
+                        if torch.is_tensor(o) and o.is_cuda:
+                            big.append((o.numel() * o.element_size(), tuple(o.shape), str(o.dtype), o.requires_grad, o.grad_fn is not None))
+                    except Exception:
+                        pass
+                big.sort(reverse=True)
+                f.write(f"  cuda tensors={len(big)} total={sum(b[0] for b in big) / gb:.2f}GB top:\n")
+                for b in big[:12]:
+                    f.write(f"    {b[0] / 1024**2:9.1f}MB {b[1]} {b[2]} req_grad={b[3]} has_grad_fn={b[4]}\n")
+
+    def default_forward_uint8(self, forward_inputs, *args, **kwargs):
+        pv = forward_inputs["pixel_values"]
+        if os.environ.get("T03_MEMDEBUG"):
+            _memdebug(self, pv)
+        if pv.dtype == torch.uint8:
+            forward_inputs = dict(forward_inputs)
+            forward_inputs["pixel_values"] = _to_float(pv)
+        if not torch.is_grad_enabled():
+            return orig_forward(self, forward_inputs, *args, **kwargs)
+        vl = self.evo1.get_vl_embeddings
+
+        def get_vl_embeddings_no_grad(*a, **k):
+            with torch.no_grad():
+                return vl(*a, **k)
+
+        self.evo1.get_vl_embeddings = get_vl_embeddings_no_grad
+        try:
+            return orig_forward(self, forward_inputs, *args, **kwargs)
+        finally:
+            del self.evo1.get_vl_embeddings
+
+    cls._pack_forward_inputs = _pack_forward_inputs_uint8
+    cls.default_forward = default_forward_uint8
+    print("[t03 pyshim] evo1 replay: images stored as uint8 (exact round-trip checked); frozen VLM under no_grad", file=sys.stderr)
+
+
+def _patch_fsdp_manager(mod):
+    # Before each optimizer step (outside forward, where parameters are the real
+    # registered ones): which parameters carry a gradient. no_shard clips with
+    # torch.nn.utils.clip_grad_norm_ over model.parameters(), which skips params
+    # whose .grad is None. Check (always): no trainable parameter inside the VLM
+    # and no gradient on a frozen one, i.e. the conditions under which the
+    # no_grad VLM replay (item 4) leaves the update unchanged. Log with
+    # T03_MEMDEBUG=1.
+    cls = mod.FSDPModelManager
+    orig_step = cls.optimizer_step
+
+    def optimizer_step_checked(self):
+        tr, fr, vlm_trainable, n_vlm = [], [], [], 0
+        for name, p in self.model.named_parameters():
+            if "embedder." in name:
+                n_vlm += 1
+                if p.requires_grad:
+                    vlm_trainable.append(name)
+            if p.grad is not None:
+                (tr if p.requires_grad else fr).append((name, p.grad.detach().float().norm().item()))
+        if os.environ.get("T03_MEMDEBUG"):
+            norm = lambda xs: sum(v * v for _, v in xs) ** 0.5
+            with open(f"/out/graddebug_pid{os.getpid()}.txt", "a") as f:
+                f.write(f"step trainable_with_grad={len(tr)} norm={norm(tr):.6g} "
+                        f"frozen_with_grad={len(fr)} norm={norm(fr):.6g} "
+                        f"vlm_params={n_vlm} vlm_trainable={len(vlm_trainable)} first_trainable={tr[0][0] if tr else None}\n")
+        if n_vlm == 0 or vlm_trainable or fr:
+            raise RuntimeError(f"[t03 pyshim] no_grad VLM replay invalid: VLM params found {n_vlm}, trainable VLM params {vlm_trainable[:3]}, "
+                               f"frozen params with grad {[n for n, _ in fr[:3]]}")
+        return orig_step(self)
+
+    cls.optimizer_step = optimizer_step_checked
+    print("[t03 pyshim] fsdp optimizer_step: frozen-VLM gradient conditions checked", file=sys.stderr)
+
+
+_PATCHES = {
+    "transformers.models.qwen2.modeling_qwen2": _patch_qwen2,
+    "rlinf.models.embodiment.evo1.evo1_action_model": _patch_evo1,
+    "rlinf.hybrid_engines.fsdp.fsdp_model_manager": _patch_fsdp_manager,
+}
+
+
+class _PostImportPatcher(importlib.abc.MetaPathFinder):
+    def find_spec(self, name, path, target=None):
+        patch = _PATCHES.get(name)
+        if patch is None:
+            return None
+        sys.meta_path.remove(self)
+        try:
+            spec = importlib.util.find_spec(name)
+        finally:
+            sys.meta_path.insert(0, self)
+        if spec is None or spec.loader is None:
+            return spec
+        exec_module = spec.loader.exec_module
+
+        def exec_and_patch(module):
+            exec_module(module)
+            patch(module)
+
+        spec.loader.exec_module = exec_and_patch
+        return spec
+
+
+sys.meta_path.insert(0, _PostImportPatcher())

@@ -10,6 +10,7 @@
 |---|---|---|
 | t01 | kill | [서랍 수납: 관측과 물리 상태가 VLA 행동에 미치는 영향 진단](./00_topics/t01/README.md) |
 | t02 | park | [양팔 VLA 압축에서 두 손의 관계 보존](./00_topics/t02/README.md) |
+| t03 | exploring | [작은 VLM 기반 VLA를 자기 경험 RL로 BC 위로 올리기: 과제 붕괴의 원인 가르기](./00_topics/t03/README.md) |
 
 규칙 이전에 판정한 그 밖의 후보: [종료·보류 결과](./00_topics/RESULTS.md)
 

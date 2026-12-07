@@ -1,0 +1,3 @@
+task_id,trial_id,success,success_criterion,failure_code
+0,0,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+1,0,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified

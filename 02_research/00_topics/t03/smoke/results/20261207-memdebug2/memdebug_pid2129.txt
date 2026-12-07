@@ -1,0 +1,14 @@
+call=1 grad=True train=True pv=(4, 3, 3, 448, 448) alloc=1.91GB max=3.47GB
+  cuda tensors=1124 total=5.14GB top:
+        356.5MB (186903216,) torch.bfloat16 req_grad=True has_grad_fn=False
+        356.5MB (186903216,) torch.bfloat16 req_grad=False has_grad_fn=False
+        259.2MB (151674, 896) torch.bfloat16 req_grad=True has_grad_fn=True
+        259.2MB (151674, 896) torch.bfloat16 req_grad=False has_grad_fn=False
+         76.6MB (896, 44800) torch.bfloat16 req_grad=True has_grad_fn=True
+         76.6MB (896, 44800) torch.bfloat16 req_grad=True has_grad_fn=False
+         76.6MB (896, 44800) torch.bfloat16 req_grad=False has_grad_fn=False
+         76.6MB (896, 44800) torch.bfloat16 req_grad=False has_grad_fn=False
+         28.4MB (14912384,) torch.bfloat16 req_grad=False has_grad_fn=False
+         28.4MB (14912384,) torch.bfloat16 req_grad=False has_grad_fn=False
+         28.4MB (14912384,) torch.bfloat16 req_grad=False has_grad_fn=False
+         28.4MB (14912384,) torch.bfloat16 req_grad=False has_grad_fn=False

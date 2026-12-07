@@ -1,0 +1,21 @@
+task_id,trial_id,success,success_criterion,failure_code
+0,0,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+0,1,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+1,0,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+1,1,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+2,0,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+2,1,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+3,0,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+3,1,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+4,0,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+4,1,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+5,0,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+5,1,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+6,0,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+6,1,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+7,0,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+7,1,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+8,0,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+8,1,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+9,0,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified
+9,1,0,rlinf-v0.4 libero success_once within 350 sim steps (14-step chunks),unclassified

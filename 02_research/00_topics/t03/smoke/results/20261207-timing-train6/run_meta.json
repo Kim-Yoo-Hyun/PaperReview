@@ -1,0 +1,28 @@
+{
+  "commit": "28a84e95dd78064c03f7c4d8debb80d0cb5219c9",
+  "dirty_files_in_smoke": 1,
+  "image": "rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb",
+  "image_id": "sha256:37c28208b9a27bc91366b2b0e5a0b6943c600bf8db0c96c0e1c55372184bd2a1",
+  "mode": "train",
+  "name": "timing-train6",
+  "overrides": [
+    "env.train.total_num_envs=8",
+    "env.train.rollout_epoch=16",
+    "actor.global_batch_size=320",
+    "actor.micro_batch_size=4",
+    "rollout.enable_offload=True",
+    "runner.max_steps=1",
+    "runner.save_interval=1",
+    "env.train.seed=0",
+    "actor.seed=0"
+  ],
+  "seed": "0",
+  "resolved_config": "config_resolved.yaml (written by inside.sh)",
+  "start": "2026-12-07T15:38:00+09:00 (approx: config_resolved.yaml mtime)",
+  "end": "2026-12-07T15:47:47+09:00 (approx: last train.log write)",
+  "exit_code": null,
+  "terminated_by": "Claude Code stopped the background shell running run.sh (host memory pressure while idle); the container was removed by --rm. run.sh did not write this file; it was written afterwards by hand from file times.",
+  "reached": "rollout 16/16 done (35.5 s/epoch); training phase had just started",
+  "gpu": "1x RTX 5090",
+  "gpu_hours": 0.163
+}

@@ -1,0 +1,90 @@
+# t03 smoke — 진단 단계 1′: Evo-1 GRPO에서 집계 아래의 과제별 붕괴 확인
+
+[t03 카드](../README.md)의 진행 순서 2번(단계 1′)이다. 단계 0(pr-1261 공개 체크포인트 측정)은 체크포인트 저장소 주소가 논문에 없어(익명 보충 자료만 언급, 2026-12-05 arXiv v1 HTML 확인) 건너뛴다. 이 단계는 [BS-001 §7](../../../../01_paper/research/blindspots/BS-001.md#7-존재-확인-실험--실패가-실제로-있는가)의 존재 확인 실험이며, 아이디어 조건은 아직 없다.
+
+## 묻는 것과 사전 예측
+
+**질문:** 약 1B VLM 기반 flow VLA(Evo-1)를 RLinf의 공식 GRPO로 갱신하면, 공식 문서처럼 집계 성공률이 오르는가? 오른다면 그 아래에서 과제가 무너지는가?
+
+- **P1:** 시드 3개 중 2개 이상에서 마지막 평가의 집계 성공률이 SFT 출발점보다 0.05 이상 높다. 공식 문서의 방향(0.656→0.750, 평가 64회)을 재현하는지 보는 것이다.
+- **P2(BS-001의 핵심 예측):** 시드 하나 이상에서 `TASK_COLLAPSE`가 과제 1개 이상 나온다. 판정은 마지막 평가 2회를 합친 과제당 100회 기준으로, 출발 성공률의 절반 아래다.
+- **P3(탐색):** 무너지는 과제는 출발 성공률이 0.2 이하이거나 0.9 이상인 과제(p(1−p)가 작은 과제)에 몰린다. 과제가 10개뿐이라 판정이 아니라 단계 0 측정을 대신하는 탐색으로만 쓴다.
+
+**결과별 다음 행동:**
+- P1 성립, P2 불성립(시드 3개 모두 붕괴 없음): BS-001의 Where를 PPO·critic 조건으로 좁힌다. 다음은 SmolVLA 단계 1과 O5(critic 교체)다.
+- P1 성립, P2 성립: 집계가 실패를 가린다는 진단을 두 번째 모델에서 확인한 것이다. 다음은 단계 0의 측정(과제별 KL·SNR·코사인)을 이 체크포인트들에서 한다.
+- P1 불성립: 공식 결과가 단일 GPU·같은 갱신당 표본에서 재현되지 않는다. 구현·설정 차이부터 찾고 BS-001 갱신 기록에 남긴다.
+
+## 조건 (공식 설정에서 바꾼 것만 적는다)
+
+- **코드:** RLinf v0.4. 커밋 `2348ece3df113874671478be1360ae3115b346e3`이고, 설정은 `examples/embodiment/config/libero_spatial_grpo_evo1.yaml`이다.
+- **이미지:** `rlinf/rlinf:agentic-rlinf0.4-maniskill_libero`, digest `sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb`.
+- **모델:**
+  - `MINT-SJTU/Evo1_LIBERO` revision `3ddc6c9c`(아래 준비 완료 참조).
+  - VLM은 `OpenGVLab/InternVL3-1B`로 동결한다. 갱신하는 것은 flow-matching action head뿐이다(RLinf 기본 `action_head`, 775.2M 중 122.0M). value head가 없는 critic-free GRPO다(`adv_type: grpo`, `loss_type: actor`).
+  - 해석에 중요한 공식 설정(바꾸지 않음): `filter_rewards: True`, 구간 [0.1, 0.9]. group(같은 초기 상태 8회)의 평균 성공률이 이 구간 밖이면 그 group을 loss mask로 가린다(`rlinf/utils/utils.py`; 표본 수는 그대로). group이 8회라 가려지는 것은 8/8 성공이나 0/8 성공인 group뿐이고, 이 group은 GRPO에서 원래 advantage가 0이다. 그래서 필터가 바꾸는 것은 loss 평균의 분모다. 출발 성공률이 높은 과제는 자기 group에서 기울기를 거의 받지 못하고 다른 과제의 갱신 영향만 받는다. P3의 해석에 쓴다.
+  - 학습 초기 상태는 500개(과제 10 × 50) 중에서 group마다 무작위로 뽑는다(`env.train.seed`). 평가도 같은 500개를 쓴다. 공식 설정이 그렇고, 따라서 이 실험의 성공률은 학습에 쓴 초기 상태에서의 성공률이다.
+  - 시드: RLinf는 전역 시드를 두지 않는다. 시드마다 `env.train.seed`(초기 상태 추출)와 `actor.seed`(minibatch 순서)를 같은 값으로 바꾼다. rollout 잡음은 torch 기본 생성기를 따른다.
+- **과제:** LIBERO-Spatial 10과제. 공식 결과와 같은 suite다.
+- **단일 GPU로 바꾼 것(2026-12-07 사용자 결정, 아래 측정 근거):**
+  - 공식 설정은 GPU 4–8장(문서의 Hardware 항목)에 병렬 환경 64개 × rollout 8회, 갱신당 512 에피소드(group 64개)다.
+  - 처음 계획은 환경 16개 × rollout 32회로 512를 유지하는 것이었으나 이 컴퓨터에서 돌지 않았다. 재생용 영상 저장이 rollout 1회(16 에피소드)에 3.6 GB씩 늘어 rollout 3회째에 RAM이 찼다([기록](./results/20261207-timing-train1/run_meta.json)). 저장을 uint8로 바꾼 뒤에도 환경 16개의 프로세스(각 약 2.2 GB)와 학습 단계의 버퍼가 RAM 62 GB를 넘었다([기록](./results/20261207-timing-train4/run_meta.json)).
+  - **갱신당 128 에피소드:** 환경 8개(group 1개) × rollout 16회, group 16개. 학습 초기 상태가 500개 중 무작위라 갱신 한 번에 과제당 평균 1.6 group이 들어간다(공식 6.4). 과제 사이의 갱신 간섭이 공식보다 클 수 있으므로, 붕괴가 나오면 이 조건까지만 주장한다.
+  - **global batch 320:** 갱신당 표본은 3200개(128 에피소드 × 25 chunk)다. 공식 256은 3200을 나누지 못해, 나누어떨어지는 값 중 가장 가까운 320으로 둔다(갱신 epoch당 optimizer step 10회, 공식은 50회). micro batch는 공식 16 그대로다(아래 구현 차이 4 참조).
+  - `rollout.enable_offload=True`: 학습하는 동안 rollout 모델과 CUDA 캐시를 비운다. 알고리즘은 바뀌지 않는다.
+  - 나머지(group 8, 학습률 5×10^-6, bf16, noise_level 0.5, kl_beta 0, update_epoch 2, clip 0.2/0.28)는 그대로 둔다.
+  - 위 설정은 [`inside.sh`](./inside.sh)의 학습 override에 있다.
+  - 관찰(공식 구현 그대로 둠): RLinf는 학습할 때 Evo-1 전체를 `train()` 모드로 둔다. InternViT의 `drop_path_rate 0.1`과 Evo-1의 `dropout 0.2`가 재생 계산에서만 켜질 수 있어, rollout과 재생의 log-prob 계산 조건이 다를 수 있다. 영향은 확인하지 않았다.
+- **평가:** 과제마다 고정 초기 상태 50개 전부로 평가한다(10과제 × 50 = 500회, 평가 1회 약 25분). 성공 기준은 RLinf v0.4 LIBERO의 `success_once`(350 step 안에 한 번이라도 성공)다.
+- **실행 일정(2026-12-07, 측정 근거는 아래 실행 환경):**
+  - 갱신 1회 약 15분(rollout 9.5분, 학습 약 5분, 저장). 시드마다 60회 갱신(`runner.max_steps=60`), 약 15시간이다. 갱신당 128 에피소드라 60회는 7680 에피소드로, 공식 갱신 15회분의 표본이다.
+  - 체크포인트는 10회마다 저장하고(`runner.save_interval=10`), 학습이 끝난 뒤 10·20·30·40·50·60회 체크포인트를 차례로 평가한다(시드당 6회, 약 2.5시간).
+  - 출발점은 SFT 체크포인트를 2번 평가해(1000회, 과제당 100회) 세 시드가 함께 쓴다. 정책 잡음만 다른 반복이다.
+  - 전체 약 53시간(시드 3개 × 약 17.5시간 + 출발점 약 0.8시간). GPU 1장에서 차례로 돈다.
+- **판정에 쓰는 수(지금 고정):**
+  - 출발점: SFT 평가 2회를 합친 과제별·집계 성공률(과제당 100회).
+  - P1: 시드마다 60회 체크포인트 평가(500회)의 집계 성공률 − 출발점 집계 성공률 ≥ 0.05인 시드가 3개 중 2개 이상.
+  - P2: 시드마다 50·60회 체크포인트 평가를 합쳐 과제당 100회. 어떤 과제의 성공률이 그 과제 출발점의 절반 미만이면 `TASK_COLLAPSE`다. 시드 하나 이상에서 과제 1개 이상이면 성립이다.
+  - P3: P2와 같은 수로, 붕괴한 과제의 출발 성공률 분포를 본다(탐색).
+- **시드:** 3개(0, 1, 2). 시드 s는 `env.train.seed=s actor.seed=s`다.
+- **실행 명령(이 폴더에서):**
+  - 출발점: `./run.sh eval sft-a`, `./run.sh eval sft-b`
+  - 학습: `./run.sh train s<s> runner.max_steps=60 runner.save_interval=10 env.train.seed=<s> actor.seed=<s>`
+  - 평가: `./run.sh eval s<s>-u<N> runner.ckpt_path=/data/runs/s<s>/libero_spatial_grpo_evo1/checkpoints/global_step_<N>/actor/model_state_dict/full_weights.pt`
+- **구현 차이(이미지와 GPU 때문에 생긴 것):**
+  - 이미지의 flash-attn 2.8.3에는 sm_80·sm_90 커널만 있고 RTX 5090은 sm_120이다. [`pyshim/sitecustomize.py`](./pyshim/sitecustomize.py)가 실행 중에만 flash_attn을 없는 것으로 만들어, InternVL3가 표준 attention 경로를 쓴다. 이미지는 고치지 않는다.
+  - 표준 attention 경로는 Evo-1에서 동등하지 않았다. Evo-1은 프롬프트를 1024 토큰까지 padding하고 빈 카메라 슬롯을 마스크하는데, action head는 LLM 출력의 모든 위치를 마스크 없이 읽는다. flash-attn에서는 마스크된 query 위치의 attention 출력이 0이고, 표준 attention에서는 앞 토큰을 보고 값을 낸다. 같은 shim이 Qwen2 각 층에서 마스크된 query 위치의 출력을 0으로 두어 flash-attn의 varlen 동작에 맞춘다.
+  - 확인(2026-12-07, 같은 20개 초기 상태, 과제당 2회): shim이 flash_attn만 숨겼을 때 0/20([결과](./results/20261207-timing-eval3/per_task.csv)), 마스크 위치를 0으로 맞춘 뒤 18/20([결과](./results/20261207-timing-eval4/per_task.csv)). 디버깅 영상에서는 로봇이 목표 근처에서 손목을 돌리며 맴돌았다.
+  - **공개:** 위 20회는 시간 측정·디버깅 중에 본 출발점의 일부다. 사전 예측 P1–P3는 이 결과를 보기 전(2026-12-05)에 적었고 고치지 않았다.
+  - 재생 때 동결 VLM의 기울기 계산 생략(메모리만, 갱신은 같음):
+    - actor의 재생 forward에서 동결된 VLM이 autograd 그래프를 만든다. FSDP(`use_orig_params`)가 VLM에 requires_grad인 flat parameter의 view를 넘기기 때문이다. 그 결과 ViT·LLM 활성값이 쓰이지 않는 backward를 위해 저장된다. 표본 1개에 GPU 12.7 GB였고, micro batch 16과 4 모두 GPU 32 GB를 넘었다([16](./results/20261207-timing-train5/run_meta.json), [4](./results/20261207-timing-train7/run_meta.json)).
+    - 원래 경로를 micro batch 1로 돌려 확인했다([기록](./results/20261207-graddebug1/graddebug_pid2127.txt)). optimizer step 10회 모두에서 `.grad`를 가진 것은 학습 대상 114개뿐이고 동결 파라미터는 0개였다. 그래서 optimizer와 `clip_grad_norm_`(no_shard에서는 `.grad`가 있는 파라미터만 계산)은 action head 기울기만 본다. 기울기 norm은 1.46–2.04로, `clip_grad 1.0`이 매 step 작동한다.
+    - 학습 대상 파라미터는 모두 VLM 출력의 하류(action head)에 있다. 그래서 shim은 재생 때 VLM 부분만 `no_grad`로 계산하고, 첫 호출에서 VLM에 학습 대상 파라미터가 없는지 검사한다. 모듈의 train/eval 모드는 건드리지 않는다.
+  - 재생용 영상 저장(메모리만, 값은 같음): RLinf의 Evo-1 wrapper는 재생용 영상을 float32 `[3 슬롯, 3, 448, 448]`로 저장한다. 이 영상은 환경의 448 px uint8 프레임을 CPU에서 255로 나눈 값이므로, 같은 shim이 uint8로 저장하고 재생 때 같은 CPU 나눗셈으로 되돌린다. 저장할 때마다 되돌린 값이 원래 값과 비트 단위로 같은지 검사하고, 다르면 실행을 멈춘다. GPU에서 되돌리면 CUDA의 스칼라 나눗셈(역수 곱셈)이 256개 값 중 126개에서 마지막 비트가 달라, 첫 시도에서 이 검사가 실행을 멈췄다([기록](./results/20261207-timing-train2/train.log)).
+
+## 실행 환경
+
+- 로컬 Docker. endpoint `unix:///var/run/docker.sock`, daemon `hlab`, linux/amd64, CPU 24개, 메모리 67 GB, RTX 5090.
+- **2026-12-05 확인:** NVIDIA 커널 모듈은 580.178.04, 사용자 공간 라이브러리는 580.196.07로 버전이 맞지 않는다. `nvidia-smi`가 "Driver/library version mismatch"로 실패해 GPU 실행이 막혀 있다. 재부팅해서 버전을 맞춘 뒤 GPU·CUDA·EGL을 다시 확인한다.
+- **2026-12-07 재확인(재부팅 뒤):** 드라이버 580.196.11, 커널 6.8.0-149. 컨테이너의 torch 2.11.0+cu128이 sm_120을 지원하고 GPU를 인식한다. LIBERO가 EGL로 렌더링된다(256×256, 100 step 3.19초).
+- **실행 방법:**
+  - [`run.sh`](./run.sh)가 컨테이너를 분리 실행(`docker run -d`)하고 끝날 때까지 기다린다. 며칠 걸리는 실행이 띄운 셸에 묶이지 않게 하려는 것이다(2026-12-07 사용자 결정). 측정 실행 하나가 Claude Code의 메모리 부족 정리로 셸과 함께 종료된 적이 있다([기록](./results/20261207-timing-train6/run_meta.json)).
+  - [`inside.sh`](./inside.sh)가 RLinf를 공식 설정과 위 override로 실행한다. 로그에 Ray OOM·actor 사망이 보이면 드라이버를 종료하는 감시 루프도 컨테이너 안에서 돈다. 이것이 없을 때 Ray가 worker를 종료한 뒤 드라이버가 약 5시간 멈춰 RAM과 GPU를 붙잡았다([기록](./results/20261207-timing-train1/run_meta.json)).
+  - 평가 로그의 에피소드별 줄을 [`parse_eval.py`](./parse_eval.py)가 `episodes.csv`·`per_task.csv`로 바꾼다.
+  - 결과 폴더마다 `launch.json`, `docker_inspect.json`, `run_meta.json`(시각·exit code는 `docker inspect` 값), 해석된 설정 `config_resolved.yaml`이 남는다. 띄운 셸이 중간에 끊기면 `run.sh finalize <날짜-이름>`으로 `run_meta.json`을 쓴다.
+- **시간·자원 측정(2026-12-07, 최종 구성):**
+  - 갱신 1회: rollout 9.5분(환경 8개, rollout 1회 35.4초), 학습 약 5분(optimizer step 20회, GPU 최대 10.8 GB), 체크포인트 저장([기록](./results/20261207-timing-train9/run_meta.json)). 이 측정은 학습 뒤 RAM 부족으로 끝났고, 원인인 학습 rollout 영상 저장을 껐다(위 조건).
+  - 체크포인트: `/data/runs/<이름>/libero_spatial_grpo_evo1/checkpoints/global_step_<N>/actor/`에 `model_state_dict/full_weights.pt`(1.5 GB, 평가용)와 `dcp_checkpoint`(2.0 GB, 이어 학습용)가 남는다. 평가가 이 파일을 strict로 읽는 것을 확인했다([기록](./results/20261207-ckpt-load-check/run_meta.json), 성공률은 보지 않았다).
+  - 평가: 환경 20개, rollout 1회(20회) 57초. 500회에 약 25분.
+- **메모리:** LIBERO 환경 프로세스 하나가 호스트 RAM 약 1.4 GB(평가), 약 2.2 GB(학습, RSS)를 쓴다. 평가 환경 50개는 호스트 RAM(62 GB)을 넘어 Ray가 worker를 종료했다([기록](./results/20261207-timing-eval/run_meta.json)). 평가는 환경 20개 × rollout 25회로 500개 초기 상태를 한 번씩 돈다. 환경 20개 평가의 GPU 메모리 최대는 약 29.9 GB였다.
+- **준비 완료(2026-12-05, GPU 없이 확인):**
+  - **이미지:** 받기 완료. 이미지 ID `sha256:37c28208b9a27bc91366b2b0e5a0b6943c600bf8db0c96c0e1c55372184bd2a1`, 34.1 GB, 2026-09-23 빌드다. `/opt/venv/evo1`에 Python 3.11.14와 torch 2.11.0+cu128이 있다. RLinf 패키지는 이미지에 없어 volume의 소스를 쓴다.
+  - **volume `t03-smoke-data`:**
+    - `RLinf/`: 커밋 `2348ece3`(v0.4).
+    - `models/Evo1_LIBERO`: revision `3ddc6c9cafc57d5e678d0c7c2129060066feaaf3`, 1.5 GB. config의 run 이름은 `Evo1_700M_libero_4suite_stage2_v2`로, LIBERO 4개 suite를 함께 학습했다. VLM도 미세조정됐고 horizon은 50이다.
+    - `models/InternVL3-1B`: revision `4415a3b810e636d11dfa86b0e9ba40bb00535aa8`, 1.8 GB.
+  - **LIBERO 동작 확인:** CPU(OSMesa)에서 LIBERO-Spatial 10과제를 생성했다. 과제당 초기 상태는 50개이고, 50 step에 6.97초였다. 128×128 렌더라 GPU EGL 속도는 아니다.
+- **저장 위치:**
+  - 가중치·RLinf 소스·체크포인트: Docker volume `t03-smoke-data`.
+  - 실행 코드(이 폴더): 읽기 전용으로 mount한다.
+  - 결과: `results/<날짜>-<이름>/`에 `run_meta.json`과 함께 둔다.
