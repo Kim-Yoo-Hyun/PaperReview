@@ -24,7 +24,7 @@ import judge as J  # noqa: E402
 TASKS = J.TASKS
 UPDATES = J.CURVE_UPDATES
 ALPHA = 0.05                       # repository rule: two-sided Fisher 5%
-HIGH_BASELINE = Fraction(95, 100)  # card: P1 is not read at or above this baseline
+HIGH_BASELINE = Fraction(95, 100)  # analysis/README.md: P1 is not read at or above this baseline
 # BS-001 §7 stage 0, quoted thresholds
 B_SNR, B_ABS_COS = 0.1, 0.05       # b(H2): SNR < 0.1 and mean |cos| < 0.05
 C_COS = -0.1                       # c(H1): mean cos(collapsed, others) < -0.1
@@ -369,13 +369,14 @@ def section_f(kl_meta, moved) -> dict:
 
 # ------------------------------------------------------------ next action
 def next_action(rep: dict) -> str:
+    """Stage 2 starts with O3 whatever stage 0 shows (card, 진행 순서 3); b and c become the prediction for O3."""
     b, c = rep["bc"]["b_overall"], rep["bc"]["c_overall"]
+    head = "단계 2는 O3(붕괴 과제만으로 학습)부터 한다. "
     if c == "성립" and b == "불성립":
-        return "단계 0이 H1을 가리킨다. 단계 2는 O3(단일 과제 대 다과제)부터 한다."
+        return head + "단계 0이 H1을 가리킨다: 붕괴 과제는 단일 과제 학습에서 붕괴하지 않는다고 예측한다."
     if b == "성립" and c == "불성립":
-        return "단계 0이 H2를 가리킨다. 단계 2는 O4(갱신당 에피소드 4배)부터 한다."
-    return ("단계 0이 한 가설을 가리키지 않는다. BS-001의 대안(O5부터)은 critic 없는 t03에 해당하지 않으므로 "
-            "단계 2의 순서는 사용자가 정한다.")
+        return head + "단계 0이 H2를 가리킨다: 붕괴 과제는 단일 과제 학습에서도 비슷하게 하락한다고 예측한다."
+    return head + "단계 0이 한 가설을 가리키지 않아 O3 결과를 예측하지 않는다."
 
 
 # ------------------------------------------------------------------- main
@@ -488,7 +489,8 @@ def render(rep: dict) -> str:
                      f"{', '.join(x.get('top', [])) or x.get('why', '')} | {_f(x.get('top_numel_share'), 3)} | {x['label']} |")
         L += ["", f"- **f: {f['overall']}**"]
     if "next" in rep:
-        L += ["", "## 5. 다음 행동 (BS-001 §7 단계 2: 단계 0이 가리킨 가설부터)", "", f"- {rep['next']}"]
+        L += ["", "## 5. 단계 2로 넘기는 것 (카드 진행 순서 3번)", "", f"- {rep['next']}",
+              "- O4는 O3 결과를 보고 정한다."]
         if rep.get("e", {}).get("overall") == "불성립":
             L.append("- e 불성립: BS-001 §7 \"KL로도 갈리지 않으면 §3 식을 다시 쓴다\" → blindspots/LOG.md에 올린다.")
         L.append("- 관문과 b·c·e·f의 결과는 BS-001 갱신 기록에 날짜와 함께 남긴다.")

@@ -205,7 +205,7 @@ class EndToEnd(unittest.TestCase):
         self.assertNotIn("e", rep)
         R.render(rep)
 
-    def test_h1_pattern_points_to_o3(self):
+    def test_h1_pattern_predicts_no_single_task_collapse(self):
         stage1(self.s1)
         self._gate_runs(sde_task9_u60=8)
         self._measure(m_h1())
@@ -218,12 +218,13 @@ class EndToEnd(unittest.TestCase):
         self.assertEqual(rep["bc"]["b_overall"], "불성립")
         self.assertEqual(rep["bc"]["c_overall"], "성립")
         self.assertIn("O3", rep["next"])
+        self.assertIn("붕괴하지 않는다고 예측", rep["next"])
         self.assertEqual(rep["f"]["overall"], "일부")    # head 0->10 concentrated, 10->20 uniform
         self.assertTrue(rep["f"]["vlm_identical"])
         json.dumps(R.to_json(rep), ensure_ascii=False)
         self.assertIn("**c: 성립**", R.render(rep))
 
-    def test_h2_pattern_points_to_o4(self):
+    def test_h2_pattern_predicts_single_task_collapse(self):
         stage1(self.s1)
         self._gate_runs(sde_task9_u60=8)
         self._measure(m_h2(), c9=0.01)
@@ -231,15 +232,16 @@ class EndToEnd(unittest.TestCase):
         self.assertEqual(rep["e"]["overall"], "불성립")
         self.assertEqual(rep["bc"]["b_overall"], "성립")
         self.assertEqual(rep["bc"]["c_overall"], "불성립")
-        self.assertIn("O4", rep["next"])
+        self.assertIn("O3", rep["next"])
+        self.assertIn("비슷하게 하락한다고 예측", rep["next"])
         self.assertIn("§3 식을 다시 쓴다", R.render(rep))
 
-    def test_neither_goes_to_user(self):
+    def test_neither_makes_no_prediction(self):
         stage1(self.s1)
         self._gate_runs(sde_task9_u60=8)
         self._measure(m_none())
         rep = R.build(self.s1, self.o6)
-        self.assertIn("사용자가 정한다", rep["next"])
+        self.assertIn("예측하지 않는다", rep["next"])
 
     def test_failed_head_check_blocks_e(self):
         stage1(self.s1)
