@@ -37,6 +37,27 @@
 #    untouched. The FSDP-manager patch checks, before the first optimizer step is
 #    applied, that no trainable parameter is inside the VLM (evo1.embedder) and
 #    that frozen parameters carry no gradient; otherwise it raises.
+#
+# 5)-7) Memory only, same values (added 2026-12-08 after the 20261207 main run:
+#    all three seeds were stopped by Ray's host-RAM monitor right after the first
+#    update's 16 rollout epochs, with the actor at 16.0 GB and the trajectory
+#    channel at 11.5 GB). One update's trajectory is ~5.8 GB, 97% replay images,
+#    and it was held up to five times at once.
+# 5) Evo-1 has 3 image slots; LIBERO fills 2 and the third is an all-zero padding
+#    view (image_mask 0, data_pipeline.build_evo1_inputs). The pack patch stores
+#    only the unmasked slots and the replay patch puts the zero view back, so the
+#    model sees the identical float tensor. It raises unless every sample in the
+#    batch has the same mask and the dropped slots are exactly zero.
+# 6) Trajectory.to_batch with one trajectory (one env worker, one actor) copies
+#    every tensor with a one-element torch.cat. The patch returns the received
+#    tensors as they are; the next step (process_nested_dict_for_adv) copies them
+#    anyway.
+# 7) The actor keeps the previous update's batch (self.rollout_batch) through the
+#    next rollout and until the new batch replaces it. The patch drops it when
+#    the actor starts waiting for the next trajectories; nothing reads it after
+#    run_training.
+import functools
+import gc
 import importlib.abc
 import importlib.util
 import os
@@ -76,12 +97,41 @@ def _patch_evo1(mod):
     def _to_float(u8):
         return u8.cpu().float().div_(255.0)
 
+    def _slots(image_mask, n_stored):
+        # Slots kept in storage: the unmasked ones, identical for every sample.
+        m = image_mask.cpu()
+        if m.dim() != 2 or not bool((m == m[0]).all()):
+            raise RuntimeError("[t03 pyshim] image_mask differs across samples; compact replay images need one mask")
+        keep = m[0] != 0
+        if n_stored not in (m.shape[1], int(keep.sum())):
+            raise RuntimeError(f"[t03 pyshim] stored views {n_stored} match neither {m.shape[1]} slots nor {int(keep.sum())} unmasked")
+        return keep
+
+    def _compact(u8, image_mask):
+        keep = _slots(image_mask, u8.shape[1])
+        if bool(keep.all()):
+            return u8
+        if bool(u8[:, ~keep].any()):
+            raise RuntimeError("[t03 pyshim] a masked image slot is not all zero; dropping it would be lossy")
+        return u8[:, keep].contiguous()
+
+    def _expand(u8, image_mask):
+        keep = _slots(image_mask, u8.shape[1])
+        if u8.shape[1] == keep.numel():
+            return u8
+        full = torch.zeros((u8.shape[0], keep.numel(), *u8.shape[2:]), dtype=torch.uint8)
+        full[:, keep] = u8.cpu()
+        return full
+
     def _pack_forward_inputs_uint8(self, **kwargs):
         out = orig_pack(self, **kwargs)
         pv = out["pixel_values"]
         u8 = torch.round(pv * 255.0).clamp_(0, 255).to(torch.uint8)
         if not torch.equal(_to_float(u8), pv.cpu()):
             raise RuntimeError("[t03 pyshim] pixel_values are not uint8/255; uint8 replay storage would be lossy")
+        u8 = _compact(u8.cpu(), out["image_mask"]).to(pv.device)
+        if not torch.equal(_to_float(_expand(u8, out["image_mask"])), pv.cpu()):
+            raise RuntimeError("[t03 pyshim] compact replay images do not round-trip")
         out["pixel_values"] = u8
         return out
 
@@ -117,7 +167,7 @@ def _patch_evo1(mod):
             _memdebug(self, pv)
         if pv.dtype == torch.uint8:
             forward_inputs = dict(forward_inputs)
-            forward_inputs["pixel_values"] = _to_float(pv)
+            forward_inputs["pixel_values"] = _to_float(_expand(pv, forward_inputs["image_mask"]))
         if not torch.is_grad_enabled():
             return orig_forward(self, forward_inputs, *args, **kwargs)
         vl = self.evo1.get_vl_embeddings
@@ -134,7 +184,47 @@ def _patch_evo1(mod):
 
     cls._pack_forward_inputs = _pack_forward_inputs_uint8
     cls.default_forward = default_forward_uint8
-    print("[t03 pyshim] evo1 replay: images stored as uint8 (exact round-trip checked); frozen VLM under no_grad", file=sys.stderr)
+    cls._t03_compact, cls._t03_expand = staticmethod(_compact), staticmethod(_expand)  # for memcheck.py
+    print("[t03 pyshim] evo1 replay: images stored as uint8 without zero padding slots (exact round-trip checked); "
+          "frozen VLM under no_grad", file=sys.stderr)
+
+
+def _patch_embodied_types(mod):
+    import torch
+
+    cls = mod.Trajectory
+    orig = cls.to_batch.__func__
+
+    def to_batch_single_no_copy(klass, trajectories):
+        if len(trajectories) != 1:
+            return orig(klass, trajectories)
+        (t,) = trajectories
+        batch = {}
+        for name in ("curr_obs", "next_obs", "forward_inputs"):
+            if getattr(t, name):
+                batch[name] = dict(getattr(t, name))
+        for name in t.__dataclass_fields__:
+            if isinstance(getattr(t, name), torch.Tensor):
+                batch[name] = getattr(t, name)
+        return batch
+
+    cls.to_batch = classmethod(to_batch_single_no_copy)
+    cls._t03_orig_to_batch = classmethod(orig)  # for memcheck.py
+    print("[t03 pyshim] Trajectory.to_batch: no copy for a single trajectory", file=sys.stderr)
+
+
+def _patch_actor(mod):
+    cls = mod.EmbodiedFSDPActor
+    orig = cls.recv_rollout_trajectories
+
+    @functools.wraps(orig)
+    async def recv_rollout_trajectories(self, input_channel):
+        self.rollout_batch = None
+        gc.collect()
+        return await orig(self, input_channel)
+
+    cls.recv_rollout_trajectories = recv_rollout_trajectories
+    print("[t03 pyshim] actor: previous rollout batch dropped before the next one is received", file=sys.stderr)
 
 
 def _patch_fsdp_manager(mod):
@@ -176,6 +266,8 @@ _PATCHES = {
     "transformers.models.qwen2.modeling_qwen2": _patch_qwen2,
     "rlinf.models.embodiment.evo1.evo1_action_model": _patch_evo1,
     "rlinf.hybrid_engines.fsdp.fsdp_model_manager": _patch_fsdp_manager,
+    "rlinf.data.schema.embodied_types": _patch_embodied_types,
+    "rlinf.workers.actor.embodied_fsdp_actor_worker": _patch_actor,
 }
 
 

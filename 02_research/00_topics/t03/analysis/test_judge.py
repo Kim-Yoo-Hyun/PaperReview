@@ -162,6 +162,18 @@ class Judge(unittest.TestCase):
                 judge.load_eval(self.root, name)
             self.assertIn(msg, str(cm.exception))
 
+    def test_failed_run_then_rerun_uses_the_rerun(self):
+        self.baseline([25] * 10)
+        write_eval(self.root, "s0-u60", [0] * 10, exit_code=255, date="20261207")
+        write_eval(self.root, "s0-u60", [30] * 10, date="20261209")
+        self.assertEqual(judge.find_run(self.root, "s0-u60").name, "20261209-s0-u60")
+        self.assertEqual(judge.load_eval(self.root, "s0-u60")[0], (30, 50))
+        write_eval(self.root, "s1-u60", [0] * 10, exit_code=255, date="20261207")
+        write_eval(self.root, "s1-u60", [0] * 10, exit_code=134, date="20261209")
+        with self.assertRaises(judge.InputError) as cm:   # both failed: the later one is reported
+            judge.load_eval(self.root, "s1-u60")
+        self.assertIn("exit_code 134", str(cm.exception))
+
     def test_no_baseline_no_judgement(self):
         write_seed(self.root, 0, [28] * 10)
         r = judge.judge(self.root)

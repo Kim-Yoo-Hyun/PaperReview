@@ -54,15 +54,29 @@ class InputError(Exception):
     pass
 
 
+def _exit_code(d: Path):
+    meta = d / "run_meta.json"
+    return json.loads(meta.read_text()).get("exit_code") if meta.exists() else None
+
+
 def find_run(results: Path, name: str) -> Path:
-    """The one results directory named <YYYYMMDD>-<name>."""
+    """The results directory named <YYYYMMDD>-<name>.
+
+    When a failed run (exit != 0) was run again, as the README's missing-input
+    rule prescribes, the one that ended with exit 0 is used. Two finished runs
+    of one name are an error. (Added 2026-12-08 after the 20261207 runs failed
+    before producing any result; the rules themselves are unchanged.)
+    """
     hits = sorted(p for p in results.glob(f"*-{name}")
                   if p.is_dir() and p.name.split("-", 1)[1] == name)
     if not hits:
         raise InputError(f"{name}: 결과 폴더 없음")
-    if len(hits) > 1:
-        raise InputError(f"{name}: 결과 폴더가 여러 개 {[p.name for p in hits]}")
-    return hits[0]
+    if len(hits) == 1:
+        return hits[0]
+    ok = [p for p in hits if _exit_code(p) == 0]
+    if len(ok) > 1:
+        raise InputError(f"{name}: 정상 종료한 결과 폴더가 여러 개 {[p.name for p in ok]}")
+    return ok[0] if ok else hits[-1]
 
 
 def load_eval(results: Path, name: str) -> dict:

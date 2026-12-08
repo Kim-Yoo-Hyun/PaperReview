@@ -1,0 +1,17 @@
+{
+  "commit": "ecd8b5ab44c1bd372f5db87697533359266168f2",
+  "dirty_files_in_smoke": 17,
+  "image": "rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb",
+  "image_id": "sha256:37c28208b9a27bc91366b2b0e5a0b6943c600bf8db0c96c0e1c55372184bd2a1",
+  "mode": "train",
+  "name": "s2",
+  "overrides": [
+    "runner.max_steps=60",
+    "runner.save_interval=10",
+    "env.train.seed=2",
+    "actor.seed=2"
+  ],
+  "seed": "env.train.seed=2 actor.seed=2",
+  "resolved_config": "config_resolved.yaml (written by inside.sh)",
+  "container": "t03-s2"
+}

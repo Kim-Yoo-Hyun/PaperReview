@@ -1,0 +1,14 @@
+{
+  "commit": "ecd8b5ab44c1bd372f5db87697533359266168f2",
+  "dirty_files_in_smoke": 5,
+  "image": "rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb",
+  "image_id": "sha256:37c28208b9a27bc91366b2b0e5a0b6943c600bf8db0c96c0e1c55372184bd2a1",
+  "mode": "eval",
+  "name": "s0-u20",
+  "overrides": [
+    "runner.ckpt_path=/data/runs/s0/libero_spatial_grpo_evo1/checkpoints/global_step_20/actor/model_state_dict/full_weights.pt"
+  ],
+  "seed": "config default (see config_resolved.yaml)",
+  "resolved_config": "config_resolved.yaml (written by inside.sh)",
+  "container": "t03-s0-u20"
+}

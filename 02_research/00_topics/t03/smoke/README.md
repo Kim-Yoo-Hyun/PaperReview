@@ -48,9 +48,11 @@
   - P3: P2와 같은 수로, 붕괴한 과제의 출발 성공률 분포를 본다(탐색).
 - **시드:** 3개(0, 1, 2). 시드 s는 `env.train.seed=s actor.seed=s`다.
 - **실행 명령(이 폴더에서):**
-  - 출발점: `./run.sh eval sft-a`, `./run.sh eval sft-b`
-  - 학습: `./run.sh train s<s> runner.max_steps=60 runner.save_interval=10 env.train.seed=<s> actor.seed=<s>`
-  - 평가: `./run.sh eval s<s>-u<N> runner.ckpt_path=/data/runs/s<s>/libero_spatial_grpo_evo1/checkpoints/global_step_<N>/actor/model_state_dict/full_weights.pt`
+  - 출발점: `./run.sh eval sft-a`, `./run.sh eval sft-b`(2026-12-07 실행, exit 0. 다시 돌리지 않는다)
+  - 학습·평가: [`queue.sh`](./queue.sh)가 시드마다 아래 두 명령을 차례로 돌리고, 첫 실패에서 멈춘다(2026-12-08부터).
+  - 학습: `./run.sh train s<s>r2 runner.max_steps=60 runner.save_interval=10 env.train.seed=<s> actor.seed=<s>`
+  - 평가: `./run.sh eval s<s>-u<N> runner.ckpt_path=/data/runs/s<s>r2/libero_spatial_grpo_evo1/checkpoints/global_step_<N>/actor/model_state_dict/full_weights.pt`
+  - 학습 이름의 `r2`: 2026-12-07의 첫 시도가 volume의 `/data/runs/s<s>`에 tensorboard와 `metrics.log`(이어 쓰기)를 남겼다. 새 기록이 섞이지 않게 이름만 바꾼다. 판정 스크립트는 평가 이름(`s<s>-u<N>`)만 읽는다.
 - **구현 차이(이미지와 GPU 때문에 생긴 것):**
   - 이미지의 flash-attn 2.8.3에는 sm_80·sm_90 커널만 있고 RTX 5090은 sm_120이다. [`pyshim/sitecustomize.py`](./pyshim/sitecustomize.py)가 실행 중에만 flash_attn을 없는 것으로 만들어, InternVL3가 표준 attention 경로를 쓴다. 이미지는 고치지 않는다.
   - 표준 attention 경로는 Evo-1에서 동등하지 않았다. Evo-1은 프롬프트를 1024 토큰까지 padding하고 빈 카메라 슬롯을 마스크하는데, action head는 LLM 출력의 모든 위치를 마스크 없이 읽는다. flash-attn에서는 마스크된 query 위치의 attention 출력이 0이고, 표준 attention에서는 앞 토큰을 보고 값을 낸다. 같은 shim이 Qwen2 각 층에서 마스크된 query 위치의 출력을 0으로 두어 flash-attn의 varlen 동작에 맞춘다.
@@ -61,6 +63,7 @@
     - 원래 경로를 micro batch 1로 돌려 확인했다([기록](./results/20261207-graddebug1/graddebug_pid2127.txt)). optimizer step 10회 모두에서 `.grad`를 가진 것은 학습 대상 114개뿐이고 동결 파라미터는 0개였다. 그래서 optimizer와 `clip_grad_norm_`(no_shard에서는 `.grad`가 있는 파라미터만 계산)은 action head 기울기만 본다. 기울기 norm은 1.46–2.04로, `clip_grad 1.0`이 매 step 작동한다.
     - 학습 대상 파라미터는 모두 VLM 출력의 하류(action head)에 있다. 그래서 shim은 재생 때 VLM 부분만 `no_grad`로 계산하고, 첫 호출에서 VLM에 학습 대상 파라미터가 없는지 검사한다. 모듈의 train/eval 모드는 건드리지 않는다.
   - 재생용 영상 저장(메모리만, 값은 같음): RLinf의 Evo-1 wrapper는 재생용 영상을 float32 `[3 슬롯, 3, 448, 448]`로 저장한다. 이 영상은 환경의 448 px uint8 프레임을 CPU에서 255로 나눈 값이므로, 같은 shim이 uint8로 저장하고 재생 때 같은 CPU 나눗셈으로 되돌린다. 저장할 때마다 되돌린 값이 원래 값과 비트 단위로 같은지 검사하고, 다르면 실행을 멈춘다. GPU에서 되돌리면 CUDA의 스칼라 나눗셈(역수 곱셈)이 256개 값 중 126개에서 마지막 비트가 달라, 첫 시도에서 이 검사가 실행을 멈췄다([기록](./results/20261207-timing-train2/train.log)).
+  - 궤적 복사 줄이기(메모리만, 값은 같음, 2026-12-08): 아래 [첫 본 실행 중단과 수정](#첫-본-실행-중단과-수정-2026-12-07--12-08)에 있다.
 
 ## 실행 환경
 
@@ -88,3 +91,42 @@
   - 가중치·RLinf 소스·체크포인트: Docker volume `t03-smoke-data`.
   - 실행 코드(이 폴더): 읽기 전용으로 mount한다.
   - 결과: `results/<날짜>-<이름>/`에 `run_meta.json`과 함께 둔다.
+
+## 첫 본 실행 중단과 수정 (2026-12-07 → 12-08)
+
+- **증상(2026-12-07):**
+  - 대기열(17:12 시작)이 SFT 평가 2회(exit 0) 뒤 학습 s0·s1·s2를 차례로 띄웠다.
+  - 세 시드 모두 첫 갱신의 rollout 16회를 마친 직후(학습 시작 약 9분 뒤) Ray의 메모리 감시가 worker를 종료했다. 호스트 RAM은 62.43 GiB 중 60.6–60.9 GiB로 95% 임계를 넘었다. 컨테이너 안 감시 루프가 약 5분 뒤 드라이버를 멈췄다(exit 134·1·134).
+  - 체크포인트가 없어 평가 18개가 모두 `FileNotFoundError`로 끝났다(exit 255). 대기열은 실패해도 다음 작업을 띄웠고 18:49에 끝났다([대기열 로그](./results/queue-20261207.log), [s0 기록](./results/20261207-s0/run_meta.json)).
+- **원인(GPU 없이 진단):**
+  - Ray가 남긴 종료 순간의 프로세스별 RAM은 actor(`recv_rollout_trajectories`) 15.95 GB, 궤적을 모아 넘기는 채널 프로세스 11.51 GB, rollout 3.40 GB, 환경 프로세스 8개 각 1.83–1.85 GB다(s0 `train.log`의 "Top 10 memory users").
+  - 갱신 하나의 궤적은 3200 chunk(환경 8 × rollout 16 × chunk 25)다. 그 97%가 재생용 이미지 `[3 슬롯, 3, 448, 448]` uint8이고, 1벌이 5.58 GiB다.
+  - RLinf v0.4에서 이 궤적이 여러 벌 겹친다. 채널은 chunk 목록과 쌓은 궤적을 함께 든다(2벌). actor는 받은 궤적, `Trajectory.to_batch`의 한 개짜리 `torch.cat` 복사, `process_nested_dict_for_adv`의 재배열 복사를 함께 든다(3벌). 또 actor는 이전 갱신의 배치(`self.rollout_batch`)를 새 배치로 바꿀 때까지 놓지 않아, 2회째 갱신부터 1벌이 더 붙는다.
+  - 2026-12-07의 마지막 측정(timing-train9)은 같은 전환을 통과했다. 그때와 본 실행의 차이(호스트의 다른 프로세스 등)는 확인하지 못했다. 최종 구성으로 갱신을 끝까지 돌려 본 기록 없이 본 실행을 시작한 것이 절차상 빠진 점이다.
+- **수정(2026-12-08 사용자 결정: 사전 등록 수 128 에피소드·시드 3개 × 60회를 유지하는 수정을 우선한다):** [`pyshim/sitecustomize.py`](./pyshim/sitecustomize.py) 항목 5–7. 모델이 받는 값과 갱신 순서는 그대로다.
+  - 5: LIBERO는 Evo-1의 카메라 슬롯 3개 중 2개만 채우고, 셋째는 모두 0인 padding(`image_mask` 0)이다. 저장할 때 이 슬롯을 빼고 재생 때 0으로 되돌린다. 마스크가 표본마다 다르거나 뺄 슬롯이 0이 아니면 실행을 멈춘다. 궤적 1벌이 5.58 GiB에서 3.79 GiB가 된다.
+  - 6: 궤적이 하나일 때 `to_batch`가 복사하지 않는다.
+  - 7: actor가 다음 궤적을 기다리기 시작할 때 이전 배치를 버린다. `run_training` 뒤에는 읽는 곳이 없다.
+  - 평가: 행동은 재생 입력을 묶기 전에 계산되므로 5–7은 평가의 행동을 바꾸지 않는다. 그래서 2026-12-07의 SFT 평가 2회를 출발점으로 그대로 쓴다.
+- **GPU 없는 확인([`memcheck.py`](./memcheck.py), 고정 이미지 안 CPU 전용):**
+  - 값: 패치 5를 거친 재생 이미지가 RLinf의 원래 float 텐서와 비트 단위로 같다. 패치 6 뒤 `process_nested_dict_for_adv`의 결과가 원래와 같다. padding 슬롯이 0이 아니거나 마스크가 섞이면 예외가 난다.
+  - 메모리: 갱신 1회 분량(`--steps 400`)을 단계마다 별도 프로세스로 쟀다. 단위는 궤적 1벌이다(수정 전 5.58 GiB, 수정 뒤 3.79 GiB).
+
+    | 단계 | 수정 전 | 수정 뒤 |
+    |---|---|---|
+    | 채널: 최고 / 넘기는 동안 | 2.00 / 1.04 | 2.00 / 1.05 |
+    | actor: 받을 때 최고 | 2.95 | 1.94 |
+    | actor: 학습 중 최고 | 1.95 | 1.93 |
+
+  - 받는 순간 채널과 actor가 함께 드는 궤적 데이터는 약 22.3 GiB에서 11.3 GiB로 준다(1.04×5.58+2.95×5.58 → 1.05×3.79+1.94×3.79). 2회째 갱신부터 붙던 이전 배치 1벌(5.58 GiB)도 빠진다.
+  - glibc 설정 `MALLOC_MMAP_THRESHOLD_`은 채널이 넘기는 동안의 양을 거의 바꾸지 않아(1.05 → 1.01) 넣지 않았다.
+  - 명령(이 폴더에서): `docker run --rm --network none --mount type=volume,src=t03-smoke-data,dst=/data,readonly --mount type=bind,src=$PWD,dst=/smoke,readonly -e PYTHONPATH=/smoke/pyshim:/data/RLinf --entrypoint /opt/venv/evo1/bin/python <이미지> /smoke/memcheck.py --stage exact|channel|actor [--steps 400] [--slots 3 --orig-to-batch]`
+- **GPU 확인 실행(2026-12-08, 수정한 shim, 커밋 전 작업 트리):**
+  - 갱신 2회, 저장, 평가 1회(500회)가 모두 exit 0으로 끝났다([학습](./results/20261208-verify-train/run_meta.json), [평가](./results/20261208-verify-eval/run_meta.json)). 갱신을 2회 돌린 것은 패치 7이 2회째 갱신부터 작동하기 때문이다. 성공률은 보지 않았고, 평가는 500회·10과제 행 수만 확인했다.
+  - 호스트 RAM(MemTotal − MemAvailable, 2초 간격, [기록](./results/20261208-verify-mem.csv)): rollout 중 35–44 GiB, rollout→학습 전환 56.5 GiB(1회째)·57.8 GiB(2회째), 학습 중 51 GiB, 평가 중 54–58.3 GiB였다. Ray의 종료 임계는 59.3 GiB(62.43의 95%)다. 2026-12-07 본 실행은 같은 전환에서 60.65 GiB로 종료됐다.
+  - 여유는 학습 약 1.5 GiB, 평가 약 1.0 GiB로 얇다. 컨테이너 밖에서 쓰인 양이 약 10.5 GiB였다(데스크톱 앱: Chrome 3.4, Zoom 1.6, Zotero 1.2 GiB 등). 평가는 바꾼 것이 없는데도 임계에 가깝다(환경 20개 × 약 2.0 GiB RSS).
+  - 전환 순간의 프로세스별 RSS: 채널 8.2 GiB(궤적 2벌. 넘긴 뒤 학습 중에도 줄지 않았다), actor 5.1–7.1, rollout 3.9, 환경 8개 각 2.2 GiB([기록](./results/20261208-verify-mem.csv.top)).
+  - GPU 메모리 최고(화면 1.6 GB 포함): 학습 24.3 GiB, 평가 29.4 GiB(32 GB 중).
+  - 시간: 갱신 2회와 저장에 28.5분, 평가에 23분이 걸렸다. 위 일정(갱신 1회 약 15분, 평가 약 25분)과 맞는다.
+- **대기열:** [`queue.sh`](./queue.sh)는 첫 실패에서 멈춘다. 정상 종료(exit 0)한 작업은 건너뛰므로, 고친 뒤 다시 띄우면 멈춘 곳부터 잇는다(2026-12-08 사용자 결정). [`memwatch.sh`](./memwatch.sh)가 호스트 RAM(Ray가 임계와 비교하는 MemTotal − MemAvailable)과 GPU 메모리를 10초마다 남긴다.
+- **판정:** 판정에 쓰는 수와 P1–P3는 바꾸지 않았다. 판정 스크립트는 실패한 실행과 다시 돌린 실행이 같은 이름으로 함께 있으면 exit 0인 쪽을 읽는다. [t03 판정 절](../README.md#단계-1-결과별-다음-행동-결과-확인-전-기록-2026-12-07)의 입력 누락 규칙을 구현한 것이다.
