@@ -32,8 +32,10 @@ MODEL=/data/models/Evo1_LIBERO
 VLM=/data/models/InternVL3-1B
 cd /data/RLinf
 
-CK=/data/runs/s{S}r2/libero_spatial_grpo_evo1/checkpoints/global_step_{U}/actor/model_state_dict/full_weights.pt
-ckpt() { local c=${CK//\{S\}/$1}; echo "${c//\{U\}/$2}"; }
+# Training run name per seed, as TRAIN in ../smoke/queue.sh (an unknown seed fails under set -u).
+declare -A TRAIN=([0]=s0r2 [1]=s1r3 [2]=s2r2)
+CK=/data/runs/{R}/libero_spatial_grpo_evo1/checkpoints/global_step_{U}/actor/model_state_dict/full_weights.pt
+ckpt() { local c=${CK//\{R\}/${TRAIN[$1]}}; echo "${c//\{U\}/$2}"; }
 has_steps() { case " $* " in *" runner.max_steps="*) return 0 ;; *) return 1 ;; esac; }
 
 if [ "$MODE" = kl ] || [ "$MODE" = grad ] || [ "$MODE" = test ]; then

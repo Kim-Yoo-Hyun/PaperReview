@@ -103,4 +103,7 @@
   - 저장된 값(bf16) 그대로 float32로 돌린다. 롤아웃 자체는 바꾸지 않고, 같은 난수를 같은 순서로 쓴다.
   - 구현 점검으로, 상태마다 z_abs = 평균 |x_{i+1} − m_SFT(x_i)|/σ_i를 적는다. 전체 평균이 √(2/π) ≈ 0.80에서 0.05 넘게 벗어나면 e를 판정하지 않는다.
 - 판정은 [`report.py`](./report.py)로 한다. 표준 라이브러리만 쓰고, 단계 1′ 자료는 `judge.py`의 함수로 읽는다. 합성 자료 시험은 [`test_report.py`](./test_report.py)다.
+- **체크포인트 경로 (2026-12-09, 단계 1′·O6 결과 확인 전 수정):** 시드 1을 `s1r3`로 다시 돌려([smoke 기록](../smoke/README.md#시드-1-중단과-추가-수정-2026-12-09)) 학습 이름이 시드마다 다르다. 그래서 체크포인트 경로의 학습 이름을 `s{s}r2` 고정에서 시드별 표로 바꿨다. 표는 `smoke/queue.sh`의 `TRAIN`과 같다(`report.py`, `moved.py`, `inside.sh`, `pyshim/sitecustomize.py`).
+  - 고치기 전에는 시드 1의 구간 실행 `grad-s1-n30`이 실패한 `s1r2`의 10·20회 체크포인트를 오류 없이 읽을 수 있었다. 다른 시드 1 실행은 30회 이후 파일이 없어 멈췄을 것이다.
+  - [`test_report.py`](./test_report.py)가 네 곳의 표가 `queue.sh`와 같은지 확인한다. 예측·판정 규칙과 수는 바꾸지 않았다.
 - 파일: [`run.sh`](./run.sh)(Host), [`inside.sh`](./inside.sh)(container), [`moved.py`](./moved.py)(f).

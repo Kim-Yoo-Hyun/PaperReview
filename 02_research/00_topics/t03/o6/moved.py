@@ -19,7 +19,8 @@ from pathlib import Path
 import torch
 
 UPDATES = (10, 20, 30, 40, 50, 60)
-CKPT = "s{s}r2/libero_spatial_grpo_evo1/checkpoints/global_step_{u}/actor/model_state_dict/full_weights.pt"
+TRAIN = {0: "s0r2", 1: "s1r3", 2: "s2r2"}  # as TRAIN in ../smoke/queue.sh
+CKPT = "{run}/libero_spatial_grpo_evo1/checkpoints/global_step_{u}/actor/model_state_dict/full_weights.pt"
 
 
 def part_of(key: str) -> str:
@@ -65,7 +66,7 @@ def main(argv=None) -> int:
     windows = []
     for s in args.seeds:
         for u0, u1 in zip(UPDATES, UPDATES[1:]):
-            pa, pb = (args.runs / CKPT.format(s=s, u=u) for u in (u0, u1))
+            pa, pb = (args.runs / CKPT.format(run=TRAIN[s], u=u) for u in (u0, u1))
             a = torch.load(pa, map_location="cpu", mmap=True, weights_only=True)
             b = torch.load(pb, map_location="cpu", mmap=True, weights_only=True)
             res = compare(a, b)

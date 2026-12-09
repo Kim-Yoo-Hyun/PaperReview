@@ -2,9 +2,12 @@
 
   python3 test_report.py
 """
+import ast
 import csv
 import json
 import math
+import re
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
@@ -249,6 +252,39 @@ class EndToEnd(unittest.TestCase):
         self._measure(m_h1(), z=1.5)
         rep = R.build(self.s1, self.o6)
         self.assertTrue(rep["e"]["overall"].startswith("판정 안 함"))
+
+
+class RunNames(unittest.TestCase):
+    """Every copy of the per-seed training run names equals TRAIN in ../smoke/queue.sh."""
+    HERE = Path(__file__).resolve().parent
+    BASH_TRAIN = re.compile(r"^declare -A TRAIN=\((.*)\)$", re.M)
+
+    def bash_train(self, text):
+        return {int(k): v for k, v in re.findall(r"\[(\d+)\]=(\w+)", self.BASH_TRAIN.search(text).group(1))}
+
+    def test_copies_match_queue(self):
+        queue = self.bash_train((self.HERE.parent / "smoke" / "queue.sh").read_text())
+        self.assertEqual(sorted(queue), [0, 1, 2])
+        self.assertEqual(R.TRAIN, queue)
+        for f in ("moved.py", "pyshim/sitecustomize.py"):
+            m = re.search(r"^TRAIN = (\{.*?\})", (self.HERE / f).read_text(), re.M)
+            self.assertEqual(ast.literal_eval(m.group(1)), queue, f)
+        self.assertEqual(self.bash_train((self.HERE / "inside.sh").read_text()), queue)
+        for f in ("report.py", "moved.py", "pyshim/sitecustomize.py", "inside.sh"):
+            text = (self.HERE / f).read_text()
+            self.assertNotIn("s{s}r2", text, f)
+            self.assertNotIn("s{S}r2", text, f)
+        self.assertIn("/s1r3/", R.CKPT60.format(run=R.TRAIN[1]))
+
+    def test_inside_ckpt(self):
+        keep = ("declare -A TRAIN=", "CK=", "ckpt() ")
+        lines = [ln for ln in (self.HERE / "inside.sh").read_text().splitlines() if ln.startswith(keep)]
+        self.assertEqual(len(lines), 3)
+        run = lambda call: subprocess.run(["bash", "-uc", "\n".join(lines + [call])], capture_output=True, text=True)
+        out = run("ckpt 1 20")
+        self.assertEqual(out.stdout.strip(), "/data/runs/s1r3/libero_spatial_grpo_evo1/checkpoints/"
+                         "global_step_20/actor/model_state_dict/full_weights.pt")
+        self.assertNotEqual(run("ckpt 3 20").returncode, 0)
 
 
 if __name__ == "__main__":

@@ -137,7 +137,10 @@ def window_ckpts(N: int) -> list:
     return [u for u in (N - WINDOW, N - WINDOW // 2) if u >= 0]
 
 
-CKPT60 = "/data/runs/s{s}r2/libero_spatial_grpo_evo1/checkpoints/global_step_60/actor/model_state_dict/full_weights.pt"
+# Training run name per seed, as TRAIN in ../smoke/queue.sh (seed 1 was rerun as s1r3;
+# /data/runs/s1r2 keeps checkpoints 10 and 20 of the failed try). test_report.py checks the copies.
+TRAIN = {0: "s0r2", 1: "s1r3", 2: "s2r2"}
+CKPT60 = "/data/runs/{run}/libero_spatial_grpo_evo1/checkpoints/global_step_60/actor/model_state_dict/full_weights.pt"
 
 
 def plan(rep: dict, o6: Path) -> list:
@@ -147,7 +150,7 @@ def plan(rep: dict, o6: Path) -> list:
     seeds = sorted(s for s, ks in rep["collapsed"].items() if ks)
     runs = [("moved", "./run.sh moved moved"), ("test", "./run.sh test test"),
             ("sde-sft", "./run.sh sde-eval sde-sft")]
-    runs += [(f"sde-s{s}-u60", f"./run.sh sde-eval sde-s{s}-u60 runner.ckpt_path={CKPT60.format(s=s)}") for s in seeds]
+    runs += [(f"sde-s{s}-u60", f"./run.sh sde-eval sde-s{s}-u60 runner.ckpt_path={CKPT60.format(run=TRAIN[s])}") for s in seeds]
     if "gate" in rep and not rep["gate"]["stop"]:
         runs.append(("kl-sft", "./run.sh kl kl-sft"))
         for s, k in rep["gate"]["judged_pairs"]:

@@ -52,7 +52,8 @@ _SHA = {
     "fsdp_model_manager.py": "c7fe3719fcfbb17646e3b51a7bb666dd287043c22990edecd750e0b2d5e58e03",
 }
 UPDATES = (10, 20, 30, 40, 50, 60)
-CKPT = "/data/runs/s{s}r2/libero_spatial_grpo_evo1/checkpoints/global_step_{u}/actor/model_state_dict/full_weights.pt"
+TRAIN = {0: "s0r2", 1: "s1r3", 2: "s2r2"}  # as TRAIN in ../smoke/queue.sh
+CKPT = "/data/runs/{run}/libero_spatial_grpo_evo1/checkpoints/global_step_{u}/actor/model_state_dict/full_weights.pt"
 # Wrapper prefixes that FSDP, activation checkpointing and torch.compile may add to parameter names.
 WRAPPER_PREFIXES = ("_fsdp_wrapped_module.", "_checkpoint_wrapped_module.", "_orig_mod.")
 
@@ -168,7 +169,7 @@ def _patch_evo1_o6(mod):
         seeds = os.environ.get("O6_KL_SEEDS", "0 1 2").split()
         for s in seeds:
             for u in UPDATES:
-                path = CKPT.format(s=s, u=u)
+                path = CKPT.format(run=TRAIN[int(s)], u=u)
                 ck = torch.load(path, map_location="cpu", mmap=True, weights_only=True)
                 missing = [k for k in sft if f"{prefix}.{k}" not in ck]
                 if missing:
