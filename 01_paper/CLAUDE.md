@@ -27,7 +27,7 @@ CORE/NEXT 선정·이유·순서는 `work/scripts/build_reading_tiers.py`의 그
 - 각 논문은 연도 구간/행사/논문 폴더 하나와 표준 노트 다섯 개를 갖는다. 최상위는 `1960-2010`, `2011-2020`, 2021년 이후 개별 연도다. 원장과 말단 폴더의 연도는 실제 발표 연도를 유지한다.
 - 개요에는 서지·출처·확인 범위를 두고, 문제·방법·평가·해석은 각 노트에 둔다. 초록만 확인했으면 본문 근거가 필요한 수치는 보류한다.
 - 중요도는 선행 의존성, 방법·제어 인터페이스, 평가로 판단한다. 7개 트랙 중 하나를 주 트랙으로 고르고, 교차 주제는 태그와 합성 링크로 표현한다. 7개 트랙은 Planning and control · RL, IL, offline learning, and robot data · Manipulation, contact, tactile, and dexterity · VLA and generalist robot policies · World models, safety, uncertainty, and recovery · Locomotion, whole-body, mobile manipulation, and humanoids · Robotics-enabling 3D perception이며 `synthesis/01`–`07`과 순서가 같다.
-- 저장소 안의 PDF는 사용자가 요청할 때만 내려받거나 삭제한다. arXiv 논문 본문은 아래 `arxiv` MCP 흐름으로 읽는다.
+- 저장소 안의 PDF는 사용자가 요청할 때만 내려받거나 삭제하고, 정독용 임시 사본은 저장소 밖 캐시에 둘 수 있다. arXiv 논문 본문은 아래 `arxiv` MCP 흐름으로 읽는다.
 - 문헌 MCP(루트 `.mcp.json`)는 후보 발견과 원문 읽기에 쓴다. 서지·게재 상태는 위 출처 순서로 다시 확인한다.
   - `arxiv`: 검색·초록을 보고, 본문이 필요하면 `download_paper`로 받아 `read_paper`(절 단위는 `get_paper_outline`·`read_paper_section`)로 읽고 노트를 쓴다. 사본은 저장소 밖 `~/.cache/arxiv-mcp-server/`에 `<arXiv ID>.md`·`.meta.json`으로 남는다. arXiv HTML이 없어 PDF로 받으면 서버가 변환 뒤 PDF를 지운다.
   - 노트 작성이 끝났다고 판정하면 그 논문의 사본을 지운다: `rm -f ~/.cache/arxiv-mcp-server/<arXiv ID>.* ~/.cache/arxiv-mcp-server/.latex/<arXiv ID>.json`. 완료 판정은 이번 작업에 필요한 노트에 원문 위치(절·표·그림)를 붙여 썼고, 근거 수준을 올렸다면 원문 감사 원장에도 기록했을 때다. 남은 사본은 `list_papers`로 확인하고, 다시 필요하면 다시 받는다.
