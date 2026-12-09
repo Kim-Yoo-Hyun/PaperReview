@@ -20,6 +20,13 @@ Pre-registered rules (quoted in substance):
 Everything printed under "참고" is descriptive and is not part of the
 judgement. Rates are compared as exact fractions.
 
+Auxiliary metric (added 2026-12-09, before any main-run result was read; the
+P1-P3 rules above are unchanged): normalized gain
+g = (rate - baseline) / (1 - baseline), aggregate on the P1 numbers (update-60
+evaluation) and per task on the P2 numbers (update-50 and update-60 pooled).
+It is printed under "보조 지표" with the ceiling notes of analysis/README.md
+and is never part of the judgement.
+
 Missing or invalid runs never count as pass or fail. A prediction is reported
 as decided only when its outcome is the same for every possible result of the
 missing seeds; otherwise it is "미정(입력 누락)".
@@ -121,6 +128,18 @@ def aggregate(ev: dict) -> tuple:
     return sum(v[0] for v in ev.values()), sum(v[1] for v in ev.values())
 
 
+def normalized_gain(r: Fraction, b: Fraction):
+    """Auxiliary, not a judgement: (r - b) / (1 - b); None when b = 1 (no headroom)."""
+    return None if b == 1 else (r - b) / (1 - b)
+
+
+def band_chance(m: int, q: Fraction) -> float:
+    """P3 ceiling note: probability that the in-band share of m collapsed pairs
+    exceeds q when each pair falls in the band independently with probability q."""
+    return sum(math.comb(m, j) * float(q) ** j * float(1 - q) ** (m - j)
+               for j in range(m + 1) if Fraction(j, m) > q)
+
+
 def wilson(s: int, n: int, z: float = 1.959963984540054) -> tuple:
     p = s / n
     den = 1 + z * z / n
@@ -158,7 +177,8 @@ def judge(results: Path) -> dict:
         else:
             a_s, a_n = aggregate(e60)
             gain = rate(a_s, a_n) - base_rate
-            info["p1"] = {"agg": (a_s, a_n), "gain": gain, "pass": gain >= P1_MIN_GAIN}
+            info["p1"] = {"agg": (a_s, a_n), "gain": gain, "pass": gain >= P1_MIN_GAIN,
+                          "ng": normalized_gain(rate(a_s, a_n), base_rate)}
         # P2
         if any(evs[u] is None for u in P2_UPDATES):
             info["p2"] = None
@@ -170,7 +190,7 @@ def judge(results: Path) -> dict:
                 f = rate(*pooled[t])
                 single = [u for u in P2_UPDATES if rate(*evs[u][t]) < b / 2]
                 tasks[t] = {"base": base[t], "final": pooled[t], "collapse": f < b / 2,
-                            "single_eval_below_half": single}
+                            "single_eval_below_half": single, "ng": normalized_gain(f, b)}
             info["p2"] = {"tasks": tasks, "pooled_agg": aggregate(pooled),
                           "collapsed": [t for t in TASKS if tasks[t]["collapse"]]}
         seeds[s] = info
@@ -230,6 +250,10 @@ def render(r: dict) -> str:
             a_s, a_n = i["p1"]["agg"]
             out.append(f"| {s} | {a_s}/{a_n} = {fmt(Fraction(a_s, a_n))} | {float(i['p1']['gain']):+.3f} | "
                        f"{'예' if i['p1']['pass'] else '아니오'} |")
+    b = Fraction(bs, bn)
+    if b < 1:
+        out += ["", f"- 천장 단서(판정 아님, analysis/README.md): 출발점 집계 {fmt(b)}에서 +0.05는 남은 여유 "
+                f"{fmt(1 - b)}의 {float(P1_MIN_GAIN / (1 - b)):.0%}다. 불성립은 이 출발점에서 \"+0.05 미만\"까지만 뜻한다."]
     out += ["", "## P2", "", f"**{verdict(r['P2'])}**", "",
             "| 시드 | 붕괴 과제 (50·60회 합산 < 출발점의 절반) |", "|---|---|"]
     for s, i in r["seeds"].items():
@@ -243,9 +267,24 @@ def render(r: dict) -> str:
     p3 = r["P3"]
     out += ["", "## P3 (탐색, 판정 규칙 없음)", "",
             f"- 붕괴한 (시드, 과제) {len(p3['collapsed_pairs'])}쌍 중 출발 성공률이 0.2 이하 또는 0.9 이상인 쌍: {p3['in_band']}",
-            f"- 출발점에서 그 구간에 든 과제: {p3['tasks_in_band_at_baseline']} (10개 중 {len(p3['tasks_in_band_at_baseline'])}개)",
-            ""]
-    out += ["## 참고 (판정 아님)", "",
+            f"- 출발점에서 그 구간에 든 과제: {p3['tasks_in_band_at_baseline']} (10개 중 {len(p3['tasks_in_band_at_baseline'])}개)"]
+    m, q = len(p3["collapsed_pairs"]), Fraction(len(p3["tasks_in_band_at_baseline"]), len(TASKS))
+    if m:
+        out.append(f"- 천장 단서(판정 아님, analysis/README.md): 붕괴가 구간과 무관해도(쌍마다 확률 {fmt(q)}로 구간) "
+                   f"붕괴 쌍 {m}개의 구간 비율이 {fmt(q)}보다 클 확률은 {band_chance(m, q):.2f}다.")
+    out += ["", "## 보조 지표: normalized gain (판정 아님)", "",
+            "g = (성공률 − 출발점) / (1 − 출발점). 집계는 P1과 같은 수(60회 평가 500회), 과제별은 P2와 같은 수"
+            "(50·60회 합산 과제당 100회)다. 하락 쪽은 −1 아래로 내려갈 수 있어 하락은 P2로 읽는다. 출발점이 1이면 —.", "",
+            "| | 집계 | " + " | ".join(f"과제 {t}" for t in TASKS) + " |", "|---|---|" + "---|" * len(TASKS),
+            f"| 출발점 실패 수 | {bn - bs}/{bn} | " + " | ".join(
+                f"{r['baseline'][t][1] - r['baseline'][t][0]}/{r['baseline'][t][1]}" for t in TASKS) + " |"]
+    g = lambda x: "—" if x is None else f"{float(x):+.2f}"
+    for s, i in r["seeds"].items():
+        agg = "누락" if i["p1"] is None else g(i["p1"]["ng"])
+        per = (["누락"] * len(TASKS) if i["p2"] is None
+               else [g(i["p2"]["tasks"][t]["ng"]) for t in TASKS])
+        out.append(f"| 시드 {s} | {agg} | " + " | ".join(per) + " |")
+    out += ["", "## 참고 (판정 아님)", "",
             "- 한 번의 평가만 절반 아래로 내려간 과제(failure_codes의 \"따로 적는다\"):"]
     for s, i in r["seeds"].items():
         if i["p2"]:

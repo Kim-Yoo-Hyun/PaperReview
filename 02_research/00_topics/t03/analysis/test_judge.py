@@ -185,6 +185,34 @@ class Judge(unittest.TestCase):
         with self.assertRaises(judge.InputError):
             judge.load_eval(self.root, "s0-u60")
 
+    def test_normalized_gain_is_auxiliary(self):
+        self.baseline([46] * 9 + [50])              # tasks 0-8: 0.92, task 9: 1.00
+        write_seed(self.root, 0, [48] * 9 + [50])   # u60 agg 482/500
+        write_seed(self.root, 1, [23] + [46] * 8 + [50])
+        r = judge.judge(self.root)
+        base = Fraction(464, 500)
+        self.assertEqual(r["seeds"][0]["p1"]["ng"], (Fraction(482, 500) - base) / (1 - base))
+        self.assertEqual(r["seeds"][0]["p2"]["tasks"][0]["ng"], Fraction(1, 2))     # 0.96 vs 0.92
+        self.assertEqual(r["seeds"][1]["p2"]["tasks"][0]["ng"], Fraction(-23, 4))   # 0.46 vs 0.92
+        self.assertIsNone(r["seeds"][0]["p2"]["tasks"][9]["ng"])                    # no headroom
+        # verdicts come only from the pre-registered numbers
+        self.assertFalse(r["seeds"][0]["p1"]["pass"])                               # gain 0.036 < 0.05
+        self.assertEqual(r["seeds"][1]["p2"]["collapsed"], [])                      # 0.46 is exactly half
+        md = judge.render(r)
+        self.assertIn("## 보조 지표: normalized gain (판정 아님)", md)
+        self.assertIn("| 시드 0 | +0.50 | +0.50 |", md)
+        self.assertIn("| 시드 2 | 누락 |", md)
+        self.assertIn("천장 단서", md)
+        json.dumps(judge.to_json(r), ensure_ascii=False)
+
+    def test_band_chance(self):
+        q = Fraction(7, 10)
+        self.assertAlmostEqual(judge.band_chance(1, q), 0.7)
+        self.assertAlmostEqual(judge.band_chance(2, q), 0.49)
+        self.assertAlmostEqual(judge.band_chance(4, q), 4 * 0.7 ** 3 * 0.3 + 0.7 ** 4)  # 3/4 > 0.7
+        self.assertAlmostEqual(judge.band_chance(10, q), sum(       # 7/10 is not > 0.7
+            __import__("math").comb(10, j) * 0.7 ** j * 0.3 ** (10 - j) for j in (8, 9, 10)))
+
     def test_render_and_json(self):
         self.baseline([30] * 10)
         write_seed(self.root, 0, [34] * 10)
