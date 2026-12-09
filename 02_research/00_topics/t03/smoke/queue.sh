@@ -4,11 +4,13 @@
 #
 #   queue.sh [seed ...]          default: 0 1 2
 #
-# Per seed: train s<seed>r2 (60 updates, checkpoint every 10), then evaluate the
+# Per seed: train TRAIN[seed] (60 updates, checkpoint every 10), then evaluate the
 # checkpoints of updates 10..60 as s<seed>-u<N>, the names analysis/judge.py reads.
 # The SFT baseline evaluations (sft-a, sft-b) finished on 20261207 (exit 0) and
-# are not repeated. Training runs are named s<seed>r2 because /data/runs/s<seed>
-# holds the tensorboard and metrics.log (appended to) of the failed 20261207 try.
+# are not repeated. A training name is never reused, because /data/runs/<name>
+# keeps the tensorboard, metrics.log (appended to) and checkpoints of a failed try:
+#   s<seed>   failed 20261207 (all seeds, before the first checkpoint)
+#   s1r2      failed 20261209 at update 30 (checkpoints 10 and 20 kept, unused)
 #
 # - A job is skipped when a results/<date>-<name>/run_meta.json with exit_code 0
 #   exists, so a queue restarted after a fix resumes where it stopped.
@@ -23,7 +25,8 @@ cd "$(dirname "${BASH_SOURCE[0]}")"
 if [ $# -gt 0 ]; then SEEDS=("$@"); else SEEDS=(0 1 2); fi
 q() { echo "$(date -Is) $*"; }
 
-./memwatch.sh "results/queue-$(date +%Y%m%d)-mem.csv" 10 &
+declare -A TRAIN=([0]=s0r2 [1]=s1r3 [2]=s2r2)
+./memwatch.sh "results/queue-$(date +%Y%m%d)-mem.csv" 2 30 &
 MW=$!
 trap 'pkill -P $MW 2> /dev/null; kill $MW 2> /dev/null' EXIT
 
@@ -52,10 +55,10 @@ job() {  # job <mode> <name> [overrides...]
 }
 
 for s in "${SEEDS[@]}"; do
-  job train "s${s}r2" runner.max_steps=60 runner.save_interval=10 env.train.seed="$s" actor.seed="$s"
+  job train "${TRAIN[$s]}" runner.max_steps=60 runner.save_interval=10 env.train.seed="$s" actor.seed="$s"
   for u in 10 20 30 40 50 60; do
     job eval "s${s}-u${u}" \
-      runner.ckpt_path="/data/runs/s${s}r2/libero_spatial_grpo_evo1/checkpoints/global_step_${u}/actor/model_state_dict/full_weights.pt"
+      runner.ckpt_path="/data/runs/${TRAIN[$s]}/libero_spatial_grpo_evo1/checkpoints/global_step_${u}/actor/model_state_dict/full_weights.pt"
   done
 done
 q "queue done"

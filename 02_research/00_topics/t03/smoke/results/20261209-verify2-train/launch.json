@@ -1,0 +1,17 @@
+{
+  "commit": "d87525e3333a10798b76d343093d368852844e75",
+  "dirty_files_in_smoke": 18,
+  "image": "rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb",
+  "image_id": "sha256:37c28208b9a27bc91366b2b0e5a0b6943c600bf8db0c96c0e1c55372184bd2a1",
+  "mode": "train",
+  "name": "verify2-train",
+  "overrides": [
+    "runner.max_steps=3",
+    "runner.save_interval=3",
+    "env.train.seed=1",
+    "actor.seed=1"
+  ],
+  "seed": "env.train.seed=1 actor.seed=1",
+  "resolved_config": "config_resolved.yaml (written by inside.sh)",
+  "container": "t03-verify2-train"
+}

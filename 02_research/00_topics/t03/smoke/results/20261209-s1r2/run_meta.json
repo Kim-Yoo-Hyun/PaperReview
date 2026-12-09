@@ -1,0 +1,23 @@
+{
+  "commit": "f1068c0ca6861d3c61615ec3efab6d754dd9d2db",
+  "dirty_files_in_smoke": 12,
+  "image": "rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb",
+  "image_id": "sha256:37c28208b9a27bc91366b2b0e5a0b6943c600bf8db0c96c0e1c55372184bd2a1",
+  "mode": "train",
+  "name": "s1r2",
+  "overrides": [
+    "runner.max_steps=60",
+    "runner.save_interval=10",
+    "env.train.seed=1",
+    "actor.seed=1"
+  ],
+  "seed": "env.train.seed=1 actor.seed=1",
+  "resolved_config": "config_resolved.yaml (written by inside.sh)",
+  "start": "2026-12-09T05:51:25+09:00",
+  "end": "2026-12-09T12:40:35+09:00",
+  "exit_code": 134,
+  "oom_killed_by_docker": false,
+  "stopped_by_watchdog": true,
+  "gpu": "1x RTX 5090",
+  "gpu_hours": 6.82
+}

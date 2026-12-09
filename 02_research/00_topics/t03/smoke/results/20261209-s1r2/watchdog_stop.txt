@@ -1,0 +1,2 @@
+[36m(RolloutGroup(rank=0) pid=2131)[0m ERROR:concurrent.futures:exception calling callback for <Future at 0x7cc42c5127d0 state=finished raised OutOfMemoryError>
+[36m(RolloutGroup(rank=0) pid=2131)[0m ray.exceptions.OutOfMemoryError: 1 worker(s) were killed due to the node running low on memory. Memory on the node (IP: 127.0.0.1, ID: 3ab6423f41c7fe748223c3288eafed45694d41efdc968beb9dbf23f1) was 59.75GB / 62.43GB (0.957039)

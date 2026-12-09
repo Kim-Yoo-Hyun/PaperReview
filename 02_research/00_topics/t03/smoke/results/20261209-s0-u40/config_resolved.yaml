@@ -1,0 +1,93 @@
+env:
+  eval:
+    env_type: libero
+    task_suite_name: libero_spatial
+    total_num_envs: 20
+    auto_reset: true
+    ignore_terminations: true
+    max_steps_per_rollout_epoch: 350
+    max_episode_steps: 350
+    use_rel_reward: true
+    use_step_penalty: false
+    reward_coef: 1.0
+    reset_gripper_open: true
+    is_eval: true
+    seed: 0
+    group_size: 1
+    use_fixed_reset_state_ids: true
+    use_ordered_reset_state_ids: false
+    specific_reset_id: null
+    video_cfg:
+      save_video: false
+      info_on_video: true
+      video_base_dir: /data/runs/s0-u40/video/eval
+    init_params:
+      camera_heights: 448
+      camera_widths: 448
+    rollout_epoch: 25
+  group_name: EnvGroup
+  enable_offload: false
+rollout:
+  model:
+    model_type: evo1
+    model_path: /data/models/Evo1_LIBERO
+    precision: bf16
+    action_dim: 7
+    num_action_chunks: 14
+    is_lora: false
+    lora_rank: 32
+    add_value_head: false
+    policy_setup: libero
+    evo1:
+      repo_path: /path/to/Evo-1
+      horizon: 50
+      per_action_dim: 24
+      state_dim: 24
+      num_inference_timesteps: 32
+      image_size: 448
+      num_view_slots: 3
+      arm_key: libero_robot
+      dataset_key: libero_robot
+      binarize_gripper: true
+      rl_trainable_scope: action_head
+      vlm_name: /data/models/InternVL3-1B
+    rl_head_config:
+      joint_logprob: false
+      noise_level: 0.5
+      ignore_last: true
+      add_value_head: false
+      denoising_steps: 8
+  sampling_params:
+    do_sample: false
+    temperature_train: 0.0
+    temperature_eval: 0.0
+    top_k: 0
+    top_p: 1.0
+    repetition_penalty: 1.0
+    add_BOS: false
+    max_new_tokens: 256
+  group_name: RolloutGroup
+  generation_backend: huggingface
+  recompute_logprobs: false
+  enable_offload: false
+  pipeline_stage_num: 1
+cluster:
+  num_nodes: 1
+  component_placement:
+    env,rollout: all
+runner:
+  task_type: embodied_eval
+  weight_sync_interval: 1
+  logger:
+    log_path: /data/runs/s0-u40
+    project_name: rlinf
+    experiment_name: evo1_libero_spatial_eval
+    logger_backends:
+    - tensorboard
+  max_epochs: 1
+  max_steps: -1
+  only_eval: true
+  val_check_interval: -1
+  save_interval: -1
+  resume_dir: null
+  ckpt_path: /data/runs/s0r2/libero_spatial_grpo_evo1/checkpoints/global_step_40/actor/model_state_dict/full_weights.pt

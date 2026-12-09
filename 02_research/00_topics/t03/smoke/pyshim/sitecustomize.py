@@ -56,6 +56,29 @@
 #    next rollout and until the new batch replaces it. The patch drops it when
 #    the actor starts waiting for the next trajectories; nothing reads it after
 #    run_training.
+#
+# 8)-10) Memory only, same values (added 2026-12-09 after seed 1 of the main run,
+#    20261209-s1r2, was stopped by Ray's monitor at update 30: channel 11.7 GB and
+#    actor 14.4 GB at once, 59.75 of 62.43 GB on the host).
+# 8) Allocations of 1 MiB and more are served by mmap and returned to the OS on
+#    free (glibc's default threshold adapts up to 32 MiB). The trajectory
+#    channel's per-chunk replay images (~9.6 MB each) otherwise stayed in glibc
+#    arenas after an update; in some updates the next update's chunks did not
+#    reuse them and the channel held ~3.3 GB more at the hand-off.
+# 9) Trajectory.from_steps stacks every chunk's forward_inputs with torch.stack
+#    while the chunks are still held, so the channel held the trajectory twice.
+#    The patch copies chunk by chunk into the stacked tensor and drops each
+#    chunk's tensor once copied (with 8, that memory goes back at once). Same
+#    result as put_tensor_device(stack_list_of_dict_tensor(...), "cpu"); the
+#    chunks' forward_inputs are consumed (RLinf deletes the chunks right after).
+# 10) The actor made two full copies of forward_inputs: the epoch/chunk transpose
+#    in process_nested_dict_for_adv and the shuffle in process_nested_dict_for_train.
+#    The patch leaves forward_inputs in the received layout until training and
+#    then moves the rows in place into the shuffled order of the composed index,
+#    so forward_inputs is never held twice. Same tensors as the two steps; any
+#    other reader of forward_inputs in between fails loudly (in this config
+#    nothing reads it: loss_type actor, recompute_logprobs false).
+import ctypes
 import functools
 import gc
 import importlib.abc
@@ -64,6 +87,12 @@ import os
 import sys
 
 sys.modules["flash_attn"] = None
+
+_M_MMAP_THRESHOLD = -3  # glibc mallopt parameter (item 8)
+try:
+    _MALLOPT_OK = ctypes.CDLL("libc.so.6").mallopt(_M_MMAP_THRESHOLD, 1 << 20) == 1
+except OSError:
+    _MALLOPT_OK = False
 
 
 def _patch_qwen2(mod):
@@ -189,10 +218,136 @@ def _patch_evo1(mod):
           "frozen VLM under no_grad", file=sys.stderr)
 
 
+def _stack_release(dicts):
+    # Item 9: put_tensor_device(stack_list_of_dict_tensor(dicts), "cpu"), copying
+    # one chunk at a time and deleting each chunk's tensor once it is copied.
+    import torch
+
+    if len({id(d) for d in dicts}) != len(dicts):
+        raise RuntimeError("[t03 pyshim] from_steps: chunks share a forward_inputs dict")
+    ret = {}
+    for key in list(dicts[0].keys()):
+        v0 = dicts[0][key]
+        if isinstance(v0, torch.Tensor):
+            out = torch.empty((len(dicts), *v0.shape), dtype=v0.dtype)
+            for i, d in enumerate(dicts):
+                v = d[key]
+                if not isinstance(v, torch.Tensor) or v.shape != v0.shape or v.dtype != v0.dtype:
+                    raise RuntimeError(f"[t03 pyshim] from_steps: forward_inputs[{key!r}] differs across chunks")
+                out[i].copy_(v)
+                if i:
+                    del d[key]
+                v = None
+            del dicts[0][key]
+            v0 = None
+            ret[key] = out
+        elif isinstance(v0, dict):
+            ret[key] = _stack_release([d[key] for d in dicts])
+        elif v0 is None:
+            pass
+        else:
+            raise ValueError(f"{key=}, {type(v0)} is not supported!")
+    return ret
+
+
+class _RecvLayout:
+    """Item 10: forward_inputs still in the received [epochs*chunks, envs, ...]
+    layout. Only the patched process_nested_dict_for_train reads it."""
+
+    __slots__ = ("tensors", "rollout_epoch")
+
+    def __init__(self, tensors, rollout_epoch):
+        self.tensors, self.rollout_epoch = tensors, rollout_epoch
+
+
+_TRAIN_TRIMMED = ("dones", "terminations", "truncations", "prev_values")
+
+
+def _permute_rows_(flat, k):
+    # flat[j] <- flat[k[j]] for every j, in place, following the cycles of k.
+    k = k.tolist()
+    done = bytearray(len(k))
+    for start in range(len(k)):
+        if done[start]:
+            continue
+        done[start] = 1
+        if k[start] == start:
+            continue
+        tmp = flat[start].clone()
+        cur = start
+        while True:
+            nxt = k[cur]
+            if nxt == start:
+                flat[cur].copy_(tmp)
+                break
+            flat[cur].copy_(flat[nxt])
+            done[nxt] = 1
+            cur = nxt
+
+
+def _make_actor_batch_fns(orig_adv, orig_train):
+    """Item 10: drop-in replacements for RLinf's process_nested_dict_for_adv and
+    process_nested_dict_for_train in the actor module (also used by memcheck.py)."""
+    import torch
+
+    def process_nested_dict_for_adv(nested_dict, rollout_epoch):
+        fi = nested_dict.get("forward_inputs")
+        if (not isinstance(fi, dict) or not fi or not all(isinstance(v, torch.Tensor) for v in fi.values())
+                or any(k in _TRAIN_TRIMMED or "env_info" in k for k in fi)):
+            raise RuntimeError("[t03 pyshim] actor batch: forward_inputs is not a flat dict of tensors")
+        rest = orig_adv({k: v for k, v in nested_dict.items() if k != "forward_inputs"}, rollout_epoch)
+        layout = _RecvLayout(dict(fi), rollout_epoch)
+        return {k: (layout if k == "forward_inputs" else rest[k])
+                for k in nested_dict if k == "forward_inputs" or k in rest}
+
+    def process_nested_dict_for_train(nested_dict, shuffle_id):
+        layout = nested_dict.get("forward_inputs")
+        if not isinstance(layout, _RecvLayout):
+            raise RuntimeError("[t03 pyshim] actor batch: forward_inputs did not come from the patched process_nested_dict_for_adv")
+        rest = orig_train({k: v for k, v in nested_dict.items() if k != "forward_inputs"}, shuffle_id)
+        e, fi = layout.rollout_epoch, {}
+        for key, v in layout.tensors.items():
+            t, b = v.shape[0], v.shape[1]
+            if t % e or shuffle_id.numel() != t * b:
+                raise RuntimeError(f"[t03 pyshim] actor batch: forward_inputs[{key!r}] {tuple(v.shape)} does not match "
+                                   f"{e} epochs and {shuffle_id.numel()} samples")
+            # adv layout [chunk, epoch*env] flattened, then shuffled: row j is
+            # received row idx[shuffle_id[j]] of [epoch*chunk*env]
+            idx = torch.arange(t * b).reshape(e, t // e, b).transpose(0, 1).reshape(-1)
+            k = idx[shuffle_id.cpu()]
+            if not torch.equal(torch.sort(k).values, torch.arange(t * b)):
+                raise RuntimeError("[t03 pyshim] actor batch: shuffle is not a permutation")
+            flat = v.contiguous().view(t * b, *v.shape[2:])
+            _permute_rows_(flat, k)
+            fi[key] = flat
+        layout.tensors = None
+        return {k: (fi if k == "forward_inputs" else rest[k])
+                for k in nested_dict if k == "forward_inputs" or k in rest}
+
+    return process_nested_dict_for_adv, process_nested_dict_for_train
+
+
 def _patch_embodied_types(mod):
     import torch
 
     cls = mod.Trajectory
+    orig_from_steps = cls.from_steps.__func__
+    logged = [False]
+
+    def from_steps_release(klass, steps, *, max_episode_length=0):
+        fi = [s.forward_inputs for s in steps if s.forward_inputs]
+        stacked = _stack_release(fi) if fi else None
+        trajectory = orig_from_steps(klass, steps, max_episode_length=max_episode_length)
+        if stacked is not None:
+            trajectory.forward_inputs = stacked
+        if not logged[0]:
+            logged[0] = True
+            print(f"[t03 pyshim] from_steps: forward_inputs stacked chunk by chunk (pid {os.getpid()}, "
+                  f"mmap threshold 1 MiB set: {_MALLOPT_OK})", file=sys.stderr)
+        return trajectory
+
+    cls.from_steps = classmethod(from_steps_release)
+    cls._t03_orig_from_steps = classmethod(orig_from_steps)  # for memcheck.py
     orig = cls.to_batch.__func__
 
     def to_batch_single_no_copy(klass, trajectories):
@@ -224,7 +379,10 @@ def _patch_actor(mod):
         return await orig(self, input_channel)
 
     cls.recv_rollout_trajectories = recv_rollout_trajectories
-    print("[t03 pyshim] actor: previous rollout batch dropped before the next one is received", file=sys.stderr)
+    mod.process_nested_dict_for_adv, mod.process_nested_dict_for_train = _make_actor_batch_fns(
+        mod.process_nested_dict_for_adv, mod.process_nested_dict_for_train)
+    print("[t03 pyshim] actor: previous rollout batch dropped before the next one is received; "
+          f"forward_inputs shuffled in place (mmap threshold 1 MiB set: {_MALLOPT_OK})", file=sys.stderr)
 
 
 def _patch_fsdp_manager(mod):
