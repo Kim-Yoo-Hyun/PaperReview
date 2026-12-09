@@ -1,6 +1,6 @@
 # Goal Tree
 
-마지막 갱신: 2026-12-05
+마지막 갱신: 2026-12-07
 
 ## T1. 작은 VLA가 대형 VLA와 같은 성공률을 내고, 작아서 가능한 로봇 위 적응을 세 embodiment에서 보인다
 
@@ -105,6 +105,26 @@
 현재 최고 수준: 7B에서는 생성 방식 조합만으로 LIBERO-Long 성공률이 크게 오르고, 0.45B에서는 행동 전문가 구성의 영향이 포화된 LIBERO에서만 측정됐다 [관측].
 블라인드 스팟: 없음
 병목: 아니오
+
+#### T3-A5. (optional) 같은 추론 지연 예산에서 소형 정책의 다중 표본·선택이 대형 단발 추론과 동등하다
+의존: T3-B1(지연 정의) — 표본 다양성은 T3-A4와 맞물린다.
+필요성: 소형이 남기는 지연 여유(대형 1회 호출 시간 안에 N번 표집)를 성공률로 바꾸는, 학습이 아닌 추론 시점 경로다. T2-A는 학습만으로도 달성할 수 있으므로 optional이다.
+판정: RTX 5090에서 대형 기준(π0.5) 1회 호출의 p95 지연 L을 잰다. 소형이 L과 추론 메모리 8 GB 안에서 만드는 N*개 후보와 선택 규칙(선택기 비용 포함)으로, 기준 1 벤치마크에서 대형 N=1과의 차이가 TOST ±5%p 안에 드는지 본다. 시뮬레이터 롤아웃으로 고르는 오라클은 상한으로만 보고한다.
+상태: open — 등록된 표본·선택 결과는 생성기 크기를 고정하고 이득만 보고하며, 지연을 맞춘 크기 비교가 없다.
+검증 단계: 시뮬레이션(상태를 정확히 복원할 수 있는 MuJoCo [LIBERO](../synthesis/BENCHMARKS.md#bm-libero)·[LIBERO-Plus](../synthesis/BENCHMARKS.md#bm-libero-plus)) — 시뮬레이션 재현 불가 요인: 실물 지연·비동기 실행(T3-B2 소관) → 대체 벤치마크: 없음. [RoboTwin 2.0](../synthesis/BENCHMARKS.md#bm-robotwin2)은 오라클에 필요한 정확 복원이 되는지 미확인.
+대표 논문:
+| ID | 해결한 것 | 검증 조건 | 근거 위치 |
+|----|-----------|-----------|-----------|
+| pr-1232 | 7B OpenVLA 후보에 7B LLaVA 검증기를 붙여 LIBERO-Long 49.8→56.5%. 후보 16개 표집·검증에 약 650 ms(1.5 Hz), OpenVLA 단독 0.13–0.15 s | H100, 28 GB, 생성기 크기 고정. 크기를 바꾼 비교는 오프라인 행동 RMSE뿐(Octo-small·SpatialVLA 3.5B·CogACT 7B) | [노트](../2025/CoRL/2025_CoRL_RoboMonkey-Scaling-Test-Time-Sampling-and-Verification-for/04_evaluation.md)에는 수치 없음 · 원문 §5.4, 부록 G 표 3, 표 1, 부록 D 그림 9 |
+| pr-0694 | π0 후보 5개를 가치 검증기로 골라 LIBERO 94.2→98.6%. 후보 1개로 줄이면 93.8%로 기반 π0보다 낮다 | RTX 4090. 방법마다 자기 최적 설정의 제어 주파수만 비교(지연 미맞춤), 크기 변화 없음 | [노트](../2026/CVPR/2026_CVPR_FM-Steer-Enhance-Generalist-Policies-with-Value-Guided-Cas/04_evaluation.md) · 원문 PDF 6·8쪽 표 1·3, 1쪽 그림 1 |
+| pr-0704 | 비VLA Diffusion Policy 후보를 world model로 순위화(K=100). 결정 1회에 BC 0.457 s 대 K=100 11.7 s. 정답 시뮬레이터로 고르면 0.952(상태 기반 Push-T, BC 0.812) | 비VLA, 하드웨어 미기재 | [노트](../2026/RA-L/2026_RA-L_Strengthening-Generative-Robot-Policies-through-Predictive/04_evaluation.md) · 원문 표 I·III |
+| pr-0900 | Diffusion Policy 후보 100개를 6개 모드로 묶어 11B VLM이 고름. 선택에 3.7 s | 비VLA, 실물 3과제·20회. 저자 한계: 기반 정책이 맞는 행동을 이미 담고 있다고 가정(§VI) | [노트](../2025/RSS/2025_RSS_From-Foresight-to-Forethought-VLM-In-the-Loop-Policy-Steer/04_evaluation.md) · 원문 9쪽 표 III |
+| pr-1238 | 고정 UD-VLA의 복구 이정표 후보(5개 이하) 중 정답을 아는 오라클 평균 약 80.4%, 배치 가능한 선택기 평균 약 74.0% | 실패 주입 LIBERO. VLA 1회 호출 7.47 s, 선택기 7.27 ms. 크기 변화 없음 | [노트](../2026/CoRL/2026_CoRL_Back-to-the-Familiar-Future-Failure-Recovery-for-VLA-Polic/04_evaluation.md)에는 수치 없음 · 원문 표 12·표 7 |
+
+현재 최고 수준: 등록된 표본·선택 결과 다섯 편은 모두 생성기 크기 하나에서 이득만 보고하고, 같은 지연에서 작은 생성기와 큰 생성기를 비교하지 않는다 [관측]. 선택기 비용은 생성기와 같거나 더 크다(RoboMonkey 7B 검증기, FOREWARN 11B VLM 3.7 s, GPC world model) [관측].
+2026-12-07 추가 [외부]: 미세조정이 flow decoder를 지배적 시연 행동 쪽으로 수축시켜, 다시 뽑은 후보 16개가 기하 중복 지수로 1.09개 값이고 오라클 상한도 작다(arXiv:2610.14588, StarVLA 2.1B). 한 정책 자료로 학습한 critic은 한 상태 안 후보 순위가 우연 수준이다(arXiv:2611.29553, 본문 확인). 두 논문 모두 크기를 바꾸지 않았다.
+블라인드 스팟: [BS-002](./blindspots/BS-002.md) (motivation)
+병목: 아니오 — 이 노드에 의존하는 노드가 없다.
 
 ### T2-B. 적응 학습과 추론을 한 GPU에서 동시에 돌리면서 실시간을 유지한다
 필요성: 성공 기준 3이고 T2-D의 전제다. 갱신 중 추론이 느려지거나 멈추면 배포 중 적응이 성립하지 않는다.
@@ -509,3 +529,4 @@ Tier 3 형제 관계: 시점·높이를 다양화한 2D 대조가 없어 실패�
 - 2026-12-05: Tier 3 확정 — T2-A 4, B 3, C 5, D 5, E 4, F 5개(사용자 확정). T2-E의 카메라 시점 노드를 T3-C3에 합치고 E 번호를 다시 매김. D1을 VLM 기반 1B 이하·사람 개입 없는 자기 경험 RL로 좁힘(ConRFT의 기반이 Octo-small임을 원문 §V로 확인).
 - 2026-12-05: T3-D1에 pr-1261(arXiv:2609.28838 정식 등록)과 BS-001을 연결 — D1 블라인드 스팟 진단.
 - 2026-12-05: synthesis 추가 조사 반영 — T3-A1·A2·A3·B2·C1·C2·C3·D1·D2·D3·D4·D5·E3의 현재 최고 수준에 [외부]·초록 근거 한 줄씩 추가, T3-C2 대체 벤치마크에 SIMPLE, T3-D3에 CRONOS 추가. 모두 미등록 초록 근거라 상태·병목 판정은 바꾸지 않음. 논문은 [candidates.md](./candidates.md)에 있다.
+- 2026-12-07: T3-A5(optional)를 추가했다 — 같은 추론 지연 예산에서 소형 정책의 다중 표본·선택 대 대형 단발 추론. 두 번째 블라인드 스팟 후보 비교에서 사용자가 정했다. 상태는 open이고 BS-002(motivation)를 연결했다. 대표 논문 다섯 편의 지연·크기 조건은 원문에서 확인했다(노트에 없는 수치는 원문 위치로 적음).
