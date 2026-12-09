@@ -5,6 +5,8 @@ disable-model-invocation: true
 argument-hint: "[fresh]"
 ---
 
+# Orient
+
 저장소 현황을 파악하고 요약해. 파일 수정, 커밋, GPU·Docker 사용은 하지 마. 논문 노트는 열지 마.
 
 경로는 작업 공간 루트 `01_self/` 기준이다.
