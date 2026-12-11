@@ -18,6 +18,12 @@
     8. §7 평가 조건: Evo-1의 LIBERO-Spatial 성공률은 실행 horizon에 따라 달라진다(arXiv:2611.38676 표 25: 기본 h=50 78.6%, h=10 91.6%). t03은 RLinf 설정(14-step chunk)을 고정하므로 판정에는 영향이 없다. 다만 공식 0.656과 비교할 때 h가 다르다는 점을 적는다. pr-0958은 SFT를 greedy로, RL을 표본화로 평가했다(§IX-A3). 그래서 §2 pr-0958 단락의 "개선" 해석에 주의를 붙인다.
 - [x] t03 아이디어 조건을 정하기 전: 과제별 advantage 가중 flow VLA PPO(arXiv:2611.22878)를 정독해 가장 가까운 선행인지 판단한다([BS-001 갱신 기록](../01_paper/research/blindspots/BS-001.md#갱신-기록)). 2026-12-08에 판단했다. 진단의 선행은 아니고 '과제 사이 신호 재배분' 아이디어의 직접 선행이다. 근거는 [t03 카드](./00_topics/t03/README.md)의 `가까운 선행` 행에 있다. 미세조정 범위별 조향성(arXiv:2611.23676)은 2026-12-07에 본문을 확인했다. RL 단계가 VLA 가중치를 바꾸지 않아(DSRL) 가장 가까운 선행은 아니다 [추론]. 근거는 [02_learning 신호 표](../01_paper/research/gaps/02_learning_gaps.md)에 있다.
 - [x] 남은 병목 노드(T3-B3, T3-A1, T3-C2, T3-D2) 가운데 다음 `/blindspot` 대상을 고른다. 2026-12-07 두 번째 후보 비교에서 새 노드 T3-A5(같은 지연 예산의 다중 표본·선택)를 골라 [BS-002](../01_paper/research/blindspots/BS-002.md)(motivation)를 썼다. 나머지 후보의 보류·탈락 이유는 [블라인드 스팟 LOG](../01_paper/research/blindspots/LOG.md)에 있다.
+- [x] 주 진단 전환(2026-12-11 사용자 결정): t03 단계 1′ 판정([5행](./00_topics/t03/analysis/judgement-20261211.md)) 뒤 주 진단을 B로 옮겼다. 노드 T4-C4a(T3-C4 하위), [BS-003](../01_paper/research/blindspots/BS-003.md)(motivation), HuRo 등록(`pr-1263`).
+- [ ] GPU 순서(2026-12-11 사용자 결정): 진행 중인 연쇄 → t04(BS-002 단계 0, 토픽 폴더는 아직 없음) → t03 LIBERO-Plus 재시험 → BS-003 §7 존재 확인. 실험 결과가 다음 단계를 정한다.
+  - t03 LIBERO-Plus 재시험은 2번 세션이 맡는다. 5행은 천장에서 나온 결과라 아직 판단할 수 없다.
+  - BS-003 §7 코드(상태 설정 렌더링, 오프셋 궤적의 IK, 행동 라벨 재계산)는 GPU를 기다리는 동안 쓴다. 먼저 Docker에서 SmolVLA의 LIBERO 학습 경로와 LIBERO-Object 시연 수를 확인한다.
+  - BS-003은 motivation이라 §7을 돌릴 토픽을 만들 수 없다. BS-002에 이어 두 번째로 생긴 상황이라 어디서 돌릴지 사용자가 정한다.
+- [ ] BS-001 근거 보강 묶음이 커밋된 뒤: [BS-003 §6](../01_paper/research/blindspots/BS-003.md#6-새로움-검증)의 대기 항목(02_learning gaps 신호 표 한 행, candidates.md 여섯 편)을 쓴다.
 
 ## 조건이 되면
 
@@ -27,6 +33,10 @@
 | 첫 smoke test | 실행 스크립트가 `run_meta.json`을 직접 쓰게 한다(별도 도구 없음, [실행 환경](./CLAUDE.md#실행-환경)). |
 | 첫 rN의 P1 직전 | 반복 실행용 실행 래퍼와 실험 추적 도구를 도입한다. `run_meta.json` 필드는 그대로 둔다. |
 | P3 진입 전 | 시뮬레이션 → 테스트베드 → 실물의 진입 조건을 정한다. 근거 후보: SIMPLER(`pr-0941`) MMRV·상관, AutoEval(`pr-1025`) 하드웨어 표류, RTC(`pr-1002`) 실제 지연, STEP(`pr-1027`) 순차 검정. `ABSTRACT_CHECKED` 논문은 본문을 확인한 뒤 쓴다. |
+
+## 보류 아이디어
+
+- 후보 1 '하위 제어기·이득·WBC가 바뀌면 같은 정책 출력이 다른 움직임이 된다'(T3-C2, `pr-1197`): 나중에 전이 실험 후보로 둔다(2026-12-11 사용자 결정). 시작 전에 [E2](./00_topics/RESULTS.md#e2)의 재개 조건을 먼저 확인한다. 2026-12-09에 함께 검토한 B는 주 진단이 되어 [BS-003](../01_paper/research/blindspots/BS-003.md)으로 옮겼다. 선행 확인 8편과 검색어는 BS-003 §2·§6에 있다. λ0는 원문을 찾기 전까지 근거로 쓰지 않는다.
 
 ## 아카이브 유지
 

@@ -290189,5 +290189,202 @@
       "audit_scope": "all_registry",
       "basis": "manifest relations are curated edges; queue adjacency and legacy lineage matches are retained as non-relational candidates. Absence of an edge is not a claim that the paper has no citations."
     }
+  },
+  {
+    "title": "HuRo: Robotizing Human Videos for Scalable VLA Pretraining",
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "Robot Learning and Data",
+    "primary_track": "RL, IL, offline learning, and robot data",
+    "paper_type": "benchmark_or_dataset",
+    "tags": [
+      "human-video",
+      "robotization",
+      "retargeting",
+      "VLA-pretraining",
+      "dexterous-manipulation"
+    ],
+    "authors": [
+      "Jinho Jeong",
+      "Se June Joo",
+      "Jaehyun Kang",
+      "Dongyun Kim",
+      "Yena Kim",
+      "Hanjung Kim",
+      "Seon Joo Kim"
+    ],
+    "page": "https://arxiv.org/abs/2609.10706",
+    "project": "https://3587jjh.github.io/HuRo/",
+    "evidence": "FULL_TEXT_CHECKED",
+    "note_format": "reviewed_sections_v1",
+    "source_audit": "2026-12-11, arXiv v5 §3.1–§3.2, §4.1–§4.5, §6 한계, 부록 A.1·B·F.2·F.3·G.2·G.3. [서지와 저자](https://arxiv.org/abs/2609.10706) · [본문](https://arxiv.org/html/2609.10706v5)",
+    "section_source": "https://arxiv.org/html/2609.10706v5",
+    "reviewed_predecessors": [
+      {
+        "paper_id": "pr-0918",
+        "basis": "정책 구조와 VLM 초기화: GR00T-N1.6-3B(행동 head는 새로 초기화). 직접 미세조정한 GR00T N1.6을 참고 모델로도 보고한다(§3.2, §4.1).",
+        "source": "https://arxiv.org/html/2609.10706v5"
+      },
+      {
+        "paper_id": "pr-0061",
+        "basis": "공개 체크포인트에서 직접 미세조정한 참고 모델 π0.5(§4.1, 그림 3(c)).",
+        "source": "https://arxiv.org/html/2609.10706v5"
+      },
+      {
+        "paper_id": "pr-0870",
+        "basis": "비교 자료원 I2V + IDM을 DreamGen 방식으로 만들었다(§4.5).",
+        "source": "https://arxiv.org/html/2609.10706v5"
+      },
+      {
+        "paper_id": "pr-1205",
+        "basis": "다섯 자료원 중 하나이며 프레임 기준 약 56%를 차지한다. 카메라·손 자세 진단의 기준 주석으로도 쓴다(§3.1.4, 부록 F.3).",
+        "source": "https://arxiv.org/html/2609.10706v5"
+      }
+    ],
+    "problem": "사람 영상을 로봇 정책 학습에 쓰려면 관측(사람 손 대 로봇)과 행동(사람 손 움직임 대 로봇 관절) 양쪽의 embodiment 차이를 메워야 한다. 기존의 관측·행동 공동 robotization은 과제를 맞춘 소규모 설정에서만 보였고, 대규모 연구는 관측을 사람 영상 그대로 두거나 robotization을 시각 사전학습에만 썼다. 저자들은 이질적인 사람 영상 자료를 관측과 행동이 함께 로봇에 맞춰진 사전학습 자료로 쓸 수 있는지 묻는다(§1).",
+    "method": "파이프라인은 세 단계다. (1) 주석: 카메라 궤적과 손 자세를 추정하고 조작 구간을 고른다. (2) 행동 변환: PyRoKi IK로 손끝 위치·손 구조 방향·자기중심 시점 일관성 항을 맞춘다. 먼저 희소 시점에서 chunk 단위 세계→로봇 기저 정렬(3D 이동과 yaw)을 함께 풀고, 정렬을 고정한 뒤 전체 관절 궤적을 시간 평활 항과 함께 다시 푼다. 행동 라벨은 a_t = s_{t+1}이고, 접촉·자기충돌 항은 없다(부록 G.2, §6). (3) 시각 변환: SAM2·Detectron2로 사람 팔을 지우고 ProPainter로 메운 뒤, 같은 정렬 변환을 적용한 카메라와 재표적화한 관절값으로 Isaac Sim에서 로봇을 렌더링해 덧씌운다(§3.1.3, 부록 G.3). 다섯 자료원(EgoDex 56%, EgoVerse 27%, Ego4D 10%, Ego10K 6%, EPIC-Kitchens 2%)에서 약 63만 에피소드, 1.42억 프레임(약 1,317시간)을 만들었다. 정책은 GR00T-N1.6-3B 구조이고 VLM은 공식 체크포인트, 행동 head는 새로 초기화한다. 행동 chunk는 40 step이며, 손목은 현재 손목 자세 기준 상대 목표(이동과 6D 회전), 손은 절대 관절 목표다. 사전학습 8만 step(batch 2048), 하류 미세조정 3만 step(batch 128)이다(§3.2).",
+    "interface": "입력은 robotized 자기중심 RGB 영상, chunk 단위 언어 지시, 로봇 상태다. 출력은 40 step 행동 chunk로, 양손의 손목 상대 목표와 손 관절 절대 목표다. 평가 기체 ALLEX는 7자유도 팔 둘과 15자유도 손 둘을 가진 양팔 dexterous 로봇이며, 목·허리는 고정한다(부록 A.1).",
+    "evaluation": "ALLEX 실물 4과제(사과 집어 놓기 시연 43개, 컵 쌓기 40개, 컵라면 건네기 16개, 전자레인지 넣기 20개)를 ID·OOD로 평가한다. rollout 수는 ID/OOD 12/12, 12/24, 12/12, –/10이고, 사과 과제만 이진 성공, 나머지는 단계별 부분 점수다(부록 A.1). HuRo 0%·10%·50%·100% 사전학습에서 평균 완료 점수는 51.5%에서 80.3%로, ID는 68.1%에서 88.4%로, OOD는 34.9%에서 72.2%로 올랐다(§4.2). 오버레이를 빼고 같은 행동 라벨에 사람 영상 관측을 쓰면 ID 89.4%로 비슷하지만 OOD 55.7%로 낮다(§4.3). 별도 Diverse Pick-and-Place 과제(ID 36회, OOD 18회, 물체당 1점)에서 시각+행동 사전학습은 ID 61.1%·OOD 50.0%로 시각만 쓴 경우보다 높았다(§4.4). Masquerade식 고정 외부 파라미터 변환과 비교한 통제 실험(같은 EPIC-Kitchens 2.4M 프레임)에서 ID 75.0/80.6/86.1, OOD 50.0/61.1/63.9(Fixed-EEF / +Hand / HuRo-EEF+Hand)였다(부록 B 표 3). 파이프라인 진단: IK 뒤 손끝 잔차 중앙값 21.2 mm(2,183 표본), 관절 한계 1° 넘는 위반 없는 궤적 62.5%, 비파지 자기접촉 없는 궤적 55.2%(288 궤적), 손 자세 오차 중앙값 20.4 mm(부록 F.3).",
+    "question": "변형마다 학습을 한 번만 돌렸고 시드·분산을 보고하지 않는다(본문에 seed 언급 없음). OOD rollout은 4과제 합쳐 58회이고 부분 점수라, 오버레이 유무 차이(72.2% 대 55.7%)의 불확실성을 알 수 없다. 부록 B의 HuRo 조건(OOD 63.9%)과 Fixed+Hand(61.1%)의 차이는 36점 중 1점이다. 같은 Diverse Pick-and-Place에서 §4.4(ID 61.1%)와 부록 B(ID 86.1%)의 값이 다른데, 사전학습 자료 등 조건 차이가 본문에 명시돼 있지 않다. 손끝 잔차 21.2 mm는 렌더링한 로봇 손이 원래 손–물체 접촉 위치에서 떨어져 그려질 수 있다는 뜻이지만, 그 크기가 정책 성능에 주는 영향은 재지 않았다. 정책은 3B이고 평가는 한 기체(ALLEX)다.",
+    "paper_reported_limitation": {
+      "text": "robotized 관측의 품질은 재구성·시각 변환 품질에 묶인다. 로봇 오버레이는 장면 기하와의 가림을 모델링하지 않는다. robotization 품질 수준이 하류 정책 학습에 어떤 영향을 주는지는 탐구하지 않았고 중요한 후속 과제다. 힘·촉각 신호가 없다. 운동학적 재표적화는 자기충돌과 물리 접촉을 모델링하지 않아, 궤적은 실행 가능한 시연이 아니라 사전학습 감독이다(§6).",
+      "source": "https://arxiv.org/html/2609.10706v5"
+    },
+    "role": "목표 트리 T3-C4(사전학습 원천 구성이 대상 기체로의 전이에 주는 영향)의 하위 노드 T4-C4a(재표적화한 사람 영상의 관측–행동–물체 정합)의 대표 논문이다. 사람 영상을 관측·행동 공동 robotization으로 VLA 사전학습 자료로 만든 가장 큰 규모의 측정이며, 손끝 잔차(21.2 mm)와 '품질 수준의 영향은 미탐구'라는 한계가 블라인드 스팟 BS-003의 핵심 근거라 등록한다.",
+    "minimal_experiment": "정답 행동을 아는 시뮬레이션 시연에서 손끝 오프셋 δ를 넣되, 행동만 옮기는 조건, 행동과 렌더링한 로봇을 함께 옮기고 물체는 그대로 두는 조건(HuRo 오버레이 상황), 물체까지 함께 옮기는 조건을 같은 δ로 비교해, 미세조정한 VLA의 성공률과 파지 오차가 어느 조건에서 δ에 따라 달라지는지 본다.",
+    "folder": "2026/arXiv/2026_arXiv_HuRo-Robotizing-Human-Videos-for-Scalable-VLA-Pretraining",
+    "pdf": "",
+    "venue_as_recorded": "arXiv",
+    "venue_canonical": "arXiv",
+    "identifiers": {
+      "arxiv": "2609.10706"
+    },
+    "publication": {
+      "venue": "arXiv",
+      "year": 2026,
+      "venue_year": 2026,
+      "kind": "preprint",
+      "status": "preprint",
+      "presentation": "unknown",
+      "venue_id": "arxiv"
+    },
+    "sources": {
+      "primary": {
+        "url": "https://arxiv.org/abs/2609.10706",
+        "kind": "arxiv",
+        "scope": "paper_specific",
+        "verified_on": "2026-12-11"
+      },
+      "preprint": {
+        "url": "https://arxiv.org/abs/2609.10706",
+        "kind": "arxiv",
+        "scope": "paper_specific",
+        "verified_on": "2026-12-11"
+      },
+      "paper_pdf": null,
+      "project": {
+        "url": "https://3587jjh.github.io/HuRo/",
+        "kind": "publisher_or_project"
+      },
+      "code": null
+    },
+    "artifacts": {
+      "code_status": "project_only",
+      "data_status": "not_identified",
+      "local_pdf_cache": false
+    },
+    "relations": [],
+    "curation": {
+      "admission_reason": "목표 트리 T3-C4(사전학습 원천 구성이 대상 기체로의 전이에 주는 영향)의 하위 노드 T4-C4a(재표적화한 사람 영상의 관측–행동–물체 정합)의 대표 논문이다. 사람 영상을 관측·행동 공동 robotization으로 VLA 사전학습 자료로 만든 가장 큰 규모의 측정이며, 손끝 잔차(21.2 mm)와 '품질 수준의 영향은 미탐구'라는 한계가 블라인드 스팟 BS-003의 핵심 근거라 등록한다.",
+      "rationale_basis": "existing_role",
+      "rationale_status": "recorded",
+      "scope_status": "adjacent"
+    },
+    "provenance": {
+      "metadata_source_kind": "arxiv",
+      "content_evidence": "FULL_TEXT_CHECKED",
+      "source_audit_status": "recorded",
+      "metadata_checked_on": "2026-12-11",
+      "source_audit_note": "2026-12-11, arXiv v5 §3.1–§3.2, §4.1–§4.5, §6 한계, 부록 A.1·B·F.2·F.3·G.2·G.3. [서지와 저자](https://arxiv.org/abs/2609.10706) · [본문](https://arxiv.org/html/2609.10706v5)",
+      "schema_version": "1.0",
+      "schema_migrated_on": "2026-12-11",
+      "note_evidence": {
+        "01_overview.md": "FULL_TEXT_CHECKED",
+        "02_problem.md": "FULL_TEXT_CHECKED",
+        "03_method.md": "FULL_TEXT_CHECKED",
+        "04_evaluation.md": "FULL_TEXT_CHECKED",
+        "05_insights.md": "FULL_TEXT_CHECKED"
+      }
+    },
+    "paper_id": "pr-1263",
+    "evaluation_profile": {
+      "profile_version": "1.0",
+      "status": "structured_note_cues",
+      "type": "not_recorded",
+      "settings": [
+        "not_recorded"
+      ],
+      "protocol": {
+        "dataset_or_benchmark": "not_recorded",
+        "metrics": "not_recorded",
+        "baselines": "not_recorded",
+        "ablations": "not_recorded",
+        "split_or_generalization": "not_recorded",
+        "trials_or_seeds": "not_recorded",
+        "statistics": "not_recorded",
+        "failure_cases": "not_recorded"
+      },
+      "trial_evidence": [],
+      "benchmark_cues": [],
+      "metric_cues": [],
+      "source_note": "2026/arXiv/2026_arXiv_HuRo-Robotizing-Human-Videos-for-Scalable-VLA-Pretraining/04_evaluation.md",
+      "reviewed_on": "2026-12-11",
+      "basis": "04_evaluation.md body-derived section cues; benchmark and metric links remain cue_only; unresolved role, split, aggregation, and condition are not promoted to verified metadata."
+    },
+    "reproducibility": {
+      "profile_version": "1.0",
+      "status": "metadata_audited",
+      "code": {
+        "status": "project_only",
+        "source": "https://3587jjh.github.io/HuRo/",
+        "evidence": "manifest_link"
+      },
+      "data": {
+        "status": "not_identified",
+        "source": null,
+        "evidence": "note_cue_scan; no explicit data artifact status identified"
+      },
+      "checkpoint": {
+        "status": "not_recorded",
+        "evidence": "no explicit checkpoint availability cue"
+      },
+      "configuration": {
+        "status": "not_recorded",
+        "evidence": "note_cue_or_not_recorded"
+      },
+      "environment": {
+        "status": "not_recorded",
+        "evidence": "04_evaluation.md section cue"
+      },
+      "run_conditions": {
+        "status": "not_recorded",
+        "evidence": "04_evaluation.md trial/statistics cue"
+      },
+      "reviewed_on": "2026-12-11",
+      "source_note": "2026/arXiv/2026_arXiv_HuRo-Robotizing-Human-Videos-for-Scalable-VLA-Pretraining/04_evaluation.md",
+      "basis": "manifest artifact links plus full-text evaluation/method note cues; availability is not a claim of reproducible execution unless an explicit source or experiment check exists."
+    },
+    "lineage_profile": {
+      "profile_version": "1.0",
+      "status": "no_curated_edge_recorded",
+      "outgoing_paper_ids": [],
+      "incoming_paper_ids": [],
+      "queue_adjacency_paper_ids": [],
+      "legacy_summary_candidate_paper_ids": [],
+      "legacy_summary_present": false,
+      "audited_on": "2026-12-11",
+      "audit_scope": "all_registry",
+      "basis": "manifest relations are curated edges; queue adjacency and legacy lineage matches are retained as non-relational candidates. Absence of an edge is not a claim that the paper has no citations."
+    }
   }
 ]

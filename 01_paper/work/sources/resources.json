@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_on": "2026-12-04",
+  "generated_on": "2026-12-11",
   "source_of_truth": "work/sources/papers.json plus benchmark_catalog.json and metric_catalog.json",
   "evidence_policy": "benchmark/metric references remain cue_only; code_or_project entries record linked manifest URLs and do not prove reproducibility.",
   "entries": [
@@ -8860,6 +8860,18 @@
       "evidence": "manifest_link",
       "availability": "released",
       "verified_on": "2026-11-25"
+    },
+    {
+      "resource_id": "code:6bdc6f8bfc58",
+      "resource_type": "code_or_project",
+      "name": "HuRo",
+      "url": "https://3587jjh.github.io/HuRo/",
+      "paper_ids": [
+        "pr-1263"
+      ],
+      "evidence": "manifest_link",
+      "availability": "project_only",
+      "verified_on": "2026-12-11"
     },
     {
       "resource_id": "code:6c1bb153a804",

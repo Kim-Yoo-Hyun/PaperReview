@@ -1,7 +1,7 @@
 # 논문 목록
 
-- Generated: 2026-12-07 KST
-- Total papers with folders: 1262
+- Generated: 2026-12-11 KST
+- Total papers with folders: 1263
 
 <a id="keyword-index"></a>
 <a id="alias-index"></a>
@@ -872,6 +872,7 @@
 | 2026 | ICML | [From Prior to Pro: Efficient Skill Mastery via Distribution Contractive RL Finetuning](./2026/ICML/2026_ICML_From-Prior-to-Pro-Efficient-Skill-Mastery-via-Distribution/01_overview.md) (DICE-RL) | residual-RL, action-chunking, selective-regularization, value-selection | missing | [link](https://zhanyisun.github.io/dice.rl.2026/) |
 | 2026 | CVPR | [General Process Reward Modeling for Robotic Reinforcement Learning](./2026/CVPR/2026_CVPR_General-Process-Reward-Modeling-for-Robotic-Reinforcement/01_overview.md) (Dopamine-Reward,  Dopamine-RL, Robo-Dopamine: General Process Reward Modeling for High-Precision Robotic Manipulation, Dopamine-RL) | process-reward, multi-view, reward-shaping, robot-RL | missing | [link](https://robo-dopamine.github.io/) |
 | 2026 | ICRA | [Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation](./2026/ICRA/2026_ICRA_Humanoid-Everyday-A-Comprehensive-Robotic-Dataset-for-Open/01_overview.md) (Humanoid Everyday, HE) | robot-data, humanoid, loco-manipulation, multimodal, Benchmark | missing | [link](https://humanoideveryday.github.io/) |
+| 2026 | arXiv | [HuRo: Robotizing Human Videos for Scalable VLA Pretraining](./2026/arXiv/2026_arXiv_HuRo-Robotizing-Human-Videos-for-Scalable-VLA-Pretraining/01_overview.md) | human-video, robotization, retargeting, VLA-pretraining, dexterous-manipulation | missing | [link](https://3587jjh.github.io/HuRo/) |
 | 2026 | RSS | [Long-Context Robot Imitation Learning by Focusing on Key History Frames](./2026/RSS/2026_RSS_Long-Context-Robot-Imitation-Learning-by-Focusing-on-Key-H/01_overview.md) (BPP, BPP: Long-Context Robot Imitation Learning by Focusing on Key History Frames) | Imitation Learning, memory, distribution-shift, keyframes | missing | not identified |
 | 2026 | ICLR | [Mean Flow Policy with Instantaneous Velocity Constraint for One-step Action Generation](./2026/ICLR/2026_ICLR_Mean-Flow-Policy-with-Instantaneous-Velocity-Constraint-fo/01_overview.md) | Robotics, flow policy, one-step generation, manipulation | missing | not identified |
 | 2026 | RSS | [MolmoSpaces: Large-Scale Open Ecosystem for Robot Manipulation and Navigation](./2026/RSS/2026_RSS_MolmoSpaces-Large-Scale-Open-Ecosystem-for-Robot-Manipulat/01_overview.md) (MolmoSpaces, MolmoSpaces: A Large-Scale Open Ecosystem for Robot Navigation and Manipulation) | Benchmark, Dataset, manipulation, Navigation | missing | [link](https://github.com/allenai/molmospaces) |
@@ -1239,7 +1240,7 @@
 | 2026 | ICRA | [OmniVLA: Physically-Grounded Multimodal VLA with Unified Multi-Sensor Perception for Robotic Manipulation](./2026/ICRA/2026_ICRA_OmniVLA-Physically-Grounded-Multimodal-VLA-with-Unified-Mu/01_overview.md) | VLA, Robotics | missing | not identified from venue audit |
 | 2026 | arXiv | [PaceVLA: Adaptive Temporal Action Quantization in Vision-Language-Action Models](./2026/arXiv/2026_arXiv_PaceVLA-Adaptive-Temporal-Action-Quantization-in-Vision-La/01_overview.md) | VLA, action-chunking, feedback, control-frequency | missing | [link](https://pacevla.github.io/) |
 | 2026 | CVPR | [PALM: Progress-Aware Policy Learning via Affordance Reasoning for Long-Horizon Robotic Manipulation](./2026/CVPR/2026_CVPR_PALM-Progress-Aware-Policy-Learning-via-Affordance-Reasoni/01_overview.md) | Robotics, VLA, affordance, progress estimation, long-horizon manipulation | missing | [link](https://plan-lab.github.io/projects/palm/) |
-| 2026 | arXiv | [Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models](./2026/arXiv/2026_arXiv_Parameter-Efficient-Multi-Task-Reinforcement-Learning-for/01_overview.md) | Vision-Language-Action, online-RL, multi-task-RL, parameter-efficient, flow-matching | missing | not identified |
+| 2026 | arXiv | [Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models](./2026/arXiv/2026_arXiv_Parameter-Efficient-Multi-Task-Reinforcement-Learning-for/01_overview.md) | VLA, online-RL, multi-task-RL, parameter-efficient, flow-matching | missing | not identified |
 | 2026 | RA-L | [PEAfowl: Perception-Enhanced Multi-View Vision-Language-Action for Bimanual Manipulation](./2026/RA-L/2026_RA-L_PEAfowl-Perception-Enhanced-Multi-View-Vision-Language-Act/01_overview.md) (PEAfowl) | multi-view, 3D-representation, bimanual, VLA | missing | [link](https://peafowlvla.github.io/) |
 | 2026 | RA-L | [PointVLA: Injecting the 3D World into Vision-Language-Action Models](./2026/RA-L/2026_RA-L_PointVLA-Injecting-the-3D-World-into-Vision-Language-Actio/01_overview.md) | VLA, Vision-Language Model, 3D Vision, Imitation Learning | missing | [link](https://pointvla.github.io/) |
 | 2026 | ECCV | [PolicyTrim: Boosting Intrinsic Policy Efficiency of Vision-Language-Action Models](./2026/ECCV/2026_ECCV_PolicyTrim-Boosting-Intrinsic-Policy-Efficiency-of-Vision/01_overview.md) | VLA, Vision-Language Model | missing | [link](https://inceptionwang.github.io/PolicyTrim/) |
