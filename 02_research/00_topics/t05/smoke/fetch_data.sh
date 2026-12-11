@@ -11,13 +11,15 @@ WHAT=${1:-data}
 case $WHAT in
   data)  OUT="$SM/results/$(date +%Y%m%d)-fetch"; MOUNT=(--mount type=volume,src=t05-libero,dst=/data/libero)
          CMD=(/smoke/fetch_data.py /smoke/data_manifest.json /data/libero) ;;
-  model) OUT="$SM/results/$(date +%Y%m%d)-fetch-model"; MOUNT=(--mount type=volume,src=t05-hf,dst=/hf -e HF_HOME=/hf)
+  model) OUT="$SM/results/$(date +%Y%m%d)-fetch-model"; MOUNT=(--mount type=volume,src=t05-hf,dst=/hf -e HF_HOME=/hf -e HF_HUB_DISABLE_XET=1)
          CMD=(/smoke/fetch_model.py) ;;
   *) echo "usage: $0 data|model" >&2; exit 2 ;;
 esac
 C="t05-fetch-$WHAT"
+if [ -e "$OUT/exit_code" ]; then echo "exists: $OUT" >&2; exit 2; fi
 mkdir -p "$OUT"
-"${D[@]}" run -d --pull never --name "$C" --memory 1g "${MOUNT[@]}" \
+# 1 GB killed the first model fetch (exit 137, 2026-12-11); 2 GB with plain HTTP and 2 workers.
+"${D[@]}" run -d --pull never --name "$C" --memory 2g "${MOUNT[@]}" \
   --mount type=bind,src="$SM",dst=/smoke,readonly \
   --entrypoint /opt/venv/evo1/bin/python "$IMG" -I "${CMD[@]}" > /dev/null || exit 1
 "${D[@]}" wait "$C" > "$OUT/exit_code"

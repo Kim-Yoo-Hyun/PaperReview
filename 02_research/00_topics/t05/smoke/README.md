@@ -57,7 +57,7 @@ BS-003 §7의 정의를 코드로 옮기며 정한 세부다. 바꾸면 이 표�
   - LeRobot 0.4.4를 고른 이유는 Python 3.11을 지원하는 마지막 계열이기 때문이다(0.5부터 3.12 이상, 2026-12-11 PyPI).
 - **Volume:**
   - `t05-libero`: 원본 시연. `/data/libero`에 read-only로 붙인다. 받아 두었다.
-  - `t05-hf`: SmolVLM2 가중치. `/hf`에 read-only로 붙이며, 학습·평가는 `HF_HUB_OFFLINE=1`로 돈다. 아직 받지 않았다.
+  - `t05-hf`: SmolVLM2 가중치(커밋 `4cde9d20`, ONNX 제외). `/hf`에 read-only로 붙이며, 학습·평가는 `HF_HUB_OFFLINE=1`로 돈다. 받아 두었다.
   - `t05-derived`: 렌더링 HDF5, LeRobot 데이터셋, 체크포인트를 `/derived`에 둔다. git 밖이다.
 - **컨테이너:** `--network none`, `--shm-size 16g`(DataLoader worker 8개). GPU는 render·train·eval 단계만 쓴다.
 
@@ -65,7 +65,7 @@ BS-003 §7의 정의를 코드로 옮기며 정한 세부다. 바꾸면 이 표�
 
 ```sh
 ./fetch_data.sh data                  # 끝남(2026-12-11)
-./fetch_data.sh model                 # SmolVLM2 → t05-hf (rlinf 이미지로 받음)
+./fetch_data.sh model                 # SmolVLM2 → t05-hf (rlinf 이미지로 받음), 끝남(2026-12-11)
 ./build.sh                            # t05 이미지, t03 연쇄 실행이 끝난 뒤
 ./run.sh test unit
 ./run.sh render qa-iii --condition iii --delta-mm 30 --no-images --tasks 0 --max-demos 2   # QA, 확인 2
@@ -101,4 +101,6 @@ BS-003 §7의 정의를 코드로 옮기며 정한 세부다. 바꾸면 이 표�
 | 2026-12-11 | `fetch_data.sh data` | 10개 파일, 7.44 GB, 모두 `data_manifest.json`의 크기·SHA256과 일치([기록](./results/20261211-fetch/fetch.txt)). 출처는 HF `yifengzhu-hf/LIBERO-datasets` 판본 `f13aa24a`, Apache-2.0이다. |
 | 2026-12-11 | 자료 구조 확인(rlinf 이미지, CPU, 결과는 여기에만 적음) | 과제 10개 × 시연 50개, 길이 114–254 step(평균 약 149), MuJoCo 상태 110차원, 행동 7차원, 그리퍼 ±1, 제어기 OSC_POSE. |
 | 2026-12-11 | t_g·no-op 규칙을 시연 행동에 적용(같은 방식) | 500개 모두 t_g가 있다(35–90 step, 중앙값 50, 길이의 약 34%). no-op을 빼면 74,279 step이 남는다. δ = 30 mm 보정 뒤 ±1을 넘는 행동은 0개다(u = x로 계산; Δδ가 step당 최대 0.86 mm라 방향과 거의 무관하다). |
-| 2026-12-11 | `test_offset`, `test_analyze`(rlinf 이미지의 numpy, CPU) | 9개 통과. |
+| 2026-12-11 | `test_offset`, `test_analyze`(rlinf 이미지의 numpy, CPU) | 9개 통과. 빠진 과제 보고를 더한 뒤 다시 9개 통과. |
+| 2026-12-11 | `fetch_data.sh model` 첫 시도 | exit 137로 종료됐다. 메모리 제한 1 GB에서 38개 파일(ONNX 변환본 5.9 GB 포함) 중 7개째에 멈췄다([기록](./results/20261211-fetch-model-try1/fetch.txt)). ONNX를 빼고, 일반 HTTP와 worker 2개, 제한 2 GB로 바꿨다. |
+| 2026-12-11 | `fetch_data.sh model` 재시도 | exit 0. 14개 파일을 받았고 `model.safetensors`(2.03 GB)의 SHA256 `b9bfd456…`이 LFS blob 이름과 일치한다([기록](./results/20261211-fetch-model/fetch.txt)). 첫 시도에서 받은 ONNX 일부가 캐시의 `onnx/`에 남아 있으나 쓰지 않는다. |

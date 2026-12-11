@@ -1,0 +1,18 @@
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:  57%|█████▋    | 8/14 [00:00<00:00, 33.50it/s]Fetching 14 files:  93%|█████████▎| 13/14 [00:20<00:01,  1.54s/it]Fetching 14 files: 100%|██████████| 14/14 [00:25<00:00,  1.81s/it]Fetching 14 files: 100%|██████████| 14/14 [00:25<00:00,  1.81s/it]
+HuggingFaceTB/SmolVLM2-500M-Video-Instruct@4cde9d208e19519c36917aa170fffc7e381aa0ad: 15 files at /hf/hub/models--HuggingFaceTB--SmolVLM2-500M-Video-Instruct/snapshots/4cde9d208e19519c36917aa170fffc7e381aa0ad
+.gitattributes
+README.md
+added_tokens.json
+chat_template.json
+config.json
+generation_config.json
+merges.txt
+model.safetensors
+onnx
+preprocessor_config.json
+processor_config.json
+special_tokens_map.json
+tokenizer.json
+tokenizer_config.json
+vocab.json
+model.safetensors sha256 b9bfd456c9472c0acd5719d6e514c4b859891af205ee1a736552fd3497b8b0c3 (matches blob name)
