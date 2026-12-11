@@ -1,7 +1,7 @@
 # 논문 목록
 
-- Generated: 2026-12-05 KST
-- Total papers with folders: 1261
+- Generated: 2026-12-07 KST
+- Total papers with folders: 1262
 
 <a id="keyword-index"></a>
 <a id="alias-index"></a>
@@ -1239,6 +1239,7 @@
 | 2026 | ICRA | [OmniVLA: Physically-Grounded Multimodal VLA with Unified Multi-Sensor Perception for Robotic Manipulation](./2026/ICRA/2026_ICRA_OmniVLA-Physically-Grounded-Multimodal-VLA-with-Unified-Mu/01_overview.md) | VLA, Robotics | missing | not identified from venue audit |
 | 2026 | arXiv | [PaceVLA: Adaptive Temporal Action Quantization in Vision-Language-Action Models](./2026/arXiv/2026_arXiv_PaceVLA-Adaptive-Temporal-Action-Quantization-in-Vision-La/01_overview.md) | VLA, action-chunking, feedback, control-frequency | missing | [link](https://pacevla.github.io/) |
 | 2026 | CVPR | [PALM: Progress-Aware Policy Learning via Affordance Reasoning for Long-Horizon Robotic Manipulation](./2026/CVPR/2026_CVPR_PALM-Progress-Aware-Policy-Learning-via-Affordance-Reasoni/01_overview.md) | Robotics, VLA, affordance, progress estimation, long-horizon manipulation | missing | [link](https://plan-lab.github.io/projects/palm/) |
+| 2026 | arXiv | [Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models](./2026/arXiv/2026_arXiv_Parameter-Efficient-Multi-Task-Reinforcement-Learning-for/01_overview.md) | Vision-Language-Action, online-RL, multi-task-RL, parameter-efficient, flow-matching | missing | not identified |
 | 2026 | RA-L | [PEAfowl: Perception-Enhanced Multi-View Vision-Language-Action for Bimanual Manipulation](./2026/RA-L/2026_RA-L_PEAfowl-Perception-Enhanced-Multi-View-Vision-Language-Act/01_overview.md) (PEAfowl) | multi-view, 3D-representation, bimanual, VLA | missing | [link](https://peafowlvla.github.io/) |
 | 2026 | RA-L | [PointVLA: Injecting the 3D World into Vision-Language-Action Models](./2026/RA-L/2026_RA-L_PointVLA-Injecting-the-3D-World-into-Vision-Language-Actio/01_overview.md) | VLA, Vision-Language Model, 3D Vision, Imitation Learning | missing | [link](https://pointvla.github.io/) |
 | 2026 | ECCV | [PolicyTrim: Boosting Intrinsic Policy Efficiency of Vision-Language-Action Models](./2026/ECCV/2026_ECCV_PolicyTrim-Boosting-Intrinsic-Policy-Efficiency-of-Vision/01_overview.md) | VLA, Vision-Language Model | missing | [link](https://inceptionwang.github.io/PolicyTrim/) |
@@ -1288,7 +1289,7 @@
 | 2026 | arXiv | [TORL-VLA: Tactile Guided Online Reinforcement Learning for Contact-Rich Manipulation](./2026/arXiv/2026_arXiv_TORL-VLA-Tactile-Guided-Online-Reinforcement-Learning-for/01_overview.md) (TORL-VLA) | VLA, tactile, online-RL, intervention | missing | [link](https://torl-vla.github.io/) |
 | 2026 | RSS | [Towards Long-Lived Robots: Continual Learning VLA Models via Reinforcement Fine-Tuning](./2026/RSS/2026_RSS_Towards-Long-Lived-Robots-Continual-Learning-VLA-Models-vi/01_overview.md) (LifeLong-RFT) | VLA, continual-learning, Reinforcement Learning, action-chunking | missing | [link](https://yuan-liu-lifelong-rft.github.io/) |
 | 2026 | ECCV | [Trajectory-Level Continuous Action Representation for Robotic Manipulation](./2026/ECCV/2026_ECCV_Trajectory-Level-Continuous-Action-Representation-for-Robo/01_overview.md) (CAT) | action-representation, continuous-latent, control-frequency, manipulation | missing | not identified |
-| 2026 | arXiv | [Uncertainty-Gated Exploration Noise Suppresses Task Collapse in Online RL Fine-Tuning of a Flow-Matching Vision-Language-Action Policy](./2026/arXiv/2026_arXiv_Uncertainty-Gated-Exploration-Noise-Suppresses-Task-Collap/01_overview.md) | Vision-Language-Action, online-RL, flow-matching, task-collapse, small-VLA | missing | 논문 전용 공개 구현은 익명 보충 자료로만 언급됨(공개 저장소 미확인). |
+| 2026 | arXiv | [Uncertainty-Gated Exploration Noise Suppresses Task Collapse in Online RL Fine-Tuning of a Flow-Matching Vision-Language-Action Policy](./2026/arXiv/2026_arXiv_Uncertainty-Gated-Exploration-Noise-Suppresses-Task-Collap/01_overview.md) | Vision-Language-Action, online-RL, flow-matching, task-collapse, small-VLA | missing | not identified |
 | 2026 | ECCV | [Understanding the Impact of Geometric Foundation Models on Vision-Language-Action Models](./2026/ECCV/2026_ECCV_Understanding-the-Impact-of-Geometric-Foundation-Models-on/01_overview.md) (Geometry Impact Analysis) | VLA, 3D reconstruction, geometry fusion, representation probing | missing | not identified |
 | 2026 | RSS | [Universal Pose Pretraining for Generalizable Vision-Language-Action Policies](./2026/RSS/2026_RSS_Universal-Pose-Pretraining-for-Generalizable-Vision-Langua/01_overview.md) (Pose-VLA) | VLA, pose tokens, pretraining, embodiment alignment | missing | [link](https://hetolin.github.io/PoseVLA/) |
 | 2026 | arXiv | [Vela: Scaling Vision-Language-Action Models with Adaptive Action Curve Parametrization](./2026/arXiv/2026_arXiv_Vela-Scaling-Vision-Language-Action-Models-with-Adaptive-A/01_overview.md) | VLA, action-chunking, feedback, control-frequency | missing | [link](https://clementine24.github.io/Vela/) |

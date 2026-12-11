@@ -1,7 +1,7 @@
 # RL's Razor: Why Online Reinforcement Learning Forgets Less
 
 > Canonical metadata: [01_overview.md](./01_overview.md).
-> Evidence maturity: `ABSTRACT_CHECKED`. abstract 기반 — 본문 수동 확인 필요.
+> Evidence maturity: `FULL_TEXT_CHECKED`. 2026-12-07, arXiv v1 본문과 LaTeX 원문(§3–§7, 표 1, 부록 A–C)을 확인해 맨 아래 "본문 확인" 절에 적었다. ICLR 게재본과는 대조하지 않았다. 그 위 서술은 2026-11 초록 기반 기록이다. [본문](https://arxiv.org/html/2509.04259v1)
 > Source audit: 공식 abstract/project 수준; 실제 정독 및 코드 실행은 미확인.
 
 ## Problem in One Sentence
@@ -31,3 +31,15 @@ KL 방향·평가 관측 분포·기존 능력 정의·단순 학습률/모방 �
 ## Evidence Anchor
 
 [공식 paper/abstract](https://proceedings.iclr.cc/paper_files/paper/2026/hash/618c95f4557c15b253fb0e6f548ea0c0-Abstract-Conference.html) · [저자 project/code](https://jyopari.github.io/posts/rl_razor). Exact objective, constraints, success definition은 본문 수동 확인 필요.
+
+## 본문 확인 (2026-12-07, arXiv v1)
+
+- 질문: 새 과제 성능이 비슷한 정책 가운데, 왜 온라인 RL(GRPO, KL 정규화 없음)이 SFT보다 기존 능력을 덜 잃는가(§1, §3.1).
+- 설정(§3.1, §4, 부록 B.1·B.2):
+  - 언어 모델: Qwen2.5-3B-Instruct, 과제는 수학·과학 Q&A·도구 사용.
+  - 로봇: OpenVLA-7B, SimplerEnv 캔 집기.
+  - 장난감: ParityMNIST, 3층 MLP.
+- 학습 단위: 기반 모델에서 새 과제 하나로 한 번 미세조정한다. 과제를 차례로 배우거나 여러 과제를 동시에 학습하는 조건은 없다(§3.1).
+- 망각 측정: 학습하지 않은 대리 과제의 평균으로 잰다(부록 B.1).
+  - LLM: Hellaswag, TruthfulQA, MMLU, IFEval, Winogrande, HumanEval.
+  - 로봇: 학습에 쓰지 않은 SimplerEnv 서랍 열기·닫기. [본문](https://arxiv.org/html/2509.04259v1)

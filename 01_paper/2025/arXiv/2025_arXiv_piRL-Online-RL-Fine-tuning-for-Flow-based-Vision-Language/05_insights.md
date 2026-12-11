@@ -1,7 +1,7 @@
 # πRL: Online RL Fine-tuning for Flow-based Vision-Language-Action Models
 
 > Canonical metadata: [01_overview.md](./01_overview.md).
-> Evidence maturity: `ABSTRACT_CHECKED`. abstract 기반 — 본문 수동 확인 필요.
+> Evidence maturity: `FULL_TEXT_CHECKED`. 2026-12-07, arXiv v3 본문 §4–§6과 부록 B–J를 확인해 맨 아래 "본문 확인" 절에 적었다. 그 위 서술은 2026-11 초록 기반 기록이다. [본문](https://arxiv.org/html/2510.25889v3)
 > Source audit: 공식 abstract/project 수준; 실제 정독 및 코드 실행은 미확인.
 
 ## Paper-supported conclusion
@@ -41,3 +41,17 @@ Exact assumptions·negative results·transfer limits는 본문 확인 필요. �
 추가 gain 차원의 정책 비율·탐색 비용을 motion-only 기준과 공정하게 맞출 수 있는가?
 
 **Reject / revise:** 위 matched comparison에서 목표 성능이나 검증하려는 이득이 재현되지 않으면 가설을 기각한다. 추가 data·privileged input·compute 차이로만 설명되면 방법 효과의 주장을 수정한다.
+
+## 본문 확인 (2026-12-07, arXiv v3)
+
+### 논문이 뒷받침하는 것
+
+- 3.3B flow VLA의 action expert(300M)만 PPO로 갱신해도, LIBERO suite 집계가 few-shot SFT에서 크게 오른다(표 3). 모두 run 하나의 값이다.
+- LIBERO에서는 critic이 있는 PPO가 critic 없는 GRPO보다 높았다. 차이는 Goal·Long에서 컸다(표 9).
+- 저자 해석: RL의 이득은 행동 수준의 다듬기에 머물고, 과제 간 일반화를 넓히지는 않는다(§5.2.2).
+
+### 연구자 해석 [추론]
+
+- [BS-001](../../../research/blindspots/BS-001.md)의 크기 비교: πRL의 "3.3B"는 전체 크기이고, RL로 갱신한 것은 300M action expert다. pr-1261의 SmolVLA는 action expert·LoRA·value head 101.1M을 갱신하고 350.2M을 동결했다. 두 결과의 차이를 모델 크기로 읽으면, 갱신 파라미터는 약 3배, 동결 VLM은 약 9배 차이다.
+- 통계 공백: 시드·분산·과제별 결과가 없다. 그래서 집계 개선 아래에서 과제가 무너졌는지(T3-D1 판정)는 이 논문으로 정할 수 없다.
+- critic의 역할: 3B π 계열에서는 critic이 있는 쪽이 더 높았다. 따라서 critic 없는 방법의 1B 이하 양성 사례를 critic 편향(H5)의 반증으로 읽을 때는 이 결과와 함께 본다.

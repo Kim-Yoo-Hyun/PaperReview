@@ -1,7 +1,7 @@
 # πRL: Online RL Fine-tuning for Flow-based Vision-Language-Action Models
 
 > Canonical metadata: [01_overview.md](./01_overview.md).
-> Evidence maturity: `ABSTRACT_CHECKED`. abstract 기반 — 본문 수동 확인 필요.
+> Evidence maturity: `FULL_TEXT_CHECKED`. 2026-12-07, arXiv v3 본문 §4–§6과 부록 B–J를 확인해 맨 아래 "본문 확인" 절에 적었다. 그 위 서술은 2026-11 초록 기반 기록이다. [본문](https://arxiv.org/html/2510.25889v3)
 > Source audit: 공식 abstract/project 수준; 실제 정독 및 코드 실행은 미확인.
 
 ## Evaluation in One Sentence
@@ -47,3 +47,29 @@ Trials/seeds, confidence interval, checkpoint/commit, reset/timeout, hardware와
 ## Evidence Anchor
 
 [공식 paper/abstract](https://arxiv.org/abs/2510.25889) · [저자 project/code](https://github.com/RLinf/RLinf). Main table·appendix·negative result는 본문 수동 확인 필요.
+
+## 본문 확인 (2026-12-07, arXiv v3)
+
+- **LIBERO 표 3**(성공률 %, Spatial/Object/Goal/Long/평균):
+
+  | 모델 | SFT | Flow-SDE | Flow-Noise |
+  |---|---|---|---|
+  | π0 | 65.3/64.4/49.8/51.2/57.6 | 98.4/99.4/96.2/90.2/96.1 | 99.0/99.2/98.2/93.8/97.6 |
+  | π0.5 | 84.6/95.4/84.6/43.9/77.1 | 99.6/100/98.8/93.0/97.9 | 99.6/100/99.6/94.0/98.3 |
+
+  비교 기준인 전체 자료 SFT는 π0 94.2, π0.5 96.9다.
+- **GRPO 대 PPO**(Flow-SDE, 부록 F.1 표 9):
+  - π0: GRPO 97.8/97.8/83.2/81.4(평균 90.0), PPO 평균 96.0.
+  - π0.5: GRPO 97.4/99.8/91.2/77.6(평균 91.5), PPO 평균 97.9.
+  - group 크기는 적지 않았다.
+- **통계:** 학습 시드 수·분산·신뢰구간은 보고하지 않았다(본문에서 seed·std를 검색하면 0건). 표의 값은 run 하나씩이다. LIBERO는 suite당 500 episode로 평가했다.
+- **과제별 결과:** LIBERO는 suite 단위만 보고한다. 과제별 표는 단일 과제로 학습한 SIMPLER(표 8)에만 있다. 그래서 suite 집계 아래에서 개별 과제가 떨어졌는지는 알 수 없다.
+- **ablation**(표 2, π0 Flow-SDE, LIBERO-Spatial, RL 100 step 뒤 train/eval):
+  - 노이즈 a: 0.2 → 59.5/73.1, 0.5 → 93.5/94.5, 0.8 → 95.3/98.1. a=0.2에서는 train 성공률이 SFT(62.3)보다 낮고, clip fraction이 커져 불안정했다(§5.4 그림 9).
+  - denoising K: 1/2/4/8 → 73.8/88.5, 90.8/97.0, 93.5/94.5, 84.3/86.7.
+  - chunk: 5/10/20 → 93.5/94.5, 93.3/95.5, 87.5/89.2.
+- **불안정 보고:**
+  - π0.5 LIBERO-Long에서 KL 지표가 계속 커졌고, cosine 학습률 감소로 완화했다(부록 G 그림 14).
+  - ManiSkill 평가는 critic warm-up 동안 먼저 떨어진 뒤 올랐다(부록 G 그림 15).
+  - VLM LoRA는 LIBERO-Long에서 이득이 뚜렷하지 않았다. 저자는 더 보수적인 최적화가 필요하다고 적었다(부록 F.2 그림 13).
+- **실물:** Franka zero-shot에서 SFT는 실패했고 RL은 40%였다(부록 E.2). 시행 수는 적지 않았다. [본문](https://arxiv.org/html/2510.25889v3)

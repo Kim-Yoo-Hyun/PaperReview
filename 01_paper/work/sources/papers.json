@@ -226889,19 +226889,19 @@
       "local_pdf_cache": false
     },
     "evidence": "FULL_TEXT_CHECKED",
-    "source_audit": "2026-10-19: 공식 paper abstract 및 저자 project/code README 확인; abstract 기반 — 본문 수동 확인 필요. 2026-11-06: RSS 2026 공식 title을 RLinf-VLA로 정정. arXiv/DOI·paper_id·기존 folder 유지; 이전 RLux-VLA는 검색 alias이며 공식 title로 사용하지 않는다.",
+    "source_audit": "2026-10-19: 공식 paper abstract 및 저자 project/code README 확인; abstract 기반 — 본문 수동 확인 필요. 2026-11-06: RSS 2026 공식 title을 RLinf-VLA로 정정. arXiv/DOI·paper_id·기존 folder 유지; 이전 RLux-VLA는 검색 alias이며 공식 title로 사용하지 않는다. 2026-12-07: 본문(https://arxiv.org/html/2510.06710v3) §I · §III-A · §IV-B·C · §V-A·C·D · §VII-C · §VIII-C · §IX-A·B · §X-A·C · 표 I–III를 확인해 02_problem.md, 03_method.md, 05_insights.md에 \"본문 확인\" 절을 더하고 FULL_TEXT_CHECKED로 올렸다. 01_overview.md와 그 밖의 기존 서술은 당시 근거 범위대로 둔다.",
     "provenance": {
       "metadata_source_kind": "official_publication",
       "content_evidence": "FULL_TEXT_CHECKED",
       "source_audit_status": "recorded",
       "metadata_checked_on": "2026-11-20",
-      "source_audit_note": "요약·기여와 평가 노트의 시뮬레이션 비교 및 실물 서랍 닫기 조건을 RSS 원문에 대조했다. 그 밖의 노트는 각 헤더의 근거 범위를 따른다.",
+      "source_audit_note": "요약·기여와 평가 노트의 시뮬레이션 비교 및 실물 서랍 닫기 조건을 RSS 원문에 대조했다. 그 밖의 노트는 각 헤더의 근거 범위를 따른다. 2026-12-07: 본문(https://arxiv.org/html/2510.06710v3) §I · §III-A · §IV-B·C · §V-A·C·D · §VII-C · §VIII-C · §IX-A·B · §X-A·C · 표 I–III를 확인해 02_problem.md, 03_method.md, 05_insights.md에 \"본문 확인\" 절을 더하고 FULL_TEXT_CHECKED로 올렸다. 01_overview.md와 그 밖의 기존 서술은 당시 근거 범위대로 둔다.",
       "note_evidence": {
         "01_overview.md": "ABSTRACT_CHECKED",
-        "02_problem.md": "ABSTRACT_CHECKED",
-        "03_method.md": "ABSTRACT_CHECKED",
+        "02_problem.md": "FULL_TEXT_CHECKED",
+        "03_method.md": "FULL_TEXT_CHECKED",
         "04_evaluation.md": "FULL_TEXT_CHECKED",
-        "05_insights.md": "ABSTRACT_CHECKED"
+        "05_insights.md": "FULL_TEXT_CHECKED"
       },
       "schema_migrated_on": "2026-10-19",
       "schema_version": "1.0",
@@ -271314,7 +271314,7 @@
     "minimal_experiment": "같은 source/초기화에서 action dimension별 log-prob·entropy·학습 비용을 확인한다.",
     "verification_questions": "Flow-Noise/Flow-SDE 구분, likelihood 집계, normalizer와 update budget",
     "boundary": "v3(2026-01-29) abstract 확인; 최초 공개 연도 2025 유지. πRL은 공식 수식 제목의 plain-text 표기. 기존 N2의 RLinf pin 검토와 새 registry 초록 노트의 근거 범위를 구분한다.",
-    "source_audit": "2026-11-09: official abstract/project 및 metadata 확인. v3(2026-01-29) abstract 확인; 최초 공개 연도 2025 유지. πRL은 공식 수식 제목의 plain-text 표기. 기존 N2의 RLinf pin 검토와 새 registry 초록 노트의 근거 범위를 구분한다. 새 5-note는 abstract 기반이며 전체 본문/실행/사용자 정독을 뜻하지 않는다.",
+    "source_audit": "2026-11-09: official abstract/project 및 metadata 확인. v3(2026-01-29) abstract 확인; 최초 공개 연도 2025 유지. πRL은 공식 수식 제목의 plain-text 표기. 기존 N2의 RLinf pin 검토와 새 registry 초록 노트의 근거 범위를 구분한다. 새 5-note는 abstract 기반이며 전체 본문/실행/사용자 정독을 뜻하지 않는다. 2026-12-07: 본문(https://arxiv.org/html/2510.25889v3) §4.1–§4.3 · §5.2–§5.4 · 표 2·3·9·11–13 · 부록 B.2·C.1·E.2·F·G·I·J를 확인해 02_problem.md, 03_method.md, 04_evaluation.md, 05_insights.md에 \"본문 확인\" 절을 더하고 FULL_TEXT_CHECKED로 올렸다. 01_overview.md와 그 밖의 기존 서술은 당시 근거 범위대로 둔다.",
     "admission_tier": "NEXT",
     "admission_group": "VLA, cross-embodiment, and long-horizon planning",
     "paper_type": "method",
@@ -271341,18 +271341,18 @@
     "venue_canonical": "arXiv",
     "provenance": {
       "metadata_source_kind": "arxiv",
-      "content_evidence": "ABSTRACT_CHECKED",
+      "content_evidence": "FULL_TEXT_CHECKED",
       "source_audit_status": "recorded",
       "metadata_checked_on": "2026-11-20",
-      "source_audit_note": "2026-11-09: official abstract/project 및 metadata 확인. v3(2026-01-29) abstract 확인; 최초 공개 연도 2025 유지. πRL은 공식 수식 제목의 plain-text 표기. 기존 N2의 RLinf pin 검토와 새 registry 초록 노트의 근거 범위를 구분한다. 새 5-note는 abstract 기반이며 전체 본문/실행/사용자 정독을 뜻하지 않는다.",
+      "source_audit_note": "2026-11-09: official abstract/project 및 metadata 확인. v3(2026-01-29) abstract 확인; 최초 공개 연도 2025 유지. πRL은 공식 수식 제목의 plain-text 표기. 기존 N2의 RLinf pin 검토와 새 registry 초록 노트의 근거 범위를 구분한다. 새 5-note는 abstract 기반이며 전체 본문/실행/사용자 정독을 뜻하지 않는다. 2026-12-07: 본문(https://arxiv.org/html/2510.25889v3) §4.1–§4.3 · §5.2–§5.4 · 표 2·3·9·11–13 · 부록 B.2·C.1·E.2·F·G·I·J를 확인해 02_problem.md, 03_method.md, 04_evaluation.md, 05_insights.md에 \"본문 확인\" 절을 더하고 FULL_TEXT_CHECKED로 올렸다. 01_overview.md와 그 밖의 기존 서술은 당시 근거 범위대로 둔다.",
       "schema_version": "1.0",
       "schema_migrated_on": "2026-11-09",
       "note_evidence": {
         "01_overview.md": "ABSTRACT_CHECKED",
-        "02_problem.md": "ABSTRACT_CHECKED",
-        "03_method.md": "ABSTRACT_CHECKED",
-        "04_evaluation.md": "ABSTRACT_CHECKED",
-        "05_insights.md": "ABSTRACT_CHECKED"
+        "02_problem.md": "FULL_TEXT_CHECKED",
+        "03_method.md": "FULL_TEXT_CHECKED",
+        "04_evaluation.md": "FULL_TEXT_CHECKED",
+        "05_insights.md": "FULL_TEXT_CHECKED"
       },
       "authors_verification": {
         "source": "https://arxiv.org/pdf/2510.25889v3#page=1",
@@ -271524,7 +271524,7 @@
     "minimal_experiment": "같은 초기 정책·적응 성능·비용에서 목표별 행동 변화와 관측별 KL의 관계를 비교한다.",
     "verification_questions": "KL 방향·평가 관측 분포·기존 능력 정의·단순 학습률/모방 대안",
     "boundary": "ICLR 최종 제목의 Online과 저자 페이지의 On-Policy는 같은 arXiv identity다. 로봇 공식 코드는 확인하지 못했다. 이전 N1 지정 본문 대조와 이번 초록 노트를 구별한다.",
-    "source_audit": "2026-11-12: 공식 abstract/metadata·명시한 project 확인. ICLR 최종 제목의 Online과 저자 페이지의 On-Policy는 같은 arXiv identity다. 로봇 공식 코드는 확인하지 못했다. 이전 N1 지정 본문 대조와 이번 초록 노트를 구별한다. 새 5-note는 초록 수준이며 과거 N1/N2의 지정 본문/source 검토는 work/sources/vla_masters_gap_scout_2026-11-12.json을 따른다. 사용자 정독·코드 재현을 뜻하지 않는다.",
+    "source_audit": "2026-11-12: 공식 abstract/metadata·명시한 project 확인. ICLR 최종 제목의 Online과 저자 페이지의 On-Policy는 같은 arXiv identity다. 로봇 공식 코드는 확인하지 못했다. 이전 N1 지정 본문 대조와 이번 초록 노트를 구별한다. 새 5-note는 초록 수준이며 과거 N1/N2의 지정 본문/source 검토는 work/sources/vla_masters_gap_scout_2026-11-12.json을 따른다. 사용자 정독·코드 재현을 뜻하지 않는다. 2026-12-07: 본문(https://arxiv.org/html/2509.04259v1) §3.1 · §4 · §5.1–§5.2 · §6 표 1 · §7 · 부록 A·B.1–B.3·C를 확인해 02_problem.md, 03_method.md, 04_evaluation.md, 05_insights.md에 \"본문 확인\" 절을 더하고 FULL_TEXT_CHECKED로 올렸다. 01_overview.md와 그 밖의 기존 서술은 당시 근거 범위대로 둔다.",
     "admission_tier": "NEXT",
     "admission_group": "RL, IL, offline learning, and robot data",
     "paper_type": "theory_or_foundation",
@@ -271551,18 +271551,18 @@
     "venue_canonical": "ICLR",
     "provenance": {
       "metadata_source_kind": "publisher_or_project",
-      "content_evidence": "ABSTRACT_CHECKED",
+      "content_evidence": "FULL_TEXT_CHECKED",
       "source_audit_status": "recorded",
       "metadata_checked_on": "2026-11-20",
-      "source_audit_note": "2026-11-12: 공식 abstract/metadata·명시한 project 확인. ICLR 최종 제목의 Online과 저자 페이지의 On-Policy는 같은 arXiv identity다. 로봇 공식 코드는 확인하지 못했다. 이전 N1 지정 본문 대조와 이번 초록 노트를 구별한다. 새 5-note는 초록 수준이며 과거 N1/N2의 지정 본문/source 검토는 work/sources/vla_masters_gap_scout_2026-11-12.json을 따른다. 사용자 정독·코드 재현을 뜻하지 않는다. 2026-11-23 개요의 요약과 핵심 기여 두 개를 원문 지정 쪽과 대조했다.",
+      "source_audit_note": "2026-11-12: 공식 abstract/metadata·명시한 project 확인. ICLR 최종 제목의 Online과 저자 페이지의 On-Policy는 같은 arXiv identity다. 로봇 공식 코드는 확인하지 못했다. 이전 N1 지정 본문 대조와 이번 초록 노트를 구별한다. 새 5-note는 초록 수준이며 과거 N1/N2의 지정 본문/source 검토는 work/sources/vla_masters_gap_scout_2026-11-12.json을 따른다. 사용자 정독·코드 재현을 뜻하지 않는다. 2026-11-23 개요의 요약과 핵심 기여 두 개를 원문 지정 쪽과 대조했다. 2026-12-07: 본문(https://arxiv.org/html/2509.04259v1) §3.1 · §4 · §5.1–§5.2 · §6 표 1 · §7 · 부록 A·B.1–B.3·C를 확인해 02_problem.md, 03_method.md, 04_evaluation.md, 05_insights.md에 \"본문 확인\" 절을 더하고 FULL_TEXT_CHECKED로 올렸다. 01_overview.md와 그 밖의 기존 서술은 당시 근거 범위대로 둔다.",
       "schema_version": "1.0",
       "schema_migrated_on": "2026-11-12",
       "note_evidence": {
         "01_overview.md": "ABSTRACT_CHECKED",
-        "02_problem.md": "ABSTRACT_CHECKED",
-        "03_method.md": "ABSTRACT_CHECKED",
-        "04_evaluation.md": "ABSTRACT_CHECKED",
-        "05_insights.md": "ABSTRACT_CHECKED"
+        "02_problem.md": "FULL_TEXT_CHECKED",
+        "03_method.md": "FULL_TEXT_CHECKED",
+        "04_evaluation.md": "FULL_TEXT_CHECKED",
+        "05_insights.md": "FULL_TEXT_CHECKED"
       },
       "authors_verification": {
         "source": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/618c95f4557c15b253fb0e6f548ea0c0-Abstract-Conference.html",
@@ -290012,6 +290012,180 @@
       "legacy_summary_candidate_paper_ids": [],
       "legacy_summary_present": false,
       "audited_on": "2026-12-05",
+      "audit_scope": "all_registry",
+      "basis": "manifest relations are curated edges; queue adjacency and legacy lineage matches are retained as non-relational candidates. Absence of an edge is not a claim that the paper has no citations."
+    }
+  },
+  {
+    "title": "Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models",
+    "year": 2026,
+    "venue": "arXiv",
+    "venue_as_recorded": "arXiv",
+    "category": "VLA and Generalist Robot Policies",
+    "primary_track": "VLA and generalist robot policies",
+    "paper_type": "empirical",
+    "tags": [
+      "VLA",
+      "online-RL",
+      "multi-task-RL",
+      "parameter-efficient",
+      "flow-matching"
+    ],
+    "page": "https://arxiv.org/abs/2611.39685",
+    "pdf": "",
+    "project": "not identified",
+    "identifiers": {
+      "arxiv": "2611.39685"
+    },
+    "authors": [
+      "Xueyang Guo",
+      "Yihan Zhou",
+      "Jiayu Qu",
+      "Hongrui Zhu",
+      "Mingcong Li",
+      "Xu Yang",
+      "Jiale Chen",
+      "Yilin Mo"
+    ],
+    "publication": {
+      "venue": "arXiv",
+      "year": 2026,
+      "venue_year": 2026,
+      "kind": "preprint",
+      "status": "preprint",
+      "presentation": "unknown",
+      "venue_id": "arxiv"
+    },
+    "sources": {
+      "primary": {
+        "url": "https://arxiv.org/abs/2611.39685",
+        "kind": "arxiv",
+        "scope": "paper_specific",
+        "verified_on": "2026-12-07"
+      },
+      "preprint": {
+        "url": "https://arxiv.org/abs/2611.39685",
+        "kind": "arxiv",
+        "scope": "paper_specific",
+        "verified_on": "2026-12-07"
+      },
+      "paper_pdf": null,
+      "project": null,
+      "code": null
+    },
+    "artifacts": {
+      "code_status": "not_identified",
+      "data_status": "not_identified",
+      "local_pdf_cache": false
+    },
+    "evidence": "FULL_TEXT_CHECKED",
+    "note_format": "reviewed_sections_v1",
+    "source_audit": "2026-12-07, arXiv v1 §3·§5–§7, 표 1–3, 그림 2–3(절 번호는 논문 번호). 부록·한계 절은 없다. [서지와 저자](https://arxiv.org/abs/2611.39685) · [본문](https://arxiv.org/html/2611.39685v1)",
+    "section_source": "https://arxiv.org/html/2611.39685v1",
+    "reviewed_predecessors": [],
+    "curation": {
+      "admission_reason": "목표 트리 T3-D1의 블라인드 스팟 BS-001에서 H2(기울기 잡음)와 H6(bf16 갱신 경로)를 가르는 핵심 근거라 등록한다. 3B급 flow VLA의 다과제 PPO에서 단일 갱신 기울기가 표본 잡음에 지배되고, 기본 혼합정밀이 실제로 움직이는 파라미터를 바꾼다는 측정이 있다.",
+      "rationale_basis": "existing_role",
+      "rationale_status": "recorded",
+      "scope_status": "adjacent"
+    },
+    "problem": "동결한 백본 위에 어댑터를 두고 VLA를 다과제 온라인 RL로 후학습할 때, 어댑터 구조 사이의 성능 차이가 용량에서 오는지 아니면 갱신 한 번의 정책 이동량(step)에서 오는지를 같은 조건에서 가른다. 설정은 π0.5의 MetaWorld MT50(50과제 동시)과 OpenVLA-OFT 7.54B의 LIBERO-90(90과제 동시)이다(§1·§3·§5.1).",
+    "method": "π0.5는 VL prefix를 동결하고 action expert의 선형 projection 126개를 Flow-SDE PPO로 갱신한다. OpenVLA-OFT는 critic 없는 GRPO로 300 iteration 갱신한다(§5.1). 비교 대상은 Full RL(FP32 master), LoRA r=64, GSE, 제안법 PE-RL이다. PE-RL은 사전학습 가중치의 주 입력 방향으로 0-잔차 초기화한 rank-4 어댑터 하나와, 정책 step을 목표 구간에 맞추는 폐루프 학습률 조절로 이루어지며, 전체 파라미터의 0.5% 미만을 갱신한다(표 1·2).",
+    "interface": "관측과 행동은 기반 정책(π0.5, OpenVLA-OFT)의 것을 그대로 쓴다. 바꾸는 것은 갱신 대상 파라미터와, 학습률이 정책 step으로 바뀌는 비율뿐이다. MetaWorld의 rollout batch는 5,120 chunk다. 평가는 모든 과제에 걸친 고정 reset 512 episode이고, MT50이면 과제당 약 10회다(§5.1·§6.1).",
+    "evaluation": "MT50(Peak/Late Mean/Worst-10 %): SFT 50.0/—/1.0, Full RL 74.0/70.5/15.7, LoRA r=64 63.2/61.3/4.5, PE-RL 76.0/70.6/19.5. LIBERO-90: SFT 80.1/—/33.0, Full RL 96.0/95.3/75.7, LoRA 92.1/91.2/61.3, PE-RL 96.4/95.8/78.0(표 1·2). 같은 정책 step δ*를 만드는 학습률은 구조마다 최대 65배 다르다. step을 맞추면 rank를 64배 바꿔도 Late Mean 차이가 0.8%p 안이다(§3.2–3.3, 그림 2, 표 3). 단일 iteration 기울기는 표본 잡음이 지배한다. split-half 기울기 잡음 규모 B_simple ≳ 3×10^4 chunk로 rollout batch 5,120의 거의 열 배이고, PPO 갱신 한 번 뒤 advantage와 확률비 변화의 상관은 자기 batch에서 0.24–0.28로 advantage를 섞은 sham 갱신과 같으며 held-out rollout에서는 −0.004–0.003으로 사라진다. 여러 갱신에 걸쳐 공유 신호만 쌓인다(§6.1, 그림 3). 기본 혼합정밀에서는 projection 원소의 91–97%(MetaWorld·ManiSkill·CALVIN)가 SFT와 비트 단위로 같다. FP32 master를 두면 갱신 밀도가 93%로 회복된다. 이식 시험에서 기본 BF16 Full RL(71.2%)은 timestep 모듈만 이식해도 71.1%였고, FP32 master Full RL(74.0%)은 projection만 이식하면 67.9%였다(§6.2).",
+    "question": "시드 수와 과제별 결과를 보고하지 않는다. Peak의 최대 선택 분산은 약 3%p, Late Mean의 run 간 폭은 약 1.5–2%p라고만 적었다. 그래서 50·90과제를 동시에 학습할 때 개별 과제가 무너졌는지는 이 논문으로 알 수 없다. 과제별로는 Worst-10과, step을 맞춘 조건 사이의 과제별 성공 벡터 상관(ρ=0.93–0.98)만 있다. GPU·벽시계·병렬 환경 수도 보고하지 않는다.",
+    "paper_reported_limitation": {
+      "text": "따로 한계 절은 없다. 결론에서 두 가지를 적었다. 물리 로봇에서는 환경 상호작용이 많이 든다. rollout은 여전히 동결한 전체 정책을 실행한다(§7).",
+      "source": "https://arxiv.org/html/2611.39685v1"
+    },
+    "role": "BS-001(T3-D1)의 H2·H6 근거다. 3B급 flow VLA의 다과제 PPO에서 세 가지를 측정한다. 단일 갱신의 기울기는 표본 잡음에 지배된다. 신호는 갱신을 거듭해야 쌓인다. 과대한 step은 정책 공간의 확산을 키운다. 같은 논문에 기본 bf16 혼합정밀이 실제로 움직이는 파라미터를 timestep 모듈로 제한한다는 측정도 있다. rank를 64배 바꿔도 결과가 거의 같아, 용량 간섭(H1)에는 불리한 정황이다. 다만 과제별 붕괴는 재지 않았다.",
+    "minimal_experiment": "같은 출발 정책과 표본 예산에서 학습률만 바꿔 갱신당 과제별 정책 KL을 맞춘다. 그다음 과제별 성공률과 붕괴 수가 parameterization보다 정책 step에 따라 갈리는지 본다.",
+    "folder": "2026/arXiv/2026_arXiv_Parameter-Efficient-Multi-Task-Reinforcement-Learning-for",
+    "venue_canonical": "arXiv",
+    "relations": [],
+    "provenance": {
+      "metadata_source_kind": "arxiv",
+      "content_evidence": "FULL_TEXT_CHECKED",
+      "source_audit_status": "recorded",
+      "metadata_checked_on": "2026-12-07",
+      "source_audit_note": "2026-12-07, arXiv v1 §3·§5–§7, 표 1–3, 그림 2–3(절 번호는 논문 번호). 부록·한계 절은 없다. [서지와 저자](https://arxiv.org/abs/2611.39685) · [본문](https://arxiv.org/html/2611.39685v1)",
+      "schema_version": "1.0",
+      "schema_migrated_on": "2026-12-07",
+      "note_evidence": {
+        "01_overview.md": "FULL_TEXT_CHECKED",
+        "02_problem.md": "FULL_TEXT_CHECKED",
+        "03_method.md": "FULL_TEXT_CHECKED",
+        "04_evaluation.md": "FULL_TEXT_CHECKED",
+        "05_insights.md": "FULL_TEXT_CHECKED"
+      }
+    },
+    "paper_id": "pr-1262",
+    "evaluation_profile": {
+      "profile_version": "1.0",
+      "status": "structured_note_cues",
+      "type": "not_recorded",
+      "settings": [
+        "not_recorded"
+      ],
+      "protocol": {
+        "dataset_or_benchmark": "not_recorded",
+        "metrics": "not_recorded",
+        "baselines": "not_recorded",
+        "ablations": "not_recorded",
+        "split_or_generalization": "not_recorded",
+        "trials_or_seeds": "not_recorded",
+        "statistics": "not_recorded",
+        "failure_cases": "not_recorded"
+      },
+      "trial_evidence": [],
+      "benchmark_cues": [],
+      "metric_cues": [],
+      "source_note": "2026/arXiv/2026_arXiv_Parameter-Efficient-Multi-Task-Reinforcement-Learning-for/04_evaluation.md",
+      "reviewed_on": "2026-12-07",
+      "basis": "04_evaluation.md body-derived section cues; benchmark and metric links remain cue_only; unresolved role, split, aggregation, and condition are not promoted to verified metadata."
+    },
+    "reproducibility": {
+      "profile_version": "1.0",
+      "status": "metadata_audited",
+      "code": {
+        "status": "not_identified",
+        "source": null,
+        "evidence": "not_identified"
+      },
+      "data": {
+        "status": "not_identified",
+        "source": null,
+        "evidence": "existing manifest artifact status preserved"
+      },
+      "checkpoint": {
+        "status": "not_recorded",
+        "evidence": "no explicit checkpoint availability cue"
+      },
+      "configuration": {
+        "status": "not_recorded",
+        "evidence": "note_cue_or_not_recorded"
+      },
+      "environment": {
+        "status": "not_recorded",
+        "evidence": "04_evaluation.md section cue"
+      },
+      "run_conditions": {
+        "status": "not_recorded",
+        "evidence": "04_evaluation.md trial/statistics cue"
+      },
+      "reviewed_on": "2026-12-07",
+      "source_note": "2026/arXiv/2026_arXiv_Parameter-Efficient-Multi-Task-Reinforcement-Learning-for/04_evaluation.md",
+      "basis": "manifest artifact links plus full-text evaluation/method note cues; availability is not a claim of reproducible execution unless an explicit source or experiment check exists."
+    },
+    "lineage_profile": {
+      "profile_version": "1.0",
+      "status": "no_curated_edge_recorded",
+      "outgoing_paper_ids": [],
+      "incoming_paper_ids": [],
+      "queue_adjacency_paper_ids": [],
+      "legacy_summary_candidate_paper_ids": [],
+      "legacy_summary_present": false,
+      "audited_on": "2026-12-07",
       "audit_scope": "all_registry",
       "basis": "manifest relations are curated edges; queue adjacency and legacy lineage matches are retained as non-relational candidates. Absence of an edge is not a claim that the paper has no citations."
     }
