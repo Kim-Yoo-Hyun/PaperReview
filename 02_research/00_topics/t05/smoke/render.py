@@ -11,10 +11,10 @@ offset increment (offset.py). Conditions, from BS-003 §7:
   iii  arm (rendered), proprio and actions shifted; all objects at their recorded poses
   iv   iii plus the grasped object shifted by δ·u for the whole episode
 
-Runs inside the rlinf image (LIBERO, robosuite 1.4.1, MuJoCo, h5py); see README.md. Nothing here
-trains or evaluates a policy.
+Runs inside the t05 image (Dockerfile: LIBERO, robosuite 1.4.1, MuJoCo, h5py) through run.sh; see
+README.md. Nothing here trains or evaluates a policy.
 
-  python render.py --data-root /data/libero --out /out --condition iii --delta-mm 30
+  python render.py --data-root /data/libero --out /derived/render --condition iii --delta-mm 30
 """
 
 from __future__ import annotations
@@ -240,6 +240,7 @@ def main() -> int:
     ap.add_argument("--size", type=int, default=256, help="camera height and width")
     ap.add_argument("--keep-noops", action="store_true", help="keep no-op steps (default: drop, OpenVLA rule)")
     ap.add_argument("--no-images", action="store_true", help="QA only: IK, offsets and contacts, no cameras")
+    ap.add_argument("--summary-copy", type=Path, help="also write summary.json here (run.sh result folder)")
     args = ap.parse_args()
 
     import mujoco
@@ -303,7 +304,10 @@ def main() -> int:
         summary["tasks"][task.name] = task_qa
 
     summary["finished"] = dt.datetime.now().astimezone().isoformat(timespec="seconds")
-    (run_dir / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False))
+    text = json.dumps(summary, indent=2, ensure_ascii=False)
+    (run_dir / "summary.json").write_text(text)
+    if args.summary_copy:
+        args.summary_copy.write_text(text)
     flagged = sum(d["ik_flagged_steps"] for t in summary["tasks"].values() for d in t["demos"].values())
     print(f"done: {run_dir} (IK-flagged steps: {flagged})")
     return 0

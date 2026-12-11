@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""Stage-A verdict of BS-003 §7 from eval.py outputs (numpy only).
+
+  python analyze.py --out /out --delta-mm 30 \
+      --run i:0:/smoke/results/<date>-eval-i-s0 --run i:1:… --run iii:0:… --run iii:1:…
+
+Definitions (smoke/README.md, "판정 계산"; fixed 2026-12-11 before any result was seen):
+- success rate per run over its 500 episodes; drop for seed s = rate(i, s) - rate(iii, s)
+- reference per task = mean d·u over the closed episodes of all condition-(i) runs
+  (SYSTEMATIC_GRASP_OFFSET compares against the aligned condition)
+- k̂ of a run = mean over tasks of (mean d·u of the run - reference) / δ; a task enters only if the
+  run and the reference each have at least MIN_CLOSED closed episodes in it; every excluded task is
+  reported with its closed counts and the reason
+- SYSTEMATIC_GRASP_OFFSET for a run: |mean shift| > 3 × its standard error
+- pass: every seed has drop >= 0.10 and k̂ >= 0.5; no premise: every seed has drop < 0.05 and k̂ < 0.2;
+  otherwise boundary. Prerequisite: every condition-(i) run has success >= 0.80.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import math
+import sys
+from pathlib import Path
+
+import numpy as np
+
+MIN_CLOSED = 5
+PREREQ, PASS_DROP, PASS_K, NONE_DROP, NONE_K = 0.80, 0.10, 0.5, 0.05, 0.2
+
+
+def load(run_dir: Path) -> list[dict]:
+    with open(run_dir / "episodes.csv", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def success_rate(eps: list[dict]) -> float:
+    return sum(int(e["success"]) for e in eps) / len(eps)
+
+
+def wilson(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
+    p, den = k / n, 1 + z * z / n
+    mid, half = (p + z * z / (2 * n)) / den, z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / den
+    return mid - half, mid + half
+
+
+def du_by_task(eps: list[dict]) -> dict[str, np.ndarray]:
+    out: dict[str, list[float]] = {}
+    for e in eps:
+        if int(e["closed"]):
+            out.setdefault(e["task"], []).append(float(e["d_u_mm"]))
+    return {t: np.asarray(v) for t, v in out.items()}
+
+
+def excluded_tasks(test: list[dict], ref: list[dict]) -> list[dict]:
+    """Tasks left out of k̂, with the closed counts that put them out."""
+    a, b = du_by_task(test), du_by_task(ref)
+    out = []
+    for t in sorted({e["task"] for e in test} | {e["task"] for e in ref}):
+        na, nb = len(a.get(t, ())), len(b.get(t, ()))
+        short = [side for side, n in (("run", na), ("reference", nb)) if n < MIN_CLOSED]
+        if short:
+            out.append({"task": t, "closed_run": na, "closed_reference": nb,
+                        "reason": f"closed episodes < {MIN_CLOSED} in " + " and ".join(short)})
+    return out
+
+
+def k_hat(test: list[dict], ref: list[dict], delta_mm: float) -> dict:
+    a, b = du_by_task(test), du_by_task(ref)
+    excluded = excluded_tasks(test, ref)
+    out_names = {x["task"] for x in excluded}
+    tasks = sorted(t for t in {e["task"] for e in test} | {e["task"] for e in ref} if t not in out_names)
+    if not tasks:
+        return {"k_hat": None, "shift_mm": None, "se_mm": None, "tasks": [], "n_excluded": len(excluded),
+                "excluded": excluded}
+    shift = np.array([a[t].mean() - b[t].mean() for t in tasks])
+    var = np.array([a[t].var(ddof=1) / len(a[t]) + b[t].var(ddof=1) / len(b[t]) for t in tasks])
+    mean, se = float(shift.mean()), float(math.sqrt(var.sum()) / len(tasks))
+    return {"k_hat": mean / delta_mm, "shift_mm": mean, "se_mm": se,
+            "systematic_grasp_offset": bool(abs(mean) > 3 * se),
+            "per_task_shift_mm": dict(zip(tasks, shift.round(2).tolist())), "tasks": tasks,
+            "n_excluded": len(excluded), "excluded": excluded}
+
+
+def verdict(runs: dict[tuple[str, int], list[dict]], delta_mm: float) -> dict:
+    seeds = sorted(s for c, s in runs if c == "i")
+    if seeds != sorted(s for c, s in runs if c == "iii"):
+        raise ValueError("conditions i and iii need the same seeds")
+    ref = [e for (c, _), eps in runs.items() if c == "i" for e in eps]
+    rows = {}
+    for (c, s), eps in sorted(runs.items()):
+        k = sum(int(e["success"]) for e in eps)
+        rows[f"{c}:{s}"] = {"success": k / len(eps), "n": len(eps), "wilson95": wilson(k, len(eps)),
+                            "closed": sum(int(e["closed"]) for e in eps)}
+    per_seed = {}
+    for s in seeds:
+        kh = k_hat(runs[("iii", s)], ref, delta_mm)
+        per_seed[s] = {"drop": rows[f"i:{s}"]["success"] - rows[f"iii:{s}"]["success"], **kh}
+    prereq = all(rows[f"i:{s}"]["success"] >= PREREQ for s in seeds)
+    ks = [p["k_hat"] for p in per_seed.values()]
+    drops = [p["drop"] for p in per_seed.values()]
+    if not prereq:
+        result = "prerequisite failed: fix the training setup; not used for the BS verdict"
+    elif None in ks:
+        result = "undetermined: too few closed episodes for k̂"
+    elif all(d >= PASS_DROP for d in drops) and all(k >= PASS_K for k in ks):
+        result = "pass (failure exists)"
+    elif all(d < NONE_DROP for d in drops) and all(k < NONE_K for k in ks):
+        result = "no premise"
+    else:
+        result = "boundary: add one seed per condition and apply the same rule to the 3-seed means"
+    return {"delta_mm": delta_mm, "runs": rows, "per_seed": per_seed, "prerequisite_met": prereq, "result": result}
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--out", required=True, type=Path)
+    ap.add_argument("--delta-mm", type=float, required=True)
+    ap.add_argument("--run", action="append", required=True, help="<condition>:<seed>:<eval result folder>")
+    args = ap.parse_args()
+    runs = {}
+    for spec in args.run:
+        cond, seed, path = spec.split(":", 2)
+        runs[(cond, int(seed))] = load(Path(path))
+    v = verdict(runs, args.delta_mm)
+    v["inputs"] = args.run
+    (args.out / "verdict.json").write_text(json.dumps(v, indent=2, ensure_ascii=False))
+    for name, r in v["runs"].items():
+        print(f"{name}: success {r['success']:.3f} ({r['wilson95'][0]:.3f}-{r['wilson95'][1]:.3f}), closed {r['closed']}")
+    for s, p in v["per_seed"].items():
+        print(f"seed {s}: drop {p['drop']:+.3f}, k̂ {p['k_hat']}, shift {p['shift_mm']} ± {p['se_mm']} mm, "
+              f"tasks in k̂ {len(p['tasks'])}, excluded {p['n_excluded']}")
+        for x in p["excluded"]:
+            print(f"  excluded {x['task']}: {x['reason']} (run {x['closed_run']}, reference {x['closed_reference']})")
+    print(v["result"])
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

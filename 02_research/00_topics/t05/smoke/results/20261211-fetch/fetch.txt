@@ -1,0 +1,11 @@
+ok libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket_demo.hdf5 780 MB 22 s
+ok libero_object/pick_up_the_bbq_sauce_and_place_it_in_the_basket_demo.hdf5 734 MB 20 s
+ok libero_object/pick_up_the_butter_and_place_it_in_the_basket_demo.hdf5 786 MB 22 s
+ok libero_object/pick_up_the_chocolate_pudding_and_place_it_in_the_basket_demo.hdf5 797 MB 21 s
+ok libero_object/pick_up_the_cream_cheese_and_place_it_in_the_basket_demo.hdf5 719 MB 18 s
+ok libero_object/pick_up_the_ketchup_and_place_it_in_the_basket_demo.hdf5 805 MB 23 s
+ok libero_object/pick_up_the_milk_and_place_it_in_the_basket_demo.hdf5 727 MB 20 s
+ok libero_object/pick_up_the_orange_juice_and_place_it_in_the_basket_demo.hdf5 696 MB 20 s
+ok libero_object/pick_up_the_salad_dressing_and_place_it_in_the_basket_demo.hdf5 664 MB 20 s
+ok libero_object/pick_up_the_tomato_sauce_and_place_it_in_the_basket_demo.hdf5 736 MB 20 s
+done: 10/10 files match
