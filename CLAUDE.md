@@ -20,7 +20,7 @@
 
 - **관심사:** VLA, Manipulation, Humanoid, Lightweight Real-time VLA/RL, Dexterous VLA, Safety, Robot Vision(3D·4D·Reconstruction), Navigation. 분야 간 융합(VLA+RL, VLA+IL, RL+IL, VLA+Vision)을 함께 본다.
 - **보유 자원:** 로봇은 Unitree G1, Manipulator(모델 미정), Mobile manipulator를 우선 사용한다. 계산은 RTX 5090을 기본으로 한다. 이것으로 부족한 실험은 추가 자원이 필요하다고 명시하고 계획에 반영한다.
-- **목표:** 최종 ICRA 2028, 중간 IROS 또는 CoRL.
+- **목표:** 최종 ICRA 2028(Tier 1 통합 논문). 중간 논문(CoRL 2027, IROS 2027)은 결과가 충분할 때 Tier 2·3 노드 단위로 낸다.
 
 ## 연구 3층 지도
 
