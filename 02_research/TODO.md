@@ -21,8 +21,8 @@
 - [x] 주 진단 전환(2026-12-11 사용자 결정): t03 단계 1′ 판정([5행](./00_topics/t03/analysis/judgement-20261211.md)) 뒤 주 진단을 B로 옮겼다. 노드 T4-C4a(T3-C4 하위), [BS-003](../01_paper/research/blindspots/BS-003.md)(motivation), HuRo 등록(`pr-1263`).
 - [ ] GPU 순서(2026-12-11 사용자 결정): 진행 중인 연쇄 → t04(BS-002 단계 0, 토픽 폴더는 아직 없음) → t03 LIBERO-Plus 재시험 → BS-003 §7 존재 확인. 실험 결과가 다음 단계를 정한다.
   - t03 LIBERO-Plus 재시험은 2번 세션이 맡는다. 5행은 천장에서 나온 결과라 아직 판단할 수 없다.
-  - BS-003 §7 코드(상태 설정 렌더링, 오프셋 궤적의 IK, 행동 라벨 재계산)는 GPU를 기다리는 동안 쓴다. 먼저 Docker에서 SmolVLA의 LIBERO 학습 경로와 LIBERO-Object 시연 수를 확인한다.
-  - BS-003은 motivation이라 §7을 돌릴 토픽을 만들 수 없다. BS-002에 이어 두 번째로 생긴 상황이라 어디서 돌릴지 사용자가 정한다.
+  - BS-003 §7 단계 A는 진단 토픽 [t05](./00_topics/t05/README.md)에서 돌린다(2026-12-11 규칙). δ 주입·상태 설정 렌더링 코드는 썼다(미실행). GPU를 기다리는 동안 남은 코드(LeRobot 변환, SmolVLA 미세조정, k̂ 평가)를 쓴다. 단계와 실행 전 확인 항목은 t05 카드와 [smoke README](./00_topics/t05/smoke/README.md)에 있다.
+  - t04를 만들 때는 카드에 `종류 | 진단 토픽`을 적는다(BS-002가 motivation이라 감사가 요구한다).
 - [ ] BS-001 근거 보강 묶음이 커밋된 뒤: [BS-003 §6](../01_paper/research/blindspots/BS-003.md#6-새로움-검증)의 대기 항목(02_learning gaps 신호 표 한 행, candidates.md 여섯 편)을 쓴다.
 
 ## 조건이 되면
