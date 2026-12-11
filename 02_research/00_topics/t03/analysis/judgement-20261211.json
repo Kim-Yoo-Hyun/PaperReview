@@ -1,0 +1,705 @@
+{
+  "decided": true,
+  "errors": [],
+  "baseline": {
+    "0": [
+      98,
+      100
+    ],
+    "1": [
+      87,
+      100
+    ],
+    "2": [
+      97,
+      100
+    ],
+    "3": [
+      94,
+      100
+    ],
+    "4": [
+      92,
+      100
+    ],
+    "5": [
+      88,
+      100
+    ],
+    "6": [
+      98,
+      100
+    ],
+    "7": [
+      96,
+      100
+    ],
+    "8": [
+      81,
+      100
+    ],
+    "9": [
+      92,
+      100
+    ]
+  },
+  "baseline_agg": [
+    923,
+    1000
+  ],
+  "seeds": {
+    "0": {
+      "curve": {
+        "10": [
+          453,
+          500
+        ],
+        "20": [
+          438,
+          500
+        ],
+        "30": [
+          430,
+          500
+        ],
+        "40": [
+          446,
+          500
+        ],
+        "50": [
+          426,
+          500
+        ],
+        "60": [
+          438,
+          500
+        ]
+      },
+      "p1": {
+        "agg": [
+          438,
+          500
+        ],
+        "gain": {
+          "exact": "-47/1000",
+          "value": -0.047
+        },
+        "pass": false,
+        "ng": {
+          "exact": "-47/77",
+          "value": -0.6103896103896104
+        }
+      },
+      "p2": {
+        "tasks": {
+          "0": {
+            "base": [
+              98,
+              100
+            ],
+            "final": [
+              95,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-3/2",
+              "value": -1.5
+            }
+          },
+          "1": {
+            "base": [
+              87,
+              100
+            ],
+            "final": [
+              93,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "6/13",
+              "value": 0.46153846153846156
+            }
+          },
+          "2": {
+            "base": [
+              97,
+              100
+            ],
+            "final": [
+              93,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-4/3",
+              "value": -1.3333333333333333
+            }
+          },
+          "3": {
+            "base": [
+              94,
+              100
+            ],
+            "final": [
+              81,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-13/6",
+              "value": -2.1666666666666665
+            }
+          },
+          "4": {
+            "base": [
+              92,
+              100
+            ],
+            "final": [
+              76,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-2/1",
+              "value": -2.0
+            }
+          },
+          "5": {
+            "base": [
+              88,
+              100
+            ],
+            "final": [
+              73,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-5/4",
+              "value": -1.25
+            }
+          },
+          "6": {
+            "base": [
+              98,
+              100
+            ],
+            "final": [
+              91,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-7/2",
+              "value": -3.5
+            }
+          },
+          "7": {
+            "base": [
+              96,
+              100
+            ],
+            "final": [
+              90,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-3/2",
+              "value": -1.5
+            }
+          },
+          "8": {
+            "base": [
+              81,
+              100
+            ],
+            "final": [
+              83,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "2/19",
+              "value": 0.10526315789473684
+            }
+          },
+          "9": {
+            "base": [
+              92,
+              100
+            ],
+            "final": [
+              89,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-3/8",
+              "value": -0.375
+            }
+          }
+        },
+        "pooled_agg": [
+          864,
+          1000
+        ],
+        "collapsed": []
+      }
+    },
+    "1": {
+      "curve": {
+        "10": [
+          443,
+          500
+        ],
+        "20": [
+          434,
+          500
+        ],
+        "30": [
+          454,
+          500
+        ],
+        "40": [
+          444,
+          500
+        ],
+        "50": [
+          436,
+          500
+        ],
+        "60": [
+          428,
+          500
+        ]
+      },
+      "p1": {
+        "agg": [
+          428,
+          500
+        ],
+        "gain": {
+          "exact": "-67/1000",
+          "value": -0.067
+        },
+        "pass": false,
+        "ng": {
+          "exact": "-67/77",
+          "value": -0.8701298701298701
+        }
+      },
+      "p2": {
+        "tasks": {
+          "0": {
+            "base": [
+              98,
+              100
+            ],
+            "final": [
+              97,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-1/2",
+              "value": -0.5
+            }
+          },
+          "1": {
+            "base": [
+              87,
+              100
+            ],
+            "final": [
+              93,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "6/13",
+              "value": 0.46153846153846156
+            }
+          },
+          "2": {
+            "base": [
+              97,
+              100
+            ],
+            "final": [
+              92,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-5/3",
+              "value": -1.6666666666666667
+            }
+          },
+          "3": {
+            "base": [
+              94,
+              100
+            ],
+            "final": [
+              89,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-5/6",
+              "value": -0.8333333333333334
+            }
+          },
+          "4": {
+            "base": [
+              92,
+              100
+            ],
+            "final": [
+              74,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-9/4",
+              "value": -2.25
+            }
+          },
+          "5": {
+            "base": [
+              88,
+              100
+            ],
+            "final": [
+              89,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "1/12",
+              "value": 0.08333333333333333
+            }
+          },
+          "6": {
+            "base": [
+              98,
+              100
+            ],
+            "final": [
+              90,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-4/1",
+              "value": -4.0
+            }
+          },
+          "7": {
+            "base": [
+              96,
+              100
+            ],
+            "final": [
+              80,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-4/1",
+              "value": -4.0
+            }
+          },
+          "8": {
+            "base": [
+              81,
+              100
+            ],
+            "final": [
+              78,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-3/19",
+              "value": -0.15789473684210525
+            }
+          },
+          "9": {
+            "base": [
+              92,
+              100
+            ],
+            "final": [
+              82,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-5/4",
+              "value": -1.25
+            }
+          }
+        },
+        "pooled_agg": [
+          864,
+          1000
+        ],
+        "collapsed": []
+      }
+    },
+    "2": {
+      "curve": {
+        "10": [
+          440,
+          500
+        ],
+        "20": [
+          462,
+          500
+        ],
+        "30": [
+          462,
+          500
+        ],
+        "40": [
+          446,
+          500
+        ],
+        "50": [
+          435,
+          500
+        ],
+        "60": [
+          434,
+          500
+        ]
+      },
+      "p1": {
+        "agg": [
+          434,
+          500
+        ],
+        "gain": {
+          "exact": "-11/200",
+          "value": -0.055
+        },
+        "pass": false,
+        "ng": {
+          "exact": "-5/7",
+          "value": -0.7142857142857143
+        }
+      },
+      "p2": {
+        "tasks": {
+          "0": {
+            "base": [
+              98,
+              100
+            ],
+            "final": [
+              95,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-3/2",
+              "value": -1.5
+            }
+          },
+          "1": {
+            "base": [
+              87,
+              100
+            ],
+            "final": [
+              95,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "8/13",
+              "value": 0.6153846153846154
+            }
+          },
+          "2": {
+            "base": [
+              97,
+              100
+            ],
+            "final": [
+              97,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "0/1",
+              "value": 0.0
+            }
+          },
+          "3": {
+            "base": [
+              94,
+              100
+            ],
+            "final": [
+              87,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-7/6",
+              "value": -1.1666666666666667
+            }
+          },
+          "4": {
+            "base": [
+              92,
+              100
+            ],
+            "final": [
+              63,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-29/8",
+              "value": -3.625
+            }
+          },
+          "5": {
+            "base": [
+              88,
+              100
+            ],
+            "final": [
+              85,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-1/4",
+              "value": -0.25
+            }
+          },
+          "6": {
+            "base": [
+              98,
+              100
+            ],
+            "final": [
+              96,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-1/1",
+              "value": -1.0
+            }
+          },
+          "7": {
+            "base": [
+              96,
+              100
+            ],
+            "final": [
+              96,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "0/1",
+              "value": 0.0
+            }
+          },
+          "8": {
+            "base": [
+              81,
+              100
+            ],
+            "final": [
+              62,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "-1/1",
+              "value": -1.0
+            }
+          },
+          "9": {
+            "base": [
+              92,
+              100
+            ],
+            "final": [
+              93,
+              100
+            ],
+            "collapse": false,
+            "single_eval_below_half": [],
+            "ng": {
+              "exact": "1/8",
+              "value": 0.125
+            }
+          }
+        },
+        "pooled_agg": [
+          869,
+          1000
+        ],
+        "collapsed": []
+      }
+    }
+  },
+  "P1": false,
+  "P1_seeds_pass": 0,
+  "P1_seeds_missing": 0,
+  "P2": false,
+  "P3": {
+    "collapsed_pairs": [],
+    "in_band": 0,
+    "tasks_in_band_at_baseline": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7,
+      9
+    ]
+  }
+}

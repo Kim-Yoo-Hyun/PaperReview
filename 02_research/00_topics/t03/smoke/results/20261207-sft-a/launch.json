@@ -1,0 +1,12 @@
+{
+  "commit": "0465c5f7876609452daff4ce1078b23ea21b4698",
+  "dirty_files_in_smoke": 1,
+  "image": "rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb",
+  "image_id": "sha256:37c28208b9a27bc91366b2b0e5a0b6943c600bf8db0c96c0e1c55372184bd2a1",
+  "mode": "eval",
+  "name": "sft-a",
+  "overrides": [],
+  "seed": "config default (see config_resolved.yaml)",
+  "resolved_config": "config_resolved.yaml (written by inside.sh)",
+  "container": "t03-sft-a"
+}

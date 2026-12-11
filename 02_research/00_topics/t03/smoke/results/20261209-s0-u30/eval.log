@@ -1,0 +1,943 @@
+[t03 pyshim] Trajectory.to_batch: no copy for a single trajectory
+/data/RLinf/evaluations/eval_embodied_agent.py:32: Hydra14MigrationWarning: 
+version_base="1.1" selects Hydra 1.1 compatibility behavior.
+Hydra 1.4 will remove this compatibility behavior.
+Before upgrading to Hydra 1.4, set version_base="1.3" and test your application.
+See https://hydra.cc/docs/upgrades/1.3_to_1.4/prepare_for_1_4/ for preparation instructions.
+  @hydra.main(
+/opt/venv/evo1/lib/python3.11/site-packages/hydra/_internal/defaults_list.py:251: UserWarning: In 'libero_spatial_evo1_eval': Defaults list is missing `_self_`. See https://hydra.cc/docs/1.2/upgrades/1.0_to_1.1/default_composition_order for more information
+  warnings.warn(msg, UserWarning)
+/opt/venv/evo1/lib/python3.11/site-packages/hydra/_internal/hydra.py:119: UserWarning: Future Hydra versions will no longer change working directory at job runtime by default.
+See https://hydra.cc/docs/1.2/upgrades/1.1_to_1.2/changes_to_job_working_dir/ for more information.
+  ret = run_job(
+[2026-12-08 19:19:30,095 W 82 82] network_util.cc:330: Failed to determine local IP via external connectivity to: 8.8.8.8:53, [2001:4860:4860::8888]:53, falling back to hostname resolution
+[2026-12-08 19:19:30,095 W 82 82] network_util.cc:353: Hostname resolution failed: resolve: Host not found (non-authoritative), try again later [asio.netdb:2 at external/boost/boost/asio/detail/resolver_service.hpp:84 in function 'resolve']
+[2026-12-08 19:19:30,095 W 82 82] network_util.cc:357: Unable to detect local IP address. Defaulting to 127.0.0.1
+2026-12-08 19:19:32,465	INFO worker.py:2015 -- Started a local Ray instance. View the dashboard at [1m[32mhttp://127.0.0.1:8265 [39m[22m
+[INFO 19:19:33 RLinf] RLinf is running on a cluster with 1 node and 1 accelerator. The nodes' details are: 
+node_labels: []
+node_rank: 0
+ray_id: 4bc2ce1003641cd9a17d94953d064f314a1ea43e97b9a5f668a6d012
+node_ip: 127.0.0.1
+num_cpus: 24
+python_interpreter_path: /opt/venv/evo1/bin/python
+hardware_resources:
+- type: Accelerator
+  infos:
+  - type: Accelerator
+    model: NV_GPU:RTX 5090
+profiler_backends: []
+
+Node groups' details are: 
+label: cluster
+nodes: '0'
+hardware_type: Accelerator
+ignore_hardware: false
+env_configs: null
+
+label: node
+nodes: '0'
+hardware_type: null
+ignore_hardware: true
+env_configs: null
+
+[INFO 19:19:33 FlexiblePlacementStrategy] 
+[INFO 19:19:33 FlexiblePlacementStrategy] Using flexible placement with hardware ranks: [[0]], node groups: ['cluster'].
+[INFO 19:19:33 FlexiblePlacementStrategy] 
+[INFO 19:19:33 FlexiblePlacementStrategy] Using flexible placement with hardware ranks: [[0]], node groups: ['cluster'].
+[INFO 19:19:33 FlexiblePlacementStrategy] Generated 1 placements: [Placement(rank=0, cluster_node_rank=0, placement_node_rank=0, local_accelerator_rank=0, accelerator_type='NV_GPU', local_rank=0, local_world_size=1, visible_accelerators=['0'], isolate_accelerator=True, local_hardware_ranks=[0], node_group_label='cluster')].
+[INFO 19:19:33 FlexiblePlacementStrategy] Generated 1 placements: [Placement(rank=0, cluster_node_rank=0, placement_node_rank=0, local_accelerator_rank=0, accelerator_type='NV_GPU', local_rank=0, local_world_size=1, visible_accelerators=['0'], isolate_accelerator=True, local_hardware_ranks=[0], node_group_label='cluster')].
+[INFO 19:19:33 NodePlacementStrategy] 
+[INFO 19:19:33 NodePlacementStrategy] Using node placement with node ranks: [0], node groups: ['node'].
+[INFO 19:19:33 NodePlacementStrategy] Generated 1 placements: [Placement(rank=0, cluster_node_rank=0, placement_node_rank=0, local_accelerator_rank='0', accelerator_type='NV_GPU', local_rank=0, local_world_size=1, visible_accelerators=['0'], isolate_accelerator=True, local_hardware_ranks=[], node_group_label='cluster')].
+[INFO 19:19:33 NodePlacementStrategy] 
+[INFO 19:19:33 NodePlacementStrategy] Using node placement with node ranks: [0], node groups: ['node'].
+[INFO 19:19:33 NodePlacementStrategy] Generated 1 placements: [Placement(rank=0, cluster_node_rank=0, placement_node_rank=0, local_accelerator_rank='0', accelerator_type='NV_GPU', local_rank=0, local_world_size=1, visible_accelerators=['0'], isolate_accelerator=True, local_hardware_ranks=[], node_group_label='cluster')].
+[36m(pid=2129)[0m [t03 pyshim] Trajectory.to_batch: no copy for a single trajectory
+[36m(pid=2127)[0m [t03 pyshim] Trajectory.to_batch: no copy for a single trajectory
+[36m(EnvWorker pid=2129)[0m [INFO 19:19:36 FlexiblePlacementStrategy] 
+[36m(EnvWorker pid=2129)[0m [INFO 19:19:36 FlexiblePlacementStrategy] Using flexible placement with hardware ranks: [[0]], node groups: ['cluster'].
+[36m(MultiStepRolloutWorker pid=2127)[0m [INFO 19:19:35 FlexiblePlacementStrategy] 
+[36m(MultiStepRolloutWorker pid=2127)[0m [INFO 19:19:35 FlexiblePlacementStrategy] Using flexible placement with hardware ranks: [[0]], node groups: ['cluster'].
+[36m(RolloutGroup(rank=0) pid=2127)[0m [t03 pyshim] evo1 replay: images stored as uint8 without zero padding slots (exact round-trip checked); frozen VLM under no_grad
+[36m(EnvGroup(rank=0) pid=2129)[0m [W1208 19:19:36.321312926 socket.cpp:207] [c10d] The hostname of the client socket cannot be retrieved. err=-3
+[36m(EnvGroup(rank=0) pid=2129)[0m [W1208 19:19:36.321863239 ProcessGroupGloo.cpp:524] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/__init__.py:22: DeprecationWarning: invalid escape sequence '\ '
+[36m(EnvGroup(rank=0) pid=2129)[0m   __logo__ = """
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m WARNING:robosuite_logs:No private macro file found!
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m WARNING:robosuite_logs:It is recommended to use a private macro file
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m WARNING:robosuite_logs:To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py
+[36m(EnvGroup(rank=0) pid=2129)[0m INFO:OpenGL.acceleratesupport:No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[36m(RolloutGroup(rank=0) pid=2127)[0m WARNING:model.internvl3.internvl3_embedder:flash_attn is not installed. Falling back to standard attention.
+[36m(RolloutGroup(rank=0) pid=2127)[0m `torch_dtype` is deprecated! Use `dtype` instead!
+[36m(RolloutGroup(rank=0) pid=2127)[0m INFO:transformers_modules.InternVL3_hyphen_1B.configuration_internvl_chat:vision_select_layer: -1
+[36m(RolloutGroup(rank=0) pid=2127)[0m INFO:transformers_modules.InternVL3_hyphen_1B.configuration_internvl_chat:ps_version: v2
+[36m(RolloutGroup(rank=0) pid=2127)[0m INFO:transformers_modules.InternVL3_hyphen_1B.configuration_internvl_chat:min_dynamic_patch: 1
+[36m(RolloutGroup(rank=0) pid=2127)[0m INFO:transformers_modules.InternVL3_hyphen_1B.configuration_internvl_chat:max_dynamic_patch: 12
+[36m(RolloutGroup(rank=0) pid=2127)[0m INFO:transformers_modules.InternVL3_hyphen_1B.configuration_internvl_chat:vision_config is None. Initializing the InternVisionConfig with default values.
+[36m(RolloutGroup(rank=0) pid=2127)[0m INFO:transformers_modules.InternVL3_hyphen_1B.configuration_internvl_chat:llm_config is None. Initializing the LlamaConfig config with default values (`LlamaConfig`).
+[36m(RolloutGroup(rank=0) pid=2127)[0m INFO:transformers_modules.InternVL3_hyphen_1B.configuration_internvl_chat:vision_select_layer: -1
+[36m(RolloutGroup(rank=0) pid=2127)[0m INFO:transformers_modules.InternVL3_hyphen_1B.configuration_internvl_chat:ps_version: v1
+[36m(RolloutGroup(rank=0) pid=2127)[0m INFO:transformers_modules.InternVL3_hyphen_1B.configuration_internvl_chat:min_dynamic_patch: 1
+[36m(RolloutGroup(rank=0) pid=2127)[0m INFO:transformers_modules.InternVL3_hyphen_1B.configuration_internvl_chat:max_dynamic_patch: 6
+[36m(RolloutGroup(rank=0) pid=2127)[0m [t03 pyshim] qwen2 eager attention: masked query outputs set to zero
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m 
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m 
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m 
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[36m(EnvGroup(rank=0) pid=2129)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[36m(EnvGroup(rank=0) pid=2129)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[36m(EnvGroup(rank=0) pid=2129)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(EnvGroup(rank=0) pid=2129)[0m /opt/venv/evo1/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+[36m(EnvGroup(rank=0) pid=2129)[0m   ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] No private macro file found! (macros.py:53)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[36m(EnvGroup(rank=0) pid=2129)[0m [robosuite WARNING] To setup, run: python /opt/venv/evo1/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[36m(RolloutGroup(rank=0) pid=2127)[0m INFO:transformers_modules.InternVL3_hyphen_1B.modeling_internvl_chat:num_image_token: 256
+[36m(RolloutGroup(rank=0) pid=2127)[0m INFO:transformers_modules.InternVL3_hyphen_1B.modeling_internvl_chat:ps_version: v2
+[36m(RolloutGroup(rank=0) pid=2127)[0m INFO:model.action_head.flow_matching:FlowmatchingActionHead num_inference_timesteps=32
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:   0%|          | 0/25 [00:00<?, ?it/s]
+[36m(Rollout(rank=0) pid=2133)[0m [W1208 19:19:52.552218180 socket.cpp:207] [c10d] The hostname of the client socket cannot be retrieved. err=-3
+[36m(RolloutGroup(rank=0) pid=2127)[0m [W1208 19:19:52.644226877 socket.cpp:207] [c10d] The hostname of the client socket cannot be retrieved. err=-3
+[36m(RolloutGroup(rank=0) pid=2127)[0m [W1208 19:19:52.644931574 ProcessGroupGloo.cpp:524] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[36m(Rollout(rank=0) pid=2133)[0m [W1208 19:19:52.562461163 ProcessGroupGloo.cpp:524] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[36m(Env(rank=0) pid=2131)[0m [W1208 19:19:53.994536560 socket.cpp:207] [c10d] The hostname of the client socket cannot be retrieved. err=-3
+[36m(Env(rank=0) pid=2131)[0m [W1208 19:19:53.015395895 ProcessGroupGloo.cpp:524] Warning: Unable to resolve hostname to a (local) address. Using the loopback address as fallback. Manually set the network interface to bind to with GLOO_SOCKET_IFNAME. (function operator())
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:   4%|▍         | 1/25 [00:59<23:47, 59.47s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:   8%|▊         | 2/25 [01:53<21:40, 56.56s/it]
+{
+  "env": {
+    "eval": {
+      "env_type": "libero",
+      "task_suite_name": "libero_spatial",
+      "total_num_envs": 20,
+      "auto_reset": true,
+      "ignore_terminations": true,
+      "max_steps_per_rollout_epoch": 350,
+      "max_episode_steps": 350,
+      "use_rel_reward": true,
+      "use_step_penalty": false,
+      "reward_coef": 1.0,
+      "reset_gripper_open": true,
+      "is_eval": true,
+      "seed": 0,
+      "group_size": 1,
+      "use_fixed_reset_state_ids": true,
+      "use_ordered_reset_state_ids": false,
+      "specific_reset_id": null,
+      "video_cfg": {
+        "save_video": false,
+        "info_on_video": true,
+        "video_base_dir": "/data/runs/s0-u30/video/eval"
+      },
+      "init_params": {
+        "camera_heights": 448,
+        "camera_widths": 448
+      },
+      "rollout_epoch": 25
+    },
+    "group_name": "EnvGroup",
+    "enable_offload": false
+  },
+  "rollout": {
+    "model": {
+      "model_type": "evo1",
+      "model_path": "/data/models/Evo1_LIBERO",
+      "precision": "bf16",
+      "action_dim": 7,
+      "num_action_chunks": 14,
+      "is_lora": false,
+      "lora_rank": 32,
+      "add_value_head": false,
+      "policy_setup": "libero",
+      "evo1": {
+        "repo_path": "/path/to/Evo-1",
+        "horizon": 50,
+        "per_action_dim": 24,
+        "state_dim": 24,
+        "num_inference_timesteps": 32,
+        "image_size": 448,
+        "num_view_slots": 3,
+        "arm_key": "libero_robot",
+        "dataset_key": "libero_robot",
+        "binarize_gripper": true,
+        "rl_trainable_scope": "action_head",
+        "vlm_name": "/data/models/InternVL3-1B"
+      },
+      "rl_head_config": {
+        "joint_logprob": false,
+        "noise_level": 0.5,
+        "ignore_last": true,
+        "add_value_head": false,
+        "denoising_steps": 8
+      }
+    },
+    "sampling_params": {
+      "do_sample": false,
+      "temperature_train": 0.0,
+      "temperature_eval": 0.0,
+      "top_k": 0,
+      "top_p": 1.0,
+      "repetition_penalty": 1.0,
+      "add_BOS": false,
+      "max_new_tokens": 256
+    },
+    "group_name": "RolloutGroup",
+    "generation_backend": "huggingface",
+    "recompute_logprobs": false,
+    "enable_offload": false,
+    "pipeline_stage_num": 1
+  },
+  "cluster": {
+    "num_nodes": 1,
+    "component_placement": {
+      "env,rollout": "all"
+    },
+    "tracer": {
+      "enable": false
+    }
+  },
+  "runner": {
+    "task_type": "embodied_eval",
+    "weight_sync_interval": 1,
+    "logger": {
+      "log_path": "/data/runs/s0-u30",
+      "project_name": "rlinf",
+      "experiment_name": "evo1_libero_spatial_eval",
+      "logger_backends": [
+        "tensorboard"
+      ]
+    },
+    "max_epochs": 1,
+    "max_steps": -1,
+    "only_eval": true,
+    "val_check_interval": -1,
+    "save_interval": -1,
+    "resume_dir": null,
+    "ckpt_path": "/data/runs/s0r2/libero_spatial_grpo_evo1/checkpoints/global_step_30/actor/model_state_dict/full_weights.pt",
+    "per_worker_log": false,
+    "per_worker_log_path": null,
+    "overlap_env_bootstrap": false
+  }
+}
+[36m(EnvGroup(rank=0) pid=2129)[0m [Warning] You are changing the default path for Libero config. This will affect all the paths in the config file.
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:19:36 EnvGroup-Rank-0][libero_env.py:193] Evaluation Mode: Standard LIBERO
+[36m(EnvGroup(rank=0) pid=2129)[0m [info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[36m(RolloutGroup(rank=0) pid=2127)[0m [INFO 19:19:36 RolloutGroup-Rank-0][__init__.py:147] Loading Evo-1 from /data/models/Evo1_LIBERO (horizon=50, per_action_dim=24, state_dim=24, steps=32)
+[36m(RolloutGroup(rank=0) pid=2127)[0m FlashAttention2 is not installed.
+[36m(RolloutGroup(rank=0) pid=2127)[0m Freezing VLM (InternVL3) parameters...
+[36m(RolloutGroup(rank=0) pid=2127)[0m Finetuning Action Head...
+[36m(RolloutGroup(rank=0) pid=2127)[0m [INFO 19:19:41 RolloutGroup-Rank-0][__init__.py:171] Evo-1 RL trainable scope='action_head': 122.0M / 775.2M params trainable (15.7%)
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=0, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=0, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=0, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=0, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=0, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=0, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=0, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=0, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=0, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=0, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=1, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=1, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=1, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=1, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=1, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=1, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=1, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=1, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=1, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:20:43 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=1, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=2, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=2, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=2, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=2, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=2, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=2, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=2, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=2, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=2, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=2, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=3, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=3, success=True[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  12%|█▏        | 3/25 [02:48<20:22, 55.58s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  16%|█▌        | 4/25 [03:42<19:15, 55.03s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  20%|██        | 5/25 [04:36<18:13, 54.68s/it]
+
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=3, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=3, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=3, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=3, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=3, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=3, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=3, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:21:37 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=3, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=4, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=4, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=4, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=4, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=4, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=4, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=4, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=4, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=4, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=4, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=5, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=5, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=5, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=5, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=5, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=5, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=5, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=5, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=5, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:22:32 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=5, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=6, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=6, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=6, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=6, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=6, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=6, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=6, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=6, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=6, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=6, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=7, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=7, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=7, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=7, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=7, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=7, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=7, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=7, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=7, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:23:26 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=7, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=8, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=8, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=8, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=8, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=8, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=8, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=8, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=8, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=8, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=8, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=9, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=9, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=9, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=9, success=True[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  24%|██▍       | 6/25 [05:30<17:15, 54.49s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  28%|██▊       | 7/25 [06:25<16:19, 54.43s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  32%|███▏      | 8/25 [07:19<15:24, 54.36s/it]
+
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=9, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=9, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=9, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=9, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=9, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:24:20 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=9, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=10, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=10, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=10, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=10, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=10, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=10, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=10, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=10, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=10, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=10, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=11, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=11, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=11, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=11, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=11, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=11, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=11, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=11, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=11, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:25:14 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=11, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=12, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=12, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=12, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=12, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=12, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=12, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=12, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=12, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=12, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=12, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=13, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=13, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=13, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=13, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=13, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=13, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=13, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=13, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=13, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:26:09 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=13, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=14, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=14, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=14, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=14, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=14, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=14, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=14, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=14, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=14, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=14, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=15, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=15, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=15, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=15, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=15, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=15, success=False[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  36%|███▌      | 9/25 [08:13<14:30, 54.42s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  40%|████      | 10/25 [09:08<13:36, 54.46s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  44%|████▍     | 11/25 [10:02<12:42, 54.49s/it]
+
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=15, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=15, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=15, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:03 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=15, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=16, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=16, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=16, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=16, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=16, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=16, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=16, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=16, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=16, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=16, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=17, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=17, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=17, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=17, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=17, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=17, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=17, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=17, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=17, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:27:57 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=17, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=18, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=18, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=18, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=18, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=18, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=18, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=18, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=18, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=18, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=18, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=19, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=19, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=19, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=19, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=19, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=19, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=19, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=19, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=19, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:28:52 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=19, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=20, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=20, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=20, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=20, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=20, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=20, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=20, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=20, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=20, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=20, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=21, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=21, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=21, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=21, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=21, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=21, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=21, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=21, success=True[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  48%|████▊     | 12/25 [10:57<11:48, 54.52s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  52%|█████▏    | 13/25 [11:52<10:55, 54.62s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  56%|█████▌    | 14/25 [12:47<10:01, 54.70s/it]
+
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=21, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:29:46 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=21, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=22, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=22, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=22, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=22, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=22, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=22, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=22, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=22, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=22, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=22, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=23, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=23, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=23, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=23, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=23, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=23, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=23, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=23, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=23, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:30:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=23, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=24, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=24, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=24, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=24, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=24, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=24, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=24, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=24, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=24, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=24, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=25, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=25, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=25, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=25, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=25, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=25, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=25, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=25, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=25, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:31:36 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=25, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=26, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=26, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=26, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=26, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=26, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=26, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=26, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=26, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=26, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=26, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=27, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=27, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=27, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=27, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=27, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=27, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=27, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=27, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=27, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:32:31 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=27, success=True[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  60%|██████    | 15/25 [13:41<09:05, 54.51s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  64%|██████▍   | 16/25 [14:35<08:08, 54.31s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  68%|██████▊   | 17/25 [15:28<07:12, 54.06s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  72%|███████▏  | 18/25 [16:22<06:17, 54.00s/it]
+
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=28, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=28, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=28, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=28, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=28, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=28, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=28, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=28, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=28, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=28, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=29, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=29, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=29, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=29, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=29, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=29, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=29, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=29, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=29, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:33:25 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=29, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=30, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=30, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=30, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=30, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=30, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=30, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=30, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=30, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=30, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=30, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=31, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=31, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=31, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=31, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=31, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=31, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=31, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=31, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=31, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:34:19 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=31, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=32, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=32, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=32, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=32, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=32, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=32, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=32, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=32, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=32, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=32, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=33, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=33, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=33, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=33, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=33, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=33, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=33, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=33, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=33, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:35:12 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=33, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=34, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=34, success=True[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  76%|███████▌  | 19/25 [17:16<05:23, 53.93s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  80%|████████  | 20/25 [18:10<04:29, 53.87s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  84%|████████▍ | 21/25 [19:03<03:35, 53.87s/it]
+
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=34, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=34, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=34, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=34, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=34, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=34, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=34, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=34, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=35, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=35, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=35, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=35, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=35, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=35, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=35, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=35, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=35, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:36:06 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=35, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=36, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=36, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=36, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=36, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=36, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=36, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=36, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=36, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=36, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=36, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=37, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=37, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=37, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=37, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=37, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=37, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=37, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=37, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=37, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:00 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=37, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=38, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=38, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=38, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=38, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=38, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=38, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=38, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=38, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=38, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=38, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=39, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=39, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=39, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=39, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=39, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=39, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=39, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=39, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=39, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:37:53 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=39, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=40, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=40, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=40, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=40, success=True[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  88%|████████▊ | 22/25 [19:57<02:41, 53.80s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  92%|█████████▏| 23/25 [20:51<01:47, 53.84s/it]
+[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs:  96%|█████████▌| 24/25 [21:45<00:53, 53.77s/it]
+
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=40, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=40, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=40, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=40, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=40, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=40, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=41, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=41, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=41, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=41, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=41, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=41, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=41, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=41, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=41, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:38:47 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=41, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=42, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=42, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=42, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=42, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=42, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=42, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=42, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=42, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=42, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=42, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=43, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=43, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=43, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=43, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=43, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=43, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=43, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=43, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=43, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:39:41 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=43, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=44, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=44, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=44, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=44, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=44, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=44, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=44, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=44, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=44, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=44, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=45, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=45, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=45, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=45, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=45, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=45, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=45, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=45, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=45, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:40:35 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=45, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=46, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=46, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=46, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=46, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=46, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=46, success=True[36m(RolloutGroup(rank=0) pid=2127)[0m Evaluating Rollout Epochs: 100%|██████████| 25/25 [22:38<00:00, 53.79s/it]Evaluating Rollout Epochs: 100%|██████████| 25/25 [22:38<00:00, 54.36s/it]
+[INFO 19:42:22 RLinf] {'eval/reward': array(0.00832381, dtype=float32), 'eval/episode_len': array(350., dtype=float32), 'eval/success_once': array(0.86, dtype=float32), 'eval/success_at_end': array(0.822, dtype=float32), 'eval/return': array(0.86, dtype=float32), 'eval/num_trajectories': 500}
+
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=46, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=46, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=46, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=46, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=47, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=47, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=47, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=47, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=47, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=47, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=47, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=47, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=47, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:41:28 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=47, success=True
+
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+├──────────────────────────────────────────────────── Metric Table ────────────────────────────────────────────────────┤
+│ Global Step:    1/1 │ Progress: ████████████████████████████████████████ │ 100.0%                                    │
+│ Elapsed: 22:39 │ ETA: 00:00 │ Step Time: 1359.791s                                                                   │
+├───────────────────────────────────────────────────── Evaluation ─────────────────────────────────────────────────────┤
+│                                                                                                                      │
+│episode_len=350.0                      │num_trajectories=500                   │return=0.86                           │
+│reward=0.008323806                     │success_at_end=0.822                   │success_once=0.86                     │
+│                                                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=48, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=48, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=48, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=48, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=48, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=48, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=48, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=48, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=48, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=48, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=0, trial_id=49, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=1, trial_id=49, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=2, trial_id=49, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=3, trial_id=49, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=4, trial_id=49, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=5, trial_id=49, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=6, trial_id=49, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=7, trial_id=49, success=False
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=8, trial_id=49, success=True
+[36m(EnvGroup(rank=0) pid=2129)[0m [INFO 19:42:22 EnvGroup-Rank-0][utils.py:264] [libero eval] task_id=9, trial_id=49, success=True

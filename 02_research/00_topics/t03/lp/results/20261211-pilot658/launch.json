@@ -1,0 +1,27 @@
+{
+  "commit": "471c2bd94d68ebd42287001ebde7b6b4c9c38387",
+  "dirty_files_in_lp_and_pyshim": 1,
+  "image": "t03-lp:0.1.5",
+  "image_id": "sha256:3b04df5ec77a10aa7ddcfd6d2b205328007b2bac23d0944f80bae8b95dcae162",
+  "base_image": "rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb",
+  "mode": "eval",
+  "name": "pilot658",
+  "max_steps": 658,
+  "overrides": [
+    "env.eval.rollout_epoch=1"
+  ],
+  "seed": "config default env.eval.seed (see config_resolved.yaml)",
+  "resolved_config": "config_resolved.yaml (written by inside.sh)",
+  "container": "t03-lp-pilot658",
+  "scripts_commit_added_20261211": {
+    "commit": "7d22e63b156b7fe8d04f5893c469b9e3d99cdd55",
+    "note": "Pilot (1 rollout epoch). lp/ was untracked at launch. inside.sh, parse.py, spatial_categories.csv, patch_fog.py and Dockerfile are those of commit 7d22e63b (unchanged since this run). run.sh differed only in the env RSS sampler (an earlier filter that recorded no env RSS); that copy was not kept, so run.sh is not hash-verified for this run.",
+    "sha256": {
+      "inside.sh": "ba3d5b7aad7b946e05039797179f41bb6d61e609132b458db44d35fd5083b01a",
+      "parse.py": "17d00d5f5fad5a774398117051f5de99c4bac15f7de3e56f59ae3393afc65759",
+      "spatial_categories.csv": "c741b5d7a7b41eaf4061b2175db303a03de7bcd369383391f97f2d2619fcd877",
+      "patch_fog.py": "641537cd8fba27adda9cc84f1c2e7da9dee19db8a45965edf08dbafe66321136",
+      "Dockerfile": "afbf3f105a9f2bf02950dc26ea5fd670c2cafa88167d2246d418f9f98457ca89"
+    }
+  }
+}
