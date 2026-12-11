@@ -48,12 +48,12 @@ EOF
 echo "started $C -> $OUT"
 
 # Host RAM and env-worker RSS every 2 s while the container runs (env workers are the
-# child processes of the Ray env actor, whose command line contains "EnvGroup").
+# child processes of the Ray env actor, whose command line contains "ray::EnvWorker").
 (
   echo "time,host_used_gib,env_procs,env_rss_max_mib,env_rss_sum_gib" > "$OUT/mem.csv"
   while [ "$("${D[@]}" inspect --format '{{.State.Running}}' "$C" 2> /dev/null)" = true ]; do
     used=$(awk '/MemTotal/{t=$2} /MemAvailable/{a=$2} END{printf "%.2f", (t-a)/1048576}' /proc/meminfo)
-    env=$("${D[@]}" top "$C" -eo pid,ppid,rss,args 2> /dev/null | awk 'NR>1{pp[$1]=$2; r[$1]=$3; if($0~/EnvGroup/)a[$1]=1}
+    env=$("${D[@]}" top "$C" -eo pid,ppid,rss,args 2> /dev/null | awk 'NR>1{pp[$1]=$2; r[$1]=$3; if($0~/ray::EnvWorker/)a[$1]=1}
       END{for(p in pp) if(pp[p] in a){n++; s+=r[p]; if(r[p]>m)m=r[p]}; printf "%d,%.0f,%.2f", n, m/1024, s/1048576}')
     echo "$(date +%FT%T),$used,$env" >> "$OUT/mem.csv"
     sleep 2
