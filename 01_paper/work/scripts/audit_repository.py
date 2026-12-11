@@ -484,6 +484,7 @@ TOPIC_STATES = {"exploring", "smoke", "go", "park", "kill"}
 STUDY_STATES = {"P0", "P1", "P2", "P3", "P4", "kill", "done", "예약"}
 VERDICT_RE = re.compile(r"\*\*판정 \((\d{4}-\d{2}-\d{2})\): (\w+)\*\*")
 RESTART_TERMS = ("다시 볼 조건", "다시 시작할 조건")
+DIAGNOSTIC_TOPIC = "진단 토픽"  # topic `종류`: existence check only, may start from a motivation BS
 
 
 def record_fields(text: str) -> dict[str, str]:
@@ -520,8 +521,10 @@ def audit_research_chain(errors: list[str]) -> dict[str, int]:
     """Check the blind spot -> topic -> study chain and the 02_research index.
 
     Each record links the next layer and back: BS `토픽`, topic `연결 BS`/`승격된 rN`,
-    study `원본 토픽`/`연결 BS`. Topics start only from diagnosed blind spots and
-    studies only from `go` topics. The index lists ID, status and link and must
+    study `원본 토픽`/`연결 BS`. Topics start only from diagnosed blind spots, except a
+    topic whose `종류` is 진단 토픽 (existence check without a solution), which may also
+    start from a motivation blind spot and is never promoted to a study. Studies start
+    only from `go` topics. The index lists ID, status and link and must
     match each folder README, which is the source of truth for status and reasons.
     """
     boundary = workspace_root()
@@ -571,16 +574,23 @@ def audit_research_chain(errors: list[str]) -> dict[str, int]:
         for field in ("연결 BS", "승격된 rN"):
             if field not in record:
                 errors.append(f"research chain: {label} missing `{field}`")
+        diagnostic = record.get("종류", "").strip() == DIAGNOSTIC_TOPIC
+        if "종류" in record and not diagnostic:
+            errors.append(f"research chain: {label} `종류` must be `{DIAGNOSTIC_TOPIC}` when present")
         topic_bs[key] = bs_ids = linked(path, "연결 BS", "bs")
         if not bs_ids and "규칙 이전" not in record.get("연결 BS", ""):
             errors.append(f"research chain: {label} `연결 BS` must link a blind spot (or say 규칙 이전)")
         for bs in bs_ids:
-            if first_word(record_fields(texts[blindspots[bs]]).get("status")) != "diagnosed":
-                errors.append(f"research chain: {label} starts from {bs}, which is not `status: diagnosed`")
+            bs_status = first_word(record_fields(texts[blindspots[bs]]).get("status"))
+            if bs_status != "diagnosed" and not (diagnostic and bs_status == "motivation"):
+                errors.append(f"research chain: {label} starts from {bs}, which is not `status: diagnosed`"
+                              f" (a motivation BS needs `종류 | {DIAGNOSTIC_TOPIC}`)")
             if key not in bs_topics[bs]:
                 errors.append(f"research chain: {bs} `토픽` does not link back to {key}")
         topic_studies[key] = study_ids = linked(path, "승격된 rN", "study")
-        if (state == "go") != bool(study_ids):
+        if diagnostic and (state == "go" or study_ids):
+            errors.append(f"research chain: {label} is a {DIAGNOSTIC_TOPIC} and cannot be `go` or promoted to a study")
+        elif (state == "go") != bool(study_ids):
             errors.append(f"research chain: {label} `승격된 rN` must be set exactly when `상태` is go")
         for study in study_ids:
             if key not in study_topics[study]:
@@ -610,6 +620,8 @@ def audit_research_chain(errors: list[str]) -> dict[str, int]:
         if len(origin) != 1:
             errors.append(f"research chain: {label} `원본 토픽` must link exactly one topic")
         for topic in origin:
+            if fields[topics[topic]].get("종류", "").strip() == DIAGNOSTIC_TOPIC:
+                errors.append(f"research chain: {label} `원본 토픽` {topic} is a {DIAGNOSTIC_TOPIC}")
             if key not in topic_studies.get(topic, []):
                 errors.append(f"research chain: {topic} `승격된 rN` does not link back to {key}")
             if set(study_bs[key]) != set(topic_bs.get(topic, [])):

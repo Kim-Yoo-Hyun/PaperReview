@@ -36,7 +36,7 @@
 
 층 사이의 연결과 되먹임:
 
-- 블라인드 스팟 → 토픽 → rN은 양쪽 README에서 서로 링크한다: BS의 `토픽`, 토픽 카드의 `연결 BS`·`승격된 rN`, rN의 `원본 토픽`·`연결 BS`. 토픽은 diagnosed BS에서만, rN은 `go` 토픽에서만 만든다. `01_paper/work/scripts/audit_repository.py`가 링크의 존재와 되돌림, 이 상태 조건, [목록](./02_research/README.md)과 각 README의 상태 일치를 확인한다.
+- 블라인드 스팟 → 토픽 → rN은 양쪽 README에서 서로 링크한다: BS의 `토픽`, 토픽 카드의 `연결 BS`·`승격된 rN`, rN의 `원본 토픽`·`연결 BS`. 토픽은 diagnosed BS에서만(motivation BS의 존재 확인만은 [진단 토픽](./02_research/CLAUDE.md#l2-토픽)), rN은 `go` 토픽에서만 만든다. `01_paper/work/scripts/audit_repository.py`가 링크의 존재와 되돌림, 이 상태 조건, [목록](./02_research/README.md)과 각 README의 상태 일치를 확인한다.
 - L2·L3에서 새 실패를 발견하면 L1의 `01_paper/research/blindspots/LOG.md`에 블라인드 스팟 후보로 올린다.
 - park·kill한 토픽과 kill한 연구는 지우지 않고 이유와 다시 시작할 조건을 남긴다.
 - L3 결과로 L1의 진단이 바뀌면 해당 `BS-XXX.md`에 날짜와 근거를 덧붙인다.

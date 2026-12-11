@@ -474,6 +474,44 @@ class DocumentMaintenanceTest(unittest.TestCase):
             self.assertTrue(any("BS-001 `토픽` does not link back to t03" in value for value in errors))
             self.assertTrue(any("index status of 02_r2 is P1" in value for value in errors))
 
+    def test_diagnostic_topic_may_start_from_a_motivation_blind_spot_but_is_never_promoted(self):
+        with tempfile.TemporaryDirectory() as directory:
+            workspace = Path(directory)
+            archive = workspace / "01_paper"
+            research = workspace / "02_research"
+            bs = archive / "research" / "blindspots" / "BS-003.md"
+            topic = research / "00_topics" / "t05" / "README.md"
+            for path in (bs, topic):
+                path.parent.mkdir(parents=True)
+            (workspace / "CLAUDE.md").write_text("# Rules\n")
+            bs.write_text("# BS-003: cause\n\n- status: motivation\n"
+                          "- 토픽: [t05](../../../02_research/00_topics/t05/README.md)\n")
+            card = ("# t05 — check\n\n| 항목 | 내용 |\n|---|---|\n| 상태 | exploring |\n| 종류 | 진단 토픽 |\n"
+                    "| 연결 BS | [BS-003](../../../01_paper/research/blindspots/BS-003.md) |\n| 승격된 rN | 없음 |\n")
+            topic.write_text(card)
+            (research / "README.md").write_text("# Index\n\n| ID | 상태 | 링크 |\n|---|---|---|\n"
+                                                "| t05 | exploring | [check](./00_topics/t05/README.md) |\n")
+            errors = []
+            with patch.object(audit, "ROOT", archive):
+                audit.audit_research_chain(errors)
+            self.assertEqual(errors, [])
+
+            cases = {
+                "| 종류 | 진단 토픽 |\n": ("| 종류 | 일반 |\n", ["`종류` must be", "not `status: diagnosed`"]),
+                "| 상태 | exploring |\n": ("| 상태 | go |\n", ["cannot be `go`", "last `**판정"]),
+            }
+            for old, (new, expected) in cases.items():
+                topic.write_text(card.replace(old, new))
+                (research / "README.md").write_text((research / "README.md").read_text().replace(
+                    "| t05 | exploring |", "| t05 | go |" if "go" in new else "| t05 | exploring |"))
+                errors = []
+                with patch.object(audit, "ROOT", archive):
+                    audit.audit_research_chain(errors)
+                for text in expected:
+                    self.assertTrue(any(text in value for value in errors), (text, errors))
+                (research / "README.md").write_text((research / "README.md").read_text().replace(
+                    "| t05 | go |", "| t05 | exploring |"))
+
 
 
 if __name__ == "__main__":
