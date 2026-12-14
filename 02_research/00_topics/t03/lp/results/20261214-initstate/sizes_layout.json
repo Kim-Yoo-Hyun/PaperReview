@@ -1,0 +1,3467 @@
+[
+ {
+  "task_id": 1725,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_10",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1726,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_11",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1727,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_12",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1728,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_13",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1729,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_14",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1730,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_15",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1731,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_16",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1732,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_18",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1733,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_19",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1734,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_2",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1735,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_20",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1736,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_22",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1737,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_23",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1738,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_24",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1739,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_25",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1740,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_26",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1741,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_27",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1742,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_28",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1743,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_29",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1744,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_30",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1745,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_5",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1746,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_7",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1747,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_8",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1748,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_9",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1749,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level1_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1750,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level1_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1751,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level1_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1752,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level1_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1753,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level2_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1754,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level2_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1755,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level2_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1756,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level2_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1757,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level3_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1758,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level3_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1759,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level3_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1760,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level3_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1761,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level4_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1762,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level4_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1763,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level4_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1764,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level4_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1765,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level5_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1766,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level5_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1767,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level5_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1768,
+  "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_level5_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1769,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_10",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1770,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_11",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1771,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_14",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1772,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_15",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1773,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_16",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1774,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_17",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1775,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_20",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1776,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_21",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1777,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_22",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1778,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_24",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1779,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_25",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1780,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_26",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1781,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_27",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1782,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_28",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1783,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_29",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1784,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_3",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1785,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_30",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1786,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_4",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1787,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_5",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1788,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_7",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1789,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_9",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1790,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level1_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1791,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level1_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1792,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level1_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1793,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level1_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1794,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level2_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1795,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level2_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1796,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level2_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1797,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level3_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1798,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level3_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1799,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level3_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1800,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level3_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1801,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level4_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1802,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level4_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1803,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level4_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1804,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level5_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1805,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level5_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1806,
+  "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_level5_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1807,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_1",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1808,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_10",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1809,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_11",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1810,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_12",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1811,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_13",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1812,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_15",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1813,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_16",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1814,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_17",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1815,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_18",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1816,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_19",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1817,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_20",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1818,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_21",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1819,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_22",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1820,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_23",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1821,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_24",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1822,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_25",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1823,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_26",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1824,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_27",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1825,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_28",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1826,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_29",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1827,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_3",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1828,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_30",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1829,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_5",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1830,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_7",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1831,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_8",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1832,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_9",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1833,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level1_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1834,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level1_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1835,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level1_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1836,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level1_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1837,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level2_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1838,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level2_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1839,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level2_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1840,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level2_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1841,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level3_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1842,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level3_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1843,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level3_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1844,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level3_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1845,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level4_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1846,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level4_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1847,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level4_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1848,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level4_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1849,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level5_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1850,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level5_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1851,
+  "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_level5_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1852,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_1",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1853,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_13",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1854,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_14",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1855,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_16",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1856,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_18",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1857,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_19",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1858,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_20",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1859,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_21",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1860,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_22",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1861,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_23",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1862,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_24",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1863,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_25",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1864,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_26",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1865,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_27",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1866,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_28",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1867,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_29",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1868,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_30",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1869,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_7",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1870,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_9",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1871,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level2_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1872,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level2_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1873,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level2_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1874,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level2_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1875,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level3_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1876,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level3_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1877,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level3_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1878,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level4_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1879,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level4_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1880,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level4_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1881,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level5_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1882,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level5_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1883,
+  "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level5_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1884,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_add_14",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1885,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_add_18",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1886,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_add_22",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1887,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_add_24",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1888,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_add_25",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1889,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_add_26",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1890,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_add_27",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1891,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_add_28",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1892,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_add_30",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1893,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level1_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1894,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level1_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1895,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level1_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1896,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level1_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1897,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level2_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1898,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level2_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1899,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level2_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1900,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level3_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1901,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level3_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1902,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level3_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1903,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level3_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1904,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level4_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1905,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level4_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1906,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level4_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1907,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level4_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1908,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level5_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1909,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level5_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1910,
+  "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_level5_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1911,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_1",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1912,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_10",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1913,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_11",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1914,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_13",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1915,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_15",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1916,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_16",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1917,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_17",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1918,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_18",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1919,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_19",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1920,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_20",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1921,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_22",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1922,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_23",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1923,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_24",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1924,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_25",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1925,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_27",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1926,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_28",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1927,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_29",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1928,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_add_30",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1929,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level1_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1930,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level1_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1931,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level1_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1932,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level2_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1933,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level2_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1934,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level2_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1935,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level2_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1936,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level3_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1937,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level3_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1938,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level3_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1939,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level3_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1940,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level4_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1941,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level4_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1942,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level4_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1943,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level4_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1944,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level5_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1945,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level5_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1946,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level5_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1947,
+  "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_level5_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1948,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_10",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1949,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_11",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1950,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_12",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1951,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_13",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1952,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_14",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1953,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_16",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1954,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_17",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1955,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_18",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1956,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_19",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1957,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_20",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1958,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_21",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1959,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_22",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1960,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_23",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1961,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_24",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1962,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_25",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1963,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_26",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1964,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_27",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1965,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_28",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1966,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_29",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1967,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_3",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1968,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_30",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1969,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_4",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1970,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_5",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1971,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_8",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1972,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_9",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1973,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level1_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1974,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level1_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1975,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level1_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1976,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level1_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1977,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level2_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1978,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level2_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1979,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level2_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1980,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level2_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1981,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level3_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1982,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level3_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1983,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level3_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1984,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level3_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1985,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level4_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1986,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level4_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1987,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level4_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1988,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level4_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1989,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level5_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1990,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level5_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1991,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level5_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1992,
+  "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level5_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1993,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_1",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1994,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_10",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1995,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_11",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1996,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_12",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1997,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_13",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1998,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_14",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 1999,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_15",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2000,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_16",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2001,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_18",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2002,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_20",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2003,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_21",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2004,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_22",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2005,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_23",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2006,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_24",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2007,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_25",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2008,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_28",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2009,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_3",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2010,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_30",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2011,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_4",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2012,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_5",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2013,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_6",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2014,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_7",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2015,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_8",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2016,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_add_9",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2017,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level1_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2018,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level2_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2019,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level2_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2020,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level2_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2021,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level2_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2022,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level3_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2023,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level3_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2024,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level3_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2025,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level3_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2026,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level4_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2027,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level4_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2028,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level4_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2029,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level5_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2030,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level5_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2031,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level5_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2032,
+  "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_level5_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2033,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_12",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2034,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_13",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2035,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_14",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2036,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_16",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2037,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_17",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2038,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_18",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2039,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_19",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2040,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_20",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2041,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_21",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2042,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_22",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2043,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_24",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2044,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_25",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2045,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_26",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2046,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_28",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2047,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_4",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2048,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_5",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2049,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_7",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2050,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_add_8",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2051,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level1_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2052,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level1_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2053,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level1_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2054,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level1_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2055,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level2_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2056,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level2_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2057,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level2_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2058,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level2_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2059,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level3_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2060,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level3_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2061,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level3_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2062,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level4_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2063,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level4_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2064,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level4_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2065,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level5_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2066,
+  "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level5_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2067,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_1",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2068,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_11",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2069,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_12",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2070,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_14",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2071,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_15",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2072,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_16",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2073,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_18",
+  "n_init_states": 1,
+  "init_state_len": 131,
+  "sim_state_len": 131,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2074,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_19",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2075,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_2",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2076,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_20",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2077,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_21",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2078,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_22",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2079,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_24",
+  "n_init_states": 1,
+  "init_state_len": 144,
+  "sim_state_len": 144,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2080,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_25",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2081,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_26",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2082,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_28",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2083,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_3",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2084,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_30",
+  "n_init_states": 1,
+  "init_state_len": 157,
+  "sim_state_len": 157,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2085,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_4",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2086,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_5",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2087,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_6",
+  "n_init_states": 1,
+  "init_state_len": 105,
+  "sim_state_len": 105,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2088,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_7",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2089,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_8",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2090,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_9",
+  "n_init_states": 1,
+  "init_state_len": 118,
+  "sim_state_len": 118,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2091,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level1_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2092,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level1_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2093,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level1_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2094,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level2_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2095,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level2_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2096,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level2_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2097,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level2_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2098,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level3_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2099,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level3_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2100,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level3_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2101,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level3_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2102,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level4_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2103,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level4_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2104,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level4_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2105,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level4_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2106,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level5_sample1",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2107,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level5_sample2",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2108,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level5_sample3",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ },
+ {
+  "task_id": 2109,
+  "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level5_sample4",
+  "n_init_states": 1,
+  "init_state_len": 92,
+  "sim_state_len": 92,
+  "error": "",
+  "ok": true
+ }
+]

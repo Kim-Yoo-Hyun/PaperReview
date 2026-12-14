@@ -18,3 +18,10 @@
   - step 한도: 658(행동 묶음 14의 배수 중 공식 660에 가장 가까운 값) 또는 350(t03)
 - [parse.py](./parse.py)가 과제마다 trial 0만 남기고 범주별 성공률, 공식값과의 차이, 멈춤 여부를 `summary.json`에 적는다.
 - [check1.py](./check1.py): 확인 1의 실행 확인(CPU). 결과는 `results/20261211-check1/`에 있다.
+- [unsolvable.py](./unsolvable.py): 평가와 같은 순서로 초기 장면을 다시 만들어, 과제 대상 물체가 0.5 m 아래에 있는 장면을 범주별로 센다(CPU). 결과는 `results/20261214-unsolvable/`에 있다.
+
+## 저장 초기 상태 복원 (2026-12-14, `LP_INITSTATE=1`)
+
+- RLinf v0.4의 plus 경로는 저장된 초기 상태를 불러오지 않는다(`libero_env.py` 815–817행). 그래서 group 안 env의 물체 배치가 다르고, Evo-1 클라이언트(`env.reset()` 뒤 `env.set_init_state(initial_states[episode])`)와 장면이 다르다.
+- `LP_INITSTATE=1 ./run.sh …`이면 [inside.sh](./inside.sh)가 [initshim/](./initshim/sitecustomize.py)을 PYTHONPATH 앞에 둔다. 이 shim은 smoke pyshim을 그대로 불러온 뒤, plus 경로에서도 표준 경로와 같은 두 줄(`_get_reset_states`, `set_init_state`)을 부른다. 기본값 0은 sp658·sp350이 쓴 경로다. `launch.json`의 `lp_initstate`에 적힌다.
+- [initstate_probe.py](./initstate_probe.py)(CPU): LIBERO-Plus env를 직접 만들어, 복원하지 않을 때와 할 때의 로봇·물체 위치를 비교하고(과제 지정), 범주의 모든 과제에서 복원이 되는지 본다(`--sizes`). 결과는 `results/20261214-initstate/`에 있다.

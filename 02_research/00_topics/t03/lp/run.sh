@@ -17,6 +17,7 @@ IMG=t03-lp:0.1.5
 D=(env -u DOCKER_CONTEXT -u DOCKER_HOST docker --host unix:///var/run/docker.sock)
 
 NAME=${1:?run name}; STEPS=${2:?max steps}; shift 2
+INITSTATE=${LP_INITSTATE:-0}   # 1: restore saved initial states (inside.sh, initshim/)
 OUT="$LP/results/$(date +%Y%m%d)-$NAME"
 C="t03-lp-$NAME"
 if [ -e "$OUT/launch.json" ]; then echo "exists: $OUT" >&2; exit 2; fi
@@ -24,13 +25,14 @@ mkdir -p "$OUT"
 
 python3 - "$OUT/launch.json" "$(git -C "$LP" rev-parse HEAD)" \
   "$(git -C "$LP" status --porcelain -- . ../smoke/pyshim | wc -l)" "$IMG" \
-  "$("${D[@]}" image inspect --format '{{.Id}}' "$IMG")" "$NAME" "$STEPS" "$C" "$@" <<'EOF'
+  "$("${D[@]}" image inspect --format '{{.Id}}' "$IMG")" "$NAME" "$STEPS" "$C" "$INITSTATE" "$@" <<'EOF'
 import json, sys
-(path, commit, dirty, img, image_id, name, steps, cname, *ov) = sys.argv[1:]
+(path, commit, dirty, img, image_id, name, steps, cname, initstate, *ov) = sys.argv[1:]
 json.dump({
     "commit": commit, "dirty_files_in_lp_and_pyshim": int(dirty),
     "image": img, "image_id": image_id, "base_image": "rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb",
     "mode": "eval", "name": name, "max_steps": int(steps), "overrides": ov,
+    "lp_initstate": int(initstate),
     "seed": "config default env.eval.seed (see config_resolved.yaml)",
     "resolved_config": "config_resolved.yaml (written by inside.sh)", "container": cname,
 }, open(path, "w"), indent=2)
@@ -38,7 +40,7 @@ EOF
 
 "${D[@]}" run -d --pull never --gpus all --network none --shm-size 32g --name "$C" \
   -e MUJOCO_GL=egl -e PYOPENGL_PLATFORM=egl -e NVIDIA_DRIVER_CAPABILITIES=all \
-  -e HF_HUB_OFFLINE=1 -e TRANSFORMERS_OFFLINE=1 -e HOST_UID="$(id -u)" -e HOST_GID="$(id -g)" \
+  -e HF_HUB_OFFLINE=1 -e TRANSFORMERS_OFFLINE=1 -e HOST_UID="$(id -u)" -e HOST_GID="$(id -g)" -e LP_INITSTATE="$INITSTATE" \
   --mount type=volume,src=t03-smoke-data,dst=/data \
   --mount type=volume,src=t03-liberoplus-assets,dst=/lp_vol,readonly \
   --mount type=bind,src="$SMOKE",dst=/smoke,readonly \

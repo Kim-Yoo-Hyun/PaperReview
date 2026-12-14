@@ -1,0 +1,31 @@
+{
+ "name": "initstate",
+ "purpose": "CPU checks of lp/initshim (restore saved initial states in the RLinf plus path) before any GPU run",
+ "steps": [
+  "initstate_probe.py on 11 tasks (reset only vs reset+set_init_state, seeds 0 and 5)",
+  "initstate_probe.py --sizes for Objects Layout and Robot Initial States",
+  "check1.py with PYTHONPATH=/lp/initshim:... (RLinf LiberoEnv train mode, group 8, config check1_config.yaml = 20261210-s2r2, seed 2)"
+ ],
+ "commit": "09d6eb120f70ed535df7fa27db3b5a65e3f1d42a",
+ "dirty": [
+  "M 02_research/00_topics/t03/lp/inside.sh",
+  " M 02_research/00_topics/t03/lp/run.sh",
+  "?? 02_research/00_topics/t03/lp/initshim/",
+  "?? 02_research/00_topics/t03/lp/initstate_probe.py",
+  "?? 02_research/00_topics/t03/lp/results/20261214-initstate/"
+ ],
+ "sha256": {
+  "initstate_probe.py": "2576eca1be4cae763ce43c931c5b7443f2f31486e793441d707ec96feda2fd11",
+  "initshim/sitecustomize.py": "67a6a30dca797d3ff296a03784e42910794fcad2793c22c452e49677c52ce69e",
+  "check1.py": "a03b33c2af84c46409631df97edc8d6147af5496a979f22ce9ffa271e7740b28",
+  "spatial_categories.csv": "c741b5d7a7b41eaf4061b2175db303a03de7bcd369383391f97f2d2619fcd877"
+ },
+ "smoke_pyshim_sha256": "c0d513e61580a1fa9eac347469c75531aaa4d916169a0b8aa08e0b105a0bbbf7",
+ "image": "t03-lp:0.1.5",
+ "image_id": "sha256:3b04df5ec77a10aa7ddcfd6d2b205328007b2bac23d0944f80bae8b95dcae162",
+ "device": "CPU (OSMesa), no GPU, no policy",
+ "start": "2026-12-14T11:05:33+09:00",
+ "end": "2026-12-14T11:38:45+09:00",
+ "exit_code": 0,
+ "gpu_hours": 0
+}

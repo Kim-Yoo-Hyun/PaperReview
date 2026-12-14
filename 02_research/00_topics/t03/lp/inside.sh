@@ -8,6 +8,9 @@ ln -sfn /lp_vol/assets /lp_assets   # target of the liberoplus assets symlink in
 source /opt/venv/evo1/bin/activate
 export EMBODIED_PATH=/data/RLinf/examples/embodiment
 export PYTHONPATH=/smoke/pyshim:/data/RLinf:${PYTHONPATH:-}
+# LP_INITSTATE=1: restore each task's saved initial state in the plus path (initshim/, which
+# loads /smoke/pyshim itself). Default 0 = the path sp658/sp350 used.
+if [ "${LP_INITSTATE:-0}" = 1 ]; then export PYTHONPATH=/lp/initshim:$PYTHONPATH; fi
 export ROBOT_PLATFORM=LIBERO LIBERO_TYPE=plus HYDRA_FULL_ERROR=1 TOKENIZERS_PARALLELISM=false
 unset LIBERO_SUFFIX LIBERO_PERTURBATION   # default mode: each task's own perturbed BDDL
 
