@@ -1,0 +1,55 @@
+{
+ "criterion": "obj_of_interest below z=0.5 m after 15 settling steps (lower bound)",
+ "scenes_trial0": 2402,
+ "categories": {
+  "Background Textures": {
+   "scenes": 258,
+   "ooi_fell": 0,
+   "ooi_fell_pct": 0.0,
+   "any_object_fell": 3,
+   "no_ooi_position": 0
+  },
+  "Camera Viewpoints": {
+   "scenes": 376,
+   "ooi_fell": 0,
+   "ooi_fell_pct": 0.0,
+   "any_object_fell": 2,
+   "no_ooi_position": 0
+  },
+  "Language Instructions": {
+   "scenes": 390,
+   "ooi_fell": 0,
+   "ooi_fell_pct": 0.0,
+   "any_object_fell": 1,
+   "no_ooi_position": 0
+  },
+  "Light Conditions": {
+   "scenes": 292,
+   "ooi_fell": 0,
+   "ooi_fell_pct": 0.0,
+   "any_object_fell": 3,
+   "no_ooi_position": 0
+  },
+  "Objects Layout": {
+   "scenes": 385,
+   "ooi_fell": 0,
+   "ooi_fell_pct": 0.0,
+   "any_object_fell": 2,
+   "no_ooi_position": 0
+  },
+  "Robot Initial States": {
+   "scenes": 350,
+   "ooi_fell": 0,
+   "ooi_fell_pct": 0.0,
+   "any_object_fell": 2,
+   "no_ooi_position": 0
+  },
+  "Sensor Noise": {
+   "scenes": 351,
+   "ooi_fell": 0,
+   "ooi_fell_pct": 0.0,
+   "any_object_fell": 2,
+   "no_ooi_position": 0
+  }
+ }
+}

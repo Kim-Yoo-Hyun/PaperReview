@@ -1,0 +1,26 @@
+{
+ "name": "unsolvable",
+ "purpose": "check 2 item 4: per-category share of initial scenes whose task object is already off the table (lower bound); scenes are shared by sp658 and sp350 (same env.eval config except steps)",
+ "commit": "5cba377aec4f48ccf55eb9fe1f9f479c5e5cd515",
+ "dirty": [
+  "?? 02_research/00_topics/t03/lp/results/20261211-sp350/",
+  "?? 02_research/00_topics/t03/lp/results/20261211-sp658/",
+  "?? 02_research/00_topics/t03/lp/results/20261214-unsolvable/",
+  "?? 02_research/00_topics/t03/lp/unsolvable.py"
+ ],
+ "script_sha256": {
+  "unsolvable.py": "151f3061bd43c22220b66b4fa3c1c3c772e11a011d71c3188c14585b97e96807",
+  "spatial_categories.csv": "c741b5d7a7b41eaf4061b2175db303a03de7bcd369383391f97f2d2619fcd877"
+ },
+ "config": "config_resolved.yaml (copied from 20261211-sp658)",
+ "config_sha256": "e92f144e34de76a4bfddf42e597225b390fc25cc558286614a59d5468bef0a04",
+ "image": "t03-lp:0.1.5",
+ "image_id": "sha256:3b04df5ec77a10aa7ddcfd6d2b205328007b2bac23d0944f80bae8b95dcae162",
+ "seed": "env.eval.seed from config (0); 16 envs; 151 epochs",
+ "device": "CPU (OSMesa), no GPU, no policy",
+ "start": "2026-12-14T09:20:25+09:00",
+ "end": "2026-12-14T09:26:30+09:00",
+ "exit_code": 1,
+ "gpu_hours": 0,
+ "note": "Stopped at epoch 11 (FileNotFoundError): unsolvable.py read the BDDL name with its _view_..._initstate_ suffix as a file. Fixed in unsolvable.py (base_bddl, same rule as liberoplus ControlEnv) and rerun as 20261214-unsolvable. mem.csv misses the first minute (the first sampler started before the container existed)."
+}
