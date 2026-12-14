@@ -1,0 +1,3 @@
+time,gpu_mem_mib,gpu_util,container_mem
+13:24:18,1405,0,456.2MiB
+13:24:21,1405,0,564.9MiB

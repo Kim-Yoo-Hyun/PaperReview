@@ -1,0 +1,27 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 2.39kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb
+#4 DONE 0.0s
+
+#5 [2/3] RUN printf '%s\n' "numpy==2.2.6" > /tmp/t05-overrides.txt  && uv venv /opt/venv/t05 --python /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11  && uv pip install --no-cache --index-strategy unsafe-best-match --override /tmp/t05-overrides.txt       --extra-index-url https://download.pytorch.org/whl/cu128       "torch==2.10.0+cu128" "torchvision==0.25.0+cu128"       "lerobot[smolvla]==0.4.4" "rlinf-libero==0.1.3" "robosuite==1.4.1" "mujoco==3.3.7"       "numpy==2.2.6" "h5py==3.16.0"  && uv pip freeze > /opt/venv/t05/freeze.txt
+#5 CACHED
+
+#6 [3/3] RUN ln -s /opt/.cache/huggingface/hub/datasets--RLinf--LIBERO-assets/snapshots/3ba78404b48e8c70fa4ac9782d5aac8e5b46d55f       /opt/venv/t05/lib/python3.11/site-packages/libero/libero/assets  && test -f /opt/venv/t05/lib/python3.11/site-packages/libero/libero/assets/scenes/libero_floor_base_style.xml
+#6 DONE 0.2s
+
+#7 exporting to image
+#7 exporting layers 0.1s done
+#7 writing image sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f done
+#7 naming to docker.io/library/t05:0.1 0.0s done
+#7 DONE 0.1s

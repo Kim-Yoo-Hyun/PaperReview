@@ -1,0 +1,43 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /opt/venv/t05/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Traceback (most recent call last):
+  File "<string>", line 9, in <module>
+  File "/opt/venv/t05/lib/python3.11/site-packages/lerobot/scripts/lerobot_train.py", line 29, in <module>
+    from lerobot.configs import parser
+  File "/opt/venv/t05/lib/python3.11/site-packages/lerobot/configs/parser.py", line 28, in <module>
+    from lerobot.utils.utils import has_method
+  File "/opt/venv/t05/lib/python3.11/site-packages/lerobot/utils/utils.py", line 31, in <module>
+    from datasets.utils.logging import disable_progress_bar, enable_progress_bar
+  File "/opt/venv/t05/lib/python3.11/site-packages/datasets/__init__.py", line 17, in <module>
+    from .arrow_dataset import Column, Dataset
+  File "/opt/venv/t05/lib/python3.11/site-packages/datasets/arrow_dataset.py", line 59, in <module>
+    import pyarrow as pa
+  File "/opt/venv/t05/lib/python3.11/site-packages/pyarrow/__init__.py", line 59, in <module>
+    from pyarrow.lib import (BuildInfo, CppBuildInfo, RuntimeInfo, set_timezone_db_path,
+  File "pyarrow/lib.pyx", line 42, in init pyarrow.lib
+ImportError: pyarrow requires NumPy 2.0 or newer, found 1.26.4
+lerobot 0.4.4
+torch 2.10.0+cu128
+torchvision 0.25.0+cu128
+transformers 4.57.6
+rlinf-libero 0.1.3
+robosuite 1.4.1
+mujoco 3.3.7
+numpy 1.26.4
+h5py 3.16.0
+pandas 3.0.6
+datasets 4.8.5
+opencv-python-headless 4.11.0.86
+rerun-sdk installed: False
+Initializing the default config file...
+The following information is stored in the config file: /tmp/libero_cfg/config.yaml
+benchmark_root: /opt/venv/t05/lib/python3.11/site-packages/libero/libero
+bddl_files: /opt/venv/t05/lib/python3.11/site-packages/libero/libero/./bddl_files
+init_states: /opt/venv/t05/lib/python3.11/site-packages/libero/libero/./init_files
+datasets: /opt/venv/t05/lib/python3.11/site-packages/libero/libero/../datasets
+assets: /opt/venv/t05/lib/python3.11/site-packages/libero/libero/./assets

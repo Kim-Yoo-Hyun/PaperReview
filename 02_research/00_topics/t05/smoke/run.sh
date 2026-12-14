@@ -76,6 +76,7 @@ EOF
 
 "${D[@]}" run -d --pull never "${GPU[@]}" --network none --shm-size 16g --name "$C" \
   -e HOST_UID="$(id -u)" -e HOST_GID="$(id -g)" \
+  -e HF_DATASETS_CACHE=/tmp/hf_datasets -e HF_MODULES_CACHE=/tmp/hf_modules \
   --mount type=volume,src=t05-libero,dst=/data/libero,readonly \
   --mount type=volume,src=t05-hf,dst=/hf,readonly \
   --mount type=volume,src=t05-derived,dst=/derived \

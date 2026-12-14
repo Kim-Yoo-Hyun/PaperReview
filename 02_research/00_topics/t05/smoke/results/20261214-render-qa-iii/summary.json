@@ -1,0 +1,64 @@
+{
+  "condition": "iii",
+  "delta_mm": 30.0,
+  "suite": "libero_object",
+  "size": 256,
+  "drop_noops": true,
+  "images": false,
+  "image_convention": "opengl",
+  "versions": {
+    "mujoco": "3.3.7",
+    "robosuite": "1.4.1"
+  },
+  "started": "2026-12-14T02:29:08+00:00",
+  "tasks": {
+    "pick_up_the_alphabet_soup_and_place_it_in_the_basket": {
+      "u": [
+        0.9997501769961032,
+        0.02235136676492277,
+        -0.0
+      ],
+      "u_angle_deg_max": 1.4531358897330449,
+      "source": "/data/libero/libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket_demo.hdf5",
+      "source_sha256": "42189d4415d4c51aaaf0708300653fccc39239cd3f2709079a713cd8d1678a8d",
+      "pos_scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "demos": {
+        "demo_0": {
+          "t_g": 42,
+          "steps": 148,
+          "kept": 145,
+          "grasp_object": "alphabet_soup_1",
+          "ik_pos_err_max_mm": 0.08217446839341358,
+          "ik_rot_err_max_rad": 6.344023513308378e-05,
+          "ik_flagged_steps": 0,
+          "ik_iters_max": 2,
+          "n_clipped": 0,
+          "max_excess": 0.0,
+          "proprio_offset_along_u_mm": 29.997214774164217,
+          "rendered_grip_object_shift_mm": 29.997214789414592,
+          "rendered_min_contact_dist_mm": null
+        },
+        "demo_1": {
+          "t_g": 46,
+          "steps": 179,
+          "kept": 179,
+          "grasp_object": "alphabet_soup_1",
+          "ik_pos_err_max_mm": 0.08914061185514008,
+          "ik_rot_err_max_rad": 4.0750274630190626e-05,
+          "ik_flagged_steps": 0,
+          "ik_iters_max": 2,
+          "n_clipped": 0,
+          "max_excess": 0.0,
+          "proprio_offset_along_u_mm": 29.99615069935288,
+          "rendered_grip_object_shift_mm": 29.996150721418143,
+          "rendered_min_contact_dist_mm": null
+        }
+      }
+    }
+  },
+  "finished": "2026-12-14T02:29:14+00:00"
+}

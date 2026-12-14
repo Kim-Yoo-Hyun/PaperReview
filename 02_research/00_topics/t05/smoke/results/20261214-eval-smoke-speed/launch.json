@@ -1,0 +1,23 @@
+{
+  "step": "eval",
+  "name": "smoke-speed",
+  "container": "t05-eval-smoke-speed",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "09d6eb120f70ed535df7fa27db3b5a65e3f1d42a",
+  "dirty_files_in_smoke": 26,
+  "gpu": true,
+  "args": [
+    "--checkpoint",
+    "/derived/train/speed-i-w16/checkpoints/last/pretrained_model",
+    "--render-summary",
+    "/smoke/results/20261214-render-i/summary.json",
+    "--seed",
+    "0",
+    "--tasks",
+    "0",
+    "--episodes-per-task",
+    "2"
+  ],
+  "launched": "2026-12-14T13:31:25+09:00"
+}

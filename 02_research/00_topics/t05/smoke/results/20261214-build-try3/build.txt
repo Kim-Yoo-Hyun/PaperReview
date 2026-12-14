@@ -1,0 +1,304 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.89kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/2] FROM docker.io/rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb
+#4 CACHED
+
+#5 [2/2] RUN printf '%s\n' "rerun-sdk; sys_platform == 'never'" > /tmp/t05-overrides.txt  && uv venv /opt/venv/t05 --python /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11  && uv pip install --no-cache --index-strategy unsafe-best-match --override /tmp/t05-overrides.txt       --extra-index-url https://download.pytorch.org/whl/cu128       "torch==2.10.0+cu128" "torchvision==0.25.0+cu128"       "lerobot[smolvla]==0.4.4" "rlinf-libero==0.1.3" "robosuite==1.4.1" "mujoco==3.3.7"       "numpy==1.26.4" "h5py==3.16.0"  && uv pip freeze > /opt/venv/t05/freeze.txt
+#5 0.220 Using CPython 3.11.14 interpreter at: /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11
+#5 0.220 Creating virtual environment at: /opt/venv/t05
+#5 0.220 Activate with: source /opt/venv/t05/bin/activate
+#5 0.247 Using Python 3.11.14 environment at: /opt/venv/t05
+#5 4.439 Resolved 158 packages in 4.19s
+#5 4.474 Downloading torch (874.3MiB)
+#5 4.479 Downloading scipy (33.7MiB)
+#5 4.483 Downloading torchcodec (2.3MiB)
+#5 4.489 Downloading triton (179.5MiB)
+#5 4.489 Downloading torchvision (7.7MiB)
+#5 4.515  Downloaded torchcodec
+#5 4.515 Downloading opencv-python (60.1MiB)
+#5 4.515 Downloading av (37.7MiB)
+#5 4.515 Downloading networkx (2.0MiB)
+#5 4.538 Downloading sympy (6.0MiB)
+#5 4.538 Downloading opencv-python-headless (47.7MiB)
+#5 4.575 Downloading llvmlite (56.9MiB)
+#5 4.575 Downloading pyarrow (52.5MiB)
+#5 4.575 Downloading numpy (17.4MiB)
+#5 4.576 Downloading robosuite (184.6MiB)
+#5 4.577 Downloading cmake (28.3MiB)
+#5 4.577 Downloading pillow (6.8MiB)
+#5 4.578 Downloading imageio-ffmpeg (64.8MiB)
+#5 4.612 Downloading nvidia-cusparselt-cu12 (273.9MiB)
+#5 4.701 Downloading nvidia-cufile-cu12 (1.1MiB)
+#5 4.726  Downloaded torchvision
+#5 4.726    Building bddl==3.6.0
+#5 4.938 Downloading cuda-bindings (11.6MiB)
+#5 4.958 Downloading transformers (11.4MiB)
+#5 4.958 Downloading fonttools (6.5MiB)
+#5 4.959 Downloading matplotlib (9.4MiB)
+#5 4.959 Downloading wandb (22.0MiB)
+#5 4.959 Downloading pandas (10.6MiB)
+#5 4.972 Downloading hf-xet (4.2MiB)
+#5 4.972 Downloading mujoco (6.5MiB)
+#5 4.982 Downloading h5py (4.8MiB)
+#5 4.982 Downloading diffusers (3.9MiB)
+#5 4.991 Downloading hf-transfer (3.4MiB)
+#5 4.991 Downloading numba (3.7MiB)
+#5 5.007 Downloading tokenizers (3.1MiB)
+#5 5.015 Downloading rlinf-libero (3.0MiB)
+#5 5.036 Downloading pyopengl (3.0MiB)
+#5 5.055 Downloading nvidia-cusolver-cu12 (255.1MiB)
+#5 5.072 Downloading nvidia-cublas-cu12 (566.8MiB)
+#5 5.089 Downloading nvidia-cuda-nvrtc-cu12 (84.0MiB)
+#5 5.106 Downloading nvidia-nvjitlink-cu12 (37.4MiB)
+#5 5.121 Downloading nvidia-nvshmem-cu12 (132.7MiB)
+#5 5.148 Downloading pydantic-core (2.2MiB)
+#5 5.224 Downloading nvidia-curand-cu12 (60.7MiB)
+#5 5.233 Downloading nvidia-cusparse-cu12 (274.9MiB)
+#5 5.241 Downloading nvidia-cuda-cupti-cu12 (9.8MiB)
+#5 5.268 Downloading nvidia-nccl-cu12 (307.4MiB)
+#5 5.274 Downloading nvidia-cufft-cu12 (184.2MiB)
+#5 5.280 Downloading nvidia-cudnn-cu12 (674.0MiB)
+#5 5.547       Built bddl==3.6.0
+#5 5.766 Downloading aiohttp (1.8MiB)
+#5 5.781  Downloaded nvidia-cufile-cu12
+#5 5.963 Downloading nltk (1.6MiB)
+#5 6.774 Downloading kiwisolver (1.4MiB)
+#5 6.937 Downloading pygments (1.2MiB)
+#5 7.654 Downloading lerobot (1.0MiB)
+#5 8.513  Downloaded triton
+#5 9.333 Downloading setuptools (1.0MiB)
+#5 14.89  Downloaded nvidia-cuda-cupti-cu12
+#5 16.17  Downloaded torch
+#5 16.17    Building gym==0.26.2
+#5 16.34       Built gym==0.26.2
+#5 16.81  Downloaded lerobot
+#5 16.83  Downloaded setuptools
+#5 16.90  Downloaded pygments
+#5 17.00  Downloaded kiwisolver
+#5 17.18  Downloaded nltk
+#5 17.23  Downloaded networkx
+#5 17.23  Downloaded aiohttp
+#5 17.46  Downloaded pydantic-core
+#5 17.51    Building docopt==0.6.2
+#5 17.53    Building evdev==2.0.0
+#5 17.64       Built docopt==0.6.2
+#5 17.84  Downloaded pyopengl
+#5 17.88  Downloaded rlinf-libero
+#5 17.92  Downloaded tokenizers
+#5 18.08  Downloaded hf-transfer
+#5 18.17  Downloaded numba
+#5 18.19       Built evdev==2.0.0
+#5 18.27  Downloaded diffusers
+#5 18.35  Downloaded hf-xet
+#5 18.54  Downloaded h5py
+#5 18.94  Downloaded sympy
+#5 19.07  Downloaded mujoco
+#5 19.10  Downloaded fonttools
+#5 19.14  Downloaded pillow
+#5 19.91  Downloaded matplotlib
+#5 20.15  Downloaded pandas
+#5 20.32  Downloaded transformers
+#5 20.34  Downloaded cuda-bindings
+#5 21.29  Downloaded numpy
+#5 22.08  Downloaded wandb
+#5 22.94  Downloaded cmake
+#5 23.43  Downloaded scipy
+#5 23.89  Downloaded av
+#5 24.88  Downloaded opencv-python-headless
+#5 25.26  Downloaded pyarrow
+#5 25.57  Downloaded llvmlite
+#5 25.62  Downloaded opencv-python
+#5 25.83  Downloaded imageio-ffmpeg
+#5 28.21  Downloaded robosuite
+#5 32.42  Downloaded nvidia-nvjitlink-cu12
+#5 44.66  Downloaded nvidia-curand-cu12
+#5 51.87  Downloaded nvidia-cuda-nvrtc-cu12
+#5 71.13  Downloaded nvidia-cusparselt-cu12
+#5 76.83  Downloaded nvidia-nvshmem-cu12
+#5 83.62  Downloaded nvidia-cusolver-cu12
+#5 102.2  Downloaded nvidia-cusparse-cu12
+#5 103.9  Downloaded nvidia-cufft-cu12
+#5 117.4  Downloaded nvidia-nccl-cu12
+#5 125.4  Downloaded nvidia-cublas-cu12
+#5 157.2  Downloaded nvidia-cudnn-cu12
+#5 157.2 Prepared 158 packages in 2m 32s
+#5 157.4 Installed 158 packages in 188ms
+#5 157.4  + absl-py==2.5.1
+#5 157.4  + accelerate==1.16.0
+#5 157.4  + aiohappyeyeballs==2.7.1
+#5 157.4  + aiohttp==3.14.5
+#5 157.4  + aiosignal==1.4.0
+#5 157.4  + annotated-types==0.8.0
+#5 157.4  + anyio==4.16.0
+#5 157.4  + attrs==26.1.0
+#5 157.4  + av==15.1.0
+#5 157.4  + bddl==3.6.0
+#5 157.4  + certifi==2026.11.20
+#5 157.4  + charset-normalizer==3.5.3
+#5 157.4  + click==8.5.1
+#5 157.4  + cloudpickle==3.1.3
+#5 157.4  + cmake==4.1.3
+#5 157.4  + contourpy==1.3.3
+#5 157.4  + cuda-bindings==12.9.4
+#5 157.4  + cuda-pathfinder==1.9.1
+#5 157.4  + cycler==0.12.1
+#5 157.4  + datasets==4.8.5
+#5 157.4  + deepdiff==8.6.2
+#5 157.4  + defusedxml==0.7.1
+#5 157.4  + diffusers==0.35.2
+#5 157.4  + dill==0.4.1
+#5 157.4  + docopt==0.6.2
+#5 157.4  + draccus==0.10.0
+#5 157.4  + easydict==1.15
+#5 157.4  + einops==0.8.2
+#5 157.4  + etils==1.15.0
+#5 157.4  + evdev==2.0.0
+#5 157.4  + farama-notifications==0.0.6
+#5 157.4  + fastjsonschema==2.22.3
+#5 157.4  + filelock==4.5.3
+#5 157.4  + fonttools==4.69.1
+#5 157.4  + frozenlist==1.8.0
+#5 157.4  + fsspec==2026.2.0
+#5 157.4  + future==1.0.0
+#5 157.4  + gitdb==4.0.12
+#5 157.4  + gitpython==3.2.1
+#5 157.4  + glfw==2.11.1
+#5 157.4  + gym==0.26.2
+#5 157.4  + gym-notices==0.1.0
+#5 157.4  + gymnasium==1.4.0
+#5 157.4  + h11==0.16.0
+#5 157.4  + h5py==3.16.0
+#5 157.4  + hf-transfer==0.1.9
+#5 157.4  + hf-xet==1.8.2
+#5 157.4  + httpcore==1.0.9
+#5 157.4  + httpx==0.29.0
+#5 157.4  + huggingface-hub==0.35.3
+#5 157.4  + idna==3.22
+#5 157.4  + imageio==2.38.2
+#5 157.4  + imageio-ffmpeg==0.8.2
+#5 157.4  + importlib-metadata==10.2.0
+#5 157.4  + iniconfig==2.3.1
+#5 157.4  + inquirerpy==0.3.4
+#5 157.4  + jinja2==3.1.6
+#5 157.4  + joblib==1.6.0
+#5 157.4  + jsonlines==4.0.0
+#5 157.4  + jsonschema==4.26.0
+#5 157.4  + jsonschema-specifications==2025.9.1
+#5 157.4  + jupyter-core==5.9.1
+#5 157.4  + jupytext==1.19.8
+#5 157.4  + kiwisolver==1.5.1
+#5 157.4  + lazy-importer==0.1.0
+#5 157.4  + lerobot==0.4.4
+#5 157.4  + llvmlite==0.50.0
+#5 157.4  + markdown-it-py==4.3.0
+#5 157.4  + markupsafe==3.0.4
+#5 157.4  + matplotlib==3.11.2
+#5 157.4  + mdit-py-plugins==0.7.0
+#5 157.4  + mdurl==0.1.2
+#5 157.4  + mergedeep==1.3.4
+#5 157.4  + mpmath==1.3.0
+#5 157.4  + mujoco==3.3.7
+#5 157.4  + multidict==7.2.1
+#5 157.4  + multiprocess==0.70.19
+#5 157.4  + mypy-extensions==1.2.0
+#5 157.4  + nbformat==5.11.1
+#5 157.4  + networkx==3.6.1
+#5 157.4  + nltk==3.10.4
+#5 157.4  + num2words==0.5.14
+#5 157.4  + numba==0.68.1
+#5 157.4  + numpy==1.26.4
+#5 157.4  + nvidia-cublas-cu12==12.8.4.1
+#5 157.4  + nvidia-cuda-cupti-cu12==12.8.90
+#5 157.4  + nvidia-cuda-nvrtc-cu12==12.8.93
+#5 157.4  + nvidia-cuda-runtime-cu12==12.8.90
+#5 157.4  + nvidia-cudnn-cu12==9.10.2.21
+#5 157.4  + nvidia-cufft-cu12==11.3.3.83
+#5 157.4  + nvidia-cufile-cu12==1.13.1.3
+#5 157.4  + nvidia-curand-cu12==10.3.9.90
+#5 157.4  + nvidia-cusolver-cu12==11.7.3.90
+#5 157.4  + nvidia-cusparse-cu12==12.5.8.93
+#5 157.4  + nvidia-cusparselt-cu12==0.7.1
+#5 157.4  + nvidia-nccl-cu12==2.27.5
+#5 157.4  + nvidia-nvjitlink-cu12==12.8.93
+#5 157.4  + nvidia-nvshmem-cu12==3.4.5
+#5 157.4  + nvidia-nvtx-cu12==12.8.90
+#5 157.4  + opencv-python==4.11.0.86
+#5 157.4  + opencv-python-headless==4.11.0.86
+#5 157.4  + orderly-set==5.5.0
+#5 157.4  + packaging==25.0
+#5 157.4  + pandas==3.0.6
+#5 157.4  + pfzy==0.3.4
+#5 157.4  + pillow==13.0.0
+#5 157.4  + platformdirs==4.14.10
+#5 157.4  + pluggy==1.7.0
+#5 157.4  + prompt-toolkit==3.0.53
+#5 157.4  + propcache==0.5.4
+#5 157.4  + protobuf==6.33.6
+#5 157.4  + psutil==7.2.2
+#5 157.4  + pyarrow==26.0.1
+#5 157.4  + pydantic==2.14.4
+#5 157.4  + pydantic-core==2.50.5
+#5 157.4  + pygments==2.21.0
+#5 157.4  + pynput==1.8.2
+#5 157.4  + pyopengl==4.0.0
+#5 157.4  + pyparsing==3.3.3
+#5 157.4  + pyserial==3.5
+#5 157.4  + pytest==9.2.0
+#5 157.4  + python-dateutil==4.0.0
+#5 157.4  + python-xlib==0.33
+#5 157.4  + pyyaml==6.0.4
+#5 157.4  + pyyaml-include==1.4.1
+#5 157.4  + referencing==0.37.0
+#5 157.4  + regex==2026.12.10
+#5 157.4  + requests==2.34.2
+#5 157.4  + rlinf-libero==0.1.3
+#5 157.4  + robosuite==1.4.1
+#5 157.4  + rpds-py==2026.9.1
+#5 157.4  + safetensors==0.8.0
+#5 157.4  + scipy==1.17.1
+#5 157.4  + sentry-sdk==3.1.0
+#5 157.4  + setuptools==80.10.2
+#5 157.4  + six==1.17.0
+#5 157.4  + smmap==5.0.3
+#5 157.4  + sympy==1.14.0
+#5 157.4  + termcolor==3.4.0
+#5 157.4  + tokenizers==0.22.2
+#5 157.4  + toml==0.10.2
+#5 157.4  + torch==2.10.0+cu128
+#5 157.4  + torchcodec==0.10.0+cu128
+#5 157.4  + torchvision==0.25.0+cu128
+#5 157.4  + tqdm==4.70.1
+#5 157.4  + traitlets==5.16.1
+#5 157.4  + transformers==4.57.6
+#5 157.4  + triton==3.6.0
+#5 157.4  + typing-extensions==4.16.0
+#5 157.4  + typing-inspect==0.9.0
+#5 157.4  + typing-inspection==0.4.5
+#5 157.4  + tzdata==2026.6
+#5 157.4  + urllib3==2.8.0
+#5 157.4  + wandb==0.24.2
+#5 157.4  + wcwidth==0.9.6
+#5 157.4  + xxhash==4.1.0
+#5 157.4  + yarl==1.25.1
+#5 157.4  + zipp==4.1.2
+#5 157.7 Using Python 3.11.14 environment at: /opt/venv/t05
+#5 DONE 157.9s
+
+#6 exporting to image
+#6 exporting layers
+#6 exporting layers 8.1s done
+#6 writing image sha256:d21b7dc21c61c91c0eff7bb889c3a8b2b9d64a7465462ed4105428a70c36f558
+#6 writing image sha256:d21b7dc21c61c91c0eff7bb889c3a8b2b9d64a7465462ed4105428a70c36f558 done
+#6 naming to docker.io/library/t05:0.1 0.0s done
+#6 DONE 8.1s

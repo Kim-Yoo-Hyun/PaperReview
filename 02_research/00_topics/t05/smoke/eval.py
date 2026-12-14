@@ -78,7 +78,9 @@ def main() -> int:
     ap.add_argument("--seed", type=int, default=0, help="torch seed (flow-matching noise) and env seed")
     ap.add_argument("--tasks", default="all", help="'all' or comma-separated task indices")
     ap.add_argument("--episodes-per-task", type=int, default=50, help="first N of the 50 fixed initial states")
-    ap.add_argument("--n-action-steps", type=int, default=0, help="0 = keep the trained policy's value")
+    # Fixed 2026-12-14 before any evaluation: pr-0915 Table 13 (LIBERO, executed steps before new
+    # observations) gives Object 94/94/91/70 for 1/10/30/50; 10 has the best 4-suite mean (82.8).
+    ap.add_argument("--n-action-steps", type=int, default=10, help="0 = keep the trained policy's value (50)")
     ap.add_argument("--size", type=int, default=256, help="camera size; must match render.py --size")
     args = ap.parse_args()
 

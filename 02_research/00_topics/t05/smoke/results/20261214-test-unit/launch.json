@@ -1,0 +1,12 @@
+{
+  "step": "test",
+  "name": "unit",
+  "container": "t05-test-unit",
+  "image": "t05:0.1",
+  "image_id": "sha256:e0cbecbc103a4f6bbe5f1ef39c7aaf07f651ef12463edde682b350607242781c",
+  "commit": "09d6eb120f70ed535df7fa27db3b5a65e3f1d42a",
+  "dirty_files_in_smoke": 6,
+  "gpu": false,
+  "args": [],
+  "launched": "2026-12-14T11:28:07+09:00"
+}

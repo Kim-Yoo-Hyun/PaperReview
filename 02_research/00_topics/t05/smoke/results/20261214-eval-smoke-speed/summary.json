@@ -1,0 +1,26 @@
+{
+  "checkpoint": "/derived/train/speed-i-w16/checkpoints/last/pretrained_model",
+  "model_sha256": "41fc0f4959df0d86d2893304d526d13f9cf45168f27628d9951c1d93d9564bf7",
+  "render_summary": "/smoke/results/20261214-render-i/summary.json",
+  "seed": 0,
+  "size": 256,
+  "n_action_steps": 10,
+  "chunk_size": 50,
+  "max_steps": 280,
+  "wait_steps": 10,
+  "success_criterion": "LIBERO check_success() within 280 steps (rlinf-libero 0.1.3)",
+  "episodes": 2,
+  "success": 0.0,
+  "failure_code_note": "SYSTEMATIC_GRASP_OFFSET is judged per condition in analyze.py",
+  "finished": "2026-12-14T04:32:11+00:00",
+  "tasks": {
+    "pick_up_the_alphabet_soup_and_place_it_in_the_basket": {
+      "success": 0.0,
+      "n": 2,
+      "closed": 2,
+      "mean_d_u_mm": 61.5055,
+      "grasp_object": "alphabet_soup_1",
+      "grasp_object_agree": 1.0
+    }
+  }
+}

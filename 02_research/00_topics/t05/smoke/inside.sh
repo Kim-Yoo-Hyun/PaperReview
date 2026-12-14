@@ -18,6 +18,7 @@ python -c 'import importlib.metadata as m; print({p: m.version(p) for p in ("ler
 STEPS=30000      # = SmolVLA's default scheduler_decay_steps, so the cosine decay finishes
 BATCH=32
 SAVE_FREQ=10000
+WORKERS=16       # data loading only; 8 -> 16 cut 0.56 to 0.36 s/step (2026-12-14 speed runs, GPU was waiting on data)
 
 case $STEP in
   test)    python -B -m unittest test_offset test_analyze -v ;;
@@ -29,7 +30,7 @@ case $STEP in
       --policy.type=smolvla --policy.load_vlm_weights=true --policy.push_to_hub=false --policy.device=cuda \
       --dataset.repo_id="t05/$DATA" --dataset.root="/derived/lerobot/$DATA" \
       --output_dir="/derived/train/$NAME" --job_name="$NAME" --seed="$SEED" \
-      --steps=$STEPS --batch_size=$BATCH --save_freq=$SAVE_FREQ --log_freq=100 --num_workers=8 \
+      --steps=$STEPS --batch_size=$BATCH --save_freq=$SAVE_FREQ --log_freq=100 --num_workers=$WORKERS \
       --eval_freq=0 --wandb.enable=false "$@"
     cp "/derived/train/$NAME/checkpoints/last/pretrained_model/config.json" /out/policy_config.json
     cp "/derived/train/$NAME/checkpoints/last/pretrained_model/train_config.json" /out/train_config.json

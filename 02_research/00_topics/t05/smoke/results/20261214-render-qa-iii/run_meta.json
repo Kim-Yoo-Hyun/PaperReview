@@ -1,0 +1,28 @@
+{
+  "commit": "09d6eb120f70ed535df7fa27db3b5a65e3f1d42a",
+  "dirty_files_in_smoke": 9,
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "config": {
+    "step": "render",
+    "name": "qa-iii",
+    "args": [
+      "--condition",
+      "iii",
+      "--delta-mm",
+      "30",
+      "--no-images",
+      "--tasks",
+      "0",
+      "--max-demos",
+      "2"
+    ]
+  },
+  "seed": null,
+  "start": "2026-12-14T11:29:06+09:00",
+  "end": "2026-12-14T11:29:15+09:00",
+  "exit_code": 0,
+  "oom_killed_by_docker": false,
+  "gpu_hours": 0.002,
+  "gpu_hours_note": "wall time on one GPU"
+}

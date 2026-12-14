@@ -1,6 +1,6 @@
 # t05 smoke — BS-003 §7 단계 A: δ 주입, 상태 설정 렌더링, SmolVLA 미세조정, k̂ 평가
 
-[t05 카드](../README.md)의 단계 1–5 코드다. 2026-12-11까지 한 일은 자료 받기, 단위 테스트, 자료 구조 확인이다(아래 [실행 기록](#실행-기록)). 렌더링·학습·평가는 아직 돌리지 않았고 t05 이미지도 아직 빌드하지 않았다. GPU 단계는 t04와 t03 재시험 뒤에 돌린다.
+[t05 카드](../README.md)의 단계 1–5 코드다. 2026-12-14까지 이미지 빌드, 두 조건의 렌더링과 변환, 처리 속도 측정을 마쳤다(아래 [실행 기록](#실행-기록)). 본 학습 4회와 평가는 `stage_a.sh`로 돌린다. 사용자 결정(2026-12-14)으로 t05를 t04·t03 재시험보다 먼저 GPU에 올린다.
 
 ## 파일
 
@@ -15,6 +15,7 @@
 | `analyze.py` | 평가 결과로 성공률 하락, k̂, `SYSTEMATIC_GRASP_OFFSET`, §7 판정을 계산한다. |
 | `test_offset.py`, `test_analyze.py` | 단위 테스트(numpy만 씀). |
 | `run.sh`, `inside.sh` | 호스트 실행기와 컨테이너 안 실행기. 단계마다 `results/<날짜>-<단계>-<이름>/`에 `run_meta.json`을 쓴다. |
+| `stage_a.sh`, `sample_mem.sh` | 학습 4회를 차례로 돌리고, 끝난 체크포인트를 다음 학습과 나란히 평가한 뒤 `analyze.py`를 부른다. 조건 (i) 평가가 0.80 미만이면 새 학습을 시작하지 않는다(`analyze.py`의 전제는 두 시드 모두 ≥ 0.80). 단계마다 GPU 메모리·사용률과 컨테이너 RAM을 2초 간격으로 `mem.csv`에 남긴다. |
 
 ## 설계에서 정한 것
 
@@ -29,12 +30,13 @@ BS-003 §7의 정의를 코드로 옮기며 정한 세부다. 바꾸면 이 표�
 | 잡는 물체 | t_g에서 grip site에 가장 가까운 물체(LIBERO `objects_dict`). 평가에서는 과제별 최빈값을 쓴다. | 시연마다 `grasp_object`로 남긴다. |
 | (iv)의 물체 | 에피소드 내내 δ·u만큼 옮긴다(로봇은 t_g까지 늘어나는 δ(t)). | §7 정의. |
 | (ii) | 이미지는 기록 상태, 고유감각과 `states`는 이동한 상태에서 만든다. | §7 정의. |
+| 시연 | 과제 10개 × 50개 중, (iii) δ = 30 mm에서 IK가 이동한 자세에 닿지 못한 step(`ik_flagged_steps` > 0)이 있는 시연 18개를 두 조건 모두에서 뺀다. 482개로 학습한다(사용자 결정 2026-12-14, 학습·결과 전). `convert.py --exclude-from`이 (iii) 렌더링 `summary.json`에서 규칙대로 고른다. | 닿지 못한 step은 바구니로 옮기는 구간에 있고(로봇에서 멀어지는 쪽으로 30 mm를 더하면 팔이 다 펴진다), 그 step의 화면·고유감각은 목표와 다른 자세다. 두 조건에서 같은 시연을 빼서 조건 차이를 오프셋 하나로 둔다. 뺀 시연은 과제별로 orange juice 8, milk 4, alphabet soup 2, ketchup 2, cream cheese 1, salad dressing 1개다. |
 | no-op | 기본으로 뺀다. 팔 명령 크기가 1e-4 미만이고 그리퍼가 그대로인 step이다(OpenVLA LIBERO 재생성 규칙). 원래 행동으로 판단해 모든 조건이 같은 step을 남기고, 뺀 step의 Δδ는 다음 남긴 step이 맡는다. | LeRobot의 LIBERO 자료와 같은 규칙을 쓴다. `--keep-noops`로 끌 수 있다. |
 | 행동 범위 | 보정 뒤 ±1을 넘는 값은 자르고, 그 수와 최대 초과량을 남긴다. | OSC 제어기가 입력을 같은 범위로 자른다. |
 | 해상도 | 렌더링·평가 모두 256 × 256. 렌더링 HDF5에는 robosuite가 돌려준 그대로 두고(`image_convention` 기록), 변환할 때 180° 돌린다. | LeRobot LIBERO 규약(`HuggingFaceVLA/libero`): 평가할 때 원래 프레임을 180° 돌려 넣는다. `eval.py`도 같은 회전을 한다. |
 | 상태 | eef 위치 3 + eef 축-각 3(robosuite `quat2axisangle`) + 손가락 qpos 2 = 8차원. | LeRobot `LiberoProcessorStep`과 같은 정의. |
-| 정책·학습 | SmolVLA를 VLM 가중치에서 시작한다(`--policy.type=smolvla --policy.load_vlm_weights=true`). 30,000 step, batch 32, 학습 시드 0·1, 학습 중 평가 없음, 마지막 체크포인트를 평가한다. 설정은 `inside.sh`에 있고 모든 조건에 같다. | LeRobot 0.4.4 LIBERO 문서의 학습 경로. 30,000은 SmolVLA 기본 학습률 감쇠 길이와 같다. step 수와 batch는 처리 속도를 잰 뒤 첫 학습 전에만 바꾼다. |
-| 평가 | 과제마다 LIBERO 고정 초기 상태 50개, 리셋 뒤 빈 행동 10 step, 최대 280 step, 성공은 `check_success()`. | LeRobot `LiberoEnv`의 값. |
+| 정책·학습 | SmolVLA를 VLM 가중치에서 시작한다(`--policy.type=smolvla --policy.load_vlm_weights=true`). 30,000 step, batch 32, 학습 시드 0·1, 학습 중 평가 없음, 마지막 체크포인트를 평가한다. DataLoader worker 16개. 설정은 `inside.sh`에 있고 모든 조건에 같다. | LeRobot 0.4.4 LIBERO 문서의 학습 경로. 30,000은 SmolVLA 기본 학습률 감쇠 길이와 같다. 처리 속도(확인 4)가 BS-003의 추정 안이라 step·batch는 바꾸지 않았다. |
+| 평가 | 과제마다 LIBERO 고정 초기 상태 50개, 리셋 뒤 빈 행동 10 step, 최대 280 step, 성공은 `check_success()`. 행동 chunk 50개 중 10개를 실행한 뒤 관측을 새로 받는다(`n_action_steps = 10`). | LeRobot `LiberoEnv`의 값. `n_action_steps`는 평가 전(2026-12-14)에 정했다: `pr-0915` 표 13(LIBERO)에서 1·10·30·50 step의 Object 성공률은 94·94·91·70이고, 10이 네 suite 평균 82.8로 가장 높다 [관측]. 기본값 50은 Object 70이라 전제 0.80을 위협한다. |
 | 닫는 순간 | 그리퍼 명령이 3 step 연속 > 0인 첫 구간의 첫 step. 그 step의 행동을 실행하기 전 상태를 잰다. | `render.py`의 t_g와 같은 규칙. |
 
 ## 판정 계산 (`analyze.py`, 2026-12-11 확정)
@@ -50,16 +52,19 @@ BS-003 §7의 정의를 코드로 옮기며 정한 세부다. 바꾸면 이 표�
 
 ## 환경
 
-- **이미지:** `t05:0.1`. `Dockerfile`로 만들며 아직 빌드하지 않았다.
+- **이미지:** `t05:0.1`. `Dockerfile`로 만든다(2026-12-14 빌드).
   - 바탕은 `rlinf/rlinf@sha256:b5563d95…`(t03과 같음, CPython 3.11.14, uv)이고, 새 venv `/opt/venv/t05`를 둔다.
-  - venv 내용: LeRobot 0.4.4[smolvla], torch 2.10.0+cu128, rlinf-libero 0.1.3, robosuite 1.4.1, MuJoCo 3.3.7, numpy 1.26.4.
-  - LIBERO 쪽 판본은 바탕 이미지의 evo1 venv와 같다. 2026-12-11에 시작하지 않은 컨테이너에서 패키지 목록을 읽어 확인했다.
+  - venv 내용: LeRobot 0.4.4[smolvla], torch 2.10.0+cu128, rlinf-libero 0.1.3, robosuite 1.4.1, MuJoCo 3.3.7, numpy 2.2.6.
+  - numpy는 rlinf-libero의 `numpy<2`를 덮어써 2.2.6을 쓴다. LeRobot 0.4.4 쪽(pandas, pyarrow, rerun-sdk)이 numpy 2를 요구하고, 1.26으로 둔 빌드 세 번은 import에서 실패했다(아래 실행 기록). LIBERO·robosuite 소스에서 numpy 2가 지운 이름은 쓰지 않는다(이 경로가 쓰지 않는 `np.row_stack`만 있음, 2026-12-14 검색). gym이 numpy 2 경고를 내지만 이 경로는 gym을 쓰지 않는다.
+  - LIBERO 자산: rlinf-libero wheel에는 자산이 없어, 바탕 이미지의 `RLinf/LIBERO-assets` 스냅숏(`3ba78404`, evo1과 같음)을 venv의 `libero/libero/assets`에 링크한다.
+  - LIBERO 쪽 판본은 바탕 이미지의 evo1 venv와 같다. 2026-12-11에 시작하지 않은 컨테이너에서 패키지 목록을 읽어 확인했다. 빌드한 이미지 ID는 `sha256:2398a8ec…`이다([빌드 기록](./results/20261214-build/)).
+  - 학습할 때 `datasets` 캐시는 `/hf`가 read-only라 컨테이너 안 `/tmp`에 둔다(`run.sh`의 `HF_DATASETS_CACHE`).
   - LeRobot 0.4.4를 고른 이유는 Python 3.11을 지원하는 마지막 계열이기 때문이다(0.5부터 3.12 이상, 2026-12-11 PyPI).
 - **Volume:**
   - `t05-libero`: 원본 시연. `/data/libero`에 read-only로 붙인다. 받아 두었다.
   - `t05-hf`: SmolVLM2 가중치(커밋 `4cde9d20`, ONNX 제외). `/hf`에 read-only로 붙이며, 학습·평가는 `HF_HUB_OFFLINE=1`로 돈다. 받아 두었다.
   - `t05-derived`: 렌더링 HDF5, LeRobot 데이터셋, 체크포인트를 `/derived`에 둔다. git 밖이다.
-- **컨테이너:** `--network none`, `--shm-size 16g`(DataLoader worker 8개). GPU는 render·train·eval 단계만 쓴다.
+- **컨테이너:** `--network none`, `--shm-size 16g`(DataLoader worker 16개). GPU는 render·train·eval 단계만 쓴다.
 
 ## 실행 순서와 명령 (이 폴더에서)
 
@@ -71,9 +76,11 @@ BS-003 §7의 정의를 코드로 옮기며 정한 세부다. 바꾸면 이 표�
 ./run.sh render qa-iii --condition iii --delta-mm 30 --no-images --tasks 0 --max-demos 2   # QA, 확인 2
 ./run.sh render i --condition i
 ./run.sh render iii-d30 --condition iii --delta-mm 30
-./run.sh convert i --src /derived/render/i_d0 --out /derived/lerobot/i_d0
-./run.sh convert iii-d30 --src /derived/render/iii_d30 --out /derived/lerobot/iii_d30
-./run.sh train i-s0 i_d0 0            # 같은 방식으로 i-s1, iii-d30-s0, iii-d30-s1
+X=/smoke/results/20261214-render-iii-d30/summary.json   # 뺄 시연 18개의 출처
+./run.sh convert i-x18 --src /derived/render/i_d0 --out /derived/lerobot/i_d0_x18 --exclude-from $X
+./run.sh convert iii-x18 --src /derived/render/iii_d30 --out /derived/lerobot/iii_d30_x18 --exclude-from $X
+./stage_a.sh                          # 아래 train·eval 4회씩과 analyze를 차례로 부른다
+./run.sh train i-s0 i_d0_x18 0        # 같은 방식으로 i-s1, iii-d30-s0, iii-d30-s1 (iii_d30_x18)
 ./run.sh eval i-s0 --checkpoint /derived/train/i-s0/checkpoints/last/pretrained_model \
     --render-summary /smoke/results/<날짜>-render-i/summary.json --seed 0
 ./run.sh analyze stage-a --delta-mm 30 --run i:0:/smoke/results/<날짜>-eval-i-s0 --run i:1:… --run iii:0:… --run iii:1:…
@@ -81,16 +88,17 @@ BS-003 §7의 정의를 코드로 옮기며 정한 세부다. 바꾸면 이 표�
 
 ## 실행 전에 확인할 것
 
-1. **이미지:** 빌드는 RAM을 쓰므로 지금 도는 t03 연쇄 실행이 끝난 뒤에 한다(2026-12-11 사용자 결정). `build.sh`의 `imports.txt`에서 판본을 확인한다. 첫 GPU 단계에서 torch가 sm_120을 쓰는지, EGL 렌더링이 되는지 본다.
+1. **이미지:** 빌드는 RAM을 쓰므로 지금 도는 t03 연쇄 실행이 끝난 뒤에 한다(2026-12-11 사용자 결정). `build.sh`의 `imports.txt`에서 판본을 확인한다. 첫 GPU 단계에서 torch가 sm_120을 쓰는지, EGL 렌더링이 되는지 본다. → 2026-12-14 확인: 렌더링(EGL)과 학습(cuda)이 돌았다.
 2. **렌더링 QA:** QA 실행에서 다음을 확인하고, 어긋나면 본 렌더링 전에 고친다.
    - `ik_flagged_steps` = 0
    - `proprio_offset_along_u_mm` ≈ δ (ii·iii·iv)
    - `rendered_grip_object_shift_mm` ≈ δ (iii), ≈ 0 (iv)
    - `n_clipped` = 0
-3. **변환 확인:** 렌더링한 (i) 프레임 몇 장을 180° 돌린 것과 LIBERO 평가 프레임을 나란히 보고, 회전이 맞는지 확인한다.
-4. **처리 속도:** 학습 몇백 step으로 step당 시간과 GPU 메모리를 잰다. 30,000 step이 조건당 4 GPU-시간을 크게 넘으면, 첫 학습 전에 step·batch를 정하고 이 README에 이유를 적는다.
-5. **평가 설정:** `n_action_steps`(기본은 학습 config의 50)는 조건 (i) 첫 평가 전에 정하고, (iii) 평가 전에 고정한다.
-6. **RAM:** 실행 시점의 호스트 RAM을 확인한다. t03 실행 중에는 RAM이 병목이었다.
+   → 2026-12-14 QA(과제 0, 시연 2개)는 모두 맞았다. 본 렌더링 (iii)에서 시연 18개가 `ik_flagged_steps` > 0이어서 두 조건에서 뺐다(설계 표의 시연 행).
+3. **변환 확인:** 렌더링한 (i) 프레임 몇 장을 180° 돌린 것과 LIBERO 평가 프레임을 나란히 보고, 회전이 맞는지 확인한다. → 2026-12-14 확인: 변환한 학습 프레임과 `eval.py`가 돌린 평가 프레임이 두 카메라 모두 같은 방향이다([그림](./results/20261214-rotcheck/rot_train_top_eval_bottom.png)).
+4. **처리 속도:** 학습 몇백 step으로 step당 시간과 GPU 메모리를 잰다. 30,000 step이 조건당 4 GPU-시간을 크게 넘으면, 첫 학습 전에 step·batch를 정하고 이 README에 이유를 적는다. → 2026-12-14: worker 16개에서 0.36 s/step, 30,000 step이 학습 1회 약 3 GPU-시간이다. BS-003 §7 비용 추정(미세조정 1회 2–4 GPU-시간, 단계 A 10–20 GPU-시간)의 안이라 step·batch를 바꾸지 않았다. "조건당"은 학습 1회 기준이다(2026-12-14 사용자 확인).
+5. **평가 설정:** `n_action_steps = 10`으로 평가 전에 정했다(설계 표의 평가 행).
+6. **RAM:** 실행 시점의 호스트 RAM을 확인한다. t03 실행 중에는 RAM이 병목이었다. → 학습 1회가 컨테이너 RAM 최대 15.5 GiB, GPU 메모리 8.9 GB를 썼다(속도 측정의 `mem.csv`). 호스트 RAM은 62 GiB다.
 
 <a id="실행-기록"></a>
 
@@ -104,3 +112,13 @@ BS-003 §7의 정의를 코드로 옮기며 정한 세부다. 바꾸면 이 표�
 | 2026-12-11 | `test_offset`, `test_analyze`(rlinf 이미지의 numpy, CPU) | 9개 통과. 빠진 과제 보고를 더한 뒤 다시 9개 통과. |
 | 2026-12-11 | `fetch_data.sh model` 첫 시도 | exit 137로 종료됐다. 메모리 제한 1 GB에서 38개 파일(ONNX 변환본 5.9 GB 포함) 중 7개째에 멈췄다([기록](./results/20261211-fetch-model-try1/fetch.txt)). ONNX를 빼고, 일반 HTTP와 worker 2개, 제한 2 GB로 바꿨다. |
 | 2026-12-11 | `fetch_data.sh model` 재시도 | exit 0. 14개 파일을 받았고 `model.safetensors`(2.03 GB)의 SHA256 `b9bfd456…`이 LFS blob 이름과 일치한다([기록](./results/20261211-fetch-model/fetch.txt)). 첫 시도에서 받은 ONNX 일부가 캐시의 `onnx/`에 남아 있으나 쓰지 않는다. |
+| 2026-12-14 | `build.sh` 첫 시도–넷째 시도 | 첫째는 의존성 해석 실패(lerobot 0.4.4 → rerun-sdk → numpy ≥ 2와 rlinf-libero의 numpy < 2). 둘째(numpy 1.26 강제)는 pandas import 실패, 셋째(rerun만 빼고 numpy 1.26)는 pyarrow import 실패("requires NumPy 2.0"). 넷째(numpy 2.2.6로 rlinf-libero 제약 덮어씀)는 import가 됐으나 LIBERO 자산이 없어 렌더링 QA가 멈췄다([기록](./results/20261214-build-try1/), [2](./results/20261214-build-try2/), [3](./results/20261214-build-try3/), [4](./results/20261214-build-try4/), [QA](./results/20261214-render-qa-iii-try1/)). |
+| 2026-12-14 | `build.sh` | exit 0. 자산 링크를 더한 이미지, ID `sha256:2398a8ec…`([기록](./results/20261214-build/)). |
+| 2026-12-14 | `run.sh test unit` | 이미지 안에서 9개 통과([기록](./results/20261214-test-unit/)). |
+| 2026-12-14 | 렌더링 QA (iii) δ = 30 mm, 과제 0의 시연 2개, 이미지 없이 | `ik_flagged_steps` 0, IK 위치 오차 최대 0.09 mm, `proprio_offset_along_u_mm`·`rendered_grip_object_shift_mm` 30.00 mm, `n_clipped` 0([기록](./results/20261214-render-qa-iii/)). 이미지를 켠 (i)·(iii) 시연 1개씩에서 t_g 프레임을 180° 돌려 보니 바로 서 있고, (iii) 손목 화면에서 물체가 손가락에 대해 옮겨져 있다([i](./results/20261214-render-qa-i-img/), [iii](./results/20261214-render-qa-iii-img/)). |
+| 2026-12-14 | `render i`, `render iii-d30` (500개씩, 각 약 10분) | (i): IK 플래그 0, 남긴 step 74,279. (iii): t_g의 오프셋 29.91–30.00 mm(500개 모두), 잘린 행동 0. 시연 18개의 490 step(전체의 0.66%)이 IK로 닿지 못했다: 바구니로 옮기는 구간에서 로봇에서 멀어지는 쪽으로 30 mm를 더하면 팔이 다 펴져 오차가 3–235 mm다. 사용자가 두 조건에서 이 18개를 빼기로 했다. 과제별 u는 두 조건이 같고, 시연별 축과의 각도 최댓값은 10.5–20.1°다([i](./results/20261214-render-i/summary.json), [iii](./results/20261214-render-iii-d30/summary.json)). |
+| 2026-12-14 | `convert i` (500개) | exit 0, 74,279 프레임, 12 GB, 약 19분([기록](./results/20261214-convert-i/)). 처리 속도 측정과 확인 3에만 썼다. |
+| 2026-12-14 | `train speed-i` (300 step) | 첫 시도는 `datasets` 캐시를 read-only `/hf`에 쓰려다 멈췄다([기록](./results/20261214-train-speed-i-try1/)). 캐시를 `/tmp`로 옮긴 뒤 worker 8개: 0.56 s/step, GPU 메모리 최대 8.9 GB, 컨테이너 RAM 최대 15.5 GiB, GPU 사용률 평균 38%로 자료 읽기를 기다렸다([기록](./results/20261214-train-speed-i/)). worker 16개: 0.36 s/step, 사용률 평균 46%, RAM 최대 13.6 GiB([기록](./results/20261214-train-speed-i-w16/)). |
+| 2026-12-14 | `eval smoke-speed` (300 step 체크포인트, 과제 0의 2회) | exit 0, 47초. 성공 0/2(300 step이라 예상대로), 닫는 순간 2회 모두 기록, `n_action_steps` 10([기록](./results/20261214-eval-smoke-speed/)). 평가 경로 확인용이고 판정에 쓰지 않는다. |
+| 2026-12-14 | `convert i-x18`, `convert iii-x18` | exit 0. 두 조건 모두 482개, 71,350 프레임이고 뺀 시연 18개의 목록이 같다(로그 끝의 메타 줄, [i](./results/20261214-convert-i-x18/), [iii](./results/20261214-convert-iii-x18/)). |
+| 2026-12-14 | 확인 3: 학습 프레임 대 평가 프레임 | 같은 방향([그림](./results/20261214-rotcheck/rot_train_top_eval_bottom.png)). |

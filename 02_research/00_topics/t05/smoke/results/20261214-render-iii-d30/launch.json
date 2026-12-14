@@ -1,0 +1,17 @@
+{
+  "step": "render",
+  "name": "iii-d30",
+  "container": "t05-render-iii-d30",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "09d6eb120f70ed535df7fa27db3b5a65e3f1d42a",
+  "dirty_files_in_smoke": 13,
+  "gpu": true,
+  "args": [
+    "--condition",
+    "iii",
+    "--delta-mm",
+    "30"
+  ],
+  "launched": "2026-12-14T11:30:24+09:00"
+}

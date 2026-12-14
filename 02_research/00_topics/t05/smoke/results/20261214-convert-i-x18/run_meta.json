@@ -1,0 +1,25 @@
+{
+  "commit": "09d6eb120f70ed535df7fa27db3b5a65e3f1d42a",
+  "dirty_files_in_smoke": 24,
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "config": {
+    "step": "convert",
+    "name": "i-x18",
+    "args": [
+      "--src",
+      "/derived/render/i_d0",
+      "--out",
+      "/derived/lerobot/i_d0_x18",
+      "--exclude-from",
+      "/smoke/results/20261214-render-iii-d30/summary.json"
+    ]
+  },
+  "seed": null,
+  "start": "2026-12-14T13:31:15+09:00",
+  "end": "2026-12-14T13:50:19+09:00",
+  "exit_code": 0,
+  "oom_killed_by_docker": false,
+  "gpu_hours": 0.0,
+  "gpu_hours_note": "CPU only"
+}

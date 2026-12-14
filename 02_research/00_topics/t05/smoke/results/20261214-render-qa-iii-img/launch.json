@@ -1,0 +1,21 @@
+{
+  "step": "render",
+  "name": "qa-iii-img",
+  "container": "t05-render-qa-iii-img",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "09d6eb120f70ed535df7fa27db3b5a65e3f1d42a",
+  "dirty_files_in_smoke": 11,
+  "gpu": true,
+  "args": [
+    "--condition",
+    "iii",
+    "--delta-mm",
+    "30",
+    "--tasks",
+    "0",
+    "--max-demos",
+    "1"
+  ],
+  "launched": "2026-12-14T11:29:46+09:00"
+}

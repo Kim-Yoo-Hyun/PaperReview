@@ -1,0 +1,49 @@
+{
+  "condition": "i",
+  "delta_mm": 0.0,
+  "suite": "libero_object",
+  "size": 256,
+  "drop_noops": true,
+  "images": true,
+  "image_convention": "opengl",
+  "versions": {
+    "mujoco": "3.3.7",
+    "robosuite": "1.4.1"
+  },
+  "started": "2026-12-14T02:29:40+00:00",
+  "tasks": {
+    "pick_up_the_alphabet_soup_and_place_it_in_the_basket": {
+      "u": [
+        0.9999954736323664,
+        -0.0030087729689891635,
+        -0.0
+      ],
+      "u_angle_deg_max": 8.537736462515939e-07,
+      "source": "/data/libero/libero_object/pick_up_the_alphabet_soup_and_place_it_in_the_basket_demo.hdf5",
+      "source_sha256": "42189d4415d4c51aaaf0708300653fccc39239cd3f2709079a713cd8d1678a8d",
+      "pos_scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "demos": {
+        "demo_0": {
+          "t_g": 42,
+          "steps": 148,
+          "kept": 145,
+          "grasp_object": "alphabet_soup_1",
+          "ik_pos_err_max_mm": 0.0,
+          "ik_rot_err_max_rad": 0.0,
+          "ik_flagged_steps": 0,
+          "ik_iters_max": 0,
+          "n_clipped": 0,
+          "max_excess": 0.0,
+          "proprio_offset_along_u_mm": 0.0,
+          "rendered_grip_object_shift_mm": 0.0,
+          "rendered_min_contact_dist_mm": null
+        }
+      }
+    }
+  },
+  "finished": "2026-12-14T02:29:46+00:00"
+}

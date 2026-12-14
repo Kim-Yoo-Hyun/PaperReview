@@ -1,0 +1,17 @@
+{
+  "step": "convert",
+  "name": "i",
+  "container": "t05-convert-i",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "09d6eb120f70ed535df7fa27db3b5a65e3f1d42a",
+  "dirty_files_in_smoke": 16,
+  "gpu": false,
+  "args": [
+    "--src",
+    "/derived/render/i_d0",
+    "--out",
+    "/derived/lerobot/i_d0"
+  ],
+  "launched": "2026-12-14T11:39:56+09:00"
+}
