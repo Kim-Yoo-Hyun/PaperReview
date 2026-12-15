@@ -1,0 +1,11 @@
+2026-12-14T13:50:24 chain start (commit 09d6eb12, dirty files in smoke: 29)
+2026-12-14T13:50:24 train i-s0 start
+started t05-train-i-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261214-train-i-s0
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261214-train-i-s0
+2026-12-14T17:08:58 train i-s0 end rc=0 exit=0 (results/20261214-train-i-s0)
+2026-12-14T17:08:58 train iii-d30-s0 start
+started t05-train-iii-d30-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261214-train-iii-d30-s0
+2026-12-14T17:09:25 eval i-s0 start
+started t05-eval-i-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261214-eval-i-s0
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261214-eval-i-s0
+2026-12-14T18:50:39 eval i-s0 end rc=0 success=0.976 (results/20261214-eval-i-s0)

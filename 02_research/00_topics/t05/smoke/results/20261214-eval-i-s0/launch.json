@@ -1,0 +1,19 @@
+{
+  "step": "eval",
+  "name": "i-s0",
+  "container": "t05-eval-i-s0",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "c7190a9db73afeab0596d860632e55729e44fd16",
+  "dirty_files_in_smoke": 4,
+  "gpu": true,
+  "args": [
+    "--checkpoint",
+    "/derived/train/i-s0/checkpoints/last/pretrained_model",
+    "--render-summary",
+    "/smoke/results/20261214-render-i/summary.json",
+    "--seed",
+    "0"
+  ],
+  "launched": "2026-12-14T17:09:25+09:00"
+}

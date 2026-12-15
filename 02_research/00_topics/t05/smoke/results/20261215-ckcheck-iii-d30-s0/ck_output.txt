@@ -1,0 +1,19 @@
+steps          iii-d30-s0: ['010000', '020000', '030000', 'last']
+               i-s0:       ['010000', '020000', '030000', 'last']
+last           iii-d30-s0: 030000
+               i-s0:       030000
+files          iii-d30-s0: ['config.json', 'model.safetensors', 'policy_postprocessor.json', 'policy_postprocessor_step_0_unnormalizer_processor.safetensors', 'policy_preprocessor.json', 'policy_preprocessor_step_5_normalizer_processor.safetensors', 'train_config.json']
+               i-s0:       ['config.json', 'model.safetensors', 'policy_postprocessor.json', 'policy_postprocessor_step_0_unnormalizer_processor.safetensors', 'policy_preprocessor.json', 'policy_preprocessor_step_5_normalizer_processor.safetensors', 'train_config.json']
+sha256         iii-d30-s0: e130f2fed93bbb5ac75412fa4db0fda7e8a496808b3766c4b60f4a7b5c646c1e
+               i-s0:       7ea49e41b242df6a1e0ade63c9502ffa7f5174d8c941609ab4df4f608125cc5f
+size           iii-d30-s0: 906712520
+               i-s0:       906712520
+n_tensors      iii-d30-s0: 500
+               i-s0:       500
+nonfinite      iii-d30-s0: []
+               i-s0:       []
+training_step  iii-d30-s0: {'step': 30000}
+               i-s0:       {'step': 30000}
+cfg            iii-d30-s0: {'steps': 30000, 'seed': 0, 'batch': 32, 'root': '/derived/lerobot/iii_d30_x18'}
+               i-s0:       {'steps': 30000, 'seed': 0, 'batch': 32, 'root': '/derived/lerobot/i_d0_x18'}
+same keys True same shapes/dtypes True tensors that differ from i-s0 122 of 500

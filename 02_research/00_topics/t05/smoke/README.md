@@ -79,7 +79,8 @@ BS-003 §7의 정의를 코드로 옮기며 정한 세부다. 바꾸면 이 표�
 X=/smoke/results/20261214-render-iii-d30/summary.json   # 뺄 시연 18개의 출처
 ./run.sh convert i-x18 --src /derived/render/i_d0 --out /derived/lerobot/i_d0_x18 --exclude-from $X
 ./run.sh convert iii-x18 --src /derived/render/iii_d30 --out /derived/lerobot/iii_d30_x18 --exclude-from $X
-./stage_a.sh                          # 아래 train·eval 4회씩과 analyze를 차례로 부른다
+setsid -f ./stage_a.sh >> results/chain-$(date +%Y%m%d).txt 2>&1 < /dev/null   # 아래 train·eval 4회씩과 analyze, 세션과 떨어져 돈다
+#   재개: 끝난 것은 --trained <이름> / --evaluated <이름>으로 넘긴다(stage_a.sh 머리 주석)
 ./run.sh train i-s0 i_d0_x18 0        # 같은 방식으로 i-s1, iii-d30-s0, iii-d30-s1 (iii_d30_x18)
 ./run.sh eval i-s0 --checkpoint /derived/train/i-s0/checkpoints/last/pretrained_model \
     --render-summary /smoke/results/<날짜>-render-i/summary.json --seed 0
@@ -122,3 +123,8 @@ X=/smoke/results/20261214-render-iii-d30/summary.json   # 뺄 시연 18개의 �
 | 2026-12-14 | `eval smoke-speed` (300 step 체크포인트, 과제 0의 2회) | exit 0, 47초. 성공 0/2(300 step이라 예상대로), 닫는 순간 2회 모두 기록, `n_action_steps` 10([기록](./results/20261214-eval-smoke-speed/)). 평가 경로 확인용이고 판정에 쓰지 않는다. |
 | 2026-12-14 | `convert i-x18`, `convert iii-x18` | exit 0. 두 조건 모두 482개, 71,350 프레임이고 뺀 시연 18개의 목록이 같다(로그 끝의 메타 줄, [i](./results/20261214-convert-i-x18/), [iii](./results/20261214-convert-iii-x18/)). |
 | 2026-12-14 | 확인 3: 학습 프레임 대 평가 프레임 | 같은 방향([그림](./results/20261214-rotcheck/rot_train_top_eval_bottom.png)). |
+| 2026-12-14 | `stage_a.sh` 연쇄 시작(13:50) | 세션 임시 폴더의 실행 스크립트가 변환 확인 뒤 띄웠다([로그](./results/chain-20261214.txt)). |
+| 2026-12-14 | `train i-s0` | exit 0, 3.31 GPU-시간, 30,000 step([기록](./results/20261214-train-i-s0/)). GPU 메모리 최대 9.6 GB, 컨테이너 RAM 최대 20.9 GiB로 속도 측정(15.5 GiB)보다 컸다. |
+| 2026-12-14 | `eval i-s0` | exit 0, 1.69 GPU-시간, 500회 성공률 0.976으로 전제(≥ 0.80)를 넘었다([기록](./results/20261214-eval-i-s0/)). |
+| 2026-12-14 | `train iii-d30-s0` (17:08 시작) | **`run_meta.json` 없음.** 연쇄를 띄운 스크립트가 세션 임시 폴더에 있었고 세션의 자식 프로세스여서, 세션이 끝날 때 연쇄와 `run.sh`도 함께 끝났다. 메모리 기록이 19:40:02에 끊겼다(`mem.partial.csv`). 그래서 `run.sh`가 끝에 쓰는 `run_meta.json`·`run.log`·`docker_inspect.json`이 생기지 않았다. 사용자 결정(2026-12-15)으로 `run_meta.json`은 나중에 만들지 않는다. 확인한 사실은 아래와 같다. (1) 컨테이너(분리 실행)는 30,000 step과 "End of training" 뒤 12-14 20:36:21에 종료 코드 0, OOM 없이 끝났다. 12-15 09:22에 남아 있던 컨테이너에서 `docker inspect`와 로그를 [보존](./results/20261214-train-iii-d30-s0/)한 뒤 컨테이너를 지웠다. (2) 체크포인트: `010000`·`020000`·`030000`과 `last → 030000`, `training_step` 30000. `model.safetensors`의 SHA256 `e130f2fe…`이 학습 끝에 `inside.sh`가 쓴 `model_sha256.txt`와 같다. 텐서 500개가 모두 유한하고 i-s0과 키·모양·dtype이 같다([검사](./results/20261215-ckcheck-iii-d30-s0/ck_output.txt)). |
+| 2026-12-15 | `stage_a.sh` 재개(09:23) | 끝난 학습 두 개와 i-s0 평가는 다시 돌리지 않는다: `--trained i-s0 --trained iii-d30-s0 --evaluated i-s0`. 이 폴더에서 `setsid -f`로 띄워 세션과 떨어져 돈다(사용자 결정). 남은 일은 iii-d30-s0 평가, i-s1·iii-d30-s1 학습과 평가, 분석이다([로그](./results/chain-20261215.txt)). |
