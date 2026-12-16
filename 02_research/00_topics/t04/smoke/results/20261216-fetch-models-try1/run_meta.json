@@ -1,0 +1,22 @@
+{
+  "commit": "999f052d305ada51c189af555459adce7c67e28d",
+  "dirty_files_in_smoke": 1,
+  "sha256_of_smoke_scripts": {
+    "fetch_models.py": "ed69bf0f406cfe3dd4eee0c7b0d8b8bdb6aabf482766a2963d2de3eda3df1a71",
+    "run.sh": "f8f9635182788af8479a940fd6bdfe35b17828dd9eaa4b6b8296390d4fa3d31d"
+  },
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "kind": "fetch",
+  "name": "models",
+  "script": "fetch_models.py",
+  "args": [],
+  "gpu": "none",
+  "seed": "see args (--seed) and the script's summary.json",
+  "start": "2026-12-16T11:04:18+09:00",
+  "end": "2026-12-16T11:04:52+09:00",
+  "exit_code": 1,
+  "oom_killed_by_docker": false,
+  "gpu_hours": 0,
+  "note": "Failed after both HF snapshots (both matched their blob sha256): KeyError 'md5Hash' in fetch_gcs. Six large pi05_libero objects are composite GCS objects with only crc32c. fetch_models.py was changed to check those by size, write their crc32c to gcs_manifest.json and leave the crc32c check to verify_gcs.py in the openpi image; the next run is 20261216-fetch-models."
+}

@@ -1,0 +1,12 @@
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:  22%|██▏       | 2/9 [00:00<00:00,  8.50it/s]Fetching 9 files:  44%|████▍     | 4/9 [00:00<00:00,  6.15it/s]Fetching 9 files:  67%|██████▋   | 6/9 [00:02<00:01,  2.26it/s]Fetching 9 files:  89%|████████▉ | 8/9 [00:03<00:00,  2.42it/s]Fetching 9 files: 100%|██████████| 9/9 [00:14<00:00,  1.57s/it]
+{"hf": "lerobot/smolvla_libero", "revision": "1611e7bf8e0769ca05e39c7604fdee32a96dd82d", "files": [".gitattributes", "README.md", "config.json", "model.safetensors", "policy_postprocessor.json", "policy_postprocessor_step_0_unnormalizer_processor.safetensors", "policy_preprocessor.json", "policy_preprocessor_step_5_normalizer_processor.safetensors", "train_config.json"], "model_sha256": "9a9f6413e42c0f332fccbce9a0dc796af2790f82cf002f791cdbf7e01e1afca8", "matches_blob_name": true}
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:  14%|█▍        | 2/14 [00:00<00:01,  9.02it/s]Fetching 14 files:  29%|██▊       | 4/14 [00:00<00:01,  9.21it/s]Fetching 14 files:  43%|████▎     | 6/14 [00:00<00:00,  9.12it/s]Fetching 14 files:  57%|█████▋    | 8/14 [00:01<00:00,  7.33it/s]Fetching 14 files:  71%|███████▏  | 10/14 [00:01<00:00,  6.63it/s]Fetching 14 files:  86%|████████▌ | 12/14 [00:01<00:00,  6.16it/s]Fetching 14 files:  93%|█████████▎| 13/14 [00:15<00:01,  1.18s/it]Fetching 14 files: 100%|██████████| 14/14 [00:16<00:00,  1.18s/it]Fetching 14 files: 100%|██████████| 14/14 [00:16<00:00,  1.18s/it]
+{"hf": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct", "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad", "files": [".gitattributes", "README.md", "added_tokens.json", "chat_template.json", "config.json", "generation_config.json", "merges.txt", "model.safetensors", "preprocessor_config.json", "processor_config.json", "special_tokens_map.json", "tokenizer.json", "tokenizer_config.json", "vocab.json"], "model_sha256": "b9bfd456c9472c0acd5719d6e514c4b859891af205ee1a736552fd3497b8b0c3", "matches_blob_name": true}
+Traceback (most recent call last):
+  File "/smoke/fetch_models.py", line 103, in <module>
+    good = fetch_gcs() and good
+           ^^^^^^^^^^^
+  File "/smoke/fetch_models.py", line 79, in fetch_gcs
+    want = base64.b64decode(o["md5Hash"]).hex()
+                            ~^^^^^^^^^^^
+KeyError: 'md5Hash'

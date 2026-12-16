@@ -1,0 +1,41 @@
+# t04 π0.5 image, built by build.sh (needs network, no GPU).
+#
+# openpi 215abfb2 (main on 2026-12-16, the commit t01 used on this RTX 5090 with JAX 0.5.3) installed
+# from its uv.lock, plus the LIBERO simulator at the same versions as t05:0.1 (rlinf-libero 0.1.3,
+# robosuite 1.4.1, MuJoCo 3.3.7), so SmolVLA (t05:0.1) and π0.5 run in the same simulator and the
+# policy is called in-process (no websocket server).
+# Base: the rlinf image t03 and t05 use (CUDA 12.8, working EGL on the RTX 5090, uv, CPython 3.11.14).
+# - openpi's own serve_policy.Dockerfile uses CUDA 12.2 and Python 3.11.9; JAX brings its CUDA
+#   libraries as pip wheels (jax[cuda12]), so the base CUDA does not set the JAX runtime.
+# - The simulator packages are installed with the openpi venv's versions as constraints, so the
+#   lockfile's packages stay as locked; freeze.txt records the result.
+FROM rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb
+
+ARG OPENPI_COMMIT=215abfb217dbac7d5f1273282331b9b1866c0479
+ENV UV_LINK_MODE=copy \
+    UV_PROJECT_ENVIRONMENT=/opt/venv/openpi \
+    GIT_LFS_SKIP_SMUDGE=1 \
+    UV_CONCURRENT_DOWNLOADS=4 \
+    UV_CONCURRENT_INSTALLS=2
+RUN git clone https://github.com/Physical-Intelligence/openpi.git /opt/openpi \
+ && git -C /opt/openpi checkout "$OPENPI_COMMIT" \
+ && test "$(git -C /opt/openpi rev-parse HEAD)" = "$OPENPI_COMMIT" \
+ && cd /opt/openpi \
+ && uv venv /opt/venv/openpi --python /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11 \
+ && uv sync --frozen --no-dev --no-cache
+# As in openpi scripts/docker/serve_policy.Dockerfile (used only by the PyTorch path; kept for parity).
+RUN /opt/venv/openpi/bin/python -c "import transformers, os; print(os.path.dirname(transformers.__file__))" \
+      | xargs -I{} cp -r /opt/openpi/src/openpi/models_pytorch/transformers_replace/. {}
+RUN uv pip freeze --python /opt/venv/openpi/bin/python > /tmp/openpi-locked.txt \
+ && uv pip install --no-cache --python /opt/venv/openpi/bin/python -c /tmp/openpi-locked.txt \
+      "rlinf-libero==0.1.3" "robosuite==1.4.1" "mujoco==3.3.7" \
+ && uv pip freeze --python /opt/venv/openpi/bin/python > /opt/venv/openpi/freeze.txt
+# LIBERO assets: the same RLinf/LIBERO-assets snapshot t05 links (rlinf-libero's wheel has none).
+RUN ln -s /opt/.cache/huggingface/hub/datasets--RLinf--LIBERO-assets/snapshots/3ba78404b48e8c70fa4ac9782d5aac8e5b46d55f \
+      /opt/venv/openpi/lib/python3.11/site-packages/libero/libero/assets \
+ && test -f /opt/venv/openpi/lib/python3.11/site-packages/libero/libero/assets/scenes/libero_floor_base_style.xml
+ENV PATH=/opt/venv/openpi/bin:$PATH \
+    VIRTUAL_ENV=/opt/venv/openpi \
+    LIBERO_CONFIG_PATH=/tmp/libero_cfg \
+    MUJOCO_GL=egl \
+    PYOPENGL_PLATFORM=egl

@@ -1,0 +1,33 @@
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 3262.08it/s]
+{"hf": "lerobot/smolvla_libero", "revision": "1611e7bf8e0769ca05e39c7604fdee32a96dd82d", "files": [".gitattributes", "README.md", "config.json", "model.safetensors", "policy_postprocessor.json", "policy_postprocessor_step_0_unnormalizer_processor.safetensors", "policy_preprocessor.json", "policy_preprocessor_step_5_normalizer_processor.safetensors", "train_config.json"], "model_sha256": "9a9f6413e42c0f332fccbce9a0dc796af2790f82cf002f791cdbf7e01e1afca8", "matches_blob_name": true}
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files: 100%|██████████| 14/14 [00:00<00:00, 6872.69it/s]
+{"hf": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct", "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad", "files": [".gitattributes", "README.md", "added_tokens.json", "chat_template.json", "config.json", "generation_config.json", "merges.txt", "model.safetensors", "preprocessor_config.json", "processor_config.json", "special_tokens_map.json", "tokenizer.json", "tokenizer_config.json", "vocab.json"], "model_sha256": "b9bfd456c9472c0acd5719d6e514c4b859891af205ee1a736552fd3497b8b0c3", "matches_blob_name": true}
+{"gcs": "gs://openpi-assets/checkpoints/pi05_libero/", "objects": 16, "bytes": 12439085481, "md5_checked": 10, "crc32c_pending": 6, "ok_so_far": true}
+Traceback (most recent call last):
+  File "/smoke/fetch_models.py", line 115, in <module>
+    good = fetch_gcs() and good
+           ^^^^^^^^^^^
+  File "/smoke/fetch_models.py", line 76, in fetch_gcs
+    objs = gcs_objects(bucket, prefix)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/smoke/fetch_models.py", line 64, in gcs_objects
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA)) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/urllib/request.py", line 525, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/urllib/request.py", line 634, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/urllib/request.py", line 563, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/urllib/request.py", line 643, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 401: Unauthorized

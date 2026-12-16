@@ -1,0 +1,104 @@
+[
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/assets/physical-intelligence/libero/norm_stats.json",
+  "size": 1914,
+  "size_ok": true,
+  "md5_ok": true
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/_METADATA",
+  "size": 23493,
+  "size_ok": true,
+  "md5_ok": true
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/_sharding",
+  "size": 17952,
+  "size_ok": true,
+  "md5_ok": true
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/array_metadatas/process_0",
+  "size": 9062,
+  "size_ok": true,
+  "md5_ok": true
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/d/98a77a52a8eb845ae4830eb7fe983979",
+  "size": 42307,
+  "size_ok": true,
+  "md5_ok": true
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/manifest.ocdbt",
+  "size": 120,
+  "size_ok": true,
+  "md5_ok": true
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/ocdbt.process_0/d/0eaaecefaa9720d30a32cc56e65fd345",
+  "size": 2449323387,
+  "size_ok": true,
+  "crc32c_b64": "RnXVZg=="
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/ocdbt.process_0/d/155391c1cbf93a1be16266de052e5b48",
+  "size": 2307885530,
+  "size_ok": true,
+  "crc32c_b64": "Zdn1CA=="
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/ocdbt.process_0/d/2b6985f48e9da86f68627a7608c5bc25",
+  "size": 1077,
+  "size_ok": true,
+  "md5_ok": true
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/ocdbt.process_0/d/475fab3ee8821662585a8cde3eb32e22",
+  "size": 2150232827,
+  "size_ok": true,
+  "crc32c_b64": "yuEuTQ=="
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/ocdbt.process_0/d/6c54da5a6f62c20a09c0f3f8c3329e00",
+  "size": 1608436908,
+  "size_ok": true,
+  "crc32c_b64": "gpmyhg=="
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/ocdbt.process_0/d/896bf93c5cf2e8ddd274a6ea0a2feec0",
+  "size": 2240080987,
+  "size_ok": true,
+  "crc32c_b64": "4+0XtA=="
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/ocdbt.process_0/d/bc613ff288a162563e622d01bb60622a",
+  "size": 217,
+  "size_ok": true,
+  "md5_ok": true
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/ocdbt.process_0/d/bda87d9791f23df771cd2d15293780cc",
+  "size": 2926522,
+  "size_ok": true,
+  "md5_ok": true
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/ocdbt.process_0/d/efbb46173882cb35ed41ffe0c2db8a5e",
+  "size": 1680102856,
+  "size_ok": true,
+  "crc32c_b64": "nhZ3lQ=="
+ },
+ {
+  "path": "openpi-assets/checkpoints/pi05_libero/params/ocdbt.process_0/manifest.ocdbt",
+  "size": 322,
+  "size_ok": true,
+  "md5_ok": true
+ },
+ {
+  "path": "big_vision/paligemma_tokenizer.model",
+  "size": 4264023,
+  "size_ok": true,
+  "md5_ok": true
+ }
+]
