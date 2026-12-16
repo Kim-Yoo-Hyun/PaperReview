@@ -8,22 +8,23 @@
 #   d. time per simulation step: from b's episodes (sim_step_ms), no extra run.
 #   c. determinism/diversity (O3, O4): not in this chain. Its script and calculation details are
 #      fixed and committed after b, before it runs; the chain stops here and lists c's tasks.
-# GPU budget 13 h (BS-002 §7, 2026-12-08): checked before each step against the sum of gpu_hours.
+# GPU budget 13 h (BS-002 §7, 2026-12-08): checked before each step against the sum of gpu_hours of all
+# smolvla/pi05 runs in results/ (every day, so a restarted chain counts what it already used).
 # Log: results/stage0-<date>.txt; decisions: results/stage0-<date>.json
 set -uo pipefail
 SM=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 cd "$SM"
 DAY=$(date +%Y%m%d)
+export T04_DAY=$DAY  # run.sh names every step's folder with the chain's start date
 LOG="$SM/results/stage0-$DAY.txt"
 DEC="$SM/results/stage0-$DAY.json"
 BUDGET_H=13
 NAS=${T04_SMOLVLA_N_ACTION_STEPS:?set T04_SMOLVLA_N_ACTION_STEPS (user decision, see README)}
 log() { echo "$(date +%FT%T) $*" | tee -a "$LOG"; }
-used_h() { python3 - "$SM/results" "$DAY" <<'EOF'
+used_h() { python3 - "$SM/results" <<'EOF'
 import json, pathlib, sys
-root, day = pathlib.Path(sys.argv[1]), sys.argv[2]
-print(round(sum(json.load(open(p)).get("gpu_hours", 0) for p in root.glob(f"{day}-*/run_meta.json")
-                if json.load(open(p)).get("kind") in ("smolvla", "pi05")), 3))
+metas = [json.load(open(p)) for p in pathlib.Path(sys.argv[1]).glob("*/run_meta.json")]
+print(round(sum(m.get("gpu_hours", 0) for m in metas if m.get("kind") in ("smolvla", "pi05")), 3))
 EOF
 }
 step() {  # kind name script args...  (stops the chain if the budget is gone or the step fails)

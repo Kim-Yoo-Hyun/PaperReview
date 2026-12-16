@@ -46,7 +46,8 @@ case $KIND in
   pi05cpu) IMG=t04-openpi:0.1; GPU=0; NET=none; SCRIPT=${1:?script}; shift ;;
   *) echo "unknown kind $KIND" >&2; exit 2 ;;
 esac
-OUT="$SM/results/$(date +%Y%m%d)-$KIND-$NAME"
+# T04_DAY (set by stage0.sh) keeps one chain's folders under its start date when it runs past midnight.
+OUT="$SM/results/${T04_DAY:-$(date +%Y%m%d)}-$KIND-$NAME"
 C="t04-$KIND-$NAME"
 if [ -e "$OUT/launch.json" ]; then echo "exists: $OUT" >&2; exit 2; fi
 mkdir -p "$OUT"
@@ -71,7 +72,8 @@ RUN=(run -d --pull never --network "$NET" --shm-size 16g --name "$C"
 case $KIND in
   fetch)   RUN+=(--memory 4g -e HF_HOME=/hf -e HF_HUB_OFFLINE=0 -e OPENPI_DATA_HOME=/openpi_data
                  --mount type=volume,src=t04-hf,dst=/hf --mount type=volume,src=t04-openpi,dst=/openpi_data) ;;
-  smolvla) RUN+=(-e HF_HOME=/hf -e HF_HUB_OFFLINE=1 --mount type=volume,src=t04-hf,dst=/hf,readonly) ;;
+  smolvla) RUN+=(-e HF_HOME=/hf -e HF_HUB_OFFLINE=1 -e HF_DATASETS_CACHE=/tmp/hf_datasets
+                 -e HF_MODULES_CACHE=/tmp/hf_modules --mount type=volume,src=t04-hf,dst=/hf,readonly) ;;
   pi05|pi05cpu) RUN+=(-e OPENPI_DATA_HOME=/openpi_data -e XLA_PYTHON_CLIENT_PREALLOCATE=false
                  --mount type=volume,src=t04-openpi,dst=/openpi_data) ;;
 esac
