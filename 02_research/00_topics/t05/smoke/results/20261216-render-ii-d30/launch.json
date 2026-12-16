@@ -1,0 +1,19 @@
+{
+  "step": "render",
+  "name": "ii-d30",
+  "container": "t05-render-ii-d30",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "5f4d2aa70a79f45493c0b308be94a8208f9223d1",
+  "dirty_files_in_smoke": 1,
+  "gpu": true,
+  "args": [
+    "--condition",
+    "ii",
+    "--delta-mm",
+    "30",
+    "--compare-flags",
+    "/smoke/results/20261214-render-iii-d30/summary.json"
+  ],
+  "launched": "2026-12-16T16:33:30+09:00"
+}
