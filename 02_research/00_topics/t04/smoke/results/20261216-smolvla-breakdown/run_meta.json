@@ -1,0 +1,29 @@
+{
+  "commit": "5f4d2aa70a79f45493c0b308be94a8208f9223d1",
+  "dirty_files_in_smoke": 2,
+  "sha256_of_smoke_scripts": {
+    "common.py": "53add89485cac1c45b088bfbb4b57dda958672a1fb54bd6772eccb2bc7b6b9b4",
+    "eval_libero.py": "77bee23d44590480b8cb84dce1d9f7b687169a7aa9ad2ad578860e9282c19fbd",
+    "fetch_models.py": "294dafeb2e4707326a68f5aa4078767c13ebbf4dea927cda25797b940bed80df",
+    "latency.py": "c2f7bd44bd4fa33fd6f40163ae504869091fe9c544514dfa0fdb90c57cab9269",
+    "latency_breakdown.py": "0596a5ef2fd1944ed7ea0cc488a49fc6d4bd8f7b0cf915ad51f0e6012cbc13df",
+    "verify_gcs.py": "c4821259a54a1e6d6ce219d733732c6ff0cf213f01ec56c3af520c9925846369",
+    "run.sh": "2e9207cebaaeb2f3b397bc55f33a855bf943e6a3fc901b73e0108ce9015a94e7"
+  },
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "kind": "smolvla",
+  "name": "breakdown",
+  "script": "latency_breakdown.py",
+  "args": [
+    "--n",
+    "1,16,32"
+  ],
+  "gpu": "1x RTX 5090",
+  "seed": "see args (--seed) and the script's summary.json",
+  "start": "2026-12-16T16:23:18+09:00",
+  "end": "2026-12-16T16:32:47+09:00",
+  "exit_code": 0,
+  "oom_killed_by_docker": false,
+  "gpu_hours": 0.158
+}

@@ -1,0 +1,37 @@
+Initializing the default config file...
+The following information is stored in the config file: /tmp/libero_cfg/config.yaml
+benchmark_root: /opt/venv/t05/lib/python3.11/site-packages/libero/libero
+bddl_files: /opt/venv/t05/lib/python3.11/site-packages/libero/libero/./bddl_files
+init_states: /opt/venv/t05/lib/python3.11/site-packages/libero/libero/./init_files
+datasets: /opt/venv/t05/lib/python3.11/site-packages/libero/libero/../datasets
+assets: /opt/venv/t05/lib/python3.11/site-packages/libero/libero/./assets
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /opt/venv/t05/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /opt/venv/t05/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Reducing the number of VLM layers to 16 ...
+eager 1 {"pre": 21.2, "prefix": 14.6, "denoise": 67.7, "post": 0.1, "total": 104.1} total p95 112.1
+eager 16 {"pre": 21.3, "prefix": 14.8, "denoise": 72.9, "post": 0.1, "total": 109.5} total p95 118.4
+eager 32 {"pre": 21.2, "prefix": 14.8, "denoise": 108.4, "post": 0.1, "total": 144.6} total p95 155.3
+/opt/venv/t05/lib/python3.11/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+profile {"calls": 20, "cuda_events_per_call": 13992.0, "cuda_time_ms_per_call": 30.57857644999691}
+/opt/venv/t05/lib/python3.11/site-packages/torch/jit/_script.py:362: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/opt/venv/t05/lib/python3.11/site-packages/torch/_inductor/compile_fx.py:321: UserWarning: TensorFloat32 tensor cores for float32 matrix multiplication available but not enabled. Consider setting `torch.set_float32_matmul_precision('high')` for better performance.
+  warnings.warn(
+compile check 1 {"first_3_calls_s": 116.6, "max_abs_diff": 0.004525303840637207, "max_abs_eager": 1.0120896100997925}
+compiled-reduce-overhead 1 {"pre": 20.9, "prefix": 7.9, "denoise": 11.6, "post": 0.1, "total": 40.3} total p95 44.3
+compile check 16 {"first_3_calls_s": 122.5, "max_abs_diff": 0.005947977304458618, "max_abs_eager": 1.0213702917099}
+compiled-reduce-overhead 16 {"pre": 21.1, "prefix": 8.0, "denoise": 34.9, "post": 0.1, "total": 64.3} total p95 68.6
+compile check 32 {"first_3_calls_s": 117.8, "max_abs_diff": 0.005373954772949219, "max_abs_eager": 1.0244203805923462}
+compiled-reduce-overhead 32 {"pre": 21.3, "prefix": 8.1, "denoise": 62.3, "post": 0.1, "total": 92.0} total p95 95.4
