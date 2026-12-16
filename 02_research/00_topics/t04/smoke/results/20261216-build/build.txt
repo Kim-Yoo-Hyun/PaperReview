@@ -1,0 +1,91 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 3.72kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb
+#4 DONE 0.0s
+
+#5 [2/5] RUN git clone https://github.com/Physical-Intelligence/openpi.git /opt/openpi  && git -C /opt/openpi checkout "215abfb217dbac7d5f1273282331b9b1866c0479"  && test "$(git -C /opt/openpi rev-parse HEAD)" = "215abfb217dbac7d5f1273282331b9b1866c0479"  && cd /opt/openpi  && uv venv /opt/venv/t04_openpi --python /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11  && uv sync --frozen --no-dev --no-cache
+#5 CACHED
+
+#6 [3/5] RUN /opt/venv/t04_openpi/bin/python -c "import transformers, os; print(os.path.dirname(transformers.__file__))"       | xargs -I{} cp -r /opt/openpi/src/openpi/models_pytorch/transformers_replace/. {}
+#6 CACHED
+
+#7 [4/5] RUN uv pip freeze --python /opt/venv/t04_openpi/bin/python | sort > /opt/venv/t04_openpi/freeze-locked.txt  && grep -E '^[A-Za-z0-9_.-]+==' /opt/venv/t04_openpi/freeze-locked.txt | grep -v '^mujoco==' > /tmp/constraints.txt  && uv pip install --no-cache --python /opt/venv/t04_openpi/bin/python -c /tmp/constraints.txt       "rlinf-libero==0.1.3" "robosuite==1.4.1" "mujoco==3.3.7"  && uv pip freeze --python /opt/venv/t04_openpi/bin/python | sort > /opt/venv/t04_openpi/freeze.txt  && echo "lock lines changed or removed:"  && comm -23 /opt/venv/t04_openpi/freeze-locked.txt /opt/venv/t04_openpi/freeze.txt  && test -z "$(comm -23 /opt/venv/t04_openpi/freeze-locked.txt /opt/venv/t04_openpi/freeze.txt | grep -v '^mujoco==2\.3\.7$')"
+#7 0.212 Using Python 3.11.14 environment at: /opt/venv/t04_openpi
+#7 0.248 Using Python 3.11.14 environment at: /opt/venv/t04_openpi
+#7 0.914 Resolved 72 packages in 664ms
+#7 0.920 Downloading kiwisolver (1.4MiB)
+#7 0.924    Building gym==0.26.2
+#7 0.985  Downloaded kiwisolver
+#7 1.003 Downloading matplotlib (9.4MiB)
+#7 1.012 Downloading fonttools (6.5MiB)
+#7 1.030 Downloading robosuite (184.6MiB)
+#7 1.035 Downloading mujoco (6.5MiB)
+#7 1.072       Built gym==0.26.2
+#7 2.353  Downloaded fonttools
+#7 2.409 Downloading rlinf-libero (3.0MiB)
+#7 2.409  Downloaded mujoco
+#7 2.409    Building bddl==3.6.0
+#7 2.462 Downloading nltk (1.6MiB)
+#7 2.654  Downloaded matplotlib
+#7 2.690  Downloaded nltk
+#7 2.762  Downloaded rlinf-libero
+#7 3.209       Built bddl==3.6.0
+#7 8.788  Downloaded robosuite
+#7 8.788 Prepared 29 packages in 7.87s
+#7 8.790 Uninstalled 1 package in 1ms
+#7 9.246 Installed 29 packages in 456ms
+#7 9.246  + bddl==3.6.0
+#7 9.246  + contourpy==1.3.3
+#7 9.246  + cycler==0.12.1
+#7 9.246  + defusedxml==0.7.1
+#7 9.246  + easydict==1.15
+#7 9.246  + fastjsonschema==2.22.3
+#7 9.246  + fonttools==4.69.1
+#7 9.246  + future==1.0.0
+#7 9.246  + gym==0.26.2
+#7 9.246  + gym-notices==0.1.0
+#7 9.246  + iniconfig==2.3.1
+#7 9.246  + joblib==1.6.0
+#7 9.246  + jsonschema==4.26.0
+#7 9.246  + jsonschema-specifications==2025.9.1
+#7 9.246  + jupyter-core==5.9.1
+#7 9.246  + jupytext==1.19.8
+#7 9.246  + kiwisolver==1.5.1
+#7 9.246  + matplotlib==3.11.2
+#7 9.246  + mdit-py-plugins==0.7.0
+#7 9.246  - mujoco==2.3.7
+#7 9.246  + mujoco==3.3.7
+#7 9.246  + nbformat==5.11.1
+#7 9.246  + nltk==3.10.4
+#7 9.246  + pluggy==1.7.0
+#7 9.246  + pytest==9.2.0
+#7 9.246  + referencing==0.37.0
+#7 9.246  + rlinf-libero==0.1.3
+#7 9.246  + robosuite==1.4.1
+#7 9.246  + rpds-py==2026.9.1
+#7 9.246  + traitlets==5.16.1
+#7 9.459 Using Python 3.11.14 environment at: /opt/venv/t04_openpi
+#7 9.461 lock lines changed or removed:
+#7 9.476 mujoco==2.3.7
+#7 DONE 9.5s
+
+#8 [5/5] RUN ln -s /opt/.cache/huggingface/hub/datasets--RLinf--LIBERO-assets/snapshots/3ba78404b48e8c70fa4ac9782d5aac8e5b46d55f       /opt/venv/t04_openpi/lib/python3.11/site-packages/libero/libero/assets  && test -f /opt/venv/t04_openpi/lib/python3.11/site-packages/libero/libero/assets/scenes/libero_floor_base_style.xml
+#8 DONE 0.2s
+
+#9 exporting to image
+#9 exporting layers
+#9 exporting layers 7.3s done
+#9 writing image sha256:71c4964808088140d4b54054cfaf065f73548ee754dbfd1c26f0e84a2b348645 done
+#9 naming to docker.io/library/t04-openpi:0.1 0.0s done
+#9 DONE 7.4s

@@ -5,6 +5,8 @@
 # robosuite 1.4.1, MuJoCo 3.3.7), so SmolVLA (t05:0.1) and π0.5 run in the same simulator and the
 # policy is called in-process (no websocket server).
 # Base: the rlinf image t03 and t05 use (CUDA 12.8, working EGL on the RTX 5090, uv, CPython 3.11.14).
+#   Its own /opt/venv/openpi holds RLinf's openpi fork (rlinf_openpi 0.1.1); it is left untouched and
+#   upstream openpi gets a separate venv, /opt/venv/t04_openpi.
 # - openpi's own serve_policy.Dockerfile uses CUDA 12.2 and Python 3.11.9; JAX brings its CUDA
 #   libraries as pip wheels (jax[cuda12]), so the base CUDA does not set the JAX runtime.
 # - The simulator packages are installed with the openpi venv's versions as constraints, so the
@@ -13,7 +15,7 @@ FROM rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47
 
 ARG OPENPI_COMMIT=215abfb217dbac7d5f1273282331b9b1866c0479
 ENV UV_LINK_MODE=copy \
-    UV_PROJECT_ENVIRONMENT=/opt/venv/openpi \
+    UV_PROJECT_ENVIRONMENT=/opt/venv/t04_openpi \
     GIT_LFS_SKIP_SMUDGE=1 \
     UV_CONCURRENT_DOWNLOADS=4 \
     UV_CONCURRENT_INSTALLS=2
@@ -21,21 +23,29 @@ RUN git clone https://github.com/Physical-Intelligence/openpi.git /opt/openpi \
  && git -C /opt/openpi checkout "$OPENPI_COMMIT" \
  && test "$(git -C /opt/openpi rev-parse HEAD)" = "$OPENPI_COMMIT" \
  && cd /opt/openpi \
- && uv venv /opt/venv/openpi --python /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11 \
+ && uv venv /opt/venv/t04_openpi --python /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11 \
  && uv sync --frozen --no-dev --no-cache
 # As in openpi scripts/docker/serve_policy.Dockerfile (used only by the PyTorch path; kept for parity).
-RUN /opt/venv/openpi/bin/python -c "import transformers, os; print(os.path.dirname(transformers.__file__))" \
+RUN /opt/venv/t04_openpi/bin/python -c "import transformers, os; print(os.path.dirname(transformers.__file__))" \
       | xargs -I{} cp -r /opt/openpi/src/openpi/models_pytorch/transformers_replace/. {}
-RUN uv pip freeze --python /opt/venv/openpi/bin/python > /tmp/openpi-locked.txt \
- && uv pip install --no-cache --python /opt/venv/openpi/bin/python -c /tmp/openpi-locked.txt \
+# Constraints are the locked name==version lines (uv refuses the editable openpi line as a constraint),
+# except mujoco: the lock pins mujoco 2.3.7 (through the ALOHA sim packages), and LIBERO here runs on
+# MuJoCo 3.3.7 as in t05. The build fails if adding the simulator changed or removed any other locked
+# package.
+RUN uv pip freeze --python /opt/venv/t04_openpi/bin/python | sort > /opt/venv/t04_openpi/freeze-locked.txt \
+ && grep -E '^[A-Za-z0-9_.-]+==' /opt/venv/t04_openpi/freeze-locked.txt | grep -v '^mujoco==' > /tmp/constraints.txt \
+ && uv pip install --no-cache --python /opt/venv/t04_openpi/bin/python -c /tmp/constraints.txt \
       "rlinf-libero==0.1.3" "robosuite==1.4.1" "mujoco==3.3.7" \
- && uv pip freeze --python /opt/venv/openpi/bin/python > /opt/venv/openpi/freeze.txt
+ && uv pip freeze --python /opt/venv/t04_openpi/bin/python | sort > /opt/venv/t04_openpi/freeze.txt \
+ && echo "lock lines changed or removed:" \
+ && comm -23 /opt/venv/t04_openpi/freeze-locked.txt /opt/venv/t04_openpi/freeze.txt \
+ && test -z "$(comm -23 /opt/venv/t04_openpi/freeze-locked.txt /opt/venv/t04_openpi/freeze.txt | grep -v '^mujoco==2\.3\.7$')"
 # LIBERO assets: the same RLinf/LIBERO-assets snapshot t05 links (rlinf-libero's wheel has none).
 RUN ln -s /opt/.cache/huggingface/hub/datasets--RLinf--LIBERO-assets/snapshots/3ba78404b48e8c70fa4ac9782d5aac8e5b46d55f \
-      /opt/venv/openpi/lib/python3.11/site-packages/libero/libero/assets \
- && test -f /opt/venv/openpi/lib/python3.11/site-packages/libero/libero/assets/scenes/libero_floor_base_style.xml
-ENV PATH=/opt/venv/openpi/bin:$PATH \
-    VIRTUAL_ENV=/opt/venv/openpi \
+      /opt/venv/t04_openpi/lib/python3.11/site-packages/libero/libero/assets \
+ && test -f /opt/venv/t04_openpi/lib/python3.11/site-packages/libero/libero/assets/scenes/libero_floor_base_style.xml
+ENV PATH=/opt/venv/t04_openpi/bin:$PATH \
+    VIRTUAL_ENV=/opt/venv/t04_openpi \
     LIBERO_CONFIG_PATH=/tmp/libero_cfg \
     MUJOCO_GL=egl \
     PYOPENGL_PLATFORM=egl

@@ -9,7 +9,7 @@
 | 소형 | SmolVLA `lerobot/smolvla_libero` revision `1611e7bf`, VLM `HuggingFaceTB/SmolVLM2-500M-Video-Instruct` `4cde9d20`(t05와 같음) | §7(공개 체크포인트를 이 revision으로 고정) |
 | 대형 | π0.5 `gs://openpi-assets/checkpoints/pi05_libero`(16개 파일, 12.44 GB), openpi `215abfb2` | §7. t01과 같은 openpi 커밋(2026-12-16에도 main) |
 | 소형 실행 환경 | `t05:0.1` 그대로(LeRobot 0.4.4, torch 2.10, rlinf-libero 0.1.3, robosuite 1.4.1, MuJoCo 3.3.7). 따로 빌드하지 않는다. | t05 이미지 빌드 기록 `../../t05/smoke/results/20261214-build` |
-| 대형 실행 환경 | `t04-openpi:0.1`([Dockerfile.openpi](./Dockerfile.openpi)): t05와 같은 rlinf 기반 이미지에 openpi uv.lock 그대로, 시뮬레이터는 t05와 같은 판(rlinf-libero 0.1.3, robosuite 1.4.1, MuJoCo 3.3.7). 정책은 웹소켓 서버 없이 같은 프로세스에서 부른다(`create_trained_policy` → `infer`, serve_policy와 같은 경로). | 아래 "사전 기록과 다른 점" 2 |
+| 대형 실행 환경 | `t04-openpi:0.1`([Dockerfile.openpi](./Dockerfile.openpi)): t05와 같은 rlinf 기반 이미지에 새 venv `/opt/venv/t04_openpi`를 만들어 openpi uv.lock을 그대로 깔고(기반 이미지의 `/opt/venv/openpi`는 RLinf가 고친 판 `rlinf_openpi 0.1.1`이라 쓰지 않는다), 시뮬레이터는 t05와 같은 판(rlinf-libero 0.1.3, robosuite 1.4.1, MuJoCo 3.3.7). lock에서 바뀐 것은 MuJoCo 2.3.7 → 3.3.7 하나이고, 다른 패키지가 바뀌면 빌드가 실패한다. 정책은 웹소켓 서버 없이 같은 프로세스에서 부른다(`create_trained_policy` → `infer`, serve_policy와 같은 경로). | 아래 "사전 기록과 다른 점" 2 |
 | 평가 | LIBERO-10 10과제 × 고정 초기 상태 50 × 시드 1. `set_init_state`, 빈 행동 10 step, 최대 520 step, 성공 `check_success()`. 영상 256×256을 180° 돌린다. 상태는 손끝 위치·axis-angle·손가락 qpos(8). | 두 코드의 LIBERO-10 공식 값([common.py](./common.py) 머리말에 원문 위치) |
 | 정책별 공식 설정 | SmolVLA: 체크포인트 전·후처리, `select_action` 대기열, 시드 1000(LeRobot `configs/eval.py` 38행). π0.5: 224로 패딩 리사이즈, 묶음 10 중 5 실행, 시드 7(openpi `examples/libero/main.py`) | §7 "각 정책의 공식 LIBERO 평가 설정" |
 | a. 지연 | 실제 LIBERO-10 관측 1개(과제 0, 초기 상태 0)를 반복해 넣고, 예열 10회 뒤 200회의 p50·p95. 전처리·후처리 포함. π0.5는 클라이언트 리사이즈 + `infer` + host 복사. SmolVLA는 VLM prefix(KV cache) 1회, 잡음 N개(`common.SmolVLA.candidates`). peak 메모리는 `torch.cuda.max_memory_reserved`. N* = p95 ≤ L이고 메모리 ≤ 8 GB인 최대 N. | §7 a |
@@ -19,8 +19,8 @@
 
 ## 사전 기록과 다른 점 (결과 확인 전, 2026-12-16)
 
-1. **SmolVLA 실행 step 수: 10(2026-12-16 사용자 결정).** §7은 "청크 50, 실행 50 step(체크포인트 설정)"으로 적었다. 이는 `train_config.json`(학습 때 값)과 같다. 평가 때 `from_pretrained`가 읽는 `config.json`(같은 revision)은 `n_action_steps: 10`이다 [관측 코드]. `pr-0915` 표 13(LIBERO)에서 1·10·30·50 step의 Object 성공률은 94·94·91·70이고, 10의 네 suite 평균(82.8)이 가장 높다(t05 smoke README의 평가 행) [관측]. 10이면 에피소드당 결정 수 비(π0.5 5 대 SmolVLA)가 "약 10배"에서 2배가 된다. 그래서 체크포인트의 평가 설정인 10을 쓴다. `stage0.sh`는 `T04_SMOLVLA_N_ACTION_STEPS`를 받아야 시작하고, 값은 연쇄 로그 첫 줄에 남는다. §7의 "실행 50 step" 문구는 BS-002 쪽에서 고칠 일로 남긴다.
-2. **π0.5 실행 환경.** §7은 "t01의 openpi 이미지(MuJoCo 3.2.3)"를 썼는데, 그 이미지는 2026-12-02 정리로 지워졌다(t01 `02_reproducibility/README.md`). openpi 공식 LIBERO 클라이언트는 Python 3.8·MuJoCo 3.2.3이고 LeRobot 0.4.4는 Python 3.10 이상이라, 두 정책을 각자의 공식 클라이언트로 돌리면 시뮬레이터 판이 달라진다. 그래서 π0.5도 t05와 같은 시뮬레이터 판에서 돌리고, openpi 클라이언트의 입력·실행 규칙(위 표)만 옮겼다. π0.5 b의 성공률은 openpi가 보고한 LIBERO-10 92.4와 비교해 경로를 점검하는 데 쓴다.
+1. **SmolVLA 실행 step 수: 10(2026-12-16 사용자 결정).** §7은 "청크 50, 실행 50 step(체크포인트 설정)"으로 적었다. 이는 `train_config.json`(학습 때 값)과 같다. 평가 때 `from_pretrained`가 읽는 `config.json`(같은 revision)은 `n_action_steps: 10`이다 [관측 코드]. `pr-0915` 표 13(LIBERO)에서 1·10·30·50 step의 Object 성공률은 94·94·91·70이고, 10의 네 suite 평균(82.8)이 가장 높다(t05 smoke README의 평가 행) [관측]. 10이면 에피소드당 결정 수 비(π0.5 5 대 SmolVLA)가 "약 10배"에서 2배가 된다. 그래서 체크포인트의 평가 설정인 10을 쓴다. `stage0.sh`는 `T04_SMOLVLA_N_ACTION_STEPS`를 받아야 시작하고, 값은 연쇄 로그 첫 줄에 남는다. §7의 문구는 BS-002에서 10으로 정정됐다(`de61b727`, 2026-12-16).
+2. **π0.5 실행 환경.** §7은 "t01의 openpi 이미지(MuJoCo 3.2.3)"를 썼는데, 그 이미지는 2026-12-02 정리로 지워졌다(t01 `02_reproducibility/README.md`). openpi 공식 LIBERO 클라이언트는 Python 3.8·MuJoCo 3.2.3이고 LeRobot 0.4.4는 Python 3.10 이상이라, 두 정책을 각자의 공식 클라이언트로 돌리면 시뮬레이터 판이 달라진다. 그래서 π0.5도 t05와 같은 시뮬레이터 판에서 돌리고, openpi 클라이언트의 입력·실행 규칙(위 표)만 옮겼다. openpi lock의 MuJoCo 2.3.7은 ALOHA 시뮬레이터 쪽 의존성이라 [추론] 3.3.7로 바꿨고, 정책 추론 코드는 MuJoCo를 쓰지 않는다 [추론]. π0.5 b의 성공률은 openpi가 보고한 LIBERO-10 92.4와 비교해 경로를 점검하는 데 쓴다.
 3. **시드.** §7의 "시드 1"을 정책마다 공식 기본값 하나(π0.5 7, SmolVLA 1000)로 둔다.
 
 ## 실행
@@ -28,10 +28,10 @@
 ```sh
 # 0. 모델 받기(네트워크, GPU 없음): 볼륨 t04-hf, t04-openpi. 큰 shard 6개의 CRC32C는 4에서 확인한다.
 ./run.sh fetch models
-# 1. t03 확인 3의 350 step이 끝난 뒤(RAM 여유): π0.5 이미지 빌드와 import 확인
+# 1. t03 확인 3의 350 step이 끝난 뒤(RAM 여유): π0.5 이미지 빌드와 import 확인(네트워크, GPU 없음)
 ./build.sh
 # 2. 받은 shard의 CRC32C 확인(GPU 없음)
-./run.sh pi05cpu verify verify_gcs.py --manifest /smoke/results/<date>-fetch-models/gcs_manifest.json
+./run.sh pi05cpu verify verify_gcs.py --manifest /smoke/results/20261216-fetch-models/gcs_manifest.json
 # 3. 단계 0 연쇄: smoke → a → (N* < 2면 멈춤) → b → (G < 10%p면 멈춤) → c 전에 멈춤
 T04_SMOLVLA_N_ACTION_STEPS=10 setsid nohup ./stage0.sh > /dev/null 2>&1 < /dev/null &
 ```
@@ -51,3 +51,8 @@ smoke·지연 약 0.5 GPU-시간, b 두 정책 합 3–4시간(§7), c 1,600회 
 | 2026-12-16 | `fetch models` 시도 1 | exit 1. HF 두 저장소는 받았고 blob sha256이 맞았다. GCS 큰 shard 6개가 MD5 없는 composite 객체라 `KeyError: 'md5Hash'`. 크기 확인과 CRC32C 목록으로 고쳤다([기록](./results/20261216-fetch-models-try1/)). |
 | 2026-12-16 | `fetch models` 시도 2 | exit 1. pi05_libero 16개를 다 받았다(MD5 있는 10개 일치, shard 6개는 CRC32C 대기). `big_vision` 버킷은 목록 조회가 막혀(HTTP 401) 토크나이저를 못 받았다. 객체 하나를 이름으로 조회하도록 고쳤다. 실행 중에 `run.sh`를 고쳐 호스트 실행기가 문법 오류로 죽었고, `run.sh finalize`로 기록을 채웠다(mem.csv는 11:12:50까지, [기록](./results/20261216-fetch-models-try2/)). 실행 중인 스크립트는 고치지 않는다. |
 | 2026-12-16 | `fetch models` | exit 0. HF 두 저장소 blob sha256 일치, pi05_libero 16개(12.44 GB, MD5 10개 일치, CRC32C 대기 6개)와 PaliGemma 토크나이저(MD5 일치). 대기 6개는 `gcs_manifest.json`에 있다([기록](./results/20261216-fetch-models/)). |
+| 2026-12-16 | `build.sh` 시도 1 | 실패(2초). 기반 이미지에 `/opt/venv/openpi`(RLinf 판 openpi)가 이미 있어 venv를 만들지 못했다. 공식 openpi는 새 경로 `/opt/venv/t04_openpi`에 깔도록 고쳤다([기록](./results/20261216-build-try1/)). |
+| 2026-12-16 | `build.sh` 시도 2 | 실패. openpi uv sync(202개)는 끝났고, 시뮬레이터 추가에서 editable `openpi` 줄을 uv가 제약으로 받지 않았다. 버전이 고정된 줄만 제약으로 넘기고, lock 패키지가 바뀌면 실패하는 검사를 넣었다([기록](./results/20261216-build-try2/)). |
+| 2026-12-16 | `build.sh` 시도 3 | 실패. lock이 MuJoCo를 2.3.7로 고정해 3.3.7과 충돌했다. MuJoCo만 제약에서 빼고, 바뀐 것이 MuJoCo 하나인지 검사하게 했다([기록](./results/20261216-build-try3/)). |
+| 2026-12-16 | `build.sh` | exit 0. `t04-openpi:0.1` `sha256:71c49648…`, 42.9 GB. lock에서 바뀐 줄은 `mujoco==2.3.7` 하나. import 검사: openpi 0.1.0, JAX 0.5.3, torch 2.7.1, rlinf-libero 0.1.3, robosuite 1.4.1, MuJoCo 3.3.7, numpy 1.26.4, `pi05_libero` 묶음 10·bfloat16([기록](./results/20261216-build/)). |
+| 2026-12-16 | `pi05cpu verify` | exit 0. MD5 없는 큰 shard 6개(합계 12.44 GB, 체크포인트 크기의 대부분) CRC32C 모두 일치(`google_crc32c` C 구현, [기록](./results/20261216-pi05cpu-verify/)). |

@@ -1,0 +1,68 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 2.79kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb
+#4 CACHED
+
+#5 [2/5] RUN git clone https://github.com/Physical-Intelligence/openpi.git /opt/openpi  && git -C /opt/openpi checkout "215abfb217dbac7d5f1273282331b9b1866c0479"  && test "$(git -C /opt/openpi rev-parse HEAD)" = "215abfb217dbac7d5f1273282331b9b1866c0479"  && cd /opt/openpi  && uv venv /opt/venv/openpi --python /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11  && uv sync --frozen --no-dev --no-cache
+#5 0.238 Cloning into '/opt/openpi'...
+#5 2.197 Note: switching to '215abfb217dbac7d5f1273282331b9b1866c0479'.
+#5 2.197 
+#5 2.197 You are in 'detached HEAD' state. You can look around, make experimental
+#5 2.197 changes and commit them, and you can discard any commits you make in this
+#5 2.197 state without impacting any branches by switching back to a branch.
+#5 2.197 
+#5 2.197 If you want to create a new branch to retain commits you create, you may
+#5 2.197 do so (now or later) by using -c with the switch command. Example:
+#5 2.197 
+#5 2.197   git switch -c <new-branch-name>
+#5 2.197 
+#5 2.197 Or undo this operation with:
+#5 2.197 
+#5 2.197   git switch -
+#5 2.197 
+#5 2.197 Turn off this advice by setting config variable advice.detachedHead to false
+#5 2.197 
+#5 2.197 HEAD is now at 215abfb docs(droid): fix config search instruction (#1023)
+#5 2.256 Using CPython 3.11.14 interpreter at: /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11
+#5 2.256 Creating virtual environment at: /opt/venv/openpi
+#5 2.259 error: Failed to create virtual environment
+#5 2.259   cause: A virtual environment already exists at: /opt/venv/openpi
+#5 2.259 
+#5 2.259 hint: Use the `--clear` flag or set `UV_VENV_CLEAR=1` to replace the existing virtual environment
+#5 ERROR: process "/bin/bash -c git clone https://github.com/Physical-Intelligence/openpi.git /opt/openpi  && git -C /opt/openpi checkout \"$OPENPI_COMMIT\"  && test \"$(git -C /opt/openpi rev-parse HEAD)\" = \"$OPENPI_COMMIT\"  && cd /opt/openpi  && uv venv /opt/venv/openpi --python /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11  && uv sync --frozen --no-dev --no-cache" did not complete successfully: exit code: 2
+------
+ > [2/5] RUN git clone https://github.com/Physical-Intelligence/openpi.git /opt/openpi  && git -C /opt/openpi checkout "215abfb217dbac7d5f1273282331b9b1866c0479"  && test "$(git -C /opt/openpi rev-parse HEAD)" = "215abfb217dbac7d5f1273282331b9b1866c0479"  && cd /opt/openpi  && uv venv /opt/venv/openpi --python /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11  && uv sync --frozen --no-dev --no-cache:
+2.197 
+2.197 Turn off this advice by setting config variable advice.detachedHead to false
+2.197 
+2.197 HEAD is now at 215abfb docs(droid): fix config search instruction (#1023)
+2.256 Using CPython 3.11.14 interpreter at: /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11
+2.256 Creating virtual environment at: /opt/venv/openpi
+2.259 error: Failed to create virtual environment
+2.259   cause: A virtual environment already exists at: /opt/venv/openpi
+2.259 
+2.259 hint: Use the `--clear` flag or set `UV_VENV_CLEAR=1` to replace the existing virtual environment
+------
+Dockerfile:20
+--------------------
+  19 |         UV_CONCURRENT_INSTALLS=2
+  20 | >>> RUN git clone https://github.com/Physical-Intelligence/openpi.git /opt/openpi \
+  21 | >>>  && git -C /opt/openpi checkout "$OPENPI_COMMIT" \
+  22 | >>>  && test "$(git -C /opt/openpi rev-parse HEAD)" = "$OPENPI_COMMIT" \
+  23 | >>>  && cd /opt/openpi \
+  24 | >>>  && uv venv /opt/venv/openpi --python /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11 \
+  25 | >>>  && uv sync --frozen --no-dev --no-cache
+  26 |     # As in openpi scripts/docker/serve_policy.Dockerfile (used only by the PyTorch path; kept for parity).
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/bash -c git clone https://github.com/Physical-Intelligence/openpi.git /opt/openpi  && git -C /opt/openpi checkout \"$OPENPI_COMMIT\"  && test \"$(git -C /opt/openpi rev-parse HEAD)\" = \"$OPENPI_COMMIT\"  && cd /opt/openpi  && uv venv /opt/venv/openpi --python /opt/venv/.python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11  && uv sync --frozen --no-dev --no-cache" did not complete successfully: exit code: 2

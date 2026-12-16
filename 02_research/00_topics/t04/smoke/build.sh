@@ -12,7 +12,7 @@ mkdir -p "$OUT"
 # No build context: the Dockerfile copies nothing.
 "${D[@]}" build --pull=false --progress=plain -t "$TAG" - < "$SM/Dockerfile.openpi" > "$OUT/build.txt" 2>&1 || { echo "build failed: $OUT/build.txt"; exit 1; }
 "${D[@]}" image inspect --format '{{.Id}}' "$TAG" > "$OUT/image_id"
-"${D[@]}" run --rm --network none --memory 8g --entrypoint cat "$TAG" /opt/venv/openpi/freeze.txt > "$OUT/freeze.txt"
+"${D[@]}" run --rm --network none --memory 8g --entrypoint cat "$TAG" /opt/venv/t04_openpi/freeze.txt > "$OUT/freeze.txt"
 "${D[@]}" run --rm --network none --memory 8g --entrypoint python "$TAG" -c '
 import importlib.metadata as m, sys
 for p in ("openpi", "openpi-client", "jax", "jaxlib", "flax", "torch", "transformers", "rlinf-libero", "robosuite",
