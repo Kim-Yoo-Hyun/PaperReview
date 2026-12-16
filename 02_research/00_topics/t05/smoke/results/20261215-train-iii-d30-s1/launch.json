@@ -1,0 +1,15 @@
+{
+  "step": "train",
+  "name": "iii-d30-s1",
+  "container": "t05-train-iii-d30-s1",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "c2dea92c58df14c65fbca45152fc432b78c9fd37",
+  "dirty_files_in_smoke": 5,
+  "gpu": true,
+  "args": [
+    "iii_d30_x18",
+    "1"
+  ],
+  "launched": "2026-12-15T12:55:58+09:00"
+}

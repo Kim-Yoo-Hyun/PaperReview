@@ -1,0 +1,30 @@
+2026-12-15T09:23:26 chain start (commit c7190a9d, dirty files in smoke: 7, pid 437424, trained: i-s0 iii-d30-s0, evaluated: i-s0)
+2026-12-15T09:23:26 train i-s0 not run: given as finished (--trained)
+2026-12-15T09:23:26 train iii-d30-s0 not run: given as finished (--trained)
+2026-12-15T09:23:26 train i-s1 start
+2026-12-15T09:23:26 eval i-s0 not run: given as finished (--evaluated, results/20261214-eval-i-s0)
+2026-12-15T09:23:26 eval i-s0 end rc=given success=0.976 (results/20261214-eval-i-s0)
+2026-12-15T09:23:26 eval iii-d30-s0 start
+started t05-eval-iii-d30-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261215-eval-iii-d30-s0
+started t05-train-i-s1 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261215-train-i-s1
+EOF
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261215-eval-iii-d30-s0
+2026-12-15T11:27:26 eval iii-d30-s0 end rc=0 success=0.826 (results/20261215-eval-iii-d30-s0)
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261215-train-i-s1
+2026-12-15T12:55:58 train i-s1 end rc=0 exit=0 (results/20261215-train-i-s1)
+2026-12-15T12:55:58 train iii-d30-s1 start
+started t05-train-iii-d30-s1 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261215-train-iii-d30-s1
+2026-12-15T12:56:27 eval i-s1 start
+started t05-eval-i-s1 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261215-eval-i-s1
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261215-eval-i-s1
+2026-12-15T14:41:52 eval i-s1 end rc=0 success=0.95 (results/20261215-eval-i-s1)
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261215-train-iii-d30-s1
+2026-12-15T16:24:46 train iii-d30-s1 end rc=0 exit=0 (results/20261215-train-iii-d30-s1)
+2026-12-15T16:24:52 eval iii-d30-s1 start
+started t05-eval-iii-d30-s1 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261215-eval-iii-d30-s1
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261215-eval-iii-d30-s1
+2026-12-15T17:18:57 eval iii-d30-s1 end rc=0 success=0.776 (results/20261215-eval-iii-d30-s1)
+2026-12-15T17:18:57 analyze start
+started t05-analyze-stage-a -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261215-analyze-stage-a
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261215-analyze-stage-a
+2026-12-15T17:18:58 chain done (analyze rc=0)

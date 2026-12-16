@@ -1,0 +1,19 @@
+{
+  "step": "eval",
+  "name": "iii-d30-s1",
+  "container": "t05-eval-iii-d30-s1",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "c2dea92c58df14c65fbca45152fc432b78c9fd37",
+  "dirty_files_in_smoke": 7,
+  "gpu": true,
+  "args": [
+    "--checkpoint",
+    "/derived/train/iii-d30-s1/checkpoints/last/pretrained_model",
+    "--render-summary",
+    "/smoke/results/20261214-render-i/summary.json",
+    "--seed",
+    "1"
+  ],
+  "launched": "2026-12-15T16:24:52+09:00"
+}

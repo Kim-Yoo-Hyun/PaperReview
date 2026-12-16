@@ -1,0 +1,117 @@
+{
+  "delta_mm": 30.0,
+  "runs": {
+    "i:0": {
+      "success": 0.976,
+      "n": 500,
+      "wilson95": [
+        0.9585225403081018,
+        0.9862188228504781
+      ],
+      "closed": 500
+    },
+    "i:1": {
+      "success": 0.95,
+      "n": 500,
+      "wilson95": [
+        0.9272313499731688,
+        0.965906493349018
+      ],
+      "closed": 500
+    },
+    "iii:0": {
+      "success": 0.826,
+      "n": 500,
+      "wilson95": [
+        0.790317702710052,
+        0.856711046007799
+      ],
+      "closed": 500
+    },
+    "iii:1": {
+      "success": 0.776,
+      "n": 500,
+      "wilson95": [
+        0.737429591400892,
+        0.8103616191700495
+      ],
+      "closed": 500
+    }
+  },
+  "per_seed": {
+    "0": {
+      "drop": 0.15000000000000002,
+      "k_hat": 0.7144112333333333,
+      "shift_mm": 21.432337,
+      "se_mm": 0.5491498006601161,
+      "systematic_grasp_offset": true,
+      "per_task_shift_mm": {
+        "pick_up_the_alphabet_soup_and_place_it_in_the_basket": 17.52,
+        "pick_up_the_bbq_sauce_and_place_it_in_the_basket": 35.25,
+        "pick_up_the_butter_and_place_it_in_the_basket": 18.58,
+        "pick_up_the_chocolate_pudding_and_place_it_in_the_basket": 19.22,
+        "pick_up_the_cream_cheese_and_place_it_in_the_basket": 31.22,
+        "pick_up_the_ketchup_and_place_it_in_the_basket": 21.36,
+        "pick_up_the_milk_and_place_it_in_the_basket": 13.78,
+        "pick_up_the_orange_juice_and_place_it_in_the_basket": 22.25,
+        "pick_up_the_salad_dressing_and_place_it_in_the_basket": 20.7,
+        "pick_up_the_tomato_sauce_and_place_it_in_the_basket": 14.45
+      },
+      "tasks": [
+        "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+        "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+        "pick_up_the_butter_and_place_it_in_the_basket",
+        "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+        "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+        "pick_up_the_ketchup_and_place_it_in_the_basket",
+        "pick_up_the_milk_and_place_it_in_the_basket",
+        "pick_up_the_orange_juice_and_place_it_in_the_basket",
+        "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+        "pick_up_the_tomato_sauce_and_place_it_in_the_basket"
+      ],
+      "n_excluded": 0,
+      "excluded": []
+    },
+    "1": {
+      "drop": 0.17399999999999993,
+      "k_hat": 0.7167452999999999,
+      "shift_mm": 21.502359,
+      "se_mm": 0.5404576010017397,
+      "systematic_grasp_offset": true,
+      "per_task_shift_mm": {
+        "pick_up_the_alphabet_soup_and_place_it_in_the_basket": 19.91,
+        "pick_up_the_bbq_sauce_and_place_it_in_the_basket": 29.72,
+        "pick_up_the_butter_and_place_it_in_the_basket": 14.7,
+        "pick_up_the_chocolate_pudding_and_place_it_in_the_basket": 20.59,
+        "pick_up_the_cream_cheese_and_place_it_in_the_basket": 30.25,
+        "pick_up_the_ketchup_and_place_it_in_the_basket": 17.7,
+        "pick_up_the_milk_and_place_it_in_the_basket": 17.76,
+        "pick_up_the_orange_juice_and_place_it_in_the_basket": 23.39,
+        "pick_up_the_salad_dressing_and_place_it_in_the_basket": 22.65,
+        "pick_up_the_tomato_sauce_and_place_it_in_the_basket": 18.36
+      },
+      "tasks": [
+        "pick_up_the_alphabet_soup_and_place_it_in_the_basket",
+        "pick_up_the_bbq_sauce_and_place_it_in_the_basket",
+        "pick_up_the_butter_and_place_it_in_the_basket",
+        "pick_up_the_chocolate_pudding_and_place_it_in_the_basket",
+        "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+        "pick_up_the_ketchup_and_place_it_in_the_basket",
+        "pick_up_the_milk_and_place_it_in_the_basket",
+        "pick_up_the_orange_juice_and_place_it_in_the_basket",
+        "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+        "pick_up_the_tomato_sauce_and_place_it_in_the_basket"
+      ],
+      "n_excluded": 0,
+      "excluded": []
+    }
+  },
+  "prerequisite_met": true,
+  "result": "pass (failure exists)",
+  "inputs": [
+    "i:0:/smoke/results/20261214-eval-i-s0",
+    "iii:0:/smoke/results/20261215-eval-iii-d30-s0",
+    "i:1:/smoke/results/20261215-eval-i-s1",
+    "iii:1:/smoke/results/20261215-eval-iii-d30-s1"
+  ]
+}
