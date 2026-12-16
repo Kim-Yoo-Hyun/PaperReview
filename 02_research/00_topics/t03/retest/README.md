@@ -90,6 +90,12 @@
   - 학습 로그에 initshim 복원 줄이 없으면 실패로 끝낸다.
 - 평가는 새 스크립트 없이 [lp/inside.sh](../lp/inside.sh)를 부른다. 컨테이너 설정도 [lp/run.sh](../lp/run.sh)와 같아, A와 같은 평가 경로다.
 - [queue.sh](./queue.sh): 본 실행의 대기열이다. 구조는 단계 1′의 `smoke/queue.sh`와 같다.
+- [judge.py](./judge.py): 학습 전 점검과 P1′–P3′ 판정이다. 표준 라이브러리만 쓰고, 합성 자료 시험은 [test_judge.py](./test_judge.py)다(`python3 test_judge.py`).
+  - 입력 A·B·학습 뒤 평가가 모두 정상 종료, 복원 켬, 350 step, 같은 성공 기준, 과제 2,402개를 갖춰야 쓴다. 학습 뒤 평가는 그 시드의 60회 체크포인트여야 한다. 하나라도 어긋나면 그 입력은 통과도 실패도 아닌 누락이다.
+  - 누락된 시드가 있으면, 누락된 결과가 무엇이든 같은 결론일 때만 판정하고 아니면 "미정"이다(단계 1′ `analysis/judge.py`와 같다).
+  - 비교는 성공 수로 정확히 한다. 절반 미만은 2·s_학습 < s_A, 3σ 이상은 (s_A − s_학습)² ≥ 9·max(D, 1)이다.
+  - 학습 전 점검에서 B와 A의 차이와 D는 같은 두 평가에서 나오므로, 3σ 조건은 엇갈린 과제의 부호 검정이 된다.
+  - 결과표 행(1·2·3·3b·4·5)도 출력한다. 1·2행은 칸 단위로 읽은 P3′로 나눈다.
 
 ## 실행 전 확인 (t05 B1 연쇄가 끝난 뒤)
 
@@ -109,6 +115,8 @@ B1이 GPU와 호스트 RAM을 쓰고 있어, CPU 확인까지 모두 B1 연쇄�
    - 호스트 RAM을 본다(`mem.csv`, 2초 간격). LIBERO-Plus 평가가 env 16개에서 55.9 GiB까지 올랐고 Ray 임계는 59.3 GiB다. 단계 1′ 학습은 Spatial에서 44.6 GiB였다.
    - 임계에 가까우면 env 수를 줄여야 하는데, 그러면 갱신당 구성이 바뀐다. 그때는 사용자가 정한다.
 3. **기준선 평가 B (GPU, 약 3.6시간):** `./run.sh eval sp350-init-b`. 끝나면 위 "기준선 점검"을 한다.
+   - 점검: `python3 judge.py check --markdown check-<날짜>.md --json check-<날짜>.json`
+   - 원 과제에서 붕괴나 고른 하락이 하나라도 나오면 거짓 양성으로 보고 멈춘다(결정 8).
 
 ## 본 실행
 
@@ -116,6 +124,7 @@ B1이 GPU와 호스트 RAM을 쓰고 있어, CPU 확인까지 모두 B1 연쇄�
 - [queue.sh](./queue.sh)가 시드 0·1·2마다 두 명령을 차례로 돌리고, 첫 실패에서 멈춘다.
   - 학습: `./run.sh train s<s> runner.max_steps=60 runner.save_interval=10 env.train.seed=<s> actor.seed=<s>`
   - 평가: `./run.sh eval s<s>-u60 runner.ckpt_path=/data/runs/rt-s<s>/libero_spatial_grpo_evo1/checkpoints/global_step_60/actor/model_state_dict/full_weights.pt`
+- 판정: `python3 judge.py final --markdown judgement-<날짜>.md --json judgement-<날짜>.json`
 - 실패한 학습 이름은 다시 쓰지 않는다. 다시 돌리는 시드는 새 이름(`s<s>r2` …)을 받고, 그 이유를 이 README에 적는다.
 
 ## 비용 추정 [추론, 확인 실행 전]
@@ -142,4 +151,8 @@ B1이 GPU와 호스트 RAM을 쓰고 있어, CPU 확인까지 모두 B1 연쇄�
   - 사용자 확인으로 결정 7·8을 확정했다.
   - P1′의 시드 세는 방식이 단계 1′ P1과 같음을 확인해 P1′ 줄에 적었다.
   - 학습·평가 스크립트와 그 명령을 더했다.
+  - 판정에 쓰는 수는 바꾸지 않았다.
+- 2026-12-16, 실행 전(`20575f20` 다음 커밋):
+  - 판정 스크립트 `judge.py`와 합성 자료 시험을 더했다. 학습 전 점검도 이 스크립트로 한다(사용자 결정).
+  - 결정 8의 "거짓 양성"은 원 과제의 붕괴와 고른 하락 둘 다로 읽었다. "기준선 점검"이 둘을 함께 거짓 양성 수로 적기 때문이다.
   - 판정에 쓰는 수는 바꾸지 않았다.
