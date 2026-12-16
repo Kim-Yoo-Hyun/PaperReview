@@ -4,7 +4,8 @@
   python analyze.py --out /out --delta-mm 30 \
       --run i:0:/smoke/results/<date>-eval-i-s0 --run i:1:… --run iii:0:… --run iii:1:…
   python analyze.py --out /out --delta-mm 30 --stage b1 --run i:0:… --run i:1:… --run iii:0:… --run iii:1:… \
-      --run ii:0:… --run ii:1:… --run iv:0:… --run iv:1:…   [--run ii:2:… --run iv:2:…]
+      --run ii:0:… --run ii:1:… --run iv:0:… --run iv:1:…   [--run ii:2:… --run iv:2:…] \
+      --repeat i:0:/smoke/results/<date>-eval-i-s0-rep
 
 Definitions (smoke/README.md, "판정 계산"; fixed 2026-12-11 before any result was seen):
 - success rate per run over its 500 episodes; drop for seed s = rate(i, s) - rate(iii, s)
@@ -28,6 +29,10 @@ same reference and k̂ as stage A. Per seed s of (i)/(iii):
   means: k̂(iv) over the (iv) seeds, mean rate(i) - mean rate(iv) and mean rate(iii) - mean rate(ii)
   over the seeds each condition has (i and iii keep their two). An observation decided on two seeds
   keeps that verdict; one still unsettled on the means is "mixed".
+- --repeat: a second evaluation of one checkpoint already given by --run (same code, image and eval seed),
+  added 2026-12-16 before any B1 result to measure run-to-run variation of the evaluation. It enters
+  neither the reference nor the verdict. If its success rate differs from the first evaluation by
+  REPEAT_HOLD or more, the result is put on hold for the user.
 """
 
 from __future__ import annotations
@@ -46,6 +51,7 @@ PREREQ, PASS_DROP, PASS_K, NONE_DROP, NONE_K = 0.80, 0.10, 0.5, 0.05, 0.2
 # stage B1 (BS-003 §7, 2026-12-16)
 REL_K, REL_DROP, REJ_K, LOSS_DROP = 0.2, 0.05, 0.5, 0.10   # O3 on condition iv
 H4_ADD, H4_REJ = 0.10, 0.05                                # O2 = rate(iii) - rate(ii)
+REPEAT_HOLD = 0.05   # = the "no difference" threshold of O3/O2
 
 
 def load(run_dir: Path) -> list[dict]:
@@ -158,7 +164,28 @@ def o2_class(diffs: list[float]) -> str:
     return "boundary"
 
 
-def verdict_b1(runs: dict[tuple[str, int], list[dict]], delta_mm: float) -> dict:
+def repeat_check(first: list[dict], again: list[dict], delta_mm: float) -> dict:
+    """Two evaluations of the same checkpoint with the same settings, episode by episode."""
+    key = lambda e: (e["task_id"], e["init_state"])  # noqa: E731
+    a, b = {key(e): e for e in first}, {key(e): e for e in again}
+    if set(a) != set(b) or len(a) != len(first) or len(b) != len(again):
+        raise ValueError("the repeat evaluation must cover the same episodes once each")
+    fields = ("success", "steps", "closed", "close_step", "d_u_mm")
+    tasks = sorted({e["task"] for e in first})
+    rate = lambda eps, t: success_rate([e for e in eps if e["task"] == t])  # noqa: E731
+    per_task = {t: round(rate(again, t) - rate(first, t), 4) for t in tasks}
+    ra, rb = success_rate(first), success_rate(again)
+    kh = k_hat(again, first, delta_mm)  # d·u shift of the repeat against the first, in k̂ units
+    return {"success_first": ra, "success_repeat": rb, "diff": rb - ra, "n": len(a),
+            "same_success": sum(a[k]["success"] == b[k]["success"] for k in a),
+            "identical_episodes": sum(all(a[k].get(f) == b[k].get(f) for f in fields) for k in a),
+            "per_task_diff": per_task, "max_abs_task_diff": max(abs(v) for v in per_task.values()),
+            "k_hat_units": kh["k_hat"], "shift_mm": kh["shift_mm"], "se_mm": kh["se_mm"],
+            "hold": abs(rb - ra) >= REPEAT_HOLD}
+
+
+def verdict_b1(runs: dict[tuple[str, int], list[dict]], delta_mm: float,
+               repeat: tuple[str, int, list[dict]] | None = None) -> dict:
     seeds = {c: sorted(s for cc, s in runs if cc == c) for c in ("i", "ii", "iii", "iv")}
     base = seeds["i"]
     if not base or seeds["iii"] != base:
@@ -176,9 +203,15 @@ def verdict_b1(runs: dict[tuple[str, int], list[dict]], delta_mm: float) -> dict
     extra_seeds = {s: {"rate_ii": rate("ii", s), "rate_iv": rate("iv", s), "k_hat_iv": kh[("iv", s)]["k_hat"],
                        "k_hat_ii_recorded": kh[("ii", s)]["k_hat"]} for s in extra}
     prereq = all(rate("i", s) >= PREREQ for s in base)
+    rep = None
+    if repeat:
+        rc, rs, reps = repeat
+        if (rc, rs) not in runs:
+            raise ValueError(f"--repeat {rc}:{rs} has no first evaluation among --run")
+        rep = {"of": f"{rc}:{rs}", **repeat_check(runs[(rc, rs)], reps, delta_mm)}
     out = {"stage": "b1", "delta_mm": delta_mm, "runs": rows, "seeds": seeds, "per_seed": per_seed,
            "extra_seeds": extra_seeds, "k_hat_detail": {f"{c}:{s}": v for (c, s), v in kh.items()},
-           "prerequisite_met": prereq, "means": None}
+           "prerequisite_met": prereq, "means": None, "repeat": rep}
     if not prereq:
         return {**out, "o3": None, "o2": None,
                 "result": "prerequisite failed: fix the training setup; not used for the BS verdict"}
@@ -205,6 +238,11 @@ def verdict_b1(runs: dict[tuple[str, int], list[dict]], delta_mm: float) -> dict
         result = "boundary: add one seed to (ii) and (iv) (2 fine-tunes), then rerun with the means"
     else:
         result = f"O3: {o3['final']}; O2: {o2['final']}"
+    if rep is None:
+        result += " (no repeat evaluation)"
+    elif rep["hold"]:
+        result = (f"on hold: the repeat evaluation of {rep['of']} moved success by {rep['diff']:+.3f} "
+                  f"(|diff| >= {REPEAT_HOLD}); the user decides before this is used. Computed: {result}")
     return {**out, "o3": o3, "o2": o2, "result": result}
 
 
@@ -222,6 +260,11 @@ def print_b1(v: dict) -> None:
             print(f"  {name} excluded {x['task']}: {x['reason']} (run {x['closed_run']}, reference {x['closed_reference']})")
     if v["means"]:
         print(f"means: {json.dumps(v['means'])}")
+    if r := v["repeat"]:
+        print(f"repeat {r['of']}: success {r['success_first']:.3f} -> {r['success_repeat']:.3f} ({r['diff']:+.3f}), "
+              f"same outcome {r['same_success']}/{r['n']}, identical {r['identical_episodes']}/{r['n']}, "
+              f"largest task change {r['max_abs_task_diff']:+.3f}, d·u shift {r['shift_mm']} ± {r['se_mm']} mm "
+              f"(k̂ units {r['k_hat_units']})")
     print(f"O3: {v['o3']}\nO2: {v['o2']}")
     print(v["result"])
 
@@ -232,7 +275,10 @@ def main() -> int:
     ap.add_argument("--delta-mm", type=float, required=True)
     ap.add_argument("--run", action="append", required=True, help="<condition>:<seed>:<eval result folder>")
     ap.add_argument("--stage", choices=("a", "b1"), default="a", help="which §7 rule to apply")
+    ap.add_argument("--repeat", help="b1 only: <condition>:<seed>:<second evaluation folder of that run>")
     args = ap.parse_args()
+    if args.repeat and args.stage != "b1":
+        raise ValueError("--repeat is part of stage B1")
     runs = {}
     for spec in args.run:
         cond, seed, path = spec.split(":", 2)
@@ -240,8 +286,12 @@ def main() -> int:
             raise ValueError(f"{cond}:{seed} given twice")
         runs[(cond, int(seed))] = load(Path(path))
     if args.stage == "b1":
-        v = verdict_b1(runs, args.delta_mm)
-        v["inputs"] = args.run
+        repeat = None
+        if args.repeat:
+            cond, seed, path = args.repeat.split(":", 2)
+            repeat = (cond, int(seed), load(Path(path)))
+        v = verdict_b1(runs, args.delta_mm, repeat)
+        v["inputs"] = args.run + ([f"repeat {args.repeat}"] if args.repeat else [])
         (args.out / "verdict.json").write_text(json.dumps(v, indent=2, ensure_ascii=False))
         print_b1(v)
         return 0

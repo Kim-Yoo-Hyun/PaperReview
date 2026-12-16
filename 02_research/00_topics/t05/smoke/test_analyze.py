@@ -4,7 +4,7 @@ import unittest
 
 import numpy as np
 
-from analyze import k_hat, verdict, verdict_b1, wilson
+from analyze import k_hat, repeat_check, verdict, verdict_b1, wilson
 
 
 def episodes(success_rate, shift_mm, n_tasks=10, per_task=50, seed=0):
@@ -75,7 +75,7 @@ class StageB1Test(unittest.TestCase):
         v = verdict_b1(b1_runs({0: (0.94, 0.5), 1: (0.94, 0.5)}, {0: (0.80, 5.0), 1: (0.80, 5.0)}), 30.0)
         self.assertEqual(v["o3"]["final"], "relation supported")
         self.assertEqual(v["o2"]["final"], "H4 rejected")
-        self.assertEqual(v["result"], "O3: relation supported; O2: H4 rejected")
+        self.assertEqual(v["result"], "O3: relation supported; O2: H4 rejected (no repeat evaluation)")
 
     def test_relation_rejected_and_h4_adds(self):
         v = verdict_b1(b1_runs({0: (0.80, 21.0), 1: (0.80, 21.0)}, {0: (0.55, 5.0), 1: (0.55, 5.0)}), 30.0)
@@ -105,6 +105,27 @@ class StageB1Test(unittest.TestCase):
             verdict_b1(b1_runs({0: (0.94, 0.5)}, {0: (0.80, 5.0), 1: (0.80, 5.0)}), 30.0)
         with self.assertRaises(ValueError):
             verdict_b1(b1_runs({0: (0.94, 0.5), 2: (0.94, 0.5)}, {0: (0.80, 5.0), 2: (0.80, 5.0)}), 30.0)
+
+    def test_repeat_evaluation(self):
+        runs = b1_runs({0: (0.94, 0.5), 1: (0.94, 0.5)}, {0: (0.80, 5.0), 1: (0.80, 5.0)})
+        for e in runs[("i", 0)]:  # episodes.csv carries task_id and init_state
+            e["task_id"], e["init_state"] = e["task"], e["d_u_mm"]
+        same = [dict(e) for e in runs[("i", 0)]]
+        v = verdict_b1(runs, 30.0, ("i", 0, same))
+        self.assertEqual(v["repeat"]["identical_episodes"], len(same))
+        self.assertEqual(v["repeat"]["diff"], 0.0)
+        self.assertEqual(v["result"], "O3: relation supported; O2: H4 rejected")
+        moved = [dict(e) for e in same]
+        for e in moved[:40]:  # 40 of 500 successes flipped: -8 pp
+            e["success"] = "0" if e["success"] == "1" else "1"
+        r = repeat_check(runs[("i", 0)], moved, 30.0)
+        self.assertEqual(r["same_success"], len(same) - 40)
+        v = verdict_b1(runs, 30.0, ("i", 0, moved))
+        self.assertTrue(v["repeat"]["hold"])
+        self.assertTrue(v["result"].startswith("on hold"))
+        self.assertTrue(verdict_b1(runs, 30.0)["result"].endswith("(no repeat evaluation)"))
+        with self.assertRaises(ValueError):
+            verdict_b1(runs, 30.0, ("i", 0, same[:-1]))
 
 
 if __name__ == "__main__":

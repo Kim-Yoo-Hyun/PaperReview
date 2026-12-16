@@ -17,6 +17,9 @@
 #   --stage a|b1 analyze.py rule; the analysis folder is analyze-stage-<stage>
 #   --input <cond>:<seed>:<folder under results/>  an earlier evaluation that enters the analysis as it
 #                is (repeat); stage B1 takes the four stage-A evaluations this way
+#   --repeat "<name> <trained run> <seed>"  evaluates that run's checkpoint once more with the same
+#                settings, first in the eval lane (alongside the first training), and passes it to
+#                analyze.py --repeat. Stage B1: "i-s0-rep i-s0 0" (BS-003 §7, added 2026-12-16).
 # Launch detached from the terminal session, from this folder:
 #   setsid -f ./stage_a.sh ... >> results/chain-$(date +%Y%m%d).txt 2>&1 < /dev/null
 set -uo pipefail
@@ -27,7 +30,7 @@ STOP="$SM/results/.stage_a_stop"
 DONE="$SM/results/.stage_a_done"   # one line per finished training: <name> <exit code> <result folder>
 RENDER_SUMMARY=/smoke/results/20261214-render-i/summary.json
 RUNS=("i-s0 i_d0_x18 0" "iii-d30-s0 iii_d30_x18 0" "i-s1 i_d0_x18 1" "iii-d30-s1 iii_d30_x18 1")
-TRAINED=" "; EVALUATED=" "; GIVEN_RUNS=(); INPUTS=(); STAGE=a
+TRAINED=" "; EVALUATED=" "; GIVEN_RUNS=(); INPUTS=(); STAGE=a; REPEAT=""
 while [ $# -gt 0 ]; do
   case $1 in
     --trained) TRAINED+="$2 "; shift 2 ;;
@@ -35,6 +38,7 @@ while [ $# -gt 0 ]; do
     --run) GIVEN_RUNS+=("$2"); shift 2 ;;
     --input) INPUTS+=("$2"); shift 2 ;;
     --stage) STAGE=$2; shift 2 ;;
+    --repeat) REPEAT=$2; shift 2 ;;
     *) echo "unknown argument $1" >&2; exit 2 ;;
   esac
 done
@@ -50,6 +54,12 @@ for r in "${RUNS[@]}"; do
   [[ $seen == *" $name "* ]] && { echo "run $name given twice" >&2; exit 2; }
   seen+="$name "
 done
+if [ -n "$REPEAT" ]; then
+  read -r rname rrun rseed extra <<< "$REPEAT"
+  [[ -n $rseed && -z ${extra:-} && $rseed =~ ^[0-9]+$ && $rname =~ ^(i|ii|iii|iv)- && ${rrun%%-*} == "${rname%%-*}" ]] \
+    || { echo "--repeat needs \"<name> <trained run> <seed>\" with the same condition prefix: $REPEAT" >&2; exit 2; }
+  [[ $seen == *" $rname "* ]] && { echo "--repeat name $rname is also a run name" >&2; exit 2; }
+fi
 for x in "${INPUTS[@]}"; do
   IFS=: read -r cond seed folder <<< "$x"
   [[ $cond =~ ^(i|ii|iii|iv)$ && $seed =~ ^[0-9]+$ && -f results/$folder/episodes.csv && -f results/$folder/summary.json ]] \
@@ -85,6 +95,13 @@ train_lane() {
 }
 
 eval_lane() {
+  if [ -n "$REPEAT" ]; then  # an earlier checkpoint, so it needs no training; not part of the gate
+    read -r rname rrun rseed <<< "$REPEAT"
+    log "eval $rname start (repeat of $rrun)"
+    out=$(step eval "$rname" --checkpoint "/derived/train/$rrun/checkpoints/last/pretrained_model" \
+          --render-summary "$RENDER_SUMMARY" --seed "$rseed"); rc=$?
+    log "eval $rname end rc=$rc success=$(python3 -c "import json;print(json.load(open('$out/summary.json'))['success'])" 2>/dev/null || echo none) ($out)"
+  fi
   for r in "${RUNS[@]}"; do
     read -r name data seed <<< "$r"
     until grep -q "^$name " "$DONE" 2>/dev/null; do sleep 30; done   # this training's line
@@ -105,7 +122,7 @@ eval_lane() {
   done
 }
 
-log "chain start (commit $(git rev-parse --short HEAD), dirty files in smoke: $(git status --porcelain -- . | wc -l), pid $$, stage $STAGE, runs: ${RUNS[*]}, inputs: ${INPUTS[*]:-none}, trained:${TRAINED% }, evaluated:${EVALUATED% })"
+log "chain start (commit $(git rev-parse --short HEAD), dirty files in smoke: $(git status --porcelain -- . | wc -l), pid $$, stage $STAGE, runs: ${RUNS[*]}, inputs: ${INPUTS[*]:-none}, repeat: ${REPEAT:-none}, trained:${TRAINED% }, evaluated:${EVALUATED% })"
 train_lane & tp=$!
 eval_lane & ep=$!
 wait $tp $ep
@@ -120,6 +137,13 @@ for r in "${RUNS[@]}"; do
   cond=${name%%-*}
   args+=(--run "$cond:$seed:/smoke/$(ls -dt results/*-eval-"$name" | head -1)")
 done
+if [ -n "$REPEAT" ]; then
+  read -r rname rrun rseed <<< "$REPEAT"
+  rout=$(ls -dt results/*-eval-"$rname" 2>/dev/null | head -1)
+  rexit=$(python3 -c "import json;print(json.load(open('$rout/run_meta.json'))['exit_code'])" 2>/dev/null || echo none)
+  if [ "$rexit" = 0 ]; then args+=(--repeat "${rrun%%-*}:$rseed:/smoke/$rout")
+  else log "repeat $rname left out of the analysis: exit $rexit ($rout)"; fi
+fi
 log "analyze start"
 ./run.sh analyze "stage-$STAGE" --stage "$STAGE" --delta-mm 30 "${args[@]}" >> "$LOG" 2>&1
 log "chain done (analyze rc=$?)"
