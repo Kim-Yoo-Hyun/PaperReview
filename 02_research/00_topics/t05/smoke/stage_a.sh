@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Stage A chain (host): 4 fine-tunes and their evaluations, then analyze.py.
-#   train lane: i-s0 -> iii-d30-s0 -> i-s1 -> iii-d30-s1   (one at a time)
+# Chain for BS-003 §7 stage A and stage B1 (host): fine-tunes and their evaluations, then analyze.py.
+#   train lane: the run list in order, one at a time (default, stage A: i-s0 -> iii-d30-s0 -> i-s1 -> iii-d30-s1)
 #   eval lane:  evaluates each finished checkpoint in the same order, alongside the next training
 # Gate (BS-003 §7 prerequisite): if a condition-(i) evaluation is below 0.80, no further training
 # starts (STOP file); runs already going finish. Every step records run_meta.json through run.sh,
@@ -11,6 +11,12 @@
 #   --trained    training already finished and checked by hand; not run again
 #   --evaluated  evaluation already finished; not run again, its summary still goes through the gate
 #                and into the analysis (the newest results/*-eval-<name> folder)
+# Run list and analysis (2026-12-16, for stage B1; without these the chain is stage A as it ran):
+#   --run "<name> <dataset> <seed>"  replaces the run list (repeat, in order). <name> starts with the
+#                condition (i|ii|iii|iv) and a dash; <dataset> is a folder under /derived/lerobot.
+#   --stage a|b1 analyze.py rule; the analysis folder is analyze-stage-<stage>
+#   --input <cond>:<seed>:<folder under results/>  an earlier evaluation that enters the analysis as it
+#                is (repeat); stage B1 takes the four stage-A evaluations this way
 # Launch detached from the terminal session, from this folder:
 #   setsid -f ./stage_a.sh ... >> results/chain-$(date +%Y%m%d).txt 2>&1 < /dev/null
 set -uo pipefail
@@ -21,13 +27,33 @@ STOP="$SM/results/.stage_a_stop"
 DONE="$SM/results/.stage_a_done"   # one line per finished training: <name> <exit code> <result folder>
 RENDER_SUMMARY=/smoke/results/20261214-render-i/summary.json
 RUNS=("i-s0 i_d0_x18 0" "iii-d30-s0 iii_d30_x18 0" "i-s1 i_d0_x18 1" "iii-d30-s1 iii_d30_x18 1")
-TRAINED=" "; EVALUATED=" "
+TRAINED=" "; EVALUATED=" "; GIVEN_RUNS=(); INPUTS=(); STAGE=a
 while [ $# -gt 0 ]; do
   case $1 in
     --trained) TRAINED+="$2 "; shift 2 ;;
     --evaluated) EVALUATED+="$2 "; shift 2 ;;
+    --run) GIVEN_RUNS+=("$2"); shift 2 ;;
+    --input) INPUTS+=("$2"); shift 2 ;;
+    --stage) STAGE=$2; shift 2 ;;
     *) echo "unknown argument $1" >&2; exit 2 ;;
   esac
+done
+[ ${#GIVEN_RUNS[@]} -gt 0 ] && RUNS=("${GIVEN_RUNS[@]}")
+# Check everything before the first step, so a typo does not surface hours later.
+case $STAGE in a|b1) ;; *) echo "--stage must be a or b1" >&2; exit 2 ;; esac
+[ "$STAGE" = b1 ] && [ ${#INPUTS[@]} -eq 0 ] && { echo "--stage b1 needs the stage-A evaluations as --input" >&2; exit 2; }
+seen=" "
+for r in "${RUNS[@]}"; do
+  read -r name data seed extra <<< "$r"
+  [[ -n $seed && -z ${extra:-} && $seed =~ ^[0-9]+$ ]] || { echo "--run needs \"<name> <dataset> <seed>\": $r" >&2; exit 2; }
+  [[ $name =~ ^(i|ii|iii|iv)- ]] || { echo "run name must start with i-, ii-, iii- or iv-: $name" >&2; exit 2; }
+  [[ $seen == *" $name "* ]] && { echo "run $name given twice" >&2; exit 2; }
+  seen+="$name "
+done
+for x in "${INPUTS[@]}"; do
+  IFS=: read -r cond seed folder <<< "$x"
+  [[ $cond =~ ^(i|ii|iii|iv)$ && $seed =~ ^[0-9]+$ && -f results/$folder/episodes.csv && -f results/$folder/summary.json ]] \
+    || { echo "--input needs <cond>:<seed>:<folder under results/ with episodes.csv and summary.json>: $x" >&2; exit 2; }
 done
 rm -f "$STOP" "$DONE"
 log() { echo "$(date +%FT%T) $*" >> "$LOG"; }
@@ -79,17 +105,21 @@ eval_lane() {
   done
 }
 
-log "chain start (commit $(git rev-parse --short HEAD), dirty files in smoke: $(git status --porcelain -- . | wc -l), pid $$, trained:${TRAINED% }, evaluated:${EVALUATED% })"
+log "chain start (commit $(git rev-parse --short HEAD), dirty files in smoke: $(git status --porcelain -- . | wc -l), pid $$, stage $STAGE, runs: ${RUNS[*]}, inputs: ${INPUTS[*]:-none}, trained:${TRAINED% }, evaluated:${EVALUATED% })"
 train_lane & tp=$!
 eval_lane & ep=$!
 wait $tp $ep
 if [ -e "$STOP" ]; then log "chain end without analysis: $(cat "$STOP")"; exit 1; fi
 args=()
+for x in "${INPUTS[@]}"; do
+  IFS=: read -r cond seed folder <<< "$x"
+  args+=(--run "$cond:$seed:/smoke/results/$folder")
+done
 for r in "${RUNS[@]}"; do
   read -r name data seed <<< "$r"
   cond=${name%%-*}
   args+=(--run "$cond:$seed:/smoke/$(ls -dt results/*-eval-"$name" | head -1)")
 done
 log "analyze start"
-./run.sh analyze stage-a --delta-mm 30 "${args[@]}" >> "$LOG" 2>&1
+./run.sh analyze "stage-$STAGE" --stage "$STAGE" --delta-mm 30 "${args[@]}" >> "$LOG" 2>&1
 log "chain done (analyze rc=$?)"

@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Stage-A verdict of BS-003 §7 from eval.py outputs (numpy only).
+"""Stage-A and stage-B1 verdicts of BS-003 §7 from eval.py outputs (numpy only).
 
   python analyze.py --out /out --delta-mm 30 \
       --run i:0:/smoke/results/<date>-eval-i-s0 --run i:1:… --run iii:0:… --run iii:1:…
+  python analyze.py --out /out --delta-mm 30 --stage b1 --run i:0:… --run i:1:… --run iii:0:… --run iii:1:… \
+      --run ii:0:… --run ii:1:… --run iv:0:… --run iv:1:…   [--run ii:2:… --run iv:2:…]
 
 Definitions (smoke/README.md, "판정 계산"; fixed 2026-12-11 before any result was seen):
 - success rate per run over its 500 episodes; drop for seed s = rate(i, s) - rate(iii, s)
@@ -14,6 +16,18 @@ Definitions (smoke/README.md, "판정 계산"; fixed 2026-12-11 before any resul
 - SYSTEMATIC_GRASP_OFFSET for a run: |mean shift| > 3 × its standard error
 - pass: every seed has drop >= 0.10 and k̂ >= 0.5; no premise: every seed has drop < 0.05 and k̂ < 0.2;
   otherwise boundary. Prerequisite: every condition-(i) run has success >= 0.80.
+
+Stage B1 (BS-003 §7, fixed 2026-12-16 before any B1 result; details in smoke/README.md, "판정 계산"):
+same reference and k̂ as stage A. Per seed s of (i)/(iii):
+- O3 on (iv): relation supported if every seed has k̂(iv) < 0.2 and drop(iv) = rate(i) - rate(iv) < 0.05;
+  relation rejected if every seed has k̂(iv) >= 0.5; relation with another loss if every seed has
+  k̂(iv) < 0.2 and drop(iv) >= 0.10; otherwise boundary
+- O2: rate(iii) - rate(ii); H4 adds if every seed >= 0.10, H4 rejected if every seed < 0.05, else boundary
+- k̂(ii) is recorded, not judged
+- a boundary sends both (ii) and (iv) to one more seed; with that seed the same thresholds apply to the
+  means: k̂(iv) over the (iv) seeds, mean rate(i) - mean rate(iv) and mean rate(iii) - mean rate(ii)
+  over the seeds each condition has (i and iii keep their two). An observation decided on two seeds
+  keeps that verdict; one still unsettled on the means is "mixed".
 """
 
 from __future__ import annotations
@@ -29,6 +43,9 @@ import numpy as np
 
 MIN_CLOSED = 5
 PREREQ, PASS_DROP, PASS_K, NONE_DROP, NONE_K = 0.80, 0.10, 0.5, 0.05, 0.2
+# stage B1 (BS-003 §7, 2026-12-16)
+REL_K, REL_DROP, REJ_K, LOSS_DROP = 0.2, 0.05, 0.5, 0.10   # O3 on condition iv
+H4_ADD, H4_REJ = 0.10, 0.05                                # O2 = rate(iii) - rate(ii)
 
 
 def load(run_dir: Path) -> list[dict]:
@@ -114,16 +131,120 @@ def verdict(runs: dict[tuple[str, int], list[dict]], delta_mm: float) -> dict:
     return {"delta_mm": delta_mm, "runs": rows, "per_seed": per_seed, "prerequisite_met": prereq, "result": result}
 
 
+def run_rows(runs: dict[tuple[str, int], list[dict]]) -> dict:
+    rows = {}
+    for (c, s), eps in sorted(runs.items()):
+        k = sum(int(e["success"]) for e in eps)
+        rows[f"{c}:{s}"] = {"success": k / len(eps), "n": len(eps), "wilson95": wilson(k, len(eps)),
+                            "closed": sum(int(e["closed"]) for e in eps)}
+    return rows
+
+
+def o3_class(ks: list[float], drops: list[float]) -> str:
+    if all(k < REL_K for k in ks) and all(d < REL_DROP for d in drops):
+        return "relation supported"
+    if all(k >= REJ_K for k in ks):
+        return "relation rejected"
+    if all(k < REL_K for k in ks) and all(d >= LOSS_DROP for d in drops):
+        return "relation, with another loss"
+    return "boundary"
+
+
+def o2_class(diffs: list[float]) -> str:
+    if all(d >= H4_ADD for d in diffs):
+        return "H4 adds"
+    if all(d < H4_REJ for d in diffs):
+        return "H4 rejected"
+    return "boundary"
+
+
+def verdict_b1(runs: dict[tuple[str, int], list[dict]], delta_mm: float) -> dict:
+    seeds = {c: sorted(s for cc, s in runs if cc == c) for c in ("i", "ii", "iii", "iv")}
+    base = seeds["i"]
+    if not base or seeds["iii"] != base:
+        raise ValueError("conditions i and iii need the same seeds (the stage-A runs)")
+    if seeds["ii"] != seeds["iv"] or not set(base) <= set(seeds["ii"]):
+        raise ValueError("conditions ii and iv need the same seeds, including every seed of i and iii")
+    extra = [s for s in seeds["ii"] if s not in base]
+    ref = [e for (c, _), eps in runs.items() if c == "i" for e in eps]
+    rows = run_rows(runs)
+    rate = lambda c, s: rows[f"{c}:{s}"]["success"]  # noqa: E731
+    kh = {(c, s): k_hat(runs[(c, s)], ref, delta_mm) for c in ("ii", "iii", "iv") for s in seeds[c]}
+    per_seed = {s: {"drop_iv": rate("i", s) - rate("iv", s), "k_hat_iv": kh[("iv", s)]["k_hat"],
+                    "o2_iii_minus_ii": rate("iii", s) - rate("ii", s), "k_hat_ii_recorded": kh[("ii", s)]["k_hat"],
+                    "drop_iii": rate("i", s) - rate("iii", s), "k_hat_iii": kh[("iii", s)]["k_hat"]} for s in base}
+    extra_seeds = {s: {"rate_ii": rate("ii", s), "rate_iv": rate("iv", s), "k_hat_iv": kh[("iv", s)]["k_hat"],
+                       "k_hat_ii_recorded": kh[("ii", s)]["k_hat"]} for s in extra}
+    prereq = all(rate("i", s) >= PREREQ for s in base)
+    out = {"stage": "b1", "delta_mm": delta_mm, "runs": rows, "seeds": seeds, "per_seed": per_seed,
+           "extra_seeds": extra_seeds, "k_hat_detail": {f"{c}:{s}": v for (c, s), v in kh.items()},
+           "prerequisite_met": prereq, "means": None}
+    if not prereq:
+        return {**out, "o3": None, "o2": None,
+                "result": "prerequisite failed: fix the training setup; not used for the BS verdict"}
+    if any(kh[("iv", s)]["k_hat"] is None for s in seeds["iv"]):
+        return {**out, "o3": None, "o2": None, "result": "undetermined: too few closed episodes for k̂(iv)"}
+    o3 = {"two_seed": o3_class([per_seed[s]["k_hat_iv"] for s in base], [per_seed[s]["drop_iv"] for s in base])}
+    o2 = {"two_seed": o2_class([per_seed[s]["o2_iii_minus_ii"] for s in base])}
+    if extra:
+        mean = lambda c: float(np.mean([rate(c, s) for s in seeds[c]]))  # noqa: E731
+        m = {"k_hat_iv": float(np.mean([kh[("iv", s)]["k_hat"] for s in seeds["iv"]])),
+             "drop_iv": mean("i") - mean("iv"), "o2_iii_minus_ii": mean("iii") - mean("ii"),
+             "seeds_used": {c: seeds[c] for c in seeds}}
+        out["means"] = m
+        o3["means"] = o3_class([m["k_hat_iv"]], [m["drop_iv"]])
+        o2["means"] = o2_class([m["o2_iii_minus_ii"]])
+    for o in (o3, o2):
+        if o["two_seed"] != "boundary":
+            o["final"] = o["two_seed"]
+        elif extra:
+            o["final"] = "mixed" if o["means"] == "boundary" else o["means"]
+        else:
+            o["final"] = "boundary"
+    if "boundary" in (o3["final"], o2["final"]):
+        result = "boundary: add one seed to (ii) and (iv) (2 fine-tunes), then rerun with the means"
+    else:
+        result = f"O3: {o3['final']}; O2: {o2['final']}"
+    return {**out, "o3": o3, "o2": o2, "result": result}
+
+
+def print_b1(v: dict) -> None:
+    for name, r in v["runs"].items():
+        print(f"{name}: success {r['success']:.3f} ({r['wilson95'][0]:.3f}-{r['wilson95'][1]:.3f}), closed {r['closed']}")
+    for s, p in v["per_seed"].items():
+        print(f"seed {s}: drop(iv) {p['drop_iv']:+.3f}, k̂(iv) {p['k_hat_iv']}, rate(iii)-rate(ii) "
+              f"{p['o2_iii_minus_ii']:+.3f}, k̂(ii) {p['k_hat_ii_recorded']} (recorded), drop(iii) {p['drop_iii']:+.3f}, "
+              f"k̂(iii) {p['k_hat_iii']}")
+    for s, p in v["extra_seeds"].items():
+        print(f"extra seed {s}: rate(ii) {p['rate_ii']:.3f}, rate(iv) {p['rate_iv']:.3f}, k̂(iv) {p['k_hat_iv']}")
+    for name, k in v["k_hat_detail"].items():
+        for x in k["excluded"]:
+            print(f"  {name} excluded {x['task']}: {x['reason']} (run {x['closed_run']}, reference {x['closed_reference']})")
+    if v["means"]:
+        print(f"means: {json.dumps(v['means'])}")
+    print(f"O3: {v['o3']}\nO2: {v['o2']}")
+    print(v["result"])
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", required=True, type=Path)
     ap.add_argument("--delta-mm", type=float, required=True)
     ap.add_argument("--run", action="append", required=True, help="<condition>:<seed>:<eval result folder>")
+    ap.add_argument("--stage", choices=("a", "b1"), default="a", help="which §7 rule to apply")
     args = ap.parse_args()
     runs = {}
     for spec in args.run:
         cond, seed, path = spec.split(":", 2)
+        if (cond, int(seed)) in runs:
+            raise ValueError(f"{cond}:{seed} given twice")
         runs[(cond, int(seed))] = load(Path(path))
+    if args.stage == "b1":
+        v = verdict_b1(runs, args.delta_mm)
+        v["inputs"] = args.run
+        (args.out / "verdict.json").write_text(json.dumps(v, indent=2, ensure_ascii=False))
+        print_b1(v)
+        return 0
     v = verdict(runs, args.delta_mm)
     v["inputs"] = args.run
     (args.out / "verdict.json").write_text(json.dumps(v, indent=2, ensure_ascii=False))

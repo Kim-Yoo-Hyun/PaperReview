@@ -1,6 +1,6 @@
-# t05 smoke — BS-003 §7 단계 A: δ 주입, 상태 설정 렌더링, SmolVLA 미세조정, k̂ 평가
+# t05 smoke — BS-003 §7 단계 A·B1: δ 주입, 상태 설정 렌더링, SmolVLA 미세조정, k̂ 평가
 
-[t05 카드](../README.md)의 단계 1–5 코드다. 2026-12-14까지 이미지 빌드, 두 조건의 렌더링과 변환, 처리 속도 측정을 마쳤다(아래 [실행 기록](#실행-기록)). 본 학습 4회와 평가는 `stage_a.sh`로 돌린다. 사용자 결정(2026-12-14)으로 t05를 t04·t03 재시험보다 먼저 GPU에 올린다.
+[t05 카드](../README.md)의 단계 1–5 코드다. 2026-12-14까지 이미지 빌드, 두 조건의 렌더링과 변환, 처리 속도 측정을 마쳤다(아래 [실행 기록](#실행-기록)). 본 학습 4회와 평가는 `stage_a.sh`로 돌린다. 사용자 결정(2026-12-14)으로 t05를 t04·t03 재시험보다 먼저 GPU에 올린다. 단계 B1(δ = 30 mm의 (ii)·(iv), 2026-12-16 사용자 결정)도 같은 코드로 돌리며, 코드는 결과 전에 커밋했다. GPU 순서는 [TODO](../../../TODO.md)에 있다.
 
 ## 파일
 
@@ -9,13 +9,13 @@
 | `data_manifest.json`, `fetch_data.py`, `fetch_model.py`, `fetch_data.sh` | LIBERO-Object 원본 시연(HF 판본 고정, SHA256 검사)과 SmolVLM2 가중치(커밋 고정)를 volume에 받는다. |
 | `Dockerfile`, `build.sh` | t05 이미지. rlinf 바탕에 LeRobot 0.4.4와, 바탕의 evo1 venv와 같은 LIBERO·robosuite·MuJoCo 판본을 넣는다. |
 | `offset.py` | numpy만 쓴다. t_g(그리퍼를 처음 닫는 step), δ(t) 궤적, 과제별 방향 u, no-op 제거, 행동 보정 a'[:3] = a[:3] + Δδ / s를 계산한다. |
-| `render.py` | 시연의 MuJoCo 상태를 step마다 설정한다. 조건에 따라 IK로 팔을 옮기고, (iv)에서는 물체도 옮긴 뒤 관측을 다시 만든다. 결과는 과제별 HDF5와 `summary.json`이다. |
+| `render.py` | 시연의 MuJoCo 상태를 step마다 설정한다. 조건에 따라 IK로 팔을 옮기고, (iv)에서는 물체도 옮긴 뒤 관측을 다시 만든다. (iv)는 옮긴 물체의 겹침 깊이를 step마다 잰다. 결과는 과제별 HDF5와 `summary.json`(시연별 QA, 실행 단위 `qa`)이다. |
 | `convert.py` | 렌더링 결과를 LeRobot 데이터셋(LIBERO 규약의 키, PNG 프레임)으로 바꾼다. |
 | `eval.py` | 미세조정한 SmolVLA를 수정하지 않은 LIBERO-Object에서 500회 돌린다. 성공과, 처음 그리퍼를 닫는 순간의 손끝–물체 변위를 남긴다. |
-| `analyze.py` | 평가 결과로 성공률 하락, k̂, `SYSTEMATIC_GRASP_OFFSET`, §7 판정을 계산한다. |
+| `analyze.py` | 평가 결과로 성공률 하락, k̂, `SYSTEMATIC_GRASP_OFFSET`, §7 판정을 계산한다. 기본은 단계 A이고, `--stage b1`이면 단계 B1의 O3·O2다. |
 | `test_offset.py`, `test_analyze.py` | 단위 테스트(numpy만 씀). |
 | `run.sh`, `inside.sh` | 호스트 실행기와 컨테이너 안 실행기. 단계마다 `results/<날짜>-<단계>-<이름>/`에 `run_meta.json`을 쓴다. |
-| `stage_a.sh`, `sample_mem.sh` | 학습 4회를 차례로 돌리고, 끝난 체크포인트를 다음 학습과 나란히 평가한 뒤 `analyze.py`를 부른다. 조건 (i) 평가가 0.80 미만이면 새 학습을 시작하지 않는다(`analyze.py`의 전제는 두 시드 모두 ≥ 0.80). 단계마다 GPU 메모리·사용률과 컨테이너 RAM을 2초 간격으로 `mem.csv`에 남긴다. |
+| `stage_a.sh`, `sample_mem.sh` | 학습을 차례로 돌리고, 끝난 체크포인트를 다음 학습과 나란히 평가한 뒤 `analyze.py`를 부른다. 실행 목록, 판정 규칙, 분석에 그대로 넣을 앞 단계 평가는 인자(`--run`, `--stage`, `--input`)로 받고, 인자가 없으면 단계 A의 학습 4회다. 조건 (i) 평가가 0.80 미만이면 새 학습을 시작하지 않는다(`analyze.py`의 전제는 두 시드 모두 ≥ 0.80). 단계마다 GPU 메모리·사용률과 컨테이너 RAM을 2초 간격으로 `mem.csv`에 남긴다. |
 
 ## 설계에서 정한 것
 
@@ -30,6 +30,7 @@ BS-003 §7의 정의를 코드로 옮기며 정한 세부다. 바꾸면 이 표�
 | 잡는 물체 | t_g에서 grip site에 가장 가까운 물체(LIBERO `objects_dict`). 평가에서는 과제별 최빈값을 쓴다. | 시연마다 `grasp_object`로 남긴다. |
 | (iv)의 물체 | 에피소드 내내 δ·u만큼 옮긴다(로봇은 t_g까지 늘어나는 δ(t)). | §7 정의. |
 | (ii) | 이미지는 기록 상태, 고유감각과 `states`는 이동한 상태에서 만든다. | §7 정의. |
+| (iv) 겹침 QA | 남긴 step마다 옮긴 물체와 다른 물체(바구니 포함) 사이 접촉의 가장 깊은 겹침을, 이동한 상태와 기록 상태에서 같은 body 쌍으로 잰다(`forward` 뒤 MuJoCo 접촉 거리). 바닥·탁자 같은 고정물과의 겹침은 따로 남기고 기준에 쓰지 않는다. 1 mm 기준은 이동한 상태의 값에 건다. t_g까지의 최댓값도 따로 남긴다. 결과는 시연별 `iv_overlap_*`와 `summary.json`의 `qa`다. `--compare-flags`는 IK 플래그 시연이 다른 렌더링(B1에서는 (iii))과 같은지 `qa.compare_flags`에 남긴다. | BS-003 §7 단계 B1의 렌더링 QA. 물체는 수평으로만 옮기므로 고정물과의 겹침은 기록 상태와 같아야 한다(확인용). k̂는 잡는 순간에 재므로 t_g까지의 값을 따로 본다. |
 | 시연 | 과제 10개 × 50개 중, (iii) δ = 30 mm에서 IK가 이동한 자세에 닿지 못한 step(`ik_flagged_steps` > 0)이 있는 시연 18개를 두 조건 모두에서 뺀다. 482개로 학습한다(사용자 결정 2026-12-14, 학습·결과 전). `convert.py --exclude-from`이 (iii) 렌더링 `summary.json`에서 규칙대로 고른다. | 닿지 못한 step은 바구니로 옮기는 구간에 있고(로봇에서 멀어지는 쪽으로 30 mm를 더하면 팔이 다 펴진다), 그 step의 화면·고유감각은 목표와 다른 자세다. 두 조건에서 같은 시연을 빼서 조건 차이를 오프셋 하나로 둔다. 뺀 시연은 과제별로 orange juice 8, milk 4, alphabet soup 2, ketchup 2, cream cheese 1, salad dressing 1개다. |
 | no-op | 기본으로 뺀다. 팔 명령 크기가 1e-4 미만이고 그리퍼가 그대로인 step이다(OpenVLA LIBERO 재생성 규칙). 원래 행동으로 판단해 모든 조건이 같은 step을 남기고, 뺀 step의 Δδ는 다음 남긴 step이 맡는다. | LeRobot의 LIBERO 자료와 같은 규칙을 쓴다. `--keep-noops`로 끌 수 있다. |
 | 행동 범위 | 보정 뒤 ±1을 넘는 값은 자르고, 그 수와 최대 초과량을 남긴다. | OSC 제어기가 입력을 같은 범위로 자른다. |
@@ -49,6 +50,16 @@ BS-003 §7의 정의를 코드로 옮기며 정한 세부다. 바꾸면 이 표�
   1. 닫은 에피소드가 실행과 기준 양쪽에 5개 이상인 과제만 넣는다. 빠진 과제의 수와 과제별 이유(양쪽의 닫은 에피소드 수)를 출력과 `verdict.json`에 남긴다.
   2. "두 시드 모두"를 하락과 k̂ 양쪽에 건다. 통과는 시드마다 하락 ≥ 10%p이고 k̂ ≥ 0.5여야 한다. 전제 없음은 시드마다 하락 < 5%p이고 k̂ < 0.2여야 한다. 하락은 같은 시드 번호끼리 짝지어 (i) − (iii)로 계산한다.
 - `SYSTEMATIC_GRASP_OFFSET`: 평균 이동의 크기가 표준오차의 3배를 넘을 때 붙인다. 에피소드 행의 `failure_code`는 비워 두고, 조건 단위로 `verdict.json`에 적는다.
+
+### 단계 B1 (`analyze.py --stage b1`, 2026-12-16 결과 전)
+
+BS-003 §7 단계 B1의 기준을 옮겼다. 기준값, k̂ 계산, (i) 두 시드 전체 기준은 단계 A와 같다. §7 문장에서 한 가지로 정해지지 않는 세부는 아래 3·4로 정했다.
+
+1. O3: 시드마다 k̂(iv)와 하락(iv) = (i) − (iv)를 본다. 차례로 "관계 지지"(두 시드 모두 k̂ < 0.2이고 하락 < 5%p), "관계 기각"(모두 k̂ ≥ 0.5), "관계, 다른 손실"(모두 k̂ < 0.2이고 하락 ≥ 10%p)이고, 그 밖은 경계다. "k̂ < 0.2"는 문구대로 음수도 포함한다.
+2. O2: 시드마다 (iii) − (ii)를 본다. 두 시드 모두 ≥ 10%p면 "H4 더해짐", 모두 < 5%p면 "H4 기각"(음수 포함)이고, 그 밖은 경계다. k̂(ii)는 기록만 한다.
+3. 경계: O3나 O2 중 하나라도 경계면 (ii)·(iv)에 시드를 하나씩 더한다(미세조정 2회). (i)·(iii)에는 시드를 더하지 않으므로 세 번째 시드는 같은 시드끼리 짝지을 수 없다. 그래서 세 시드에서는 같은 문턱을 평균에 건다. k̂는 (iv) 세 시드의 평균이다. 하락은 (i) 두 시드 평균 − (iv) 세 시드 평균이다. O2는 (iii) 두 시드 평균 − (ii) 세 시드 평균이다.
+4. 두 시드에서 이미 정해진 관찰은 그 판정을 유지한다. 평균으로도 경계인 관찰은 "혼합"이다.
+5. 입력 확인: (i)·(iii)은 같은 시드여야 한다. (ii)·(iv)도 같은 시드여야 하고, (i)의 시드를 모두 포함해야 한다. 같은 조건·시드가 두 번 들어오면 멈춘다.
 
 ## 환경
 
@@ -85,6 +96,17 @@ setsid -f ./stage_a.sh >> results/chain-$(date +%Y%m%d).txt 2>&1 < /dev/null   #
 ./run.sh eval i-s0 --checkpoint /derived/train/i-s0/checkpoints/last/pretrained_model \
     --render-summary /smoke/results/<날짜>-render-i/summary.json --seed 0
 ./run.sh analyze stage-a --delta-mm 30 --run i:0:/smoke/results/<날짜>-eval-i-s0 --run i:1:… --run iii:0:… --run iii:1:…
+
+# 단계 B1 (BS-003 §7): (ii)·(iv) δ = 30 mm. 렌더링 QA를 본 뒤에 변환·학습한다(아래 "실행 전에 확인할 것" 7).
+./run.sh render ii-d30 --condition ii --delta-mm 30 --compare-flags $X
+./run.sh render iv-d30 --condition iv --delta-mm 30 --compare-flags $X
+./run.sh convert ii-x18 --src /derived/render/ii_d30 --out /derived/lerobot/ii_d30_x18 --exclude-from $X
+./run.sh convert iv-x18 --src /derived/render/iv_d30 --out /derived/lerobot/iv_d30_x18 --exclude-from $X
+setsid -f ./stage_a.sh --stage b1 \
+    --run "iv-d30-s0 iv_d30_x18 0" --run "ii-d30-s0 ii_d30_x18 0" --run "iv-d30-s1 iv_d30_x18 1" --run "ii-d30-s1 ii_d30_x18 1" \
+    --input i:0:20261214-eval-i-s0 --input i:1:20261215-eval-i-s1 \
+    --input iii:0:20261215-eval-iii-d30-s0 --input iii:1:20261215-eval-iii-d30-s1 \
+    >> results/chain-$(date +%Y%m%d).txt 2>&1 < /dev/null   # 주 판정(O3)의 (iv)를 먼저 학습한다
 ```
 
 ## 실행 전에 확인할 것
@@ -100,6 +122,7 @@ setsid -f ./stage_a.sh >> results/chain-$(date +%Y%m%d).txt 2>&1 < /dev/null   #
 4. **처리 속도:** 학습 몇백 step으로 step당 시간과 GPU 메모리를 잰다. 30,000 step이 조건당 4 GPU-시간을 크게 넘으면, 첫 학습 전에 step·batch를 정하고 이 README에 이유를 적는다. → 2026-12-14: worker 16개에서 0.36 s/step, 30,000 step이 학습 1회 약 3 GPU-시간이다. BS-003 §7 비용 추정(미세조정 1회 2–4 GPU-시간, 단계 A 10–20 GPU-시간)의 안이라 step·batch를 바꾸지 않았다. "조건당"은 학습 1회 기준이다(2026-12-14 사용자 확인).
 5. **평가 설정:** `n_action_steps = 10`으로 평가 전에 정했다(설계 표의 평가 행).
 6. **RAM:** 실행 시점의 호스트 RAM을 확인한다. t03 실행 중에는 RAM이 병목이었다. → 학습 1회가 컨테이너 RAM 최대 15.5 GiB, GPU 메모리 8.9 GB를 썼다(속도 측정의 `mem.csv`). 호스트 RAM은 62 GiB다.
+7. **단계 B1 렌더링 QA:** (ii)·(iv)의 IK 플래그 시연이 (iii)과 같은지(`qa.compare_flags.same`), (iv)에서 옮긴 물체가 다른 물체·바구니와 1 mm 넘게 겹치는 시연(`qa.n_overlap_over_flag_demos`)을 본다. 어긋나거나 겹치는 시연이 있으면 학습 전에 사용자가 정한다(BS-003 §7). → 2026-12-16 코드 확인(CPU, 아래 실행 기록)에서 IK 플래그 시연은 같았고, (iv)는 남는 482개 중 282개가 바구니와 1 mm 넘게 겹쳤다. 사용자 결정을 기다린다.
 
 <a id="실행-기록"></a>
 
@@ -133,3 +156,4 @@ setsid -f ./stage_a.sh >> results/chain-$(date +%Y%m%d).txt 2>&1 < /dev/null   #
 | 2026-12-15 | `train i-s1`, `train iii-d30-s1` | 둘 다 exit 0, 3.54·3.48 GPU-시간([i](./results/20261215-train-i-s1/), [iii](./results/20261215-train-iii-d30-s1/)). |
 | 2026-12-15 | `eval i-s1`, `eval iii-d30-s1` | 둘 다 exit 0, 성공률 0.950·0.776([i](./results/20261215-eval-i-s1/), [iii](./results/20261215-eval-iii-d30-s1/)). |
 | 2026-12-15 | `analyze stage-a` (17:18) | exit 0, **pass (failure exists)**([verdict.json](./results/20261215-analyze-stage-a/verdict.json)). 성공률(Wilson 95%): (i) 0.976 [0.959, 0.986]·0.950 [0.927, 0.966], (iii) 0.826 [0.790, 0.857]·0.776 [0.737, 0.810]. 하락 15.0·17.4%p. k̂ 0.714·0.717(u 방향 이동 21.43 ± 0.55·21.50 ± 0.54 mm), 과제별 이동 13.8–35.3 mm로 10개 모두 양수, 빠진 과제 0. 2,000회 모두 그리퍼를 닫았다. 단계 A의 GPU 시간은 학습 4회 약 13.8시간(iii-d30-s0은 컨테이너 시각으로 3.46시간)과 평가 4회 6.4시간이다(평가는 대부분 학습과 겹쳤다). |
+| 2026-12-16 | 단계 B1 코드 확인(t05 이미지, CPU·OSMesa, GPU 없음, 이미지 없이, 커밋 전 코드, 결과는 여기에만 적음) | 단위 테스트 14개 통과(B1 판정 5개 추가). 단계 A 평가 4개로 다시 계산한 판정이 [verdict.json](./results/20261215-analyze-stage-a/verdict.json)과 같다. (iii) 과제 0 시연 2개의 QA 값이 [단계 A QA](./results/20261214-render-qa-iii/)와 같다. (ii)·(iv) 시연 500개씩: IK 플래그 시연이 (iii)과 같은 18개(490 step)다. (iv): 남는 482개 중 282개에서 옮긴 물체가 바구니(`basket_1_main`) 안으로 1 mm 넘게 들어간다(과제마다 23–37개, 최대 29.5 mm, 1 mm를 넘는 step은 71,350개 중 3,358개 = 4.7%). 모두 t_g 뒤 바구니에 넣는 구간이고, t_g까지는 482개 모두 0 mm다. 기록 상태에서도 바구니 안 물체의 접촉 깊이가 최대 1.88 mm다. 바닥과의 겹침은 기록 상태와 같다. t_g에서 손끝–물체 변위의 변화는 최대 0.09 mm다. B1 학습 전에 사용자가 정한다(확인 7). |

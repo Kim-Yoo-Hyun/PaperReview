@@ -4,7 +4,7 @@ import unittest
 
 import numpy as np
 
-from analyze import k_hat, verdict, wilson
+from analyze import k_hat, verdict, verdict_b1, wilson
 
 
 def episodes(success_rate, shift_mm, n_tasks=10, per_task=50, seed=0):
@@ -57,6 +57,54 @@ class AnalyzeTest(unittest.TestCase):
         self.assertTrue(verdict({**weak, **failing}, 30.0)["result"].startswith("prerequisite failed"))
         mixed = {("iii", 0): episodes(0.60, 20.0, seed=50), ("iii", 1): episodes(0.90, 20.0, seed=51)}
         self.assertTrue(verdict({**aligned, **mixed}, 30.0)["result"].startswith("boundary"))
+
+
+def b1_runs(iv, ii, extra=None):
+    """Stage-A-like (i) and (iii) on seeds 0 and 1, plus (ii) and (iv) given as (rate, shift_mm) per seed."""
+    runs = {("i", s): episodes(0.94, 0.0, seed=60 + s) for s in (0, 1)}
+    runs.update({("iii", s): episodes(0.80, 21.0, seed=62 + s) for s in (0, 1)})
+    for s, (rate, shift) in iv.items():
+        runs[("iv", s)] = episodes(rate, shift, seed=70 + s)
+    for s, (rate, shift) in ii.items():
+        runs[("ii", s)] = episodes(rate, shift, seed=80 + s)
+    return runs
+
+
+class StageB1Test(unittest.TestCase):
+    def test_relation_supported_and_h4_rejected(self):
+        v = verdict_b1(b1_runs({0: (0.94, 0.5), 1: (0.94, 0.5)}, {0: (0.80, 5.0), 1: (0.80, 5.0)}), 30.0)
+        self.assertEqual(v["o3"]["final"], "relation supported")
+        self.assertEqual(v["o2"]["final"], "H4 rejected")
+        self.assertEqual(v["result"], "O3: relation supported; O2: H4 rejected")
+
+    def test_relation_rejected_and_h4_adds(self):
+        v = verdict_b1(b1_runs({0: (0.80, 21.0), 1: (0.80, 21.0)}, {0: (0.55, 5.0), 1: (0.55, 5.0)}), 30.0)
+        self.assertEqual(v["o3"]["final"], "relation rejected")
+        self.assertEqual(v["o2"]["final"], "H4 adds")
+
+    def test_relation_with_another_loss(self):
+        v = verdict_b1(b1_runs({0: (0.70, 0.5), 1: (0.70, 0.5)}, {0: (0.80, 5.0), 1: (0.80, 5.0)}), 30.0)
+        self.assertEqual(v["o3"]["final"], "relation, with another loss")
+
+    def test_boundary_then_means(self):
+        iv, ii = {0: (0.94, 0.5), 1: (0.94, 9.0)}, {0: (0.80, 5.0), 1: (0.80, 5.0)}
+        v = verdict_b1(b1_runs(iv, ii), 30.0)
+        self.assertEqual(v["o3"]["final"], "boundary")
+        self.assertEqual(v["o2"]["final"], "H4 rejected")
+        self.assertTrue(v["result"].startswith("boundary"))
+        v3 = verdict_b1(b1_runs({**iv, 2: (0.94, 0.5)}, {**ii, 2: (0.80, 5.0)}), 30.0)  # k̂ mean ≈ 0.11
+        self.assertEqual(v3["o3"]["two_seed"], "boundary")
+        self.assertEqual(v3["o3"]["final"], "relation supported")
+        self.assertEqual(v3["o2"]["final"], "H4 rejected")  # decided on two seeds, kept
+        self.assertEqual(v3["means"]["seeds_used"]["i"], [0, 1])
+        v4 = verdict_b1(b1_runs({**iv, 2: (0.94, 9.0)}, {**ii, 2: (0.80, 5.0)}), 30.0)  # k̂ mean ≈ 0.21
+        self.assertEqual(v4["o3"]["final"], "mixed")
+
+    def test_seed_sets_are_checked(self):
+        with self.assertRaises(ValueError):
+            verdict_b1(b1_runs({0: (0.94, 0.5)}, {0: (0.80, 5.0), 1: (0.80, 5.0)}), 30.0)
+        with self.assertRaises(ValueError):
+            verdict_b1(b1_runs({0: (0.94, 0.5), 2: (0.94, 0.5)}, {0: (0.80, 5.0), 2: (0.80, 5.0)}), 30.0)
 
 
 if __name__ == "__main__":
