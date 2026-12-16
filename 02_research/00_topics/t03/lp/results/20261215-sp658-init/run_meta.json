@@ -1,0 +1,22 @@
+{
+  "commit": "c2dea92c58df14c65fbca45152fc432b78c9fd37",
+  "dirty_files_in_lp_and_pyshim": 0,
+  "image": "t03-lp:0.1.5",
+  "image_id": "sha256:3b04df5ec77a10aa7ddcfd6d2b205328007b2bac23d0944f80bae8b95dcae162",
+  "base_image": "rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb",
+  "mode": "eval",
+  "name": "sp658-init",
+  "max_steps": 658,
+  "overrides": [],
+  "lp_initstate": 1,
+  "seed": "config default env.eval.seed (see config_resolved.yaml)",
+  "resolved_config": "config_resolved.yaml (written by inside.sh)",
+  "start": "2026-12-15T17:29:40+09:00",
+  "end": "2026-12-15T23:39:02+09:00",
+  "exit_code": 0,
+  "oom_killed_by_docker": false,
+  "stopped_by_watchdog": false,
+  "gpu": "1x RTX 5090",
+  "gpu_hours": 6.156,
+  "note_20261215": "Check 3 of the t03 card (pre-registered in commit 60b5d33f). The card says the run waits for the GPU turn after t04; on 2026-12-14 the user moved it to right after the t05 stage-A chain, which ended 2026-12-15 17:18:58 (chain-20261215.txt). Before launch: no containers, GPU 0% and 1.9 GiB (display), host RAM 8.2 of 62.4 GiB. run.sh ran under setsid nohup, detached from the Claude session. Launch commit c2dea92c has the same t03 files as 60b5d33f."
+}
