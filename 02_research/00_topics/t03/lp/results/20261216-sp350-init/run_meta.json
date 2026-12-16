@@ -1,0 +1,21 @@
+{
+  "commit": "999f052d305ada51c189af555459adce7c67e28d",
+  "dirty_files_in_lp_and_pyshim": 0,
+  "image": "t03-lp:0.1.5",
+  "image_id": "sha256:3b04df5ec77a10aa7ddcfd6d2b205328007b2bac23d0944f80bae8b95dcae162",
+  "base_image": "rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb",
+  "mode": "eval",
+  "name": "sp350-init",
+  "max_steps": 350,
+  "overrides": [],
+  "lp_initstate": 1,
+  "seed": "config default env.eval.seed (see config_resolved.yaml)",
+  "resolved_config": "config_resolved.yaml (written by inside.sh)",
+  "start": "2026-12-16T10:55:29+09:00",
+  "end": "2026-12-16T14:34:07+09:00",
+  "exit_code": 0,
+  "oom_killed_by_docker": false,
+  "stopped_by_watchdog": false,
+  "gpu": "1x RTX 5090",
+  "gpu_hours": 3.644
+}
