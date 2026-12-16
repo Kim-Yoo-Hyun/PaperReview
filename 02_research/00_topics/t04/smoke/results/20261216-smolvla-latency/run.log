@@ -1,0 +1,25 @@
+Initializing the default config file...
+The following information is stored in the config file: /tmp/libero_cfg/config.yaml
+benchmark_root: /opt/venv/t05/lib/python3.11/site-packages/libero/libero
+bddl_files: /opt/venv/t05/lib/python3.11/site-packages/libero/libero/./bddl_files
+init_states: /opt/venv/t05/lib/python3.11/site-packages/libero/libero/./init_files
+datasets: /opt/venv/t05/lib/python3.11/site-packages/libero/libero/../datasets
+assets: /opt/venv/t05/lib/python3.11/site-packages/libero/libero/./assets
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /opt/venv/t05/lib/python3.11/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Reducing the number of VLM layers to 16 ...
+1 {"p50_ms": 103.17494557239115, "p95_ms": 108.94743627868591, "mean_ms": 104.12138669868, "peak_gpu_allocated_bytes": 967851008, "peak_gpu_reserved_bytes": 1004535808}
+2 {"p50_ms": 107.1206255001016, "p95_ms": 119.22324048355222, "mean_ms": 108.28731978836004, "peak_gpu_allocated_bytes": 967851008, "peak_gpu_reserved_bytes": 1008730112}
+4 {"p50_ms": 107.84942749887705, "p95_ms": 118.10152493417262, "mean_ms": 108.80869962449651, "peak_gpu_allocated_bytes": 982516224, "peak_gpu_reserved_bytes": 1023410176}
+8 {"p50_ms": 109.79949805187061, "p95_ms": 121.30905817029998, "mean_ms": 110.72002878237981, "peak_gpu_allocated_bytes": 1019817472, "peak_gpu_reserved_bytes": 1061158912}
+16 {"p50_ms": 111.20437743375078, "p95_ms": 124.25327373784967, "mean_ms": 112.25477040396072, "peak_gpu_allocated_bytes": 1095694336, "peak_gpu_reserved_bytes": 1182793728}
+32 {"p50_ms": 147.27248850977048, "p95_ms": 160.3062582318671, "mean_ms": 148.8044160255231, "peak_gpu_allocated_bytes": 1244417536, "peak_gpu_reserved_bytes": 1373634560}
+{"1": {"p50_ms": 103.17494557239115, "p95_ms": 108.94743627868591, "mean_ms": 104.12138669868, "peak_gpu_allocated_bytes": 967851008, "peak_gpu_reserved_bytes": 1004535808}, "2": {"p50_ms": 107.1206255001016, "p95_ms": 119.22324048355222, "mean_ms": 108.28731978836004, "peak_gpu_allocated_bytes": 967851008, "peak_gpu_reserved_bytes": 1008730112}, "4": {"p50_ms": 107.84942749887705, "p95_ms": 118.10152493417262, "mean_ms": 108.80869962449651, "peak_gpu_allocated_bytes": 982516224, "peak_gpu_reserved_bytes": 1023410176}, "8": {"p50_ms": 109.79949805187061, "p95_ms": 121.30905817029998, "mean_ms": 110.72002878237981, "peak_gpu_allocated_bytes": 1019817472, "peak_gpu_reserved_bytes": 1061158912}, "16": {"p50_ms": 111.20437743375078, "p95_ms": 124.25327373784967, "mean_ms": 112.25477040396072, "peak_gpu_allocated_bytes": 1095694336, "peak_gpu_reserved_bytes": 1182793728}, "32": {"p50_ms": 147.27248850977048, "p95_ms": 160.3062582318671, "mean_ms": 148.8044160255231, "peak_gpu_allocated_bytes": 1244417536, "peak_gpu_reserved_bytes": 1373634560}}

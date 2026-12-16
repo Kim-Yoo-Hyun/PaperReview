@@ -37,6 +37,7 @@ T04_SMOLVLA_N_ACTION_STEPS=10 setsid nohup ./stage0.sh > /dev/null 2>&1 < /dev/n
 ```
 
 - 결과: `results/<날짜>-<종류>-<이름>/`(run.log, launch.json, mem.csv, docker_inspect.json, run_meta.json과 스크립트 출력), 연쇄 로그 `results/stage0-<날짜>.txt`, 판정 계산 `results/stage0-<날짜>.json`.
+- `eval_libero.py`의 `policy_s_per_call`은 정책 시간 합을 새 묶음을 만든 호출 수로 나눈 값이다. SmolVLA는 대기열에서 꺼내는 step마다 체크포인트 전처리도 돌리므로(LeRobot 평가와 같다), 이 값은 지연이 아니다. smoke에서는 약 270 ms였다. 지연은 a(`latency.py`)로만 잰다.
 - `launch.json`에 smoke 스크립트들의 sha256을 남긴다. 실행 시점의 미커밋 변경도 추적하기 위해서다.
 - c의 스크립트와 계산 세부(M_eff의 기하 상관 ρ는 arXiv:2610.14588 식 30의 정의를 원문에서 확인해 옮긴다, 실패 유형 판정 규칙)는 b가 끝난 뒤, c를 돌리기 전에 정해 커밋한다.
 
@@ -56,3 +57,4 @@ smoke·지연 약 0.5 GPU-시간, b 두 정책 합 3–4시간(§7), c 1,600회 
 | 2026-12-16 | `build.sh` 시도 3 | 실패. lock이 MuJoCo를 2.3.7로 고정해 3.3.7과 충돌했다. MuJoCo만 제약에서 빼고, 바뀐 것이 MuJoCo 하나인지 검사하게 했다([기록](./results/20261216-build-try3/)). |
 | 2026-12-16 | `build.sh` | exit 0. `t04-openpi:0.1` `sha256:71c49648…`, 42.9 GB. lock에서 바뀐 줄은 `mujoco==2.3.7` 하나. import 검사: openpi 0.1.0, JAX 0.5.3, torch 2.7.1, rlinf-libero 0.1.3, robosuite 1.4.1, MuJoCo 3.3.7, numpy 1.26.4, `pi05_libero` 묶음 10·bfloat16([기록](./results/20261216-build/)). |
 | 2026-12-16 | `pi05cpu verify` | exit 0. MD5 없는 큰 shard 6개(합계 12.44 GB, 체크포인트 크기의 대부분) CRC32C 모두 일치(`google_crc32c` C 구현, [기록](./results/20261216-pi05cpu-verify/)). |
+| 2026-12-16 | `stage0.sh`(16:08–16:14, `a974101f`, 미커밋 0, SmolVLA 실행 step 10) | 연쇄 로그 `results/stage0-20261216.txt`, 판정 계산 `results/stage0-20261216.json`. smoke: π0.5 과제 0 2/2, SmolVLA 1/2(호출 수로 실행 step 10 확인). a: π0.5 p50 60.0, p95 61.5 ms, JAX peak 7.2 GB. SmolVLA N=1·2·4·8·16·32의 p95는 108.9·119.2·118.1·121.3·124.3·160.3 ms, 예약 메모리 최대 1.4 GB. N* = 0이라 "전제 없음(H4)"에서 멈췄다. GPU 0.089시간, 호스트 RAM 최고 23.9 GiB. |

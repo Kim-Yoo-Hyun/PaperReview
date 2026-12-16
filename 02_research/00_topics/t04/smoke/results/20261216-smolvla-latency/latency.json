@@ -1,0 +1,63 @@
+{
+  "policy": "smolvla",
+  "seed": 1000,
+  "task": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+  "calls": 200,
+  "warmup": 10,
+  "obs": "LIBERO-10 task 0, initial state 0, after 10 no-op steps",
+  "describe": {
+    "policy": "lerobot/smolvla_libero",
+    "chunk_size": 50,
+    "n_action_steps": 10,
+    "num_denoise_steps": 10,
+    "param_dtypes": [
+      "torch.bfloat16",
+      "torch.float32"
+    ],
+    "params": 450046176
+  },
+  "per_n": {
+    "1": {
+      "p50_ms": 103.17494557239115,
+      "p95_ms": 108.94743627868591,
+      "mean_ms": 104.12138669868,
+      "peak_gpu_allocated_bytes": 967851008,
+      "peak_gpu_reserved_bytes": 1004535808
+    },
+    "2": {
+      "p50_ms": 107.1206255001016,
+      "p95_ms": 119.22324048355222,
+      "mean_ms": 108.28731978836004,
+      "peak_gpu_allocated_bytes": 967851008,
+      "peak_gpu_reserved_bytes": 1008730112
+    },
+    "4": {
+      "p50_ms": 107.84942749887705,
+      "p95_ms": 118.10152493417262,
+      "mean_ms": 108.80869962449651,
+      "peak_gpu_allocated_bytes": 982516224,
+      "peak_gpu_reserved_bytes": 1023410176
+    },
+    "8": {
+      "p50_ms": 109.79949805187061,
+      "p95_ms": 121.30905817029998,
+      "mean_ms": 110.72002878237981,
+      "peak_gpu_allocated_bytes": 1019817472,
+      "peak_gpu_reserved_bytes": 1061158912
+    },
+    "16": {
+      "p50_ms": 111.20437743375078,
+      "p95_ms": 124.25327373784967,
+      "mean_ms": 112.25477040396072,
+      "peak_gpu_allocated_bytes": 1095694336,
+      "peak_gpu_reserved_bytes": 1182793728
+    },
+    "32": {
+      "p50_ms": 147.27248850977048,
+      "p95_ms": 160.3062582318671,
+      "mean_ms": 148.8044160255231,
+      "peak_gpu_allocated_bytes": 1244417536,
+      "peak_gpu_reserved_bytes": 1373634560
+    }
+  }
+}

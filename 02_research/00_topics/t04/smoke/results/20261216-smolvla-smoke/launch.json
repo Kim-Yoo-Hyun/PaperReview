@@ -1,0 +1,30 @@
+{
+  "commit": "a974101f53cab2f79be6a6433b46054e0f271ce2",
+  "dirty_files_in_smoke": 0,
+  "sha256_of_smoke_scripts": {
+    "common.py": "53add89485cac1c45b088bfbb4b57dda958672a1fb54bd6772eccb2bc7b6b9b4",
+    "eval_libero.py": "77bee23d44590480b8cb84dce1d9f7b687169a7aa9ad2ad578860e9282c19fbd",
+    "fetch_models.py": "294dafeb2e4707326a68f5aa4078767c13ebbf4dea927cda25797b940bed80df",
+    "latency.py": "c2f7bd44bd4fa33fd6f40163ae504869091fe9c544514dfa0fdb90c57cab9269",
+    "verify_gcs.py": "c4821259a54a1e6d6ce219d733732c6ff0cf213f01ec56c3af520c9925846369",
+    "run.sh": "2e9207cebaaeb2f3b397bc55f33a855bf943e6a3fc901b73e0108ce9015a94e7"
+  },
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "kind": "smolvla",
+  "name": "smoke",
+  "script": "eval_libero.py",
+  "args": [
+    "--policy",
+    "smolvla",
+    "--tasks",
+    "0",
+    "--episodes-per-task",
+    "2",
+    "--n-action-steps",
+    "10"
+  ],
+  "gpu": 1,
+  "seed": "see args (--seed) and the script's summary.json",
+  "container": "t04-smolvla-smoke"
+}

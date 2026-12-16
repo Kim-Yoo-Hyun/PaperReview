@@ -1,0 +1,19 @@
+2026-12-16T16:08:38 stage 0 start (commit a974101f, dirty files in smoke: 0, smolvla n_action_steps 10)
+2026-12-16T16:08:38 pi05 smoke start (GPU used so far 0 h)
+started t04-pi05-smoke -> /home/hlab/hlab/01_self/02_research/00_topics/t04/smoke/results/20261216-pi05-smoke
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t04/smoke/results/20261216-pi05-smoke/run_meta.json (exit 0)
+2026-12-16T16:09:31 pi05 smoke end rc=0
+2026-12-16T16:09:31 smolvla smoke start (GPU used so far 0.014 h)
+started t04-smolvla-smoke -> /home/hlab/hlab/01_self/02_research/00_topics/t04/smoke/results/20261216-smolvla-smoke
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t04/smoke/results/20261216-smolvla-smoke/run_meta.json (exit 0)
+2026-12-16T16:10:20 smolvla smoke end rc=0
+2026-12-16T16:10:20 pi05 latency start (GPU used so far 0.028 h)
+started t04-pi05-latency -> /home/hlab/hlab/01_self/02_research/00_topics/t04/smoke/results/20261216-pi05-latency
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t04/smoke/results/20261216-pi05-latency/run_meta.json (exit 0)
+2026-12-16T16:11:13 pi05 latency end rc=0
+2026-12-16T16:11:13 smolvla latency start (GPU used so far 0.043 h)
+started t04-smolvla-latency -> /home/hlab/hlab/01_self/02_research/00_topics/t04/smoke/results/20261216-smolvla-latency
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t04/smoke/results/20261216-smolvla-latency/run_meta.json (exit 0)
+2026-12-16T16:13:58 smolvla latency end rc=0
+2026-12-16T16:13:58 a: L=61.5 ms, N*=0
+2026-12-16T16:13:58 STOP: N* < 2 -> 전제 없음(H4), BS-002 §7
