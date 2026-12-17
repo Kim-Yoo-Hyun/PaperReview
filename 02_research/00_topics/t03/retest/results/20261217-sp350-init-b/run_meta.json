@@ -1,0 +1,33 @@
+{
+  "commit": "b7c1e6db205120c172d28a7bc429bad647ff8667",
+  "dirty": [],
+  "sha256": {
+    "retest/run.sh": "f08a4f221066ebacadf13421734593d27772c96a0065ad065badef57f1adf5c4",
+    "retest/inside.sh": "02a47cf812d2bfe0ea42f323f5284d578e089da3d93db15e800e0629b7ceb559",
+    "lp/inside.sh": "29adfc5f36badb65aeaac986e0ea6e5f0978d9b85ce8175a2cfcdb2289b03c29",
+    "lp/parse.py": "17d00d5f5fad5a774398117051f5de99c4bac15f7de3e56f59ae3393afc65759",
+    "lp/check1.py": "a03b33c2af84c46409631df97edc8d6147af5496a979f22ce9ffa271e7740b28",
+    "lp/initshim/sitecustomize.py": "67a6a30dca797d3ff296a03784e42910794fcad2793c22c452e49677c52ce69e",
+    "lp/spatial_categories.csv": "c741b5d7a7b41eaf4061b2175db303a03de7bcd369383391f97f2d2619fcd877",
+    "smoke/pyshim/sitecustomize.py": "c0d513e61580a1fa9eac347469c75531aaa4d916169a0b8aa08e0b105a0bbbf7"
+  },
+  "image": "t03-lp:0.1.5",
+  "image_id": "sha256:3b04df5ec77a10aa7ddcfd6d2b205328007b2bac23d0944f80bae8b95dcae162",
+  "base_image": "rlinf/rlinf@sha256:b5563d95f681478555c4af63ca988b19d1a113306dbdee15a79fff47d320b5cb",
+  "mode": "eval",
+  "name": "sp350-init-b",
+  "overrides": [],
+  "lp_initstate": 1,
+  "max_steps": 350,
+  "ckpt_path": null,
+  "seed": "config default (see config_resolved.yaml)",
+  "resolved_config": "config_resolved.yaml (written in the container)",
+  "start": "2026-12-17T10:56:41+09:00",
+  "end": "2026-12-17T14:32:54+09:00",
+  "exit_code": 0,
+  "oom_killed_by_docker": false,
+  "stopped_by_watchdog": false,
+  "gpu": "1x RTX 5090",
+  "gpu_hours": 3.604,
+  "wall_hours": 3.604
+}

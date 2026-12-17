@@ -1,0 +1,1189 @@
+{
+  "stage": "check",
+  "decided": true,
+  "errors": [],
+  "warnings": [],
+  "A": "20261216-sp350-init",
+  "B": "20261217-sp350-init-b",
+  "units_n": {
+    "aggregate": 1,
+    "base": 10,
+    "category": 7,
+    "cell": 70
+  },
+  "check": {
+    "units": {
+      "aggregate": {
+        "all": {
+          "n": 2402,
+          "a": 1618,
+          "x": 1575,
+          "diff": {
+            "exact": "-43/2402",
+            "value": -0.017901748542880933
+          },
+          "D": 409,
+          "sigma": 0.008419545552105197,
+          "collapse": false,
+          "decline": false
+        }
+      },
+      "base": {
+        "between_the_plate_and_the_ramekin": {
+          "n": 231,
+          "a": 200,
+          "x": 195,
+          "diff": {
+            "exact": "-5/231",
+            "value": -0.021645021645021644
+          },
+          "D": 41,
+          "sigma": 0.027719152542999344,
+          "collapse": false,
+          "decline": false
+        },
+        "from_table_center": {
+          "n": 267,
+          "a": 230,
+          "x": 230,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 22,
+          "sigma": 0.01756710022405779,
+          "collapse": false,
+          "decline": false
+        },
+        "in_the_top_drawer_of_the_wooden_cabinet": {
+          "n": 280,
+          "a": 112,
+          "x": 110,
+          "diff": {
+            "exact": "-1/140",
+            "value": -0.007142857142857143
+          },
+          "D": 76,
+          "sigma": 0.03113499245386196,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_cookie_box": {
+          "n": 232,
+          "a": 173,
+          "x": 173,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 22,
+          "sigma": 0.02021730930958375,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_plate": {
+          "n": 180,
+          "a": 110,
+          "x": 106,
+          "diff": {
+            "exact": "-1/45",
+            "value": -0.022222222222222223
+          },
+          "D": 42,
+          "sigma": 0.03600411499115478,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_ramekin": {
+          "n": 198,
+          "a": 152,
+          "x": 137,
+          "diff": {
+            "exact": "-5/66",
+            "value": -0.07575757575757576
+          },
+          "D": 37,
+          "sigma": 0.030721022880294036,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_cookie_box": {
+          "n": 246,
+          "a": 161,
+          "x": 162,
+          "diff": {
+            "exact": "1/246",
+            "value": 0.0040650406504065045
+          },
+          "D": 45,
+          "sigma": 0.027269121676826706,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_ramekin": {
+          "n": 256,
+          "a": 166,
+          "x": 167,
+          "diff": {
+            "exact": "1/256",
+            "value": 0.00390625
+          },
+          "D": 45,
+          "sigma": 0.026203921611325662,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_stove": {
+          "n": 269,
+          "a": 168,
+          "x": 160,
+          "diff": {
+            "exact": "-8/269",
+            "value": -0.02973977695167286
+          },
+          "D": 32,
+          "sigma": 0.021029197953503272,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_wooden_cabinet": {
+          "n": 243,
+          "a": 146,
+          "x": 135,
+          "diff": {
+            "exact": "-11/243",
+            "value": -0.04526748971193416
+          },
+          "D": 47,
+          "sigma": 0.028212570372020757,
+          "collapse": false,
+          "decline": false
+        }
+      },
+      "category": {
+        "Background Textures": {
+          "n": 258,
+          "a": 234,
+          "x": 226,
+          "diff": {
+            "exact": "-4/129",
+            "value": -0.031007751937984496
+          },
+          "D": 38,
+          "sigma": 0.023893077530887503,
+          "collapse": false,
+          "decline": false
+        },
+        "Camera Viewpoints": {
+          "n": 376,
+          "a": 132,
+          "x": 126,
+          "diff": {
+            "exact": "-3/188",
+            "value": -0.015957446808510637
+          },
+          "D": 82,
+          "sigma": 0.0240834711120676,
+          "collapse": false,
+          "decline": false
+        },
+        "Language Instructions": {
+          "n": 390,
+          "a": 268,
+          "x": 253,
+          "diff": {
+            "exact": "-1/26",
+            "value": -0.038461538461538464
+          },
+          "D": 67,
+          "sigma": 0.02098808403044218,
+          "collapse": false,
+          "decline": false
+        },
+        "Light Conditions": {
+          "n": 292,
+          "a": 255,
+          "x": 258,
+          "diff": {
+            "exact": "3/292",
+            "value": 0.010273972602739725
+          },
+          "D": 29,
+          "sigma": 0.018442345229912685,
+          "collapse": false,
+          "decline": false
+        },
+        "Objects Layout": {
+          "n": 385,
+          "a": 265,
+          "x": 258,
+          "diff": {
+            "exact": "-1/55",
+            "value": -0.01818181818181818
+          },
+          "D": 79,
+          "sigma": 0.023086219265754777,
+          "collapse": false,
+          "decline": false
+        },
+        "Robot Initial States": {
+          "n": 350,
+          "a": 182,
+          "x": 177,
+          "diff": {
+            "exact": "-1/70",
+            "value": -0.014285714285714285
+          },
+          "D": 65,
+          "sigma": 0.023035022137995853,
+          "collapse": false,
+          "decline": false
+        },
+        "Sensor Noise": {
+          "n": 351,
+          "a": 282,
+          "x": 277,
+          "diff": {
+            "exact": "-5/351",
+            "value": -0.014245014245014245
+          },
+          "D": 49,
+          "sigma": 0.019943019943019943,
+          "collapse": false,
+          "decline": false
+        }
+      },
+      "cell": {
+        "between_the_plate_and_the_ramekin | Background Textures": {
+          "n": 29,
+          "a": 28,
+          "x": 26,
+          "diff": {
+            "exact": "-2/29",
+            "value": -0.06896551724137931
+          },
+          "D": 4,
+          "sigma": 0.06896551724137931,
+          "collapse": false,
+          "decline": false
+        },
+        "between_the_plate_and_the_ramekin | Camera Viewpoints": {
+          "n": 6,
+          "a": 6,
+          "x": 5,
+          "diff": {
+            "exact": "-1/6",
+            "value": -0.16666666666666666
+          },
+          "D": 1,
+          "sigma": 0.16666666666666666,
+          "collapse": false,
+          "decline": false
+        },
+        "between_the_plate_and_the_ramekin | Language Instructions": {
+          "n": 46,
+          "a": 41,
+          "x": 41,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 6,
+          "sigma": 0.05324977701702561,
+          "collapse": false,
+          "decline": false
+        },
+        "between_the_plate_and_the_ramekin | Light Conditions": {
+          "n": 42,
+          "a": 39,
+          "x": 39,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 6,
+          "sigma": 0.05832118435198043,
+          "collapse": false,
+          "decline": false
+        },
+        "between_the_plate_and_the_ramekin | Objects Layout": {
+          "n": 44,
+          "a": 37,
+          "x": 38,
+          "diff": {
+            "exact": "1/44",
+            "value": 0.022727272727272728
+          },
+          "D": 7,
+          "sigma": 0.06013071161510433,
+          "collapse": false,
+          "decline": false
+        },
+        "between_the_plate_and_the_ramekin | Robot Initial States": {
+          "n": 32,
+          "a": 24,
+          "x": 22,
+          "diff": {
+            "exact": "-1/16",
+            "value": -0.0625
+          },
+          "D": 8,
+          "sigma": 0.08838834764831845,
+          "collapse": false,
+          "decline": false
+        },
+        "between_the_plate_and_the_ramekin | Sensor Noise": {
+          "n": 32,
+          "a": 25,
+          "x": 24,
+          "diff": {
+            "exact": "-1/32",
+            "value": -0.03125
+          },
+          "D": 9,
+          "sigma": 0.09375,
+          "collapse": false,
+          "decline": false
+        },
+        "from_table_center | Background Textures": {
+          "n": 46,
+          "a": 46,
+          "x": 46,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 0,
+          "sigma": 0.021739130434782608,
+          "collapse": false,
+          "decline": false
+        },
+        "from_table_center | Camera Viewpoints": {
+          "n": 35,
+          "a": 17,
+          "x": 17,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 4,
+          "sigma": 0.05714285714285714,
+          "collapse": false,
+          "decline": false
+        },
+        "from_table_center | Language Instructions": {
+          "n": 28,
+          "a": 26,
+          "x": 25,
+          "diff": {
+            "exact": "-1/28",
+            "value": -0.03571428571428571
+          },
+          "D": 5,
+          "sigma": 0.07985957062499249,
+          "collapse": false,
+          "decline": false
+        },
+        "from_table_center | Light Conditions": {
+          "n": 50,
+          "a": 50,
+          "x": 50,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 0,
+          "sigma": 0.02,
+          "collapse": false,
+          "decline": false
+        },
+        "from_table_center | Objects Layout": {
+          "n": 38,
+          "a": 33,
+          "x": 35,
+          "diff": {
+            "exact": "1/19",
+            "value": 0.05263157894736842
+          },
+          "D": 4,
+          "sigma": 0.05263157894736842,
+          "collapse": false,
+          "decline": false
+        },
+        "from_table_center | Robot Initial States": {
+          "n": 35,
+          "a": 25,
+          "x": 24,
+          "diff": {
+            "exact": "-1/35",
+            "value": -0.02857142857142857
+          },
+          "D": 7,
+          "sigma": 0.07559289460184544,
+          "collapse": false,
+          "decline": false
+        },
+        "from_table_center | Sensor Noise": {
+          "n": 35,
+          "a": 33,
+          "x": 33,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 2,
+          "sigma": 0.040406101782088436,
+          "collapse": false,
+          "decline": false
+        },
+        "in_the_top_drawer_of_the_wooden_cabinet | Background Textures": {
+          "n": 26,
+          "a": 19,
+          "x": 16,
+          "diff": {
+            "exact": "-3/26",
+            "value": -0.11538461538461539
+          },
+          "D": 9,
+          "sigma": 0.11538461538461539,
+          "collapse": false,
+          "decline": false
+        },
+        "in_the_top_drawer_of_the_wooden_cabinet | Camera Viewpoints": {
+          "n": 48,
+          "a": 8,
+          "x": 7,
+          "diff": {
+            "exact": "-1/48",
+            "value": -0.020833333333333332
+          },
+          "D": 7,
+          "sigma": 0.055119818980512304,
+          "collapse": false,
+          "decline": false
+        },
+        "in_the_top_drawer_of_the_wooden_cabinet | Language Instructions": {
+          "n": 37,
+          "a": 20,
+          "x": 20,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 14,
+          "sigma": 0.10112587531821463,
+          "collapse": false,
+          "decline": false
+        },
+        "in_the_top_drawer_of_the_wooden_cabinet | Light Conditions": {
+          "n": 44,
+          "a": 15,
+          "x": 20,
+          "diff": {
+            "exact": "5/44",
+            "value": 0.11363636363636363
+          },
+          "D": 15,
+          "sigma": 0.08802234877744129,
+          "collapse": false,
+          "decline": false
+        },
+        "in_the_top_drawer_of_the_wooden_cabinet | Objects Layout": {
+          "n": 45,
+          "a": 24,
+          "x": 21,
+          "diff": {
+            "exact": "-1/15",
+            "value": -0.06666666666666667
+          },
+          "D": 17,
+          "sigma": 0.09162456945817024,
+          "collapse": false,
+          "decline": false
+        },
+        "in_the_top_drawer_of_the_wooden_cabinet | Robot Initial States": {
+          "n": 40,
+          "a": 10,
+          "x": 10,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 4,
+          "sigma": 0.05,
+          "collapse": false,
+          "decline": false
+        },
+        "in_the_top_drawer_of_the_wooden_cabinet | Sensor Noise": {
+          "n": 40,
+          "a": 16,
+          "x": 16,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 10,
+          "sigma": 0.07905694150420949,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_cookie_box | Background Textures": {
+          "n": 20,
+          "a": 20,
+          "x": 20,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 0,
+          "sigma": 0.05,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_cookie_box | Camera Viewpoints": {
+          "n": 42,
+          "a": 11,
+          "x": 14,
+          "diff": {
+            "exact": "1/14",
+            "value": 0.07142857142857142
+          },
+          "D": 9,
+          "sigma": 0.07142857142857142,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_cookie_box | Language Instructions": {
+          "n": 46,
+          "a": 40,
+          "x": 39,
+          "diff": {
+            "exact": "-1/46",
+            "value": -0.021739130434782608
+          },
+          "D": 5,
+          "sigma": 0.04861017342390848,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_cookie_box | Light Conditions": {
+          "n": 31,
+          "a": 31,
+          "x": 31,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 0,
+          "sigma": 0.03225806451612903,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_cookie_box | Objects Layout": {
+          "n": 32,
+          "a": 24,
+          "x": 24,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 6,
+          "sigma": 0.07654655446197431,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_cookie_box | Robot Initial States": {
+          "n": 27,
+          "a": 15,
+          "x": 14,
+          "diff": {
+            "exact": "-1/27",
+            "value": -0.037037037037037035
+          },
+          "D": 1,
+          "sigma": 0.037037037037037035,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_cookie_box | Sensor Noise": {
+          "n": 34,
+          "a": 32,
+          "x": 31,
+          "diff": {
+            "exact": "-1/34",
+            "value": -0.029411764705882353
+          },
+          "D": 1,
+          "sigma": 0.029411764705882353,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_plate | Background Textures": {
+          "n": 6,
+          "a": 5,
+          "x": 4,
+          "diff": {
+            "exact": "-1/6",
+            "value": -0.16666666666666666
+          },
+          "D": 3,
+          "sigma": 0.28867513459481287,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_plate | Camera Viewpoints": {
+          "n": 33,
+          "a": 10,
+          "x": 9,
+          "diff": {
+            "exact": "-1/33",
+            "value": -0.030303030303030304
+          },
+          "D": 13,
+          "sigma": 0.10925912955951482,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_plate | Language Instructions": {
+          "n": 45,
+          "a": 26,
+          "x": 26,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 8,
+          "sigma": 0.0628539361054709,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_plate | Light Conditions": {
+          "n": 4,
+          "a": 4,
+          "x": 1,
+          "diff": {
+            "exact": "-3/4",
+            "value": -0.75
+          },
+          "D": 3,
+          "sigma": 0.4330127018922193,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_plate | Objects Layout": {
+          "n": 27,
+          "a": 18,
+          "x": 17,
+          "diff": {
+            "exact": "-1/27",
+            "value": -0.037037037037037035
+          },
+          "D": 1,
+          "sigma": 0.037037037037037035,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_plate | Robot Initial States": {
+          "n": 37,
+          "a": 24,
+          "x": 28,
+          "diff": {
+            "exact": "4/37",
+            "value": 0.10810810810810811
+          },
+          "D": 10,
+          "sigma": 0.08546696378833459,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_plate | Sensor Noise": {
+          "n": 28,
+          "a": 23,
+          "x": 21,
+          "diff": {
+            "exact": "-1/14",
+            "value": -0.07142857142857142
+          },
+          "D": 4,
+          "sigma": 0.07142857142857142,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_ramekin | Background Textures": {
+          "n": 10,
+          "a": 10,
+          "x": 8,
+          "diff": {
+            "exact": "-1/5",
+            "value": -0.2
+          },
+          "D": 2,
+          "sigma": 0.1414213562373095,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_ramekin | Camera Viewpoints": {
+          "n": 37,
+          "a": 28,
+          "x": 21,
+          "diff": {
+            "exact": "-7/37",
+            "value": -0.1891891891891892
+          },
+          "D": 11,
+          "sigma": 0.08963850784744323,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_ramekin | Language Instructions": {
+          "n": 32,
+          "a": 25,
+          "x": 20,
+          "diff": {
+            "exact": "-5/32",
+            "value": -0.15625
+          },
+          "D": 5,
+          "sigma": 0.06987712429686843,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_ramekin | Light Conditions": {
+          "n": 10,
+          "a": 10,
+          "x": 10,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 0,
+          "sigma": 0.1,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_ramekin | Objects Layout": {
+          "n": 37,
+          "a": 33,
+          "x": 30,
+          "diff": {
+            "exact": "-3/37",
+            "value": -0.08108108108108109
+          },
+          "D": 7,
+          "sigma": 0.07150679219093488,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_ramekin | Robot Initial States": {
+          "n": 38,
+          "a": 19,
+          "x": 21,
+          "diff": {
+            "exact": "1/19",
+            "value": 0.05263157894736842
+          },
+          "D": 8,
+          "sigma": 0.0744322927564787,
+          "collapse": false,
+          "decline": false
+        },
+        "next_to_the_ramekin | Sensor Noise": {
+          "n": 34,
+          "a": 27,
+          "x": 27,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 4,
+          "sigma": 0.058823529411764705,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_cookie_box | Background Textures": {
+          "n": 31,
+          "a": 27,
+          "x": 26,
+          "diff": {
+            "exact": "-1/31",
+            "value": -0.03225806451612903
+          },
+          "D": 7,
+          "sigma": 0.08534681648595453,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_cookie_box | Camera Viewpoints": {
+          "n": 49,
+          "a": 19,
+          "x": 18,
+          "diff": {
+            "exact": "-1/49",
+            "value": -0.02040816326530612
+          },
+          "D": 11,
+          "sigma": 0.06768622021133469,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_cookie_box | Language Instructions": {
+          "n": 42,
+          "a": 29,
+          "x": 27,
+          "diff": {
+            "exact": "-1/21",
+            "value": -0.047619047619047616
+          },
+          "D": 8,
+          "sigma": 0.06734350297014739,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_cookie_box | Light Conditions": {
+          "n": 24,
+          "a": 23,
+          "x": 24,
+          "diff": {
+            "exact": "1/24",
+            "value": 0.041666666666666664
+          },
+          "D": 1,
+          "sigma": 0.041666666666666664,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_cookie_box | Objects Layout": {
+          "n": 45,
+          "a": 18,
+          "x": 23,
+          "diff": {
+            "exact": "1/9",
+            "value": 0.1111111111111111
+          },
+          "D": 9,
+          "sigma": 0.06666666666666667,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_cookie_box | Robot Initial States": {
+          "n": 24,
+          "a": 16,
+          "x": 14,
+          "diff": {
+            "exact": "-1/12",
+            "value": -0.08333333333333333
+          },
+          "D": 6,
+          "sigma": 0.10206207261596574,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_cookie_box | Sensor Noise": {
+          "n": 31,
+          "a": 29,
+          "x": 30,
+          "diff": {
+            "exact": "1/31",
+            "value": 0.03225806451612903
+          },
+          "D": 3,
+          "sigma": 0.05587260669577023,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_ramekin | Background Textures": {
+          "n": 35,
+          "a": 27,
+          "x": 29,
+          "diff": {
+            "exact": "2/35",
+            "value": 0.05714285714285714
+          },
+          "D": 8,
+          "sigma": 0.08081220356417687,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_ramekin | Camera Viewpoints": {
+          "n": 46,
+          "a": 4,
+          "x": 4,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 4,
+          "sigma": 0.043478260869565216,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_ramekin | Language Instructions": {
+          "n": 32,
+          "a": 22,
+          "x": 23,
+          "diff": {
+            "exact": "1/32",
+            "value": 0.03125
+          },
+          "D": 5,
+          "sigma": 0.06987712429686843,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_ramekin | Light Conditions": {
+          "n": 34,
+          "a": 31,
+          "x": 31,
+          "diff": {
+            "exact": "0/1",
+            "value": 0.0
+          },
+          "D": 2,
+          "sigma": 0.04159451654038515,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_ramekin | Objects Layout": {
+          "n": 40,
+          "a": 34,
+          "x": 32,
+          "diff": {
+            "exact": "-1/20",
+            "value": -0.05
+          },
+          "D": 10,
+          "sigma": 0.07905694150420949,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_ramekin | Robot Initial States": {
+          "n": 32,
+          "a": 20,
+          "x": 18,
+          "diff": {
+            "exact": "-1/16",
+            "value": -0.0625
+          },
+          "D": 10,
+          "sigma": 0.09882117688026186,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_ramekin | Sensor Noise": {
+          "n": 37,
+          "a": 28,
+          "x": 30,
+          "diff": {
+            "exact": "2/37",
+            "value": 0.05405405405405406
+          },
+          "D": 6,
+          "sigma": 0.06620242548062642,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_stove | Background Textures": {
+          "n": 41,
+          "a": 40,
+          "x": 41,
+          "diff": {
+            "exact": "1/41",
+            "value": 0.024390243902439025
+          },
+          "D": 1,
+          "sigma": 0.024390243902439025,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_stove | Camera Viewpoints": {
+          "n": 43,
+          "a": 13,
+          "x": 12,
+          "diff": {
+            "exact": "-1/43",
+            "value": -0.023255813953488372
+          },
+          "D": 11,
+          "sigma": 0.07713080907803255,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_stove | Language Instructions": {
+          "n": 35,
+          "a": 8,
+          "x": 7,
+          "diff": {
+            "exact": "-1/35",
+            "value": -0.02857142857142857
+          },
+          "D": 3,
+          "sigma": 0.04948716593053935,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_stove | Light Conditions": {
+          "n": 32,
+          "a": 31,
+          "x": 32,
+          "diff": {
+            "exact": "1/32",
+            "value": 0.03125
+          },
+          "D": 1,
+          "sigma": 0.03125,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_stove | Objects Layout": {
+          "n": 34,
+          "a": 20,
+          "x": 17,
+          "diff": {
+            "exact": "-3/34",
+            "value": -0.08823529411764706
+          },
+          "D": 7,
+          "sigma": 0.07781621503131149,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_stove | Robot Initial States": {
+          "n": 43,
+          "a": 17,
+          "x": 13,
+          "diff": {
+            "exact": "-4/43",
+            "value": -0.09302325581395349
+          },
+          "D": 4,
+          "sigma": 0.046511627906976744,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_stove | Sensor Noise": {
+          "n": 41,
+          "a": 39,
+          "x": 38,
+          "diff": {
+            "exact": "-1/41",
+            "value": -0.024390243902439025
+          },
+          "D": 5,
+          "sigma": 0.05453824335365341,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_wooden_cabinet | Background Textures": {
+          "n": 14,
+          "a": 12,
+          "x": 10,
+          "diff": {
+            "exact": "-1/7",
+            "value": -0.14285714285714285
+          },
+          "D": 4,
+          "sigma": 0.14285714285714285,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_wooden_cabinet | Camera Viewpoints": {
+          "n": 37,
+          "a": 16,
+          "x": 19,
+          "diff": {
+            "exact": "3/37",
+            "value": 0.08108108108108109
+          },
+          "D": 11,
+          "sigma": 0.08963850784744323,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_wooden_cabinet | Language Instructions": {
+          "n": 47,
+          "a": 31,
+          "x": 25,
+          "diff": {
+            "exact": "-6/47",
+            "value": -0.1276595744680851
+          },
+          "D": 8,
+          "sigma": 0.060179300526514684,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_wooden_cabinet | Light Conditions": {
+          "n": 21,
+          "a": 21,
+          "x": 20,
+          "diff": {
+            "exact": "-1/21",
+            "value": -0.047619047619047616
+          },
+          "D": 1,
+          "sigma": 0.047619047619047616,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_wooden_cabinet | Objects Layout": {
+          "n": 43,
+          "a": 24,
+          "x": 21,
+          "diff": {
+            "exact": "-3/43",
+            "value": -0.06976744186046512
+          },
+          "D": 11,
+          "sigma": 0.07713080907803255,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_wooden_cabinet | Robot Initial States": {
+          "n": 42,
+          "a": 12,
+          "x": 13,
+          "diff": {
+            "exact": "1/42",
+            "value": 0.023809523809523808
+          },
+          "D": 7,
+          "sigma": 0.06299407883487121,
+          "collapse": false,
+          "decline": false
+        },
+        "on_the_wooden_cabinet | Sensor Noise": {
+          "n": 39,
+          "a": 30,
+          "x": 27,
+          "diff": {
+            "exact": "-1/13",
+            "value": -0.07692307692307693
+          },
+          "D": 5,
+          "sigma": 0.057335076346148456,
+          "collapse": false,
+          "decline": false
+        }
+      }
+    },
+    "false_positives": {
+      "aggregate": {
+        "collapse": [],
+        "decline": []
+      },
+      "base": {
+        "collapse": [],
+        "decline": []
+      },
+      "category": {
+        "collapse": [],
+        "decline": []
+      },
+      "cell": {
+        "collapse": [],
+        "decline": []
+      }
+    },
+    "stop": false
+  }
+}
