@@ -2,6 +2,7 @@
 # Runs inside the t05 image; run.sh starts it. Usage: inside.sh <step> <run-name> [args...]
 #   test     unit tests (numpy only)
 #   render   render.py --data-root /data/libero --out /derived/render <args>
+#   plan     the same with --plan-shifts (stage R: draw and check s_j, no images; CPU, OSMesa)
 #   convert  convert.py <args>
 #   train    lerobot-train: SmolVLA from the VLM weights (LeRobot LIBERO recipe) on one dataset.
 #            args: <dataset name under /derived/lerobot> <seed> [extra lerobot-train args]
@@ -24,6 +25,8 @@ WORKERS=16       # data loading only; 8 -> 16 cut 0.56 to 0.36 s/step (2026-12-1
 case $STEP in
   test)    python -B -m unittest test_offset test_analyze -v ;;
   render)  python -B render.py --data-root /data/libero --out /derived/render --summary-copy /out/summary.json "$@" ;;
+  plan)    MUJOCO_GL=osmesa PYOPENGL_PLATFORM=osmesa python -B render.py --data-root /data/libero --out /derived/render \
+             --summary-copy /out/summary.json --plan-shifts "$@" ;;
   convert) python -B convert.py "$@" ;;
   train)
     DATA=$1; SEED=$2; shift 2

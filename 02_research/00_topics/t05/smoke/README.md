@@ -15,8 +15,9 @@
 | `analyze.py` | 평가 결과로 성공률 하락, k̂, `SYSTEMATIC_GRASP_OFFSET`, §7 판정을 계산한다. 기본은 단계 A이고, `--stage b1`이면 단계 B1의 O3·O2, `--stage r`이면 단계 R의 O6이다. |
 | `layout_spread.py` | 정책 없이 CPU로, 과제마다 시연 50개와 평가 초기 상태 50개의 물체 출발 위치 퍼짐을 잰다(단계 R의 설계 근거). |
 | `test_offset.py`, `test_analyze.py` | 단위 테스트(numpy만 씀). |
-| `run.sh`, `inside.sh` | 호스트 실행기와 컨테이너 안 실행기. 단계마다 `results/<날짜>-<단계>-<이름>/`에 `run_meta.json`을 쓴다. |
+| `run.sh`, `inside.sh` | 호스트 실행기와 컨테이너 안 실행기. 단계마다 `results/<날짜>-<단계>-<이름>/`에 `run_meta.json`을 쓴다. 단계 R 계획(`plan`)은 GPU 없이 메모리 6 GiB(swap 없음)·CPU 4개로 제한하고, 커널 OOM이 이 컨테이너를 먼저 고르게 한다(t03 재시험과 나란히 돌리려고). |
 | `stage_a.sh`, `sample_mem.sh` | 학습을 차례로 돌리고, 끝난 체크포인트를 다음 학습과 나란히 평가한 뒤 `analyze.py`를 부른다. 실행 목록, 판정 규칙, 분석에 그대로 넣을 앞 단계 평가, 같은 체크포인트의 재평가는 인자(`--run`, `--stage`, `--input`, `--repeat`)로 받고, 인자가 없으면 단계 A의 학습 4회다. 조건 (i)(단계 R은 (ir)) 평가가 0.80 미만이면 새 학습을 시작하지 않는다(`analyze.py`의 전제는 두 시드 모두 ≥ 0.80). 단계마다 GPU 메모리·사용률과 컨테이너 RAM을 2초 간격으로 `mem.csv`에 남긴다. |
+| `orchestrate.sh`, `hold.sh`, `guard.sh` | 단계 R 계획(`plan r50`)을 t03 재시험과 나란히 돌린 감시·재시도 스크립트다. 2026-12-17에 돈 파일을 바이트 그대로 옮겼다. `hold.sh`는 호스트 RAM(MemTotal − MemAvailable)이 문턱 이하로 60초 이어질 때 시작을 허락한다. `guard.sh`는 1초마다 호스트 RAM과 컨테이너 cgroup 메모리를 적고, 55 GiB를 넘으면 그 컨테이너만 멈춘다. `orchestrate.sh`는 소량 측정(과제 10개 × 시연 3개) 뒤 cgroup 최고값이 6 GiB 미만일 때만 `run.sh plan r50`을 부르고, 멈추면 다시 기다린다. 경로 변수 `H`가 실행 당시의 세션 임시 폴더를 가리키므로, 다시 쓰려면 이 폴더로 고친다. |
 
 ## 설계에서 정한 것
 
@@ -126,8 +127,8 @@ setsid -f ./stage_a.sh --stage b1 \
 
 # 단계 R (BS-003 §7): 배치 다양화. 실행 여부는 t03 재시험 뒤 사용자가 정한다. 계획의 totals를 본 뒤에 렌더링한다(아래 확인 8).
 ./run.sh layout libero-object         # 설계 근거(CPU), 끝남(2026-12-17)
-./run.sh render plan-r50 --condition ivr --delta-mm 30 --radius-mm 50 --plan-shifts --base-exclude $X
-P=/smoke/results/<날짜>-render-plan-r50/summary.json   # = /derived/render/plan_r50_d30/shifts.json
+./run.sh plan r50 --condition ivr --delta-mm 30 --radius-mm 50 --base-exclude $X   # CPU, 6 GiB·CPU 4개 제한(t03 재시험과 나란히)
+P=/smoke/results/<날짜>-plan-r50/summary.json   # = /derived/render/plan_r50_d30/shifts.json
 ./run.sh render ir-r50 --condition ir --delta-mm 30 --radius-mm 50 --shifts $P
 ./run.sh render ivr-r50-d30 --condition ivr --delta-mm 30 --radius-mm 50 --shifts $P
 ./run.sh convert ir-r50 --src /derived/render/ir_r50 --out /derived/lerobot/ir_r50       # 뺀 시연은 렌더링에 없다
@@ -153,7 +154,7 @@ setsid -f ./stage_a.sh --stage r \
 6. **RAM:** 실행 시점의 호스트 RAM을 확인한다. t03 실행 중에는 RAM이 병목이었다. → 학습 1회가 컨테이너 RAM 최대 15.5 GiB, GPU 메모리 8.9 GB를 썼다(속도 측정의 `mem.csv`). 호스트 RAM은 62 GiB다.
 7. **단계 B1 렌더링 QA:** (ii)·(iv)의 IK 플래그 시연이 (iii)과 같은지(`qa.compare_flags.same`), (iv)에서 옮긴 물체가 다른 물체·바구니와 1 mm 넘게 겹치는 시연(`qa.n_overlap_over_flag_demos`)을 본다. 어긋나거나 겹치는 시연이 있으면 학습 전에 사용자가 정한다(BS-003 §7). → 2026-12-16 코드 확인(CPU, 아래 실행 기록)에서 IK 플래그 시연은 같았고, (iv)는 남는 482개 중 282개가 바구니와 1 mm 넘게 겹쳤다. → 사용자 결정(2026-12-16): 그대로 학습한다. 해석 한계(하락(iv)에 이 렌더링의 영향이 섞일 수 있음)는 BS-003 갱신 기록에 있다.
 
-8. **단계 R 계획·렌더링 QA:** 계획(`render plan-r50`)의 `totals`에서 뺀 시연 수와 비율(`rejected_share`, 10% 문턱은 `over_limit`), 잘린 행동이 있는 시연 수를 본다. 10%를 넘으면 학습 전에 사용자가 정한다(BS-003 §7). 렌더링 뒤에는 두 조건의 IK 플래그 0, `qa.n_excess_over_flag_demos` = 0, 시연 수가 같은지, 과제별 u가 단계 B1과 같은지 본다.
+8. **단계 R 계획·렌더링 QA:** 계획(`plan r50`)의 `totals`에서 뺀 시연 수와 비율(`rejected_share`, 10% 문턱은 `over_limit`), 잘린 행동이 있는 시연 수(`n_accepted_with_clipped_actions`)를 본다. 뺀 시연이 10%를 넘으면 학습 전에 사용자가 정하고, 잘린 행동이 있는 시연이 쓰는 시연(`n_accepted`)의 5%를 넘으면 학습 전에 보고한다(BS-003 §7). 렌더링 뒤에는 두 조건의 IK 플래그 0, `qa.n_excess_over_flag_demos` = 0, 시연 수가 같은지, 과제별 u가 단계 B1과 같은지 본다.
 
 <a id="실행-기록"></a>
 
@@ -198,3 +199,4 @@ setsid -f ./stage_a.sh --stage r \
 | 2026-12-17 | `analyze stage-b1` (07:48) | exit 0, **O3: relation rejected; O2: H4 rejected**([verdict.json](./results/20261217-analyze-stage-b1/verdict.json)). HEAD `35446990`에서 돌았고 t05 코드는 `07b15422`와 같다(추적 파일 수정 없음). k̂(iv) 0.607·0.640, k̂(ii) 0.529·0.549(기록만), 하락(iv) 10.0·11.0%p, (iii) − (ii) −9.2·−10.6%p. 재평가 차이 0이라 보류하지 않는다. 해석은 [BS-003 §7 단계 B1 결과](../../../../01_paper/research/blindspots/BS-003.md#7-존재-확인-실험--실패가-실제로-있는가)에 있다. 단계 B1의 GPU 시간은 학습 13.9, 평가 6.6, 재평가 1.7시간이다. [연쇄 로그](./results/chain-20261216.txt) |
 | 2026-12-17 | `layout libero-object` (11:46, CPU·OSMesa, GPU 없음) | exit 0, 25초([layout_spread.json](./results/20261217-layout-libero-object/layout_spread.json)). 같은 날 같은 이미지에서 손으로 먼저 돌린 결과와 파일 내용이 같다. 띄울 때 HEAD `654f7cc8`에 이 폴더의 수정·미추적 파일이 10개 있었다(단계 R 코드 작성 중). 실행에 쓴 `layout_spread.py`·`inside.sh`·`run.sh`는 단계 R 사전 기록 커밋의 것과 같다. 수치는 [BS-003 §7 단계 R](../../../../01_paper/research/blindspots/BS-003.md#7-존재-확인-실험--실패가-실제로-있는가)의 설계 근거에 있다. |
 | 2026-12-17 | 단계 R 코드 확인(t05 이미지, CPU·OSMesa, GPU 없음, 커밋 전 코드, 결과는 여기에만 적음) | 단위 테스트 23개 통과(offset 4개, analyze 4개 추가). 원본 시연 500개의 그리퍼 명령은 437개가 한 번 잡고, 58개가 놓았다가 다시 잡으며(B1의 482개 중 55개), 5개는 놓기 명령이 3 step 이어지지 않는다. 처음 코드는 놓기를 "잡은 뒤 처음 열 때"로 두어 다시 잡기가 원래 자리에서 일어났으므로, "마지막 잡기 뒤 첫 열림"으로 고쳤다(설계 표). 고친 코드로 과제 0 시연 3개를 계획 → (ir)·(ivr) 이미지 렌더링했다. 3개 모두 첫 추첨에서 통과했고, IK 플래그와 잘린 행동은 0이다. t_g에서 (ivr) − (ir)의 물체 위치와 손끝 위치 차이가 모두 δ·u(29.96, 1.60 mm)다. 다시 잡는 시연(demo_1, t_h = 80)도 t_h에서 같다. t_r 뒤 물체 위치는 두 조건 모두 기록 상태와 0.0 mm 차이다. 화면 여유는 58–76 화소다. 계획은 이미지 없이 시연 3개에 약 10초(컨테이너 시작 포함)라, 482개는 CPU로 약 20–30분으로 본다 [추론]. 기존 조건은 그대로다: 고친 코드로 (iii)·(iv)의 과제 0 시연 50개를 이미지 없이 다시 렌더링하면 u와 시연별 QA의 모든 필드가 [iii](./results/20261214-render-iii-d30/)·[iv](./results/20261216-render-iv-d30/) summary와 같다. |
+| 2026-12-17 | `plan r50` (15:17:56–15:19:59, CPU·OSMesa, GPU 없음, t03 재시험과 나란히) | exit 0, 2분 3초(앞 행의 20–30분 추정보다 훨씬 짧았다). [summary](./results/20261217-plan-r50/summary.json) = `/derived/render/plan_r50_d30/shifts.json`. **B1의 482개가 모두 통과했다:** 뺀 시연 0(`rejected_share` 0.000, 10% 문턱 아래), 잘린 행동이 있는 시연 0(5% 문턱 아래). B1에서 뺀 18개는 처음부터 넣지 않았다. 448개는 첫 추첨에서, 34개는 2–9번째 추첨에서 통과했다. 기각된 추첨 59개는 t_r 전 겹침 58개(바구니 39, 다른 물체 19)와 IK 1개다. 과제별 u는 B1 (iii)·(iv)와 같다(차이 0). 쓰는 시연의 화면 여유는 50–112 화소, 기록 상태보다 더 들어간 겹침은 최대 1.00 mm, IK 위치 오차는 최대 0.10 mm다. s_j 크기의 평균은 33.0 mm(원판 균등이면 33.3 mm), s_j·u 평균은 0.51 mm(표준편차 24.7 mm)다. 다시 잡는 시연 55개와 놓기가 없는 5개도 포함된다. **메모리 보호(사용자 결정 2026-12-17):** 컨테이너는 6 GiB(swap 없음), CPU 4개, `oom-score-adj` 1000이다([docker_inspect](./results/20261217-plan-r50/docker_inspect.json)). 호스트 쪽 감시는 1초마다 호스트 RAM(MemTotal − MemAvailable, t03 `mem.csv`와 같은 양)을 재고, 55 GiB를 넘으면 이 컨테이너만 멈춘다. 시작은 호스트가 50 GiB 이하로 60초 이어진 뒤에만 했다. 감시·재시도 스크립트(`orchestrate.sh`·`hold.sh`·`guard.sh`)는 세션 임시 폴더(`/tmp/claude-1001/…/scratchpad/plan/`)에서 `setsid`로 띄웠다. 같은 바이트의 사본을 이 폴더에 두었다(SHA256 일치). 그 기록은 [orchestrate.txt](./results/20261217-plan-r50/orchestrate.txt), [measure_mem.csv](./results/20261217-plan-r50/measure_mem.csv), [plan_mem.csv](./results/20261217-plan-r50/plan_mem.csv)다. 먼저 과제 10개 × 시연 3개로 재었다(출력은 버림). cgroup 최고 2.97 GiB(anon 2.61)였다. 전체 실행은 cgroup 최고 2.73 GiB(anon 2.59), 호스트 최고 48.52 GiB였다. 첫 측정 시도(14:03:38, 시작 문턱 53 GiB, 유지 시간 없음, 세션 안에서 돈 다른 임시 스크립트로 사본 없음)는 첫 1초에 멈췄다. 그때 호스트는 55.67 GiB였지만 이 컨테이너는 0.012 GiB였다(t03과 화면 프로그램 몫). 띄울 때 HEAD는 `ae4ff385`이고, 이 폴더에 수정·미추적 파일이 4개 있었다(이 README, `plan` 단계를 더한 `run.sh`·`inside.sh`, `results/.stage_a_done`). `render.py`·`offset.py`는 그 커밋과 같다. |

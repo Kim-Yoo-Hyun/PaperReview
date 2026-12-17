@@ -1,0 +1,8 @@
+15:16:25 gate open: host 39.15 GiB, <= 50 for 60 s
+2026-12-17 15:16:25 phase 1 attempt 1: started t05-plancheck-mem-1
+2026-12-17 15:16:57 phase 1 attempt 1: exit 0, OOMKilled false, cgroup peak 2.971 GiB, host max 43.33 GiB, 27 demos planned
+2026-12-17 15:16:57 phase 1 done: peak 2.971 GiB < 6; phase 2 gate 50.00 GiB
+15:17:56 gate open: host 40.03 GiB, <= 50.00 for 60 s
+2026-12-17 15:17:56 phase 2 attempt 1: run.sh plan r50 (pid 3075702)
+2026-12-17 15:19:59 phase 2 attempt 1: exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261217-plan-r50
+2026-12-17 15:19:59 phase 2 finished: host max 48.52 GiB, cgroup peak 2.734 GiB

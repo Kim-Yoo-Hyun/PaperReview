@@ -54,9 +54,13 @@ if [ "${1:-}" = finalize ]; then
 fi
 
 STEP=${1:?step}; NAME=${2:?name}; shift 2
+LIMITS=()
 case $STEP in
   render|train|eval) GPU=(--gpus all) ;;
   test|convert|analyze|layout) GPU=() ;;
+  # stage-R plan (CPU) runs beside the t03 retest, which holds most of the host RAM (2026-12-17
+  # user decision): 6 GiB without swap, 4 CPUs, and the kernel OOM killer takes this container first
+  plan) GPU=(); LIMITS=(--memory 6g --memory-swap 6g --cpus 4 --oom-score-adj 1000) ;;
   *) echo "unknown step $STEP" >&2; exit 2 ;;
 esac
 OUT="$SM/results/$(date +%Y%m%d)-$STEP-$NAME"
@@ -74,7 +78,7 @@ json.dump({"step": step, "name": name, "container": c, "image": img, "image_id":
           open(f"{out}/launch.json", "w"), indent=2)
 EOF
 
-"${D[@]}" run -d --pull never "${GPU[@]}" --network none --shm-size 16g --name "$C" \
+"${D[@]}" run -d --pull never "${GPU[@]}" "${LIMITS[@]}" --network none --shm-size 16g --name "$C" \
   -e HOST_UID="$(id -u)" -e HOST_GID="$(id -g)" \
   -e HF_DATASETS_CACHE=/tmp/hf_datasets -e HF_MODULES_CACHE=/tmp/hf_modules \
   --mount type=volume,src=t05-libero,dst=/data/libero,readonly \
