@@ -143,6 +143,11 @@
 | 2026-12-05 | [ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice](https://arxiv.org/abs/2612.05720) | synthesis 04-2 추가 조사 | T2-D; BS-001(H5) | 동결 VLA actor-critic에서 critic이 RL token을 해킹, LayerNorm 없으면 붕괴(초록) | 보류 |
 | 2026-12-05 | [OmniAct: One Policy, One Million Embodiments](https://arxiv.org/abs/2611.33158) | synthesis 04-1 추가 조사 | T3-C1 | 운동학 그래프 조건화, held-out 기체 63.0%(초록) | 보류 |
 | 2026-12-05 | [CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors](https://arxiv.org/abs/2611.30449) | synthesis 04-1 추가 조사 | T3-C2 | 제어기 replay로 학습한 action expert, G1 실물 91.4%(초록) | 보류 |
+| 2026-12-17 | [A Few Minutes of Robot Motion Make Location Words Usable for a VLA](https://arxiv.org/abs/2612.23524) | arXiv · `abs:LIBERO AND (abs:"object position" OR …)` | T4-C4a · BS-003 | LIBERO-Object 목표가 시연마다 거의 같은 좌표에서 시작하고, swap에서 SimVLA가 90.8% 학습 위치로 돌아간다(초록). BS-003 (나) 해석의 직접 선행 | 보류 |
+| 2026-12-17 | [Which VLAs Learn a Grasp That Transfers to New Object Positions?](https://arxiv.org/abs/2612.21161) | arXiv · `abs:LIBERO AND (abs:"object position" OR …)` | T4-C4a · BS-003 | LIBERO-Object 목표가 두 자리뿐(§4.3.3), 여덟 정책 중 여섯이 목표보다 로봇 위치를 더 강하게 표현(§4.4). (나)·(다) 해석의 근거 | 보류 |
+| 2026-12-17 | [Seeing Is Not Reaching: Instruction Shortcuts Override Visual Grounding in Vision-Language-Action Models](https://arxiv.org/abs/2611.32206) | arXiv · `abs:LIBERO AND (abs:memorization OR …)` | T4-C4a · BS-003 | SmolVLA를 포함한 VLA가 옮긴 물체 대신 학습 위치에서 닫는다(§3.1, scene shortcut). (가)·(라) 해석의 근거 | 보류 |
+| 2026-12-17 | [When Instructions Retrieve Trajectories: Diagnosing and Mitigating Generalization Failures in VLA Models](https://arxiv.org/abs/2609.39971) | [04_vla gaps GAP-DATA](./gaps/04_vla_gaps.md)에 강한 선행으로 이미 기록 | T4-C4a · BS-003 | 배치를 나눈 같은 예산의 시연이 처음 보는 위치 성공을 3/40 → 30/40으로 올린다(§5.3). BS-003 배치 다양화 실험과 가장 가까운 선행 | 보류 |
+| 2026-12-17 | [Robust Skills, Brittle Grounding: Diagnosing Restricted Generalization in Vision-Language Action Policies via Multi-Object Picking](https://arxiv.org/abs/2602.24143) | WebSearch · VLA LIBERO object position diversity | T4-C4a · BS-003 | 배치 폭 사다리로 재학습한 SmolVLA의 성공률 90 → 37 → 41 → 2%(표 2), 자료 10배로도 회복 없음(표 4). BS-003 배치 다양화 실험의 가까운 선행 | 보류 |
 
 상태는 `보류`(근거 부족·판본 미확인), `등록 대기`(BS 핵심 근거), `등록 pr-XXXX`, `제외(이유)` 중 하나로 적는다.
 

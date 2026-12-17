@@ -2,7 +2,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 상태 | smoke |
+| 상태 | park |
 | 종류 | 진단 토픽 |
 | 연결 BS | [BS-003](../../../01_paper/research/blindspots/BS-003.md) |
 | 승격된 rN | 없음 |
@@ -35,3 +35,5 @@
   - 그 사이(§7의 경계 포함): 결과를 보고 사용자가 정한다.
 
 **판정 (2026-12-16): park** — 목적 달성(실패 존재 확인, BS-003에 반영). §7 단계 A 통과(분석 2026-12-15): (i) − (iii) 성공률 하락이 시드 0·1에서 15.0·17.4%p이고, k̂가 0.714·0.717(u 방향 21.4·21.5 mm, 표준오차 약 0.55 mm, 과제 10개 모두 포함)이다([verdict.json](./smoke/results/20261215-analyze-stage-a/verdict.json)). smoke 결과라 exploratory 근거로만 쓴다. 다시 볼 조건: 단계 B.
+
+**판정 (2026-12-17): park** — B1 완료: 관계 기각, H4 기각(분석 2026-12-17, [verdict.json](./smoke/results/20261217-analyze-stage-b1/verdict.json)). k̂(iv) 0.607·0.640, (iii) − (ii) −9.2·−10.6%p. smoke 결과라 exploratory 근거로만 쓴다. δ 세 수준(B2)은 보류한다(사용자 결정). 다시 볼 조건: 학습 자료의 물체 배치를 다양하게 했을 때 k̂(iv)가 내려가는지 보는 실험((가) 모델의 성질과 (나) LIBERO-Object의 성질을 가른다, 설계 후 [BS-003 §7](../../../01_paper/research/blindspots/BS-003.md#7-존재-확인-실험--실패가-실제로-있는가)에 사전 기록).
