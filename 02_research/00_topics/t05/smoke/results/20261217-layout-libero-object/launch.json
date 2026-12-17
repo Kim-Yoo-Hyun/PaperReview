@@ -1,0 +1,12 @@
+{
+  "step": "layout",
+  "name": "libero-object",
+  "container": "t05-layout-libero-object",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "654f7cc81a9f6492c72a896a16cb8e4efd2df8cd",
+  "dirty_files_in_smoke": 10,
+  "gpu": false,
+  "args": [],
+  "launched": "2026-12-17T11:46:12+09:00"
+}

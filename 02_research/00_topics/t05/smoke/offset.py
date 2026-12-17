@@ -5,9 +5,24 @@ Definitions follow BS-003 §7 (pre-registered 2026-12-11):
   δ(t)     δ · u · min(1, t / t_g): grows linearly until t_g, then stays at δ · u
   u        horizontal unit vector perpendicular to the gripper closing axis at t_g, one per task
   actions  a'_t[:3] = a_t[:3] + (δ(next) - δ(t)) / s, s = OSC position scale (m per action unit)
+
+Stage R (BS-003 §7, 2026-12-17, before any run): each demo gets its own horizontal shift v of the grasped
+object (condition ir: v = s_j, condition ivr: v = s_j + δ·u, s_j drawn uniformly from a disk of radius R).
+  t_h      start of the last held close of the demo (the grasp that carries the object to the basket);
+           t_h = t_g unless the demonstrator opened and grasped again (58 of the 500 demos)
+  t_r      first step after t_h at which the gripper command turns to open and stays open (release);
+           last step of the demo if none
+  v(t)     v · min(1, t / t_g) up to t_g, v until t_h (as condition iv, so a second grasp is also made
+           at the shifted place), then v · (1 - (t - t_h) / (t_r - t_h)) down to 0 at t_r, then 0.
+           Unlike condition iv (offset held to the end), the arm returns to the recorded path during the
+           last carry, so the object is put down where the demo put it.
+  object   shifted by v until t_h (on the table, or held in an earlier grasp: the arm carries v too),
+           then by v(t) while carried, then 0 (released at its recorded pose)
 """
 
 from __future__ import annotations
+
+import math
 
 import numpy as np
 
@@ -88,3 +103,61 @@ def shifted_actions(actions: np.ndarray, offsets: np.ndarray, keep: np.ndarray,
     stats = {"n_clipped": int((excess > 0).sum()), "max_excess": float(max(0.0, excess.max(initial=0.0)))}
     out[:, :3] = np.clip(out[:, :3], -limit, limit)
     return out, stats
+
+
+def held_runs(gripper_actions: np.ndarray, min_hold: int = 3) -> list[tuple[int, int]]:
+    """(start, end) of every run of close commands at least min_hold steps long; end is exclusive."""
+    closed = np.asarray(gripper_actions, dtype=float) > 0.0
+    out, t, n = [], 0, len(closed)
+    while t < n:
+        e = t
+        while e < n and closed[e] == closed[t]:
+            e += 1
+        if closed[t] and e - t >= min_hold:
+            out.append((t, e))
+        t = e
+    return out
+
+
+def last_carry(gripper_actions: np.ndarray, t_g: int, min_hold: int = 3) -> dict:
+    """t_h (start of the last held close) and t_r (first held open after it; else the last step)."""
+    g = np.asarray(gripper_actions, dtype=float)
+    runs = [r for r in held_runs(g, min_hold) if r[0] >= t_g]
+    if not runs or runs[0][0] != t_g:
+        raise ValueError(f"t_g={t_g} is not the start of a held close")
+    t_h = runs[-1][0]
+    opened, n = g <= 0.0, len(g)
+    t_r, found = n - 1, False
+    for t in range(t_h + 1, n - min_hold + 1):
+        if opened[t] and not opened[t - 1] and opened[t : t + min_hold].all():
+            t_r, found = t, True
+            break
+    return {"t_h": t_h, "t_r": t_r, "release_found": found, "n_grasps": len(runs)}
+
+
+def return_profile(num_steps: int, t_g: int, t_h: int, t_r: int, v: np.ndarray) -> np.ndarray:
+    """(T, 3) arm offsets for stage R: up to v at t_g (as offset_profile), v until t_h, 0 at t_r and after."""
+    v = np.asarray(v, dtype=float)
+    if v.shape != (3,) or abs(v[2]) > 1e-12:
+        raise ValueError("v must be a horizontal 3-vector, got %s" % v)
+    if not 0 <= t_g <= t_h < t_r < num_steps:
+        raise ValueError(f"need 0 <= t_g <= t_h < t_r < T, got t_g={t_g}, t_h={t_h}, t_r={t_r}, T={num_steps}")
+    t = np.arange(num_steps, dtype=float)
+    up = np.ones(num_steps) if t_g == 0 else np.minimum(1.0, t / t_g)
+    down = np.clip(1.0 - (t - t_h) / (t_r - t_h), 0.0, 1.0)
+    scale = np.where(t <= t_g, up, down)  # down is 1 from t_g to t_h
+    return scale[:, None] * v[None, :]
+
+
+def object_shifts(offsets: np.ndarray, t_h: int, v: np.ndarray) -> np.ndarray:
+    """(T, 3) object shifts for stage R: v until t_h, then the arm offset (carried object)."""
+    out = np.asarray(offsets, dtype=float).copy()
+    out[: t_h + 1] = np.asarray(v, dtype=float)[None, :]
+    return out
+
+
+def disk_sample(rng: np.random.Generator, radius_m: float) -> np.ndarray:
+    """A horizontal 3-vector drawn uniformly from the disk of the given radius."""
+    r = radius_m * math.sqrt(rng.random())
+    a = 2.0 * math.pi * rng.random()
+    return np.array([r * math.cos(a), r * math.sin(a), 0.0])

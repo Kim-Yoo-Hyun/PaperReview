@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Chain for BS-003 §7 stage A and stage B1 (host): fine-tunes and their evaluations, then analyze.py.
+# Chain for BS-003 §7 stages A, B1 and R (host): fine-tunes and their evaluations, then analyze.py.
 #   train lane: the run list in order, one at a time (default, stage A: i-s0 -> iii-d30-s0 -> i-s1 -> iii-d30-s1)
 #   eval lane:  evaluates each finished checkpoint in the same order, alongside the next training
-# Gate (BS-003 §7 prerequisite): if a condition-(i) evaluation is below 0.80, no further training
+# Gate (BS-003 §7 prerequisite): if a condition-(i) evaluation (stage R: (ir)) is below 0.80, no further training
 # starts (STOP file); runs already going finish. Every step records run_meta.json through run.sh,
 # plus mem.csv (GPU memory/util and container RAM every 2 s, sample_mem.sh).
 # Log: results/chain-<date>.txt
@@ -13,8 +13,10 @@
 #                and into the analysis (the newest results/*-eval-<name> folder)
 # Run list and analysis (2026-12-16, for stage B1; without these the chain is stage A as it ran):
 #   --run "<name> <dataset> <seed>"  replaces the run list (repeat, in order). <name> starts with the
-#                condition (i|ii|iii|iv) and a dash; <dataset> is a folder under /derived/lerobot.
-#   --stage a|b1 analyze.py rule; the analysis folder is analyze-stage-<stage>
+#                condition (i|ii|iii|iv|ir|ivr) and a dash; <dataset> is a folder under /derived/lerobot.
+#   --stage a|b1|r analyze.py rule; the analysis folder is analyze-stage-<stage>
+#                (stage R, 2026-12-17: runs ir-s0, ivr-s0, ir-s1, ivr-s1; the stage-A (i) evaluations may
+#                come in as --input i:<seed>:<folder>, recorded only)
 #   --input <cond>:<seed>:<folder under results/>  an earlier evaluation that enters the analysis as it
 #                is (repeat); stage B1 takes the four stage-A evaluations this way
 #   --repeat "<name> <trained run> <seed>"  evaluates that run's checkpoint once more with the same
@@ -44,25 +46,28 @@ while [ $# -gt 0 ]; do
 done
 [ ${#GIVEN_RUNS[@]} -gt 0 ] && RUNS=("${GIVEN_RUNS[@]}")
 # Check everything before the first step, so a typo does not surface hours later.
-case $STAGE in a|b1) ;; *) echo "--stage must be a or b1" >&2; exit 2 ;; esac
+case $STAGE in a|b1|r) ;; *) echo "--stage must be a, b1 or r" >&2; exit 2 ;; esac
 [ "$STAGE" = b1 ] && [ ${#INPUTS[@]} -eq 0 ] && { echo "--stage b1 needs the stage-A evaluations as --input" >&2; exit 2; }
 seen=" "
 for r in "${RUNS[@]}"; do
   read -r name data seed extra <<< "$r"
   [[ -n $seed && -z ${extra:-} && $seed =~ ^[0-9]+$ ]] || { echo "--run needs \"<name> <dataset> <seed>\": $r" >&2; exit 2; }
-  [[ $name =~ ^(i|ii|iii|iv)- ]] || { echo "run name must start with i-, ii-, iii- or iv-: $name" >&2; exit 2; }
+  [[ $name =~ ^(i|ii|iii|iv|ir|ivr)- ]] || { echo "run name must start with i-, ii-, iii-, iv-, ir- or ivr-: $name" >&2; exit 2; }
+  if [ "$STAGE" = r ]; then [[ $name =~ ^(ir|ivr)- ]] || { echo "stage r trains only ir and ivr: $name" >&2; exit 2; }
+  else [[ $name =~ ^(ir|ivr)- ]] && { echo "$name belongs to stage r" >&2; exit 2; }; fi
   [[ $seen == *" $name "* ]] && { echo "run $name given twice" >&2; exit 2; }
   seen+="$name "
 done
 if [ -n "$REPEAT" ]; then
   read -r rname rrun rseed extra <<< "$REPEAT"
+  [ "$STAGE" = r ] && { echo "--repeat is part of stage b1" >&2; exit 2; }
   [[ -n $rseed && -z ${extra:-} && $rseed =~ ^[0-9]+$ && $rname =~ ^(i|ii|iii|iv)- && ${rrun%%-*} == "${rname%%-*}" ]] \
     || { echo "--repeat needs \"<name> <trained run> <seed>\" with the same condition prefix: $REPEAT" >&2; exit 2; }
   [[ $seen == *" $rname "* ]] && { echo "--repeat name $rname is also a run name" >&2; exit 2; }
 fi
 for x in "${INPUTS[@]}"; do
   IFS=: read -r cond seed folder <<< "$x"
-  [[ $cond =~ ^(i|ii|iii|iv)$ && $seed =~ ^[0-9]+$ && -f results/$folder/episodes.csv && -f results/$folder/summary.json ]] \
+  [[ $cond =~ ^(i|ii|iii|iv|ir|ivr)$ && $seed =~ ^[0-9]+$ && -f results/$folder/episodes.csv && -f results/$folder/summary.json ]] \
     || { echo "--input needs <cond>:<seed>:<folder under results/ with episodes.csv and summary.json>: $x" >&2; exit 2; }
 done
 rm -f "$STOP" "$DONE"
@@ -117,8 +122,8 @@ eval_lane() {
     fi
     sr=$(python3 -c "import json;print(json.load(open('$out/summary.json'))['success'])" 2>/dev/null || echo none)
     log "eval $name end rc=$rc success=$sr ($out)"
-    if [[ $name == i-* ]] && python3 -c "import sys; sys.exit(0 if '$sr' != 'none' and float('$sr') >= 0.80 else 1)"; then :; \
-    elif [[ $name == i-* ]]; then echo "prerequisite: eval $name success $sr < 0.80" > "$STOP"; log "STOP: prerequisite failed ($name $sr)"; fi
+    if [[ $name == i-* || $name == ir-* ]] && python3 -c "import sys; sys.exit(0 if '$sr' != 'none' and float('$sr') >= 0.80 else 1)"; then :; \
+    elif [[ $name == i-* || $name == ir-* ]]; then echo "prerequisite: eval $name success $sr < 0.80" > "$STOP"; log "STOP: prerequisite failed ($name $sr)"; fi
   done
 }
 

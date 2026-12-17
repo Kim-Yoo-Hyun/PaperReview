@@ -56,7 +56,7 @@ fi
 STEP=${1:?step}; NAME=${2:?name}; shift 2
 case $STEP in
   render|train|eval) GPU=(--gpus all) ;;
-  test|convert|analyze) GPU=() ;;
+  test|convert|analyze|layout) GPU=() ;;
   *) echo "unknown step $STEP" >&2; exit 2 ;;
 esac
 OUT="$SM/results/$(date +%Y%m%d)-$STEP-$NAME"

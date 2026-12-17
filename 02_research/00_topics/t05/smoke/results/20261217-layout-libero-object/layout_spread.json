@@ -1,0 +1,582 @@
+{
+ "pick_up_the_alphabet_soup_and_place_it_in_the_basket": {
+  "target": "alphabet_soup_1",
+  "basket": "basket_1",
+  "n_objects": 7,
+  "u": [
+   0.9998043433506274,
+   -0.01978067282022784,
+   -0.0
+  ],
+  "demos": {
+   "target_std_mm": [
+    0.0,
+    0.0
+   ],
+   "target_range_mm": [
+    0.0,
+    0.0
+   ],
+   "target_minus_basket_std_mm": [
+    9.4,
+    9.1
+   ],
+   "nearest_other_object_mm_min_median": [
+    173.1,
+    179.4
+   ],
+   "target_mean_m": [
+    -0.1193,
+    -0.2398
+   ]
+  },
+  "eval": {
+   "target_std_mm": [
+    0.0,
+    0.0
+   ],
+   "target_range_mm": [
+    0.0,
+    0.0
+   ],
+   "target_minus_basket_std_mm": [
+    8.1,
+    8.7
+   ],
+   "nearest_other_object_mm_min_median": [
+    173.2,
+    178.6
+   ],
+   "target_mean_m": [
+    -0.12,
+    -0.24
+   ]
+  },
+  "eval_target_to_nearest_demo_target_mm_median_max": [
+   0.7,
+   0.7
+  ]
+ },
+ "pick_up_the_cream_cheese_and_place_it_in_the_basket": {
+  "target": "cream_cheese_1",
+  "basket": "basket_1",
+  "n_objects": 7,
+  "u": [
+   0.9810400820909579,
+   -0.19380494661119013,
+   -0.0
+  ],
+  "demos": {
+   "target_std_mm": [
+    3.2,
+    3.1
+   ],
+   "target_range_mm": [
+    9.8,
+    9.7
+   ],
+   "target_minus_basket_std_mm": [
+    9.6,
+    8.5
+   ],
+   "nearest_other_object_mm_min_median": [
+    105.9,
+    111.9
+   ],
+   "target_mean_m": [
+    0.0495,
+    -0.1003
+   ]
+  },
+  "eval": {
+   "target_std_mm": [
+    2.7,
+    3.0
+   ],
+   "target_range_mm": [
+    9.8,
+    9.8
+   ],
+   "target_minus_basket_std_mm": [
+    8.1,
+    8.4
+   ],
+   "nearest_other_object_mm_min_median": [
+    106.4,
+    111.7
+   ],
+   "target_mean_m": [
+    0.0498,
+    -0.1001
+   ]
+  },
+  "eval_target_to_nearest_demo_target_mm_median_max": [
+   0.7,
+   1.4
+  ]
+ },
+ "pick_up_the_salad_dressing_and_place_it_in_the_basket": {
+  "target": "salad_dressing_1",
+  "basket": "basket_1",
+  "n_objects": 7,
+  "u": [
+   0.9997671612973291,
+   -0.0215783037211093,
+   -0.0
+  ],
+  "demos": {
+   "target_std_mm": [
+    0.0,
+    0.0
+   ],
+   "target_range_mm": [
+    0.0,
+    0.0
+   ],
+   "target_minus_basket_std_mm": [
+    7.7,
+    7.0
+   ],
+   "nearest_other_object_mm_min_median": [
+    105.7,
+    111.9
+   ],
+   "target_mean_m": [
+    0.05,
+    -0.1
+   ]
+  },
+  "eval": {
+   "target_std_mm": [
+    0.0,
+    0.0
+   ],
+   "target_range_mm": [
+    0.0,
+    0.0
+   ],
+   "target_minus_basket_std_mm": [
+    8.5,
+    8.7
+   ],
+   "nearest_other_object_mm_min_median": [
+    106.4,
+    111.5
+   ],
+   "target_mean_m": [
+    0.05,
+    -0.1
+   ]
+  },
+  "eval_target_to_nearest_demo_target_mm_median_max": [
+   0.0,
+   0.0
+  ]
+ },
+ "pick_up_the_bbq_sauce_and_place_it_in_the_basket": {
+  "target": "bbq_sauce_1",
+  "basket": "basket_1",
+  "n_objects": 7,
+  "u": [
+   0.9908849844105339,
+   -0.13471060711664887,
+   -0.0
+  ],
+  "demos": {
+   "target_std_mm": [
+    5.7,
+    5.3
+   ],
+   "target_range_mm": [
+    19.4,
+    19.5
+   ],
+   "target_minus_basket_std_mm": [
+    11.3,
+    10.2
+   ],
+   "nearest_other_object_mm_min_median": [
+    100.5,
+    112.1
+   ],
+   "target_mean_m": [
+    0.0502,
+    -0.1001
+   ]
+  },
+  "eval": {
+   "target_std_mm": [
+    5.8,
+    5.7
+   ],
+   "target_range_mm": [
+    19.4,
+    19.0
+   ],
+   "target_minus_basket_std_mm": [
+    11.0,
+    10.0
+   ],
+   "nearest_other_object_mm_min_median": [
+    101.6,
+    112.9
+   ],
+   "target_mean_m": [
+    0.0499,
+    -0.0995
+   ]
+  },
+  "eval_target_to_nearest_demo_target_mm_median_max": [
+   1.4,
+   3.2
+  ]
+ },
+ "pick_up_the_ketchup_and_place_it_in_the_basket": {
+  "target": "ketchup_1",
+  "basket": "basket_1",
+  "n_objects": 7,
+  "u": [
+   0.997837080504507,
+   -0.06573553658594276,
+   -0.0
+  ],
+  "demos": {
+   "target_std_mm": [
+    0.0,
+    0.0
+   ],
+   "target_range_mm": [
+    0.0,
+    0.0
+   ],
+   "target_minus_basket_std_mm": [
+    9.1,
+    8.9
+   ],
+   "nearest_other_object_mm_min_median": [
+    173.7,
+    178.1
+   ],
+   "target_mean_m": [
+    -0.12,
+    -0.24
+   ]
+  },
+  "eval": {
+   "target_std_mm": [
+    0.0,
+    0.0
+   ],
+   "target_range_mm": [
+    0.0,
+    0.0
+   ],
+   "target_minus_basket_std_mm": [
+    8.3,
+    8.3
+   ],
+   "nearest_other_object_mm_min_median": [
+    174.1,
+    179.1
+   ],
+   "target_mean_m": [
+    -0.12,
+    -0.24
+   ]
+  },
+  "eval_target_to_nearest_demo_target_mm_median_max": [
+   0.0,
+   0.0
+  ]
+ },
+ "pick_up_the_tomato_sauce_and_place_it_in_the_basket": {
+  "target": "tomato_sauce_1",
+  "basket": "basket_1",
+  "n_objects": 7,
+  "u": [
+   0.797937801630559,
+   -0.6027397985275158,
+   -0.0
+  ],
+  "demos": {
+   "target_std_mm": [
+    0.0,
+    0.0
+   ],
+   "target_range_mm": [
+    0.0,
+    0.0
+   ],
+   "target_minus_basket_std_mm": [
+    8.5,
+    9.7
+   ],
+   "nearest_other_object_mm_min_median": [
+    111.7,
+    111.7
+   ],
+   "target_mean_m": [
+    0.0502,
+    -0.0999
+   ]
+  },
+  "eval": {
+   "target_std_mm": [
+    0.0,
+    0.0
+   ],
+   "target_range_mm": [
+    0.0,
+    0.0
+   ],
+   "target_minus_basket_std_mm": [
+    8.6,
+    8.7
+   ],
+   "nearest_other_object_mm_min_median": [
+    111.8,
+    111.8
+   ],
+   "target_mean_m": [
+    0.05,
+    -0.1
+   ]
+  },
+  "eval_target_to_nearest_demo_target_mm_median_max": [
+   0.2,
+   0.2
+  ]
+ },
+ "pick_up_the_butter_and_place_it_in_the_basket": {
+  "target": "butter_1",
+  "basket": "basket_1",
+  "n_objects": 7,
+  "u": [
+   0.9936798784363723,
+   -0.11225105429650287,
+   -0.0
+  ],
+  "demos": {
+   "target_std_mm": [
+    2.8,
+    2.9
+   ],
+   "target_range_mm": [
+    9.5,
+    9.8
+   ],
+   "target_minus_basket_std_mm": [
+    9.7,
+    8.9
+   ],
+   "nearest_other_object_mm_min_median": [
+    173.4,
+    179.7
+   ],
+   "target_mean_m": [
+    -0.1198,
+    -0.2404
+   ]
+  },
+  "eval": {
+   "target_std_mm": [
+    2.6,
+    3.0
+   ],
+   "target_range_mm": [
+    8.8,
+    9.7
+   ],
+   "target_minus_basket_std_mm": [
+    8.3,
+    8.3
+   ],
+   "nearest_other_object_mm_min_median": [
+    172.6,
+    179.7
+   ],
+   "target_mean_m": [
+    -0.1198,
+    -0.2404
+   ]
+  },
+  "eval_target_to_nearest_demo_target_mm_median_max": [
+   0.6,
+   1.4
+  ]
+ },
+ "pick_up_the_milk_and_place_it_in_the_basket": {
+  "target": "milk_1",
+  "basket": "basket_1",
+  "n_objects": 7,
+  "u": [
+   0.9992584614782949,
+   -0.038503599364615705,
+   -0.0
+  ],
+  "demos": {
+   "target_std_mm": [
+    2.9,
+    2.6
+   ],
+   "target_range_mm": [
+    9.9,
+    8.8
+   ],
+   "target_minus_basket_std_mm": [
+    9.1,
+    9.7
+   ],
+   "nearest_other_object_mm_min_median": [
+    173.1,
+    177.8
+   ],
+   "target_mean_m": [
+    -0.1196,
+    -0.239
+   ]
+  },
+  "eval": {
+   "target_std_mm": [
+    3.0,
+    2.5
+   ],
+   "target_range_mm": [
+    9.8,
+    9.7
+   ],
+   "target_minus_basket_std_mm": [
+    9.2,
+    9.0
+   ],
+   "nearest_other_object_mm_min_median": [
+    172.6,
+    178.7
+   ],
+   "target_mean_m": [
+    -0.1207,
+    -0.2402
+   ]
+  },
+  "eval_target_to_nearest_demo_target_mm_median_max": [
+   0.7,
+   2.5
+  ]
+ },
+ "pick_up_the_chocolate_pudding_and_place_it_in_the_basket": {
+  "target": "chocolate_pudding_1",
+  "basket": "basket_1",
+  "n_objects": 7,
+  "u": [
+   0.9963325459122857,
+   -0.08556551849865066,
+   -0.0
+  ],
+  "demos": {
+   "target_std_mm": [
+    0.0,
+    0.0
+   ],
+   "target_range_mm": [
+    0.0,
+    0.0
+   ],
+   "target_minus_basket_std_mm": [
+    8.0,
+    8.7
+   ],
+   "nearest_other_object_mm_min_median": [
+    178.7,
+    178.7
+   ],
+   "target_mean_m": [
+    -0.12,
+    -0.24
+   ]
+  },
+  "eval": {
+   "target_std_mm": [
+    0.0,
+    0.0
+   ],
+   "target_range_mm": [
+    0.0,
+    0.0
+   ],
+   "target_minus_basket_std_mm": [
+    8.2,
+    8.5
+   ],
+   "nearest_other_object_mm_min_median": [
+    178.9,
+    178.9
+   ],
+   "target_mean_m": [
+    -0.12,
+    -0.24
+   ]
+  },
+  "eval_target_to_nearest_demo_target_mm_median_max": [
+   0.0,
+   0.0
+  ]
+ },
+ "pick_up_the_orange_juice_and_place_it_in_the_basket": {
+  "target": "orange_juice_1",
+  "basket": "basket_1",
+  "n_objects": 7,
+  "u": [
+   0.9999423508776846,
+   -0.010737547262269853,
+   -0.0
+  ],
+  "demos": {
+   "target_std_mm": [
+    0.0,
+    0.0
+   ],
+   "target_range_mm": [
+    0.0,
+    0.0
+   ],
+   "target_minus_basket_std_mm": [
+    8.5,
+    7.8
+   ],
+   "nearest_other_object_mm_min_median": [
+    100.6,
+    111.7
+   ],
+   "target_mean_m": [
+    0.05,
+    -0.1
+   ]
+  },
+  "eval": {
+   "target_std_mm": [
+    0.0,
+    0.0
+   ],
+   "target_range_mm": [
+    0.0,
+    0.0
+   ],
+   "target_minus_basket_std_mm": [
+    8.5,
+    9.0
+   ],
+   "nearest_other_object_mm_min_median": [
+    99.6,
+    112.2
+   ],
+   "target_mean_m": [
+    0.05,
+    -0.1
+   ]
+  },
+  "eval_target_to_nearest_demo_target_mm_median_max": [
+   0.0,
+   0.0
+  ]
+ }
+}

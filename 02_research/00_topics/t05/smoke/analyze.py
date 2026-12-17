@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Stage-A and stage-B1 verdicts of BS-003 §7 from eval.py outputs (numpy only).
+"""Stage-A, stage-B1 and stage-R verdicts of BS-003 §7 from eval.py outputs (numpy only).
 
   python analyze.py --out /out --delta-mm 30 \
       --run i:0:/smoke/results/<date>-eval-i-s0 --run i:1:… --run iii:0:… --run iii:1:…
   python analyze.py --out /out --delta-mm 30 --stage b1 --run i:0:… --run i:1:… --run iii:0:… --run iii:1:… \
       --run ii:0:… --run ii:1:… --run iv:0:… --run iv:1:…   [--run ii:2:… --run iv:2:…] \
       --repeat i:0:/smoke/results/<date>-eval-i-s0-rep
+  python analyze.py --out /out --delta-mm 30 --stage r --run ir:0:… --run ir:1:… --run ivr:0:… --run ivr:1:… \
+      [--run ivr:2:…] [--run i:0:… --run i:1:…]
 
 Definitions (smoke/README.md, "판정 계산"; fixed 2026-12-11 before any result was seen):
 - success rate per run over its 500 episodes; drop for seed s = rate(i, s) - rate(iii, s)
@@ -33,6 +35,20 @@ same reference and k̂ as stage A. Per seed s of (i)/(iii):
   added 2026-12-16 before any B1 result to measure run-to-run variation of the evaluation. It enters
   neither the reference nor the verdict. If its success rate differs from the first evaluation by
   REPEAT_HOLD or more, the result is put on hold for the user.
+
+Stage R (BS-003 §7, fixed 2026-12-17 before any stage-R run): training layouts spread by s_j (disk of
+radius 50 mm), condition ir (s_j) against ivr (s_j + δ·u, same s_j per demo). Evaluation as before, on
+the unchanged LIBERO-Object init states.
+- reference per task = mean d·u over the closed episodes of all ir runs (the paired control); k̂(ivr) as
+  k̂ of stage A against that reference
+- prerequisite: every ir run has success >= 0.80; otherwise nothing is judged and the user decides
+- O6: "(나) supported" (layout spread removes the trajectory offset) if every seed has k̂(ivr) < 0.2;
+  "(가) supported" (offset stays with a spread layout) if every seed has k̂(ivr) >= 0.5; otherwise
+  boundary, which sends ivr to one more seed (1 fine-tune; ir keeps its two); the same thresholds then
+  apply to the mean k̂(ivr) over the ivr seeds, and a mean still between them is "mixed"
+- recorded, not judged: success of each run, rate(ir) - rate(ivr) per seed, and with the stage-A (i)
+  runs given as i:<seed>, k̂ of each ir run against the (i) reference (does the spread alone move the
+  grasp point)
 """
 
 from __future__ import annotations
@@ -52,6 +68,8 @@ PREREQ, PASS_DROP, PASS_K, NONE_DROP, NONE_K = 0.80, 0.10, 0.5, 0.05, 0.2
 REL_K, REL_DROP, REJ_K, LOSS_DROP = 0.2, 0.05, 0.5, 0.10   # O3 on condition iv
 H4_ADD, H4_REJ = 0.10, 0.05                                # O2 = rate(iii) - rate(ii)
 REPEAT_HOLD = 0.05   # = the "no difference" threshold of O3/O2
+# stage R (BS-003 §7, 2026-12-17)
+LAYOUT_K, TRAJ_K = 0.2, 0.5   # O6 on condition ivr against the ir reference
 
 
 def load(run_dir: Path) -> list[dict]:
@@ -246,6 +264,81 @@ def verdict_b1(runs: dict[tuple[str, int], list[dict]], delta_mm: float,
     return {**out, "o3": o3, "o2": o2, "result": result}
 
 
+def o6_class(ks: list[float]) -> str:
+    if all(k < LAYOUT_K for k in ks):
+        return "(나) supported"
+    if all(k >= TRAJ_K for k in ks):
+        return "(가) supported"
+    return "boundary"
+
+
+def verdict_r(runs: dict[tuple[str, int], list[dict]], delta_mm: float) -> dict:
+    seeds = {c: sorted(s for cc, s in runs if cc == c) for c in ("ir", "ivr", "i")}
+    base = seeds["ir"]
+    other = sorted({c for c, _ in runs} - {"ir", "ivr", "i"})
+    if other:
+        raise ValueError(f"stage r takes conditions ir, ivr and (recorded only) i, not {other}")
+    if len(base) < 2 or not set(base) <= set(seeds["ivr"]):
+        raise ValueError("stage r needs ir on at least two seeds and ivr on every ir seed")
+    extra = [s for s in seeds["ivr"] if s not in base]
+    ref = [e for (c, _), eps in runs.items() if c == "ir" for e in eps]
+    rows = run_rows(runs)
+    rate = lambda c, s: rows[f"{c}:{s}"]["success"]  # noqa: E731
+    kh = {s: k_hat(runs[("ivr", s)], ref, delta_mm) for s in seeds["ivr"]}
+    per_seed = {s: {"k_hat_ivr": kh[s]["k_hat"], "shift_mm": kh[s]["shift_mm"], "se_mm": kh[s]["se_mm"],
+                    "rate_ir_minus_ivr_recorded": rate("ir", s) - rate("ivr", s)} for s in base}
+    extra_seeds = {s: {"k_hat_ivr": kh[s]["k_hat"], "rate_ivr": rate("ivr", s)} for s in extra}
+    spread_vs_i = None
+    if seeds["i"]:  # recorded only: does the spread alone move the grasp point (in units of δ)
+        ref_i = [e for (c, _), eps in runs.items() if c == "i" for e in eps]
+        spread_vs_i = {f"ir:{s}": k_hat(runs[("ir", s)], ref_i, delta_mm) for s in base}
+    prereq = all(rate("ir", s) >= PREREQ for s in base)
+    out = {"stage": "r", "delta_mm": delta_mm, "runs": rows, "seeds": seeds, "per_seed": per_seed,
+           "extra_seeds": extra_seeds, "k_hat_detail": {f"ivr:{s}": v for s, v in kh.items()},
+           "ir_against_i_recorded": spread_vs_i, "prerequisite_met": prereq, "mean_k_hat_ivr": None}
+    if not prereq:
+        return {**out, "o6": None, "result": "prerequisite failed: an ir run is below 0.80; the user decides"}
+    if any(kh[s]["k_hat"] is None for s in seeds["ivr"]):
+        return {**out, "o6": None, "result": "undetermined: too few closed episodes for k̂(ivr)"}
+    o6 = {"two_seed": o6_class([per_seed[s]["k_hat_ivr"] for s in base])}
+    if extra:
+        m = float(np.mean([kh[s]["k_hat"] for s in seeds["ivr"]]))
+        out["mean_k_hat_ivr"] = m
+        o6["means"] = o6_class([m])
+    if o6["two_seed"] != "boundary":
+        o6["final"] = o6["two_seed"]
+    elif extra:
+        o6["final"] = "mixed" if o6["means"] == "boundary" else o6["means"]
+    else:
+        o6["final"] = "boundary"
+    if o6["final"] == "boundary":
+        result = "boundary: add one seed to ivr (1 fine-tune), then rerun with the mean"
+    elif o6["final"] == "mixed":
+        result = "O6: mixed (the mean k̂(ivr) is still between 0.2 and 0.5); the user decides"
+    else:
+        result = f"O6: {o6['final']}"
+    return {**out, "o6": o6, "result": result}
+
+
+def print_r(v: dict) -> None:
+    for name, r in v["runs"].items():
+        print(f"{name}: success {r['success']:.3f} ({r['wilson95'][0]:.3f}-{r['wilson95'][1]:.3f}), closed {r['closed']}")
+    for s, p in v["per_seed"].items():
+        print(f"seed {s}: k̂(ivr) {p['k_hat_ivr']}, shift {p['shift_mm']} ± {p['se_mm']} mm, "
+              f"rate(ir)-rate(ivr) {p['rate_ir_minus_ivr_recorded']:+.3f} (recorded)")
+    for s, p in v["extra_seeds"].items():
+        print(f"extra seed {s}: rate(ivr) {p['rate_ivr']:.3f}, k̂(ivr) {p['k_hat_ivr']}")
+    for name, k in v["k_hat_detail"].items():
+        for x in k["excluded"]:
+            print(f"  {name} excluded {x['task']}: {x['reason']} (run {x['closed_run']}, reference {x['closed_reference']})")
+    for name, k in (v["ir_against_i_recorded"] or {}).items():
+        print(f"{name} against the (i) reference (recorded): k̂ {k['k_hat']}, shift {k['shift_mm']} ± {k['se_mm']} mm")
+    if v["mean_k_hat_ivr"] is not None:
+        print(f"mean k̂(ivr) over seeds {v['seeds']['ivr']}: {v['mean_k_hat_ivr']:.3f}")
+    print(f"O6: {v['o6']}")
+    print(v["result"])
+
+
 def print_b1(v: dict) -> None:
     for name, r in v["runs"].items():
         print(f"{name}: success {r['success']:.3f} ({r['wilson95'][0]:.3f}-{r['wilson95'][1]:.3f}), closed {r['closed']}")
@@ -274,7 +367,7 @@ def main() -> int:
     ap.add_argument("--out", required=True, type=Path)
     ap.add_argument("--delta-mm", type=float, required=True)
     ap.add_argument("--run", action="append", required=True, help="<condition>:<seed>:<eval result folder>")
-    ap.add_argument("--stage", choices=("a", "b1"), default="a", help="which §7 rule to apply")
+    ap.add_argument("--stage", choices=("a", "b1", "r"), default="a", help="which §7 rule to apply")
     ap.add_argument("--repeat", help="b1 only: <condition>:<seed>:<second evaluation folder of that run>")
     args = ap.parse_args()
     if args.repeat and args.stage != "b1":
@@ -285,6 +378,12 @@ def main() -> int:
         if (cond, int(seed)) in runs:
             raise ValueError(f"{cond}:{seed} given twice")
         runs[(cond, int(seed))] = load(Path(path))
+    if args.stage == "r":
+        v = verdict_r(runs, args.delta_mm)
+        v["inputs"] = args.run
+        (args.out / "verdict.json").write_text(json.dumps(v, indent=2, ensure_ascii=False))
+        print_r(v)
+        return 0
     if args.stage == "b1":
         repeat = None
         if args.repeat:

@@ -7,6 +7,7 @@
 #            args: <dataset name under /derived/lerobot> <seed> [extra lerobot-train args]
 #   eval     eval.py --out /out <args>
 #   analyze  analyze.py --out /out <args>
+#   layout   layout_spread.py: object start positions of demos and eval init states (CPU, OSMesa)
 set -euo pipefail
 trap 'chown -R "$HOST_UID:$HOST_GID" /out' EXIT
 STEP=$1; NAME=$2; shift 2
@@ -38,5 +39,6 @@ case $STEP in
     ;;
   eval)    python -B eval.py --out /out "$@" ;;
   analyze) python -B analyze.py --out /out "$@" ;;
+  layout)  MUJOCO_GL=osmesa PYOPENGL_PLATFORM=osmesa python -B layout_spread.py ;;
   *) echo "unknown step $STEP" >&2; exit 2 ;;
 esac
