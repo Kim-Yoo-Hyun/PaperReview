@@ -1,0 +1,5 @@
+round 0: tasks 1 bddl 1 prompts 1 max object spread 0.0 m -> ok
+round 1: tasks 1 bddl 1 prompts 1 max object spread 0.0 m -> ok
+reset state ids per round: [86112, 64482] (task ['pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_48', 'pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_language_8_view_0_0_100_0_0_initstate_0'])
+initshim restore line in log: True
+PASS
