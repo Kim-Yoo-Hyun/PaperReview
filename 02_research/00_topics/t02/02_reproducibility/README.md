@@ -48,6 +48,8 @@
 
 저장소 루트에서 실행한다. 아래 변수는 이 작업 전용이다. 원자료만 검산하려면 source 준비와 archive 복원만 필요하며 모델·전체 자산을 다시 받을 필요는 없다.
 
+데이터 volume `paper-bimanual-compression-data`(62 GB)는 2026-12-17 사용자 결정으로 지웠다(토픽 park). 지우기 전에 volume의 `results/`·`manifests/`가 위 두 `evidence.tar.xz`를 푼 내용과 파일 단위로 같음을 확인했다(`diff -rq`). 나머지는 `pins.json`의 고정 판본에서 받은 source·모델·자산(`sources/`·`downloads/`·`model/`·`model-rl/`), 두 압축본의 사본, 실행 중 임시 파일(`runtime/seed.json`)이었다. 아래 명령은 volume을 처음부터 다시 만든다.
+
 ```sh
 BC_RECIPE="$(pwd)/02_research/00_topics/t02/02_reproducibility"
 BC_IMAGE=paper-bimanual-compression-p0:20261202
