@@ -1,0 +1,44 @@
+2026-12-16T17:05:07 chain start (commit 5f4d2aa7, dirty files in smoke: 5, pid 1768978, stage b1, runs: iv-d30-s0 iv_d30_x18 0 ii-d30-s0 ii_d30_x18 0 iv-d30-s1 iv_d30_x18 1 ii-d30-s1 ii_d30_x18 1, inputs: i:0:20261214-eval-i-s0 i:1:20261215-eval-i-s1 iii:0:20261215-eval-iii-d30-s0 iii:1:20261215-eval-iii-d30-s1, repeat: i-s0-rep i-s0 0, trained:, evaluated:)
+2026-12-16T17:05:07 train iv-d30-s0 start
+2026-12-16T17:05:07 eval i-s0-rep start (repeat of i-s0)
+started t05-eval-i-s0-rep -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261216-eval-i-s0-rep
+started t05-train-iv-d30-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261216-train-iv-d30-s0
+EOF
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261216-eval-i-s0-rep
+2026-12-16T18:44:33 eval i-s0-rep end rc=0 success=0.976 (results/20261216-eval-i-s0-rep)
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261216-train-iv-d30-s0
+2026-12-16T20:28:44 train iv-d30-s0 end rc=0 exit=0 (results/20261216-train-iv-d30-s0)
+2026-12-16T20:28:44 train ii-d30-s0 start
+started t05-train-ii-d30-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261216-train-ii-d30-s0
+2026-12-16T20:29:04 eval iv-d30-s0 start
+started t05-eval-iv-d30-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261216-eval-iv-d30-s0
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261216-eval-iv-d30-s0
+2026-12-16T22:23:58 eval iv-d30-s0 end rc=0 success=0.876 (results/20261216-eval-iv-d30-s0)
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261216-train-ii-d30-s0
+2026-12-16T23:57:38 train ii-d30-s0 end rc=0 exit=0 (results/20261216-train-ii-d30-s0)
+2026-12-16T23:57:38 train iv-d30-s1 start
+started t05-train-iv-d30-s1 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261216-train-iv-d30-s1
+2026-12-16T23:57:58 eval ii-d30-s0 start
+started t05-eval-ii-d30-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261216-eval-ii-d30-s0
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261216-eval-ii-d30-s0
+2026-12-17T01:47:45 eval ii-d30-s0 end rc=0 success=0.918 (results/20261216-eval-ii-d30-s0)
+EOF
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261216-train-iv-d30-s1
+2026-12-17T03:27:45 train iv-d30-s1 end rc=0 exit=0 (results/20261216-train-iv-d30-s1)
+2026-12-17T03:27:45 train ii-d30-s1 start
+started t05-train-ii-d30-s1 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261217-train-ii-d30-s1
+2026-12-17T03:27:46 eval iv-d30-s1 start
+started t05-eval-iv-d30-s1 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261217-eval-iv-d30-s1
+EOF
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261217-eval-iv-d30-s1
+2026-12-17T05:25:45 eval iv-d30-s1 end rc=0 success=0.84 (results/20261217-eval-iv-d30-s1)
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261217-train-ii-d30-s1
+2026-12-17T06:57:17 train ii-d30-s1 end rc=0 exit=0 (results/20261217-train-ii-d30-s1)
+2026-12-17T06:57:45 eval ii-d30-s1 start
+started t05-eval-ii-d30-s1 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261217-eval-ii-d30-s1
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261217-eval-ii-d30-s1
+2026-12-17T07:48:42 eval ii-d30-s1 end rc=0 success=0.882 (results/20261217-eval-ii-d30-s1)
+2026-12-17T07:48:42 analyze start
+started t05-analyze-stage-b1 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261217-analyze-stage-b1
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261217-analyze-stage-b1
+2026-12-17T07:48:43 chain done (analyze rc=0)

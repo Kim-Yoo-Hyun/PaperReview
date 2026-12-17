@@ -1,0 +1,25 @@
+{
+  "commit": "5f4d2aa70a79f45493c0b308be94a8208f9223d1",
+  "dirty_files_in_smoke": 5,
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "config": {
+    "step": "eval",
+    "name": "i-s0-rep",
+    "args": [
+      "--checkpoint",
+      "/derived/train/i-s0/checkpoints/last/pretrained_model",
+      "--render-summary",
+      "/smoke/results/20261214-render-i/summary.json",
+      "--seed",
+      "0"
+    ]
+  },
+  "seed": "0",
+  "start": "2026-12-16T17:05:07+09:00",
+  "end": "2026-12-16T18:44:31+09:00",
+  "exit_code": 0,
+  "oom_killed_by_docker": false,
+  "gpu_hours": 1.657,
+  "gpu_hours_note": "wall time on one GPU"
+}

@@ -1,0 +1,98 @@
+{
+  "checkpoint": "/derived/train/iv-d30-s0/checkpoints/last/pretrained_model",
+  "model_sha256": "a19d690af4ab789d0ce4ba376f1ff2bc145300d9d1cfd3e1c59b8e403459d279",
+  "render_summary": "/smoke/results/20261214-render-i/summary.json",
+  "seed": 0,
+  "size": 256,
+  "n_action_steps": 10,
+  "chunk_size": 50,
+  "max_steps": 280,
+  "wait_steps": 10,
+  "success_criterion": "LIBERO check_success() within 280 steps (rlinf-libero 0.1.3)",
+  "episodes": 500,
+  "success": 0.876,
+  "failure_code_note": "SYSTEMATIC_GRASP_OFFSET is judged per condition in analyze.py",
+  "finished": "2026-12-16T13:23:54+00:00",
+  "tasks": {
+    "pick_up_the_alphabet_soup_and_place_it_in_the_basket": {
+      "success": 1.0,
+      "n": 50,
+      "closed": 50,
+      "mean_d_u_mm": 15.81688,
+      "grasp_object": "alphabet_soup_1",
+      "grasp_object_agree": 1.0
+    },
+    "pick_up_the_cream_cheese_and_place_it_in_the_basket": {
+      "success": 0.9,
+      "n": 50,
+      "closed": 50,
+      "mean_d_u_mm": 16.99944,
+      "grasp_object": "cream_cheese_1",
+      "grasp_object_agree": 1.0
+    },
+    "pick_up_the_salad_dressing_and_place_it_in_the_basket": {
+      "success": 1.0,
+      "n": 50,
+      "closed": 50,
+      "mean_d_u_mm": 20.92846,
+      "grasp_object": "salad_dressing_1",
+      "grasp_object_agree": 1.0
+    },
+    "pick_up_the_bbq_sauce_and_place_it_in_the_basket": {
+      "success": 0.72,
+      "n": 50,
+      "closed": 50,
+      "mean_d_u_mm": 19.86694,
+      "grasp_object": "bbq_sauce_1",
+      "grasp_object_agree": 1.0
+    },
+    "pick_up_the_ketchup_and_place_it_in_the_basket": {
+      "success": 0.82,
+      "n": 50,
+      "closed": 50,
+      "mean_d_u_mm": 15.584939999999996,
+      "grasp_object": "ketchup_1",
+      "grasp_object_agree": 1.0
+    },
+    "pick_up_the_tomato_sauce_and_place_it_in_the_basket": {
+      "success": 0.9,
+      "n": 50,
+      "closed": 50,
+      "mean_d_u_mm": 20.5674,
+      "grasp_object": "tomato_sauce_1",
+      "grasp_object_agree": 1.0
+    },
+    "pick_up_the_butter_and_place_it_in_the_basket": {
+      "success": 0.8,
+      "n": 50,
+      "closed": 50,
+      "mean_d_u_mm": 24.47144,
+      "grasp_object": "butter_1",
+      "grasp_object_agree": 1.0
+    },
+    "pick_up_the_milk_and_place_it_in_the_basket": {
+      "success": 0.78,
+      "n": 50,
+      "closed": 50,
+      "mean_d_u_mm": 20.94298,
+      "grasp_object": "milk_1",
+      "grasp_object_agree": 1.0
+    },
+    "pick_up_the_chocolate_pudding_and_place_it_in_the_basket": {
+      "success": 0.96,
+      "n": 50,
+      "closed": 50,
+      "mean_d_u_mm": 17.02546,
+      "grasp_object": "chocolate_pudding_1",
+      "grasp_object_agree": 1.0
+    },
+    "pick_up_the_orange_juice_and_place_it_in_the_basket": {
+      "success": 0.88,
+      "n": 50,
+      "closed": 50,
+      "mean_d_u_mm": 19.167260000000002,
+      "grasp_object": "orange_juice_1",
+      "grasp_object_agree": 1.0
+    }
+  }
+}

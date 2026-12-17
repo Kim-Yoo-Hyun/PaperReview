@@ -1,0 +1,15 @@
+{
+  "step": "train",
+  "name": "iv-d30-s1",
+  "container": "t05-train-iv-d30-s1",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "3544699071ad2018870efe9a6b66e5a4fa4c9776",
+  "dirty_files_in_smoke": 6,
+  "gpu": true,
+  "args": [
+    "iv_d30_x18",
+    "1"
+  ],
+  "launched": "2026-12-16T23:57:38+09:00"
+}
