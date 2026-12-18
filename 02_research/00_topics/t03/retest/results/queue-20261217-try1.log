@@ -1,0 +1,6 @@
+2026-12-17T14:33:29+09:00 start train s0
+started t03-rt-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261217-s0
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261217-s0/run_meta.json (exit 1)
+2026-12-17T17:41:08+09:00 end train s0 exit=1
+2026-12-17T17:41:08+09:00 queue stopped at train s0 (exit 1)
+종료됨

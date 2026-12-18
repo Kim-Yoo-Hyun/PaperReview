@@ -1,0 +1,1674 @@
+# 2026-12-17T14:33:29
+1.15 GiB /usr/bin/gnome-software --gapplication-service
+1.13 GiB /opt/zoom/zoom zoommtg://skku-edu.zoom.us/join?action=join&confno=4074408003&pwd=VjJRT0JOY
+0.50 GiB /usr/lib/claude-desktop/claude-desktop --type=renderer --crashpad-handler-pid=118059 --ena
+0.46 GiB /usr/bin/gnome-shell
+0.38 GiB /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=51230 --enable-crash-repo
+0.32 GiB /opt/zoom/ZoomWebviewHost webview:{7d9ba333-000b-49c5-8510-5f554de8d8d4}
+0.31 GiB /opt/google/chrome/chrome https://chatgpt.com/share/6b1dec8b-2e4c-83ee-a697-9f2aba2208be
+0.31 GiB /opt/google/chrome/chrome --type=gpu-process --gpu-recent-crash-count=0 --ozone-platform=x
+# 2026-12-17T14:34:30
+2.07 GiB ray::MultiStepRolloutWorker.generate
+2.06 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.06 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.05 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.03 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.03 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.02 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.02 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:35:30
+2.07 GiB ray::MultiStepRolloutWorker.generate
+2.06 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.06 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.05 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.03 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.03 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.02 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.02 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:36:31
+2.13 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.13 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.12 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.11 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.11 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.10 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.10 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.09 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:37:32
+2.17 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.17 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.16 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.16 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.16 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.15 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.15 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.13 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:38:32
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.18 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.17 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.16 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:39:33
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB ray::ChannelWorker
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.18 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:40:34
+2.59 GiB ray::ChannelWorker
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:41:35
+3.02 GiB ray::ChannelWorker
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:42:35
+3.42 GiB ray::ChannelWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:43:36
+3.82 GiB ray::ChannelWorker
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:44:37
+4.19 GiB ray::ChannelWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:45:38
+4.37 GiB ray::ChannelWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:46:38
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:47:39
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:48:40
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:49:41
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:50:41
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:51:42
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:52:43
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:53:44
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.19 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:54:44
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:55:45
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:56:46
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.19 GiB ray::ChannelWorker
+2.08 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.07 GiB ray::MultiStepRolloutWorker.generate
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:57:47
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.61 GiB ray::ChannelWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:58:47
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+3.00 GiB ray::ChannelWorker
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T14:59:48
+3.39 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:00:49
+3.64 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:01:49
+3.80 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:02:50
+3.97 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:03:51
+4.34 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:04:52
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.66 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:05:52
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.66 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:06:53
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.66 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:07:54
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.66 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:08:55
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.66 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:09:55
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:10:56
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:11:57
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:12:58
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.20 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:13:58
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.64 GiB ray::ChannelWorker
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:14:59
+3.06 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:16:00
+3.44 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:17:01
+3.82 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:18:01
+4.21 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:19:02
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.72 GiB python -B render.py --data-root /data/libero --out /derived/render --summary-copy /out/sum
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:20:03
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:21:04
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:22:04
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:23:05
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:24:06
+4.74 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:25:07
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.28 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.25 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:26:08
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:27:08
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:28:09
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:29:10
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.61 GiB ray::ChannelWorker
+2.25 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:30:11
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.98 GiB ray::ChannelWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:31:11
+3.33 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:32:12
+3.74 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:33:13
+3.85 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:34:13
+3.97 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:35:14
+4.04 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:36:15
+4.13 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:37:16
+4.22 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:38:16
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.69 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:39:17
+6.86 GiB ray::EmbodiedFSDPActor.run_training
+4.69 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:40:18
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.69 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:41:19
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.69 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:42:19
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.69 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:43:20
+4.73 GiB ray::ChannelWorker
+3.02 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.25 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:44:21
+3.02 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:45:21
+3.02 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:46:22
+3.02 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:47:23
+3.02 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:48:24
+3.02 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.40 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.39 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.39 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.39 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.37 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.34 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.33 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:49:24
+3.02 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.42 GiB ray::ChannelWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:50:25
+3.02 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.79 GiB ray::ChannelWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.21 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:51:26
+3.17 GiB ray::ChannelWorker
+3.02 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:52:27
+3.55 GiB ray::ChannelWorker
+3.02 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.28 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.25 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:53:27
+3.93 GiB ray::ChannelWorker
+3.02 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.25 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.25 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:54:28
+4.31 GiB ray::ChannelWorker
+3.02 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:55:29
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:56:30
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:57:30
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:58:31
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T15:59:32
+6.90 GiB ray::EmbodiedFSDPActor.run_training
+4.68 GiB ray::ChannelWorker
+3.51 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:00:33
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:01:33
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:02:34
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:03:35
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:04:36
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.55 GiB ray::ChannelWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:05:36
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.71 GiB ray::ChannelWorker
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:06:37
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.82 GiB ray::ChannelWorker
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:07:38
+3.03 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:08:38
+3.40 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.25 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.25 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.25 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.25 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:09:39
+3.77 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:10:40
+4.06 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:11:41
+4.22 GiB ray::ChannelWorker
+3.01 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:12:41
+6.92 GiB ray::EmbodiedFSDPActor.run_training
+4.70 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:13:42
+6.92 GiB ray::EmbodiedFSDPActor.run_training
+4.70 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.24 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:14:43
+6.92 GiB ray::EmbodiedFSDPActor.run_training
+4.69 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:15:44
+6.92 GiB ray::EmbodiedFSDPActor.run_training
+4.69 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:16:45
+6.92 GiB ray::EmbodiedFSDPActor.run_training
+4.69 GiB ray::ChannelWorker
+3.50 GiB ray::MultiStepRolloutWorker
+2.23 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+2.22 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:17:45
+6.67 GiB ray::EmbodiedFSDPActor.run_training
+4.49 GiB ray::ChannelWorker
+3.26 GiB ray::MultiStepRolloutWorker
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:18:46
+2.77 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.98 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.97 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.97 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.97 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.97 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:19:47
+2.76 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.12 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:20:48
+2.76 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:21:48
+2.76 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:22:49
+2.65 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.05 GiB ray::ChannelWorker
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:23:50
+2.64 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.44 GiB ray::ChannelWorker
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:24:51
+2.84 GiB ray::ChannelWorker
+2.64 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.96 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:25:51
+3.21 GiB ray::ChannelWorker
+2.64 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:26:52
+3.55 GiB ray::ChannelWorker
+2.88 GiB gr00t/eval/sim/LIBERO/libero_uv/.venv/bin/python /val/libero_all.py
+2.57 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:27:53
+3.95 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.51 GiB gr00t/eval/sim/LIBERO/libero_uv/.venv/bin/python /val/libero_all.py
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:28:54
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.41 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+2.35 GiB gr00t/eval/sim/LIBERO/libero_uv/.venv/bin/python /val/libero_all.py
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:29:54
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.41 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:30:55
+6.42 GiB ray::EmbodiedFSDPActor.run_training
+4.41 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:31:56
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.41 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:32:57
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.41 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:33:58
+4.41 GiB ray::ChannelWorker.get
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:34:58
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:35:59
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:37:00
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:38:01
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:39:01
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.89 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:40:02
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.05 GiB ray::ChannelWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:41:03
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.19 GiB ray::ChannelWorker
+1.95 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:42:03
+2.61 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:43:04
+2.99 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:44:05
+3.37 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:45:06
+3.75 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:46:06
+4.19 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:47:07
+6.40 GiB ray::EmbodiedFSDPActor.run_training
+4.45 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:48:08
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.45 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:49:09
+6.38 GiB ray::EmbodiedFSDPActor.run_training
+4.45 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:50:09
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.45 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:51:10
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.45 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:52:11
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:53:12
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:54:13
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:55:13
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.01 GiB ray::ChannelWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:56:14
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.41 GiB ray::ChannelWorker
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:57:15
+2.80 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:58:16
+3.18 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T16:59:16
+3.55 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:00:17
+3.85 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:01:18
+4.11 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:02:19
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.51 GiB /opt/gr00t-venv/bin/python /opt/gr00t-venv/bin/hf download nvidia/GR00T-N1.7-LIBERO --revi
+4.46 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:03:19
+6.34 GiB ray::EmbodiedFSDPActor.run_training
+4.94 GiB /opt/gr00t-venv/bin/python /opt/gr00t-venv/bin/hf download nvidia/GR00T-N1.7-LIBERO --revi
+4.46 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:04:20
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.62 GiB /opt/gr00t-venv/bin/python /opt/gr00t-venv/bin/hf download nvidia/GR00T-N1.7-LIBERO --revi
+4.46 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:05:21
+6.34 GiB ray::EmbodiedFSDPActor.run_training
+4.46 GiB ray::ChannelWorker
+3.99 GiB /opt/gr00t-venv/bin/python /opt/gr00t-venv/bin/hf download nvidia/GR00T-N1.7-LIBERO --revi
+3.10 GiB ray::MultiStepRolloutWorker
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:06:22
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.46 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:07:22
+2.62 GiB /opt/gr00t-venv/bin/python /opt/gr00t-venv/bin/hf download nvidia/GR00T-N1.7-SimplerEnv-Fr
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:08:23
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:09:24
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:10:25
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.96 GiB ray::ChannelWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:11:25
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.35 GiB ray::ChannelWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:12:26
+2.73 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:13:27
+3.10 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:14:28
+3.53 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:15:28
+3.90 GiB ray::ChannelWorker
+2.56 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:16:29
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.47 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:17:30
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.47 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:18:31
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.47 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:19:31
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.47 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:20:32
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.47 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:21:33
+6.45 GiB ray::EmbodiedFSDPActor.run_training
+4.47 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:22:34
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:23:34
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:24:35
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:25:36
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.31 GiB /workspace/Isaac-GR00T/gr00t/eval/sim/LIBERO/libero_uv/.venv/bin/python -c from multiproce
+2.31 GiB /workspace/Isaac-GR00T/gr00t/eval/sim/LIBERO/libero_uv/.venv/bin/python -c from multiproce
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:26:37
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.30 GiB /workspace/Isaac-GR00T/gr00t/eval/sim/LIBERO/libero_uv/.venv/bin/python -c from multiproce
+2.30 GiB /workspace/Isaac-GR00T/gr00t/eval/sim/LIBERO/libero_uv/.venv/bin/python -c from multiproce
+2.08 GiB ray::ChannelWorker
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:27:37
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.28 GiB ray::ChannelWorker
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:28:38
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.41 GiB ray::ChannelWorker
+2.11 GiB /workspace/Isaac-GR00T/gr00t/eval/sim/LIBERO/libero_uv/.venv/bin/python -c from multiproce
+2.10 GiB /workspace/Isaac-GR00T/gr00t/eval/sim/LIBERO/libero_uv/.venv/bin/python -c from multiproce
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:29:39
+2.76 GiB ray::ChannelWorker
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.90 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:30:40
+3.12 GiB ray::ChannelWorker
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:31:40
+3.47 GiB ray::ChannelWorker
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:32:41
+3.62 GiB ray::ChannelWorker
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:33:42
+3.75 GiB ray::ChannelWorker
+3.08 GiB /usr/bin/python3 /usr/share/apport/apport -p124 -s11 -c18446744073709551615 -d1 -P3330360 
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:34:43
+4.18 GiB /usr/bin/python3 /usr/share/apport/apport -p124 -s11 -c18446744073709551615 -d1 -P3330360 
+4.10 GiB ray::ChannelWorker
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+1.94 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:35:43
+6.48 GiB ray::EmbodiedFSDPActor.run_training
+4.46 GiB ray::ChannelWorker
+3.34 GiB /usr/bin/python3 /usr/share/apport/apport -p124 -s11 -c18446744073709551615 -d1 -P3330360 
+3.10 GiB ray::MultiStepRolloutWorker
+1.93 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:36:44
+6.48 GiB ray::EmbodiedFSDPActor.run_training
+4.46 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+2.99 GiB /usr/bin/python3 /usr/share/apport/apport -p124 -s11 -c18446744073709551615 -d1 -P3330360 
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:37:45
+6.48 GiB ray::EmbodiedFSDPActor.run_training
+5.23 GiB /usr/bin/python3 /usr/share/apport/apport -p124 -s11 -c18446744073709551615 -d1 -P3330360 
+4.46 GiB ray::ChannelWorker
+3.10 GiB ray::MultiStepRolloutWorker
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:38:46
+6.48 GiB ray::EmbodiedFSDPActor.run_training
+4.46 GiB ray::ChannelWorker
+3.43 GiB /usr/bin/python3 /usr/share/apport/apport -p124 -s11 -c18446744073709551615 -d1 -P3330360 
+3.10 GiB ray::MultiStepRolloutWorker
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:39:47
+6.47 GiB ray::EmbodiedFSDPActor.run_training
+4.46 GiB ray::ChannelWorker
+3.81 GiB /usr/bin/python3 /usr/share/apport/apport -p124 -s11 -c18446744073709551615 -d1 -P3330360 
+3.09 GiB ray::MultiStepRolloutWorker
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.92 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.91 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+# 2026-12-17T17:40:47
+4.41 GiB /usr/bin/python3 /usr/share/apport/apport -p124 -s11 -c18446744073709551615 -d1 -P3330360 
+2.58 GiB ray::EmbodiedFSDPActor.recv_rollout_trajectories
+2.22 GiB /workspace/Isaac-GR00T/gr00t/eval/sim/LIBERO/libero_uv/.venv/bin/python -c from multiproce
+2.22 GiB /workspace/Isaac-GR00T/gr00t/eval/sim/LIBERO/libero_uv/.venv/bin/python -c from multiproce
+2.22 GiB /workspace/Isaac-GR00T/gr00t/eval/sim/LIBERO/libero_uv/.venv/bin/python -c from multiproce
+1.88 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.88 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac
+1.88 GiB /opt/venv/evo1/bin/python -c from multiprocessing.spawn import spawn_main; spawn_main(trac

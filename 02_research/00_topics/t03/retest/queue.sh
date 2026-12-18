@@ -25,7 +25,7 @@ cd "$(dirname "${BASH_SOURCE[0]}")"
 if [ $# -gt 0 ]; then SEEDS=("$@"); else SEEDS=(0 1 2); fi
 q() { echo "$(date -Is) $*"; }
 
-declare -A TRAIN=([0]=s0 [1]=s1 [2]=s2)
+declare -A TRAIN=([0]=s0r2 [1]=s1 [2]=s2)
 mkdir -p results
 ../smoke/memwatch.sh "results/queue-$(date +%Y%m%d)-mem.csv" 2 30 &
 MW=$!
