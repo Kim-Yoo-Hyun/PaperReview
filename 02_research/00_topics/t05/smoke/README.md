@@ -18,6 +18,7 @@
 | `run.sh`, `inside.sh` | 호스트 실행기와 컨테이너 안 실행기. 단계마다 `results/<날짜>-<단계>-<이름>/`에 `run_meta.json`을 쓴다. 단계 R 계획(`plan`)은 GPU 없이 메모리 6 GiB(swap 없음)·CPU 4개로 제한하고, 커널 OOM이 이 컨테이너를 먼저 고르게 한다(t03 재시험과 나란히 돌리려고). |
 | `stage_a.sh`, `sample_mem.sh` | 학습을 차례로 돌리고, 끝난 체크포인트를 다음 학습과 나란히 평가한 뒤 `analyze.py`를 부른다. 실행 목록, 판정 규칙, 분석에 그대로 넣을 앞 단계 평가, 같은 체크포인트의 재평가는 인자(`--run`, `--stage`, `--input`, `--repeat`)로 받고, 인자가 없으면 단계 A의 학습 4회다. 조건 (i)(단계 R은 (ir)) 평가가 0.80 미만이면 새 학습을 시작하지 않는다(`analyze.py`의 전제는 두 시드 모두 ≥ 0.80). 단계마다 GPU 메모리·사용률과 컨테이너 RAM을 2초 간격으로 `mem.csv`에 남긴다. |
 | `orchestrate.sh`, `hold.sh`, `guard.sh` | 단계 R 계획(`plan r50`)을 t03 재시험과 나란히 돌린 감시·재시도 스크립트다. 2026-12-17에 돈 파일을 바이트 그대로 옮겼다. `hold.sh`는 호스트 RAM(MemTotal − MemAvailable)이 문턱 이하로 60초 이어질 때 시작을 허락한다. `guard.sh`는 1초마다 호스트 RAM과 컨테이너 cgroup 메모리를 적고, 55 GiB를 넘으면 그 컨테이너만 멈춘다. `orchestrate.sh`는 소량 측정(과제 10개 × 시연 3개) 뒤 cgroup 최고값이 6 GiB 미만일 때만 `run.sh plan r50`을 부르고, 멈추면 다시 기다린다. 경로 변수 `H`가 실행 당시의 세션 임시 폴더를 가리키므로, 다시 쓰려면 이 폴더로 고친다. |
+| `stage_r.sh` | 단계 R 연쇄다. 아래 단계 R 명령을 차례로 돌린다: (ir)·(ivr) 렌더링 → 렌더링 QA(확인 8) → 변환 두 번 → `stage_a.sh --stage r`. QA는 두 조건의 IK 플래그 시연 0, 기록 상태보다 1 mm 넘게 더 들어간 시연 0, 두 조건의 시연이 계획의 통과 시연과 같음, 과제별 u가 단계 B1과 같음을 보고, 어긋나면 변환 전에 멈춘다(로그의 `STOP`). 잘린 행동이 있는 시연이 5%를 넘을 때도 학습 전에 멈춘다. 렌더링·변환도 `run_meta.json`과 `mem.csv`(2초)를 남긴다. |
 
 ## 설계에서 정한 것
 
@@ -137,6 +138,8 @@ setsid -f ./stage_a.sh --stage r \
     --run "ivr-r50-s0 ivr_r50_d30 0" --run "ir-r50-s0 ir_r50 0" --run "ivr-r50-s1 ivr_r50_d30 1" --run "ir-r50-s1 ir_r50 1" \
     --input i:0:20261214-eval-i-s0 --input i:1:20261215-eval-i-s1 \
     >> results/chain-$(date +%Y%m%d).txt 2>&1 < /dev/null   # (i) 평가는 기록용 k̂(ir 대 i)에만 들어간다
+# 위 렌더링부터 학습까지를 한 번에(렌더링 QA에서 어긋나면 변환 전에 멈춤):
+setsid -f ./stage_r.sh >> results/chain-$(date +%Y%m%d).txt 2>&1 < /dev/null
 ```
 
 ## 실행 전에 확인할 것
