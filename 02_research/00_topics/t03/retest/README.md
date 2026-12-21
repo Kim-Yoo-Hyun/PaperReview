@@ -264,6 +264,24 @@ B1이 GPU와 호스트 RAM을 쓰고 있어, CPU 확인까지 모두 B1 연쇄�
       - 과제 집합: LIBERO-Plus 교란 과제 2,402개와 저장 상태 복원(`LP_INITSTATE=1`). 공식은 LIBERO-Spatial 10과제 × 50 상태다.
       - [smoke의 구현 차이](../smoke/README.md): flash-attn 대신 표준 attention과 마스크 위치 보정. 메모리 배치 수정 항목 5–10은 값을 바꾸지 않는다.
     - 공식 문서의 상승(0.656→0.750)이 몇 회 갱신에서 나왔는지는 이 설정 파일로 알 수 없다.
+  - **공식 결과의 계산 규모 (2026-12-21 사용자 요청, GPU 없이) [외부]:** 찾은 곳은 네 군데다.
+    - [Evo-1 문서](https://rlinf.readthedocs.io/en/latest/rst_source/examples/embodied/evo1.html)(최신판은 실행 명령과 문구 일부가 다르지만, 아래 규모 정보는 `2348ece3` 사본과 같다): 하드웨어는 "1 node · 4–8 GPUs"다. 결과표는 SFT 0.656 → GRPO 0.750(n=64, best ckpt)이다. 단일 과제는 "tens of GRPO steps" 안에 오른다고 적었다.
+      - 갱신 횟수, GPU 종류, 학습 시간은 적혀 있지 않다.
+    - 공식 설정 파일: `total_num_envs: 64`의 주석이 "64 // 8 GPUs = 8 env/worker"라, GPU 8장 기준으로 쓴 설정이다. 학습 중 검증은 꺼져 있다(`val_check_interval: -1`).
+    - v0.4 릴리스 노트(RLinf `2348ece3`의 `docs/source-en/rst_source/resources/release_v0.4.rst`, "RLinf v0.4 Test Results")의 시험 결과 곡선([그림](https://github.com/RLinf/misc/raw/main/pic/release_0.4/libero_spatial_grpo_evo1.png)): TensorBoard `env/success_once`, 실행 `20261007-10:52:39-libero_spatial_grpo_evo1`이다.
+      - x축은 step 0–66이고, step 66의 값은 0.748이다.
+      - `env/`는 학습 rollout 지표다(`embodied_runner.py` 387행. 검증은 `eval/`).
+      - 눈으로 읽은 값: step 0–30은 대체로 0.65–0.75에서 흔들린다. step 55–66은 0.71–0.79다.
+    - Hugging Face와 레지스트리: RLinf가 올린 Evo-1 GRPO 모델 카드는 찾지 못했다. `pr-0958`(RLinf-VLA)은 RLinf의 Evo-1 지원(2026/07)보다 앞선 논문이다.
+    - 못 찾은 것: GPU 종류, 학습 시간, 결과표의 0.750이 어느 실행·step의 값인지.
+      - 곡선의 시작 값(약 0.70)은 결과표의 SFT 0.656과 다르다. 그래서 표와 곡선이 같은 실행인지는 모른다.
+  - **RTX 5090 한 장으로 옮기면 [추론]:**
+    - 곡선 실행이 공식 설정 그대로라면 66회 × 512 = 33,792 에피소드다.
+      - 우리 128 에피소드 갱신 264회분이다. 우리 갱신 17.5분 기준으로 학습만 약 77시간(3.2일)이 걸린다.
+      - 시드 3개면 약 231시간이고, 시드마다 평가(LIBERO-Plus 2,402개 3.6시간)를 더한다.
+      - 단계 1′의 LIBERO-Spatial 갱신(약 15분) 기준이면 학습은 시드당 약 66시간이다.
+    - 이번 재시험의 7,680 에피소드는 그 23%, 곡선의 step 15에 해당한다. 곡선에서 그 구간은 아직 오르지 않은 쪽이다.
+    - 갱신 구성은 같게 할 수 없다. 공식은 갱신당 512 에피소드(group 64)다. 이 컴퓨터에서는 512를 한 갱신에 담으면 RAM이 찼다([smoke 조건](../smoke/README.md)). 그래서 같은 에피소드 수를 갱신 264회(group 16씩, optimizer step 20회씩)로 나눠 쓰는 꼴이 된다.
   - **읽기 [추론]:**
     - 로그에 남은 갱신별 값으로는 시드 0만 크게 떨어진 것을 가를 수 없다. KL, 기울기 크기, clip 비율, rollout 성공률은 세 시드가 거의 같았다.
     - 통과 비율 하한만 시드 0이 조금 높았다. 그러나 순서(0 > 1 > 2)가 평가 하락의 순서(0 > 2 > 1)와 맞지 않고, 시드가 3개뿐이며 지표 여러 개를 비교했다. 그래서 원인 후보로 두지 않는다.
