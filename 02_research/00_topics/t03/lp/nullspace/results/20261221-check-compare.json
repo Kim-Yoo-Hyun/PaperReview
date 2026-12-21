@@ -1,0 +1,131 @@
+{
+ "pass": true,
+ "rules": {
+  "N: pool trial 0 of all 350 Robot tasks first": {
+   "pass": true,
+   "detail": {
+    "pool_size": 17500,
+    "after_350": [
+     [
+      258,
+      1
+     ],
+     [
+      259,
+      1
+     ]
+    ]
+   }
+  },
+  "N: shim pool line and initshim restore line in log": {
+   "pass": true,
+   "detail": ""
+  },
+  "U: pool trial 0 of all 350 Robot tasks first": {
+   "pass": true,
+   "detail": {
+    "pool_size": 17500,
+    "after_350": [
+     [
+      258,
+      1
+     ],
+     [
+      259,
+      1
+     ]
+    ]
+   }
+  },
+  "U: shim pool line and initshim restore line in log": {
+   "pass": true,
+   "detail": ""
+  },
+  "U: every set_init_state synced (gap after 0, gap before > 0)": {
+   "pass": true,
+   "detail": [
+    [
+     "MountedPanda1",
+     0.0768,
+     0.0
+    ],
+    [
+     "MountedPanda11",
+     0.0801,
+     0.0
+    ],
+    [
+     "MountedPanda101",
+     0.1141,
+     0.0
+    ],
+    [
+     "MountedPanda121",
+     0.1142,
+     0.0
+    ]
+   ]
+  },
+  "N: no sync (gap after equals gap before, > 0)": {
+   "pass": true,
+   "detail": [
+    [
+     "MountedPanda1",
+     0.0768,
+     0.0768
+    ],
+    [
+     "MountedPanda11",
+     0.0801,
+     0.0801
+    ],
+    [
+     "MountedPanda101",
+     0.1141,
+     0.1141
+    ],
+    [
+     "MountedPanda121",
+     0.1142,
+     0.1142
+    ]
+   ]
+  },
+  "N and U reset the same (task, trial)": {
+   "pass": true,
+   "detail": {
+    "tasks": [
+     258,
+     259,
+     260,
+     261
+    ]
+   }
+  },
+  "N-U joint difference after the reset matches the CPU replay (within 0.005 rad)": {
+   "pass": true,
+   "detail": [
+    {
+     "task_id": 258,
+     "dq_after_reset_rad": 0.0383,
+     "replay_dq_settle_rad": 0.0383
+    },
+    {
+     "task_id": 259,
+     "dq_after_reset_rad": 0.0833,
+     "replay_dq_settle_rad": 0.0833
+    },
+    {
+     "task_id": 260,
+     "dq_after_reset_rad": 0.1224,
+     "replay_dq_settle_rad": 0.1224
+    },
+    {
+     "task_id": 261,
+     "dq_after_reset_rad": 0.1078,
+     "replay_dq_settle_rad": 0.1078
+    }
+   ]
+  }
+ }
+}

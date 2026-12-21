@@ -77,11 +77,32 @@
 
 - **정책·경로:** Evo-1 SFT(`Evo1_LIBERO`). A와 같은 이미지·설정이다(`LP_INITSTATE=1`, 350 step, trial 0).
 - **과제:** Robot 범주 350개만 평가한다(`env.eval.task_id_filter`, env 16 × rollout 22 = 352회).
+  - **고침 (2026-12-21, shim을 쓰다 찾음, GPU 결과 전):** `task_id_filter`만 켜면 RLinf v0.4가 평가 순서를 과제 단위로 만든다. 한 과제의 모든 trial이 끝나야 다음 과제로 간다(`libero_env.py` 481–505행, `get_reset_state_ids_all`) [관측 코드].
+    - 그러면 352회가 앞쪽 과제 몇 개의 여러 trial에만 가서, 과제마다 trial 0을 도는 설계가 되지 않는다.
+    - shim이 필터한 과제의 순서를 필터 없는 평가와 같은 trial 우선으로 바꾼다. 350개 과제의 trial 0이 먼저 오고, 남는 2회는 trial 1이라 `parse.py`가 버린다.
+    - 판정 기준은 바꾸지 않았다.
 - **조건:** N과 U를 새로 한 번씩 평가한다. 과제마다 짝을 짓는다.
 - **비용:** 약 0.5–0.6 GPU-시간 × 2 [추론].
-- **U를 켜는 방법:** 평가 프로세스 안에서 `set_init_state` 직후에 `sync_null_target`을 부르는 shim이다. GPU 실행 전에 쓰고 CPU로 확인한 뒤 커밋한다.
-  - 확인할 것: U에서 복원 직후 `gap_target_rad`가 0이고, N에서는 그대로다.
+- **U를 켜는 방법:** [shim/sitecustomize.py](./shim/sitecustomize.py). 실행은 [run_eval.sh](./run_eval.sh)와 [inside.sh](./inside.sh)이고, `../inside.sh`와 `../run.sh`는 바꾸지 않는다.
+  - shim은 `../initshim`(A의 복원 경로)을 그대로 불러온다.
+  - LIBERO-Plus `ControlEnv.set_init_state`를 env worker 안에서 감싸, 복원 직후·안정화 전에 영공간 목표와 복원 자세의 차이를 로그에 적는다. U(`LP_NULLSPACE=1`)에서는 `sync_null_target`을 부르고, N(`LP_NULLSPACE=0`)에서는 적기만 한다.
+  - N도 같은 shim을 거쳐 두 조건의 차이는 이 호출 하나다.
+- **shim CPU 확인 (GPU 전, 기준은 확인 전에 적음):** `run_eval.sh check N`과 `check U`로 확인한다. 평가와 같은 설정 풀이로 env 4개를 만들어 한 번 reset하고, 정책은 쓰지 않는다. 비교는 [shimcheck.py](./shimcheck.py) `compare`다. 다음을 모두 통과해야 GPU 평가로 간다.
+  - 두 조건 모두 평가 순서의 처음 350개가 Robot 과제 350개의 trial 0이다. 로그에 shim 순서 줄과 initshim 복원 줄이 있다.
+  - U: 모든 `set_init_state` 뒤 차이가 0이고, 그 전 차이는 0보다 크다.
+  - N: 차이가 그대로다(뒤 = 전, 0보다 큼).
+  - N과 U가 같은 (과제, trial)을 reset한다.
+  - reset(안정화 15 step) 뒤 N−U 관절 차이가 과제마다 CPU 재생의 `dq_settle_rad`와 0.005 rad 안에서 같다.
+  - 하나라도 통과하지 못하면 원인을 찾아 고치고, 그 사실을 여기에 적은 뒤 다시 확인한다.
+  - **결과 (2026-12-21) [관측 실행]: 모두 통과.** N은 10:51, U는 10:52에 돌았다(각 40초, exit 0, GPU 0시간). [비교](./results/20261221-check-compare.json), [N](./results/20261221-check-N/run_meta.json), [U](./results/20261221-check-U/run_meta.json).
+    - 평가 순서: 17,500개 상태(350개 과제 × 50 trial) 가운데 처음 350개가 Robot 과제 350개의 trial 0이었다. 351·352번째는 과제 258·259의 trial 1이었다.
+    - reset한 과제 258–261(`MountedPanda1`·`11`·`101`·`121`)에서 영공간 목표 어긋남은 0.077–0.114 rad였다. U에서는 모두 0이 됐고, N에서는 그대로였다.
+    - reset 뒤 N−U 관절 차이(0.038–0.122 rad)는 네 과제 모두 CPU 재생의 `dq_settle_rad`와 소수점 넷째 자리까지 같았다.
+    - 이 실행의 커밋 상태에는 shim 파일이 아직 커밋 전(dirty)으로 적혀 있다. 이 확인 뒤 같은 파일을 그대로 커밋했다.
 - **예측 [추론]:** U의 성공률이 N보다 높다. 크기는 +5%p 이상이다.
+- **결과의 해석 (2026-12-21 사용자 결정, GPU 결과 전):** CPU 재생에서 N−U 관절 차이의 대부분(중앙값 76%)은 정책이 움직이기 전 안정화 15 step 동안 생겼다.
+  - 그래서 Robot 성공률이 U에서 오르면("기전 확인"), 원인은 "안정화 중 팔이 교란 자세로 끌려가는 것"이라고 해석한다.
+  - 한계: U는 안정화 뒤 정책이 움직이는 동안의 끌림도 함께 없앤다. 이 평가만으로 두 구간의 몫을 나누지 않는다. 안정화 구간이 주된 부분이라는 근거는 CPU 재생의 76%다(정해진 행동 열 기준이며 정책 행동은 아니다).
 - **판정 (짝지은 McNemar 정확 검정, 양측):**
   - **기전 확인:** U − N ≥ +5%p(순 18과제 이상)이고 p < 0.05다.
   - **작은 효과:** p < 0.05이지만 차이가 +5%p 미만이다. 기전 확인으로 세지 않는다.

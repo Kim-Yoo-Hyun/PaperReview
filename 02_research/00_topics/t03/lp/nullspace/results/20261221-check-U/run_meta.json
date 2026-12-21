@@ -1,0 +1,29 @@
+{
+  "commit": "6fee1abffc198042af18a7fa706d858e97524c97",
+  "dirty": [
+    " M 02_research/00_topics/t03/lp/nullspace/README.md",
+    "?? 02_research/00_topics/t03/lp/nullspace/inside.sh",
+    "?? 02_research/00_topics/t03/lp/nullspace/run_eval.sh",
+    "?? 02_research/00_topics/t03/lp/nullspace/shim/",
+    "?? 02_research/00_topics/t03/lp/nullspace/shimcheck.py"
+  ],
+  "image": "t03-lp:0.1.5",
+  "image_id": "sha256:3b04df5ec77a10aa7ddcfd6d2b205328007b2bac23d0944f80bae8b95dcae162",
+  "mode": "check",
+  "condition": "U",
+  "lp_nullspace": 1,
+  "lp_initstate": 1,
+  "max_steps": 350,
+  "tasks": "350 Robot Initial States tasks, trial 0",
+  "overrides": [],
+  "seed": "config default env.eval.seed (see config_resolved.yaml)",
+  "resolved_config": "config_resolved.yaml (written by inside.sh)",
+  "start": "2026-12-21T10:52:01+09:00",
+  "end": "2026-12-21T10:52:41+09:00",
+  "exit_code": 0,
+  "oom_killed_by_docker": false,
+  "stopped_by_watchdog": false,
+  "gpu": "none (CPU)",
+  "gpu_hours": 0,
+  "wall_hours": 0.011
+}
