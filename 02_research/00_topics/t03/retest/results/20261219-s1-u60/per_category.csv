@@ -1,0 +1,8 @@
+category,success,total,rate_pct,official_pct,diff_pct
+Background Textures,230,258,89.15,86.43,2.72
+Camera Viewpoints,134,376,35.64,38.03,-2.39
+Language Instructions,265,390,67.95,68.97,-1.02
+Objects Layout,273,385,70.91,67.53,3.38
+Light Conditions,256,292,87.67,86.64,1.03
+Sensor Noise,277,351,78.92,75.21,3.71
+Robot Initial States,175,350,50.0,49.14,0.86

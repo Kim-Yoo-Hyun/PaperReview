@@ -1,0 +1,54 @@
+{
+ "criterion": "rlinf-v0.4 libero-plus success_once within 350 sim steps (14-step chunks)",
+ "tasks_seen": 2402,
+ "tasks_expected": 2402,
+ "missing_tasks": 0,
+ "other_trials_dropped": 14,
+ "categories": {
+  "Background Textures": {
+   "success": 230,
+   "total": 258,
+   "rate_pct": 89.15,
+   "diff_pct": 2.72
+  },
+  "Camera Viewpoints": {
+   "success": 134,
+   "total": 376,
+   "rate_pct": 35.64,
+   "diff_pct": -2.39
+  },
+  "Language Instructions": {
+   "success": 265,
+   "total": 390,
+   "rate_pct": 67.95,
+   "diff_pct": -1.02
+  },
+  "Objects Layout": {
+   "success": 273,
+   "total": 385,
+   "rate_pct": 70.91,
+   "diff_pct": 3.38
+  },
+  "Light Conditions": {
+   "success": 256,
+   "total": 292,
+   "rate_pct": 87.67,
+   "diff_pct": 1.03
+  },
+  "Sensor Noise": {
+   "success": 277,
+   "total": 351,
+   "rate_pct": 78.92,
+   "diff_pct": 3.71
+  },
+  "Robot Initial States": {
+   "success": 175,
+   "total": 350,
+   "rate_pct": 50.0,
+   "diff_pct": 0.86
+  }
+ },
+ "category_mean_pct": 68.61,
+ "mean_diff_pct": 1.19,
+ "stop": false
+}

@@ -1,0 +1,25 @@
+2026-12-17T17:42:26+09:00 start train s0r2
+started t03-rt-s0r2 -> /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261217-s0r2
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261217-s0r2/run_meta.json (exit 0)
+2026-12-18T11:28:44+09:00 end train s0r2 exit=0
+2026-12-18T11:28:44+09:00 start eval s0-u60
+started t03-rt-s0-u60 -> /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261218-s0-u60
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261218-s0-u60/run_meta.json (exit 0)
+2026-12-18T15:06:14+09:00 end eval s0-u60 exit=0
+2026-12-18T15:06:14+09:00 start train s1
+started t03-rt-s1 -> /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261218-s1
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261218-s1/run_meta.json (exit 0)
+2026-12-19T08:17:57+09:00 end train s1 exit=0
+2026-12-19T08:17:57+09:00 start eval s1-u60
+started t03-rt-s1-u60 -> /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261219-s1-u60
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261219-s1-u60/run_meta.json (exit 0)
+2026-12-19T11:53:57+09:00 end eval s1-u60 exit=0
+2026-12-19T11:53:57+09:00 start train s2
+started t03-rt-s2 -> /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261219-s2
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261219-s2/run_meta.json (exit 0)
+2026-12-20T04:58:34+09:00 end train s2 exit=0
+2026-12-20T04:58:34+09:00 start eval s2-u60
+started t03-rt-s2-u60 -> /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261220-s2-u60
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261220-s2-u60/run_meta.json (exit 0)
+2026-12-20T08:39:28+09:00 end eval s2-u60 exit=0
+2026-12-20T08:39:28+09:00 queue done
