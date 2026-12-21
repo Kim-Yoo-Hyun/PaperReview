@@ -54,7 +54,7 @@
   - 평가: `./run.sh eval s<s>-u<N> runner.ckpt_path=/data/runs/<학습 이름>/libero_spatial_grpo_evo1/checkpoints/global_step_<N>/actor/model_state_dict/full_weights.pt`
   - 학습 이름(`queue.sh`의 `TRAIN`): 시드 0 `s0r2`, 시드 1 `s1r3`, 시드 2 `s2r2`. 실패한 시도는 volume의 `/data/runs/<이름>`에 tensorboard와 `metrics.log`(이어 쓰기)를 남기므로, 새 기록이 섞이지 않게 이름을 다시 쓰지 않는다.
     - `r2`: 2026-12-07의 첫 시도(`s<s>`, 세 시드 모두 첫 체크포인트 전 실패).
-    - `s1r3`: 2026-12-09의 `s1r2`가 갱신 30회째에 실패했다(체크포인트 10·20회는 남기고 쓰지 않는다). [아래 절](#시드-1-중단과-추가-수정-2026-12-09)
+    - `s1r3`: 2026-12-09의 `s1r2`가 갱신 30회째에 실패했다(체크포인트 10·20회는 쓰지 않았고 2026-12-21에 지웠다). [아래 절](#시드-1-중단과-추가-수정-2026-12-09)
     - 판정 스크립트는 평가 이름(`s<s>-u<N>`)만 읽는다.
 - **구현 차이(이미지와 GPU 때문에 생긴 것):**
   - 이미지의 flash-attn 2.8.3에는 sm_80·sm_90 커널만 있고 RTX 5090은 sm_120이다. [`pyshim/sitecustomize.py`](./pyshim/sitecustomize.py)가 실행 중에만 flash_attn을 없는 것으로 만들어, InternVL3가 표준 attention 경로를 쓴다. 이미지는 고치지 않는다.
@@ -141,6 +141,7 @@
   - 시드 1 학습(`s1r2`, 12-09 05:51 시작)은 갱신 30회째의 rollout→학습 전환(12:35)에서 Ray의 메모리 감시에 멈췄다. 호스트 RAM은 62.43 GiB 중 59.75 GiB였다.
   - Ray는 채널 프로세스(11.70 GB)를 종료했다. 그때 actor(`run_training`)는 14.35 GB였다. 감시 루프가 12:40에 드라이버를 멈췄고(exit 134), 대기열은 설계대로 그 자리에서 멈췄다([기록](./results/20261209-s1r2/run_meta.json)).
   - 체크포인트 10·20회가 `/data/runs/s1r2`에 남았다. 쓰지 않는다.
+    - 2026-12-21 사용자 결정으로 지웠다. 실패하거나 점검만 한 실행(`s1r2`, `graddebug1`, `lr0`, `timing-train9`, `verify-train`, `verify2-train`)의 체크포인트 폴더만 지웠고 `metrics.log`·tensorboard는 볼륨에 남겼다.
 - **여유를 잘못 본 점:**
   - 대기열의 `memwatch.sh`는 10초 간격이었다. 전환 89번의 표본 최고가 55.8 GiB여서 여유를 3.5 GiB 이상으로 보고했다.
   - Ray는 0.25초마다 잰다. 전환 순간의 최고치는 몇 초만 지속되어 10초 표본에 잡히지 않았다. 2초 간격이던 2026-12-08 확인 실행의 57.8 GiB(여유 약 1.5 GiB)가 실제에 가까웠다.

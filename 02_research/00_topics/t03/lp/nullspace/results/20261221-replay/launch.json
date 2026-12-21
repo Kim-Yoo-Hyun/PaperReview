@@ -1,0 +1,21 @@
+{
+  "name": "replay",
+  "purpose": "(c) CPU replay: N (null-space target as reset set it) vs U (synced to the restored pose)",
+  "commit": "bf83d3294dbadb70aa6a286e4af5ec6872927d8d",
+  "dirty": [
+    "?? 02_research/00_topics/t03/lp/nullspace/run_replay.sh"
+  ],
+  "sha256": {
+    "replay.py": "3de3361d18b1a0db588aa9bc13a98965f5efa0e06d0c2d7738971a28ee9b5099",
+    "null_target.py": "4cc1fd3a61a9ace67217de3df17bf3def6bfcf25dfbe79434eea04b781ef3ea5",
+    "run_replay.sh": "01db8a86ee3645e167375cdae4d8d8407e6bcff4578f8cc7653dec8523cff885",
+    "lp/spatial_categories.csv": "c741b5d7a7b41eaf4061b2175db303a03de7bcd369383391f97f2d2619fcd877"
+  },
+  "image": "t03-lp:0.1.5",
+  "image_id": "sha256:3b04df5ec77a10aa7ddcfd6d2b205328007b2bac23d0944f80bae8b95dcae162",
+  "container": "t03-ns-replay",
+  "device": "CPU (no GPU), --cpus 4 --memory 8g --network none",
+  "seed": "env.seed(0), trial 0",
+  "command": "python /lp/nullspace/replay.py /lp/spatial_categories.csv /out --workers 4",
+  "start": "2026-12-21T10:11:02+09:00"
+}

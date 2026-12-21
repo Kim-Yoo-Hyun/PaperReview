@@ -1,0 +1,75 @@
+{
+  "n_robot": 350,
+  "n_control": 10,
+  "seqs": {
+    "S": {
+      "gap_target_rad": {
+        "robot": 0.231,
+        "control": 0.036500000000000005
+      },
+      "dq_settle_rad": {
+        "robot": 0.2415,
+        "control": 0.032350000000000004
+      },
+      "dq_max_rad": {
+        "robot": 0.31484999999999996,
+        "control": 0.037849999999999995
+      },
+      "dee_max_cm": {
+        "robot": 3.8405,
+        "control": 0.702
+      },
+      "dee_end_cm": {
+        "robot": 3.597,
+        "control": 0.6125
+      },
+      "spearman_gap_dee": 0.5964227308008534,
+      "robot_dee_max_cm_q": [
+        2.606,
+        3.841,
+        5.376
+      ],
+      "robot_share_dee_ge_1cm": 0.9628571428571429,
+      "gap_after_sync_max": 0.0,
+      "repeat_max": {
+        "dq": 0.001798961379884223,
+        "dee": 0.017318321003071697
+      }
+    },
+    "Z": {
+      "gap_target_rad": {
+        "robot": 0.231,
+        "control": 0.036500000000000005
+      },
+      "dq_settle_rad": {
+        "robot": 0.2415,
+        "control": 0.032350000000000004
+      },
+      "dq_max_rad": {
+        "robot": 0.24805,
+        "control": 0.032799999999999996
+      },
+      "dee_max_cm": {
+        "robot": 3.668,
+        "control": 0.48850000000000005
+      },
+      "dee_end_cm": {
+        "robot": 3.481,
+        "control": 0.48450000000000004
+      },
+      "spearman_gap_dee": 0.6179410587542127,
+      "robot_dee_max_cm_q": [
+        2.425,
+        3.668,
+        5.041
+      ],
+      "robot_share_dee_ge_1cm": 0.9457142857142857,
+      "gap_after_sync_max": 0.0,
+      "repeat_max": {
+        "dq": 0.0,
+        "dee": 0.0
+      }
+    }
+  },
+  "verdict": "기전 있음 (CPU)"
+}
