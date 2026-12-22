@@ -1,0 +1,85 @@
+{
+ "n": 350,
+ "N": 172,
+ "U": 323,
+ "b_U_only": 164,
+ "c_N_only": 13,
+ "diff_pct": 43.142857142857146,
+ "p": 1.9382968986306954e-34,
+ "verdict": "기전 확인",
+ "aux_N_vs_A": {
+  "A": 182,
+  "D": 78,
+  "diff_pct": -2.86
+ },
+ "aux_A_other_categories_pct": {
+  "Background Textures": 90.7,
+  "Camera Viewpoints": 35.11,
+  "Language Instructions": 68.72,
+  "Light Conditions": 87.33,
+  "Objects Layout": 68.83,
+  "Sensor Noise": 80.34
+ },
+ "aux_per_base": {
+  "between_the_plate_and_the_ramekin": {
+   "n": 32,
+   "N": 14,
+   "U": 31,
+   "diff_pct": 53.1
+  },
+  "from_table_center": {
+   "n": 35,
+   "N": 26,
+   "U": 35,
+   "diff_pct": 25.7
+  },
+  "in_the_top_drawer_of_the_wooden_cabinet": {
+   "n": 40,
+   "N": 8,
+   "U": 32,
+   "diff_pct": 60.0
+  },
+  "next_to_the_cookie_box": {
+   "n": 27,
+   "N": 16,
+   "U": 27,
+   "diff_pct": 40.7
+  },
+  "next_to_the_plate": {
+   "n": 37,
+   "N": 31,
+   "U": 31,
+   "diff_pct": 0.0
+  },
+  "next_to_the_ramekin": {
+   "n": 38,
+   "N": 19,
+   "U": 36,
+   "diff_pct": 44.7
+  },
+  "on_the_cookie_box": {
+   "n": 24,
+   "N": 14,
+   "U": 24,
+   "diff_pct": 41.7
+  },
+  "on_the_ramekin": {
+   "n": 32,
+   "N": 19,
+   "U": 30,
+   "diff_pct": 34.4
+  },
+  "on_the_stove": {
+   "n": 43,
+   "N": 16,
+   "U": 43,
+   "diff_pct": 62.8
+  },
+  "on_the_wooden_cabinet": {
+   "n": 42,
+   "N": 9,
+   "U": 34,
+   "diff_pct": 59.5
+  }
+ }
+}

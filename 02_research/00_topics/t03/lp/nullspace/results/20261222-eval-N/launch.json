@@ -1,0 +1,16 @@
+{
+  "commit": "4325829e7542e2e47548f71f2dcec9a178862cb8",
+  "dirty": [],
+  "image": "t03-lp:0.1.5",
+  "image_id": "sha256:3b04df5ec77a10aa7ddcfd6d2b205328007b2bac23d0944f80bae8b95dcae162",
+  "mode": "eval",
+  "condition": "N",
+  "lp_nullspace": 0,
+  "lp_initstate": 1,
+  "max_steps": 350,
+  "tasks": "350 Robot Initial States tasks, trial 0",
+  "overrides": [],
+  "seed": "config default env.eval.seed (see config_resolved.yaml)",
+  "resolved_config": "config_resolved.yaml (written by inside.sh)",
+  "container": "t03-ns-eval-N"
+}

@@ -17,7 +17,8 @@
 # During every job, 2 s samples: above 57 GiB a log line and a desktop notice (nothing is stopped).
 # A failed job stops the chain (log line, notice). Nothing here stops other programs.
 # Launch detached from this folder:
-#   setsid nohup ./chain.sh <t05 stage_r.sh pid> > /dev/null 2>&1 < /dev/null &
+#   setsid nohup ./chain.sh <t05 stage_r.sh pid> [c|b] > /dev/null 2>&1 < /dev/null &
+# Second argument (2026-12-22): start at (c), the default, or at (b) when (c) is already judged.
 set -uo pipefail
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 T03=$(cd "$HERE/.." && pwd)
@@ -28,6 +29,8 @@ mkdir -p "$HERE/results"
 LOG=$HERE/results/chain-$(date +%Y%m%d).txt
 EVAL_LIMIT=8.5 TRAIN_LIMIT=16.0 ALERT=57
 T05PID=${1:?t05 stage_r.sh pid}
+START=${2:-c}
+case $START in c|b) ;; *) echo "start must be c or b: $START" >&2; exit 2 ;; esac
 
 log() { echo "$(date +%FT%T) $*" >> "$LOG"; }
 note() { notify-send "t03 연쇄" "$1" 2> /dev/null || true; log "notice: $1"; }
@@ -35,7 +38,7 @@ used_gib() { awk '/MemTotal/{t=$2} /MemAvailable/{a=$2} END{printf "%.1f", (t-a)
 gpu_others() { nvidia-smi --query-compute-apps=pid,process_name --format=csv,noheader 2> /dev/null | grep -vc gnome-remote-desktop || true; }
 stop() { note "멈춤: $1"; log "chain stop: $1"; exit 1; }
 
-log "chain start (commit $(git -C "$HERE" rev-parse --short HEAD), dirty in t03: $(git -C "$T03" status --porcelain -- . | grep -vc '^??'), pid $$, t05 pid $T05PID)"
+log "chain start (commit $(git -C "$HERE" rev-parse --short HEAD), dirty in t03: $(git -C "$T03" status --porcelain -- . | grep -vc '^??'), pid $$, t05 pid $T05PID, start at $START)"
 
 # 1. t05 stage R
 if [ -r "/proc/$T05PID/cmdline" ] && ! tr '\0' ' ' < "/proc/$T05PID/cmdline" | grep -q stage_r.sh; then
@@ -83,11 +86,16 @@ job() {  # job <limit> <label> <command...>
 }
 
 # 2. (c)
+if [ "$START" = b ]; then
+  [ -s "$NS/results/judgement-eval.json" ] || stop "start at b, but (c) has no judgement"
+  log "(c) already judged, skipped"
+else
 cd "$NS" || stop "no $NS"
 job "$EVAL_LIMIT" "(c) eval N" ./run_eval.sh eval N
 job "$EVAL_LIMIT" "(c) eval U" ./run_eval.sh eval U
 python3 -B -I judge_eval.py --markdown results/judgement-eval.md --json results/judgement-eval.json >> "$LOG" 2>&1 \
   && note "(c) 판정: $(head -1 results/judgement-eval.md)" || note "(c) 판정 스크립트 실패"
+fi
 
 # 3. (b)
 cd "$RT" || stop "no $RT"

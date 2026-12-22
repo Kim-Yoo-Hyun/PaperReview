@@ -1,0 +1,23 @@
+{
+  "commit": "4325829e7542e2e47548f71f2dcec9a178862cb8",
+  "dirty": [],
+  "image": "t03-lp:0.1.5",
+  "image_id": "sha256:3b04df5ec77a10aa7ddcfd6d2b205328007b2bac23d0944f80bae8b95dcae162",
+  "mode": "eval",
+  "condition": "N",
+  "lp_nullspace": 0,
+  "lp_initstate": 1,
+  "max_steps": 350,
+  "tasks": "350 Robot Initial States tasks, trial 0",
+  "overrides": [],
+  "seed": "config default env.eval.seed (see config_resolved.yaml)",
+  "resolved_config": "config_resolved.yaml (written by inside.sh)",
+  "start": "2026-12-22T09:41:04+09:00",
+  "end": "2026-12-22T10:03:56+09:00",
+  "exit_code": 0,
+  "oom_killed_by_docker": false,
+  "stopped_by_watchdog": false,
+  "gpu": "1x RTX 5090",
+  "gpu_hours": 0.381,
+  "wall_hours": 0.381
+}
