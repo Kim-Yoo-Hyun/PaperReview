@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # t03 GPU chain after t05 stage R (user order 2026-12-21: stage R -> (c) evaluation -> (b)).
-#   1. wait until the t05 stage R chain (pid given) has exited and its log ends with
-#      "chain done (analyze rc=0)"; any other end stops here (the user decides)
+#   1. wait until the t05 stage R chain (pid given) has exited; its last run must have logged both
+#      "chain done (analyze rc=0)" and, after it, "stage R chain end (stage_a.sh rc=0)", and no
+#      STOP; any other end stops here (the user decides). Fixed 2026-12-22: the first version
+#      looked only at the last line, which is always "chain end", so it stopped after a good run.
 #   2. (c) ../lp/nullspace/run_eval.sh eval N, then eval U, then judge_eval.py
 #   3. (b) ../retest/run.sh train ups100-s0 (20 updates, update_epoch 10; user decision 2026-12-21),
 #      clip_log.py (clip fraction per update, exploration), then eval of its update 20 (T) and of
@@ -41,9 +43,11 @@ if [ -r "/proc/$T05PID/cmdline" ] && ! tr '\0' ' ' < "/proc/$T05PID/cmdline" | g
 fi
 while kill -0 "$T05PID" 2> /dev/null; do sleep 60; done
 while [ -n "$(docker ps --filter name=t05- --format '{{.Names}}')" ]; do sleep 60; done
-last=$(grep -E 'stage_a.sh --stage r start|chain start|chain done|chain end|STOP' "$T05LOG" | tail -1)
+last=$(grep -E 'chain start|chain done|chain end|STOP: ' "$T05LOG" | tail -2 | paste -sd'|')
 log "t05 stage R ended: $last"
-case $last in *"chain done (analyze rc=0)"*) ;; *) stop "t05 stage R did not end with chain done (analyze rc=0)" ;; esac
+awk '/stage R chain start/{d=e=s=0} / STOP: /{s=1} /chain done \(analyze rc=0\)/{d=1}
+  /stage R chain end \(stage_a.sh rc=0\)/{e=d} END{exit !(d && e && !s)}' "$T05LOG" \
+  || stop "t05 stage R did not finish cleanly (see its log)"
 
 gate() {  # gate <limit GiB> <job>
   local ok=0 waited=0 used gpu

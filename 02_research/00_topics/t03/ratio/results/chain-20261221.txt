@@ -1,0 +1,4 @@
+2026-12-21T15:16:48 chain start (commit bf4f1a7f, dirty in t03: 0, pid 1518797, t05 pid 1207876)
+2026-12-22T01:00:48 t05 stage R ended: 2026-12-22T01:00:06 stage R chain end (stage_a.sh rc=0)
+2026-12-22T01:00:48 notice: 멈춤: t05 stage R did not end with chain done (analyze rc=0)
+2026-12-22T01:00:48 chain stop: t05 stage R did not end with chain done (analyze rc=0)
