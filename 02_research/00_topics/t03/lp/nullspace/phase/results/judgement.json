@@ -1,0 +1,140 @@
+{
+ "n": 350,
+ "success": {
+  "N": 172,
+  "U": 323,
+  "S": 182,
+  "P": 321
+ },
+ "U_minus_S": {
+  "up": 152,
+  "down": 11,
+  "diff_pct": 40.29,
+  "net": 141,
+  "p": 7.053599826706937e-33
+ },
+ "U_minus_P": {
+  "up": 21,
+  "down": 19,
+  "diff_pct": 0.57,
+  "net": 2,
+  "p": 0.8746293123804207
+ },
+ "verdict": "시작 자세가 원인",
+ "aux": {
+  "P_minus_S": {
+   "up": 152,
+   "down": 13,
+   "diff_pct": 39.71,
+   "net": 139,
+   "p": 3.1021113900808593e-31
+  },
+  "S_minus_N": {
+   "up": 43,
+   "down": 33,
+   "diff_pct": 2.86,
+   "net": 10,
+   "p": 0.3018724904870077
+  },
+  "P_minus_N": {
+   "up": 162,
+   "down": 13,
+   "diff_pct": 42.57,
+   "net": 149,
+   "p": 6.6600076660008705e-34
+  },
+  "share_of_U_minus_N": {
+   "S": 0.934,
+   "P": 0.013
+  },
+  "interaction_pct": 2.29,
+  "per_base": {
+   "between_the_plate_and_the_ramekin": {
+    "n": 32,
+    "N": 14,
+    "U": 31,
+    "S": 18,
+    "P": 32
+   },
+   "from_table_center": {
+    "n": 35,
+    "N": 26,
+    "U": 35,
+    "S": 28,
+    "P": 34
+   },
+   "in_the_top_drawer_of_the_wooden_cabinet": {
+    "n": 40,
+    "N": 8,
+    "U": 32,
+    "S": 9,
+    "P": 25
+   },
+   "next_to_the_cookie_box": {
+    "n": 27,
+    "N": 16,
+    "U": 27,
+    "S": 14,
+    "P": 25
+   },
+   "next_to_the_plate": {
+    "n": 37,
+    "N": 31,
+    "U": 31,
+    "S": 27,
+    "P": 32
+   },
+   "next_to_the_ramekin": {
+    "n": 38,
+    "N": 19,
+    "U": 36,
+    "S": 19,
+    "P": 38
+   },
+   "on_the_cookie_box": {
+    "n": 24,
+    "N": 14,
+    "U": 24,
+    "S": 16,
+    "P": 24
+   },
+   "on_the_ramekin": {
+    "n": 32,
+    "N": 19,
+    "U": 30,
+    "S": 18,
+    "P": 31
+   },
+   "on_the_stove": {
+    "n": 43,
+    "N": 16,
+    "U": 43,
+    "S": 17,
+    "P": 43
+   },
+   "on_the_wooden_cabinet": {
+    "n": 42,
+    "N": 9,
+    "U": 34,
+    "S": 16,
+    "P": 37
+   }
+  }
+ },
+ "shim_log_counts": {
+  "S": {
+   "switch": 368,
+   "probe": 352,
+   "first": 352,
+   "sync": 368,
+   "first_rot_zero": 0
+  },
+  "P": {
+   "switch": 368,
+   "probe": 352,
+   "first": 352,
+   "sync": 368,
+   "first_rot_zero": 0
+  }
+ }
+}
