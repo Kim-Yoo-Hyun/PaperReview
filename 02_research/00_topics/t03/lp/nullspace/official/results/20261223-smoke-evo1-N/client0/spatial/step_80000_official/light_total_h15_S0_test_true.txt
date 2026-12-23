@@ -1,0 +1,7 @@
+2026-12-23 06:32:08,014 [INFO] category=light suites=libero_spatial server=ws://127.0.0.1:9003 output=/out/client0
+2026-12-23 06:32:08,029 [INFO] Start task suite libero_spatial
+2026-12-23 06:32:40,033 [INFO] Task 2110 | 0 task | Episode 1: Success
+2026-12-23 06:33:01,260 [INFO] Task 2116 | 1 task | Episode 1: Success
+2026-12-23 06:33:01,751 [INFO] All tasks summary
+2026-12-23 06:33:01,752 [INFO] Successful episodes: 2/2 | Success rate: 100.00%
+2026-12-23 06:33:01,752 [INFO] Average steps: 187.50

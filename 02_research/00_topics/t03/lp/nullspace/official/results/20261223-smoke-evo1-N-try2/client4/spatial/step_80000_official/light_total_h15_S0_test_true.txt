@@ -1,0 +1,2 @@
+2026-12-23 06:27:41,202 [INFO] category=light suites=libero_spatial server=ws://127.0.0.1:9003 output=/out/client4
+2026-12-23 06:27:41,234 [INFO] Start task suite libero_spatial

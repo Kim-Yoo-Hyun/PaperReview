@@ -1,0 +1,63 @@
+2026-12-23 06:38:44,389 [INFO] category=robot suites=libero_spatial server=ws://127.0.0.1:9004 output=/out/client5
+2026-12-23 06:38:44,403 [INFO] Start task suite libero_spatial
+2026-12-23 06:39:05,222 [INFO] Task 263 | 0 task | Episode 1: Success
+2026-12-23 06:40:26,203 [INFO] Task 269 | 1 task | Episode 1: Fail
+2026-12-23 06:40:40,772 [INFO] Task 275 | 2 task | Episode 1: Success
+2026-12-23 06:42:04,793 [INFO] Task 281 | 3 task | Episode 1: Fail
+2026-12-23 06:42:33,618 [INFO] Task 287 | 4 task | Episode 1: Success
+2026-12-23 06:42:52,169 [INFO] Task 293 | 5 task | Episode 1: Success
+2026-12-23 06:44:17,791 [INFO] Task 299 | 6 task | Episode 1: Fail
+2026-12-23 06:45:44,468 [INFO] Task 305 | 7 task | Episode 1: Fail
+2026-12-23 06:46:01,888 [INFO] Task 311 | 8 task | Episode 1: Success
+2026-12-23 06:46:20,854 [INFO] Task 317 | 9 task | Episode 1: Success
+2026-12-23 06:47:48,834 [INFO] Task 323 | 10 task | Episode 1: Fail
+2026-12-23 06:48:05,170 [INFO] Task 329 | 11 task | Episode 1: Success
+2026-12-23 06:48:20,544 [INFO] Task 335 | 12 task | Episode 1: Success
+2026-12-23 06:48:35,443 [INFO] Task 341 | 13 task | Episode 1: Success
+2026-12-23 06:48:52,854 [INFO] Task 347 | 14 task | Episode 1: Success
+2026-12-23 06:49:12,362 [INFO] Task 353 | 15 task | Episode 1: Success
+2026-12-23 06:50:42,173 [INFO] Task 359 | 16 task | Episode 1: Fail
+2026-12-23 06:51:07,881 [INFO] Task 365 | 17 task | Episode 1: Success
+2026-12-23 06:52:41,204 [INFO] Task 371 | 18 task | Episode 1: Fail
+2026-12-23 06:52:58,473 [INFO] Task 377 | 19 task | Episode 1: Success
+2026-12-23 06:53:13,308 [INFO] Task 383 | 20 task | Episode 1: Success
+2026-12-23 06:53:35,513 [INFO] Task 389 | 21 task | Episode 1: Success
+2026-12-23 06:53:55,599 [INFO] Task 395 | 22 task | Episode 1: Success
+2026-12-23 06:55:27,939 [INFO] Task 401 | 23 task | Episode 1: Fail
+2026-12-23 06:57:00,804 [INFO] Task 407 | 24 task | Episode 1: Fail
+2026-12-23 06:58:41,963 [INFO] Task 413 | 25 task | Episode 1: Fail
+2026-12-23 07:00:29,831 [INFO] Task 419 | 26 task | Episode 1: Fail
+2026-12-23 07:02:17,987 [INFO] Task 425 | 27 task | Episode 1: Fail
+2026-12-23 07:02:55,612 [INFO] Task 431 | 28 task | Episode 1: Success
+2026-12-23 07:04:46,691 [INFO] Task 437 | 29 task | Episode 1: Fail
+2026-12-23 07:06:43,066 [INFO] Task 443 | 30 task | Episode 1: Fail
+2026-12-23 07:06:57,147 [INFO] Task 449 | 31 task | Episode 1: Success
+2026-12-23 07:08:46,145 [INFO] Task 455 | 32 task | Episode 1: Fail
+2026-12-23 07:09:07,828 [INFO] Task 461 | 33 task | Episode 1: Success
+2026-12-23 07:09:27,795 [INFO] Task 467 | 34 task | Episode 1: Success
+2026-12-23 07:09:52,401 [INFO] Task 473 | 35 task | Episode 1: Success
+2026-12-23 07:10:17,706 [INFO] Task 479 | 36 task | Episode 1: Success
+2026-12-23 07:12:35,617 [INFO] Task 485 | 37 task | Episode 1: Fail
+2026-12-23 07:14:36,316 [INFO] Task 491 | 38 task | Episode 1: Fail
+2026-12-23 07:17:41,498 [INFO] Task 497 | 39 task | Episode 1: Fail
+2026-12-23 07:20:55,281 [INFO] Task 503 | 40 task | Episode 1: Fail
+2026-12-23 07:24:05,618 [INFO] Task 509 | 41 task | Episode 1: Fail
+2026-12-23 07:27:34,844 [INFO] Task 515 | 42 task | Episode 1: Fail
+2026-12-23 07:31:01,379 [INFO] Task 521 | 43 task | Episode 1: Fail
+2026-12-23 07:34:20,023 [INFO] Task 527 | 44 task | Episode 1: Fail
+2026-12-23 07:35:01,436 [INFO] Task 533 | 45 task | Episode 1: Success
+2026-12-23 07:35:40,331 [INFO] Task 539 | 46 task | Episode 1: Success
+2026-12-23 07:36:18,003 [INFO] Task 545 | 47 task | Episode 1: Success
+2026-12-23 07:37:21,820 [INFO] Task 551 | 48 task | Episode 1: Success
+2026-12-23 07:37:58,720 [INFO] Task 557 | 49 task | Episode 1: Success
+2026-12-23 07:38:32,534 [INFO] Task 563 | 50 task | Episode 1: Success
+2026-12-23 07:42:14,101 [INFO] Task 569 | 51 task | Episode 1: Fail
+2026-12-23 07:43:05,808 [INFO] Task 575 | 52 task | Episode 1: Success
+2026-12-23 07:43:51,260 [INFO] Task 581 | 53 task | Episode 1: Success
+2026-12-23 07:45:37,169 [INFO] Task 587 | 54 task | Episode 1: Success
+2026-12-23 07:48:50,228 [INFO] Task 593 | 55 task | Episode 1: Fail
+2026-12-23 07:51:27,962 [INFO] Task 599 | 56 task | Episode 1: Fail
+2026-12-23 07:53:58,554 [INFO] Task 605 | 57 task | Episode 1: Fail
+2026-12-23 07:53:58,873 [INFO] All tasks summary
+2026-12-23 07:53:58,873 [INFO] Successful episodes: 31/58 | Success rate: 53.45%
+2026-12-23 07:53:58,873 [INFO] Average steps: 69.83

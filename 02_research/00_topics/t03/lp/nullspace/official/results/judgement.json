@@ -1,0 +1,180 @@
+{
+ "overall": "공식 경로에도 있고, 정책 둘에서 확인",
+ "evo1": {
+  "n": 350,
+  "N": 190,
+  "U": 322,
+  "b_U_only": 149,
+  "c_N_only": 17,
+  "diff_pct": 37.714285714285715,
+  "p": 1.6009876779183357e-27,
+  "verdict": "기전 확인",
+  "aux_per_base": {
+   "between_the_plate_and_the_ramekin": {
+    "n": 32,
+    "N": 21,
+    "U": 22,
+    "diff_pct": 3.1
+   },
+   "from_table_center": {
+    "n": 35,
+    "N": 28,
+    "U": 35,
+    "diff_pct": 20.0
+   },
+   "in_the_top_drawer_of_the_wooden_cabinet": {
+    "n": 40,
+    "N": 14,
+    "U": 40,
+    "diff_pct": 65.0
+   },
+   "next_to_the_cookie_box": {
+    "n": 27,
+    "N": 19,
+    "U": 25,
+    "diff_pct": 22.2
+   },
+   "next_to_the_plate": {
+    "n": 37,
+    "N": 30,
+    "U": 32,
+    "diff_pct": 5.4
+   },
+   "next_to_the_ramekin": {
+    "n": 38,
+    "N": 17,
+    "U": 38,
+    "diff_pct": 55.3
+   },
+   "on_the_cookie_box": {
+    "n": 24,
+    "N": 19,
+    "U": 24,
+    "diff_pct": 20.8
+   },
+   "on_the_ramekin": {
+    "n": 32,
+    "N": 11,
+    "U": 24,
+    "diff_pct": 40.6
+   },
+   "on_the_stove": {
+    "n": 43,
+    "N": 17,
+    "U": 43,
+    "diff_pct": 60.5
+   },
+   "on_the_wooden_cabinet": {
+    "n": 42,
+    "N": 14,
+    "U": 39,
+    "diff_pct": 59.5
+   }
+  },
+  "dirs": [
+   "20261223-eval-evo1-N",
+   "20261223-eval-evo1-U"
+  ],
+  "N_pct": 54.285714285714285,
+  "U_pct": 92.0,
+  "start_N": {
+   "joint_move": 0.2548674196078085,
+   "hand_deg": 16.987646163427456,
+   "hand_cm": 1.2254671529797028
+  },
+  "start_U": {
+   "joint_move": 1.2346585732958548e-10,
+   "hand_deg": 4.9783130603797145e-06,
+   "hand_cm": 1.0907621330196123e-09
+  },
+  "published_reproduced": true
+ },
+ "smolvla": {
+  "n": 350,
+  "N": 203,
+  "U": 269,
+  "b_U_only": 88,
+  "c_N_only": 22,
+  "diff_pct": 18.857142857142858,
+  "p": 1.5502748845162152e-10,
+  "verdict": "기전 확인",
+  "aux_per_base": {
+   "between_the_plate_and_the_ramekin": {
+    "n": 32,
+    "N": 31,
+    "U": 32,
+    "diff_pct": 3.1
+   },
+   "from_table_center": {
+    "n": 35,
+    "N": 31,
+    "U": 35,
+    "diff_pct": 11.4
+   },
+   "in_the_top_drawer_of_the_wooden_cabinet": {
+    "n": 40,
+    "N": 16,
+    "U": 0,
+    "diff_pct": -40.0
+   },
+   "next_to_the_cookie_box": {
+    "n": 27,
+    "N": 14,
+    "U": 27,
+    "diff_pct": 48.1
+   },
+   "next_to_the_plate": {
+    "n": 37,
+    "N": 25,
+    "U": 37,
+    "diff_pct": 32.4
+   },
+   "next_to_the_ramekin": {
+    "n": 38,
+    "N": 17,
+    "U": 38,
+    "diff_pct": 55.3
+   },
+   "on_the_cookie_box": {
+    "n": 24,
+    "N": 19,
+    "U": 24,
+    "diff_pct": 20.8
+   },
+   "on_the_ramekin": {
+    "n": 32,
+    "N": 3,
+    "U": 1,
+    "diff_pct": -6.2
+   },
+   "on_the_stove": {
+    "n": 43,
+    "N": 15,
+    "U": 33,
+    "diff_pct": 41.9
+   },
+   "on_the_wooden_cabinet": {
+    "n": 42,
+    "N": 32,
+    "U": 42,
+    "diff_pct": 23.8
+   }
+  },
+  "dirs": [
+   "20261223-eval-smolvla-N",
+   "20261223-eval-smolvla-U"
+  ],
+  "N_pct": 58.0,
+  "U_pct": 76.85714285714286,
+  "start_N": {
+   "joint_move": 0.2548698322694349,
+   "hand_deg": 16.987672015996765,
+   "hand_cm": 1.2254410890447038
+  },
+  "start_U": {
+   "joint_move": 1.3691355063571997e-09,
+   "hand_deg": 4.9783130603797145e-06,
+   "hand_cm": 9.032345694525126e-08
+  }
+ }
+}

@@ -1,0 +1,59 @@
+Task 258 | 0 task | Episode 1: Success | steps 77 | pick up the black bowl between the plate and the ramekin and place it on the plate
+Task 264 | 1 task | Episode 1: Success | steps 76 | pick up the black bowl between the plate and the ramekin and place it on the plate
+Task 270 | 2 task | Episode 1: Success | steps 77 | pick up the black bowl between the plate and the ramekin and place it on the plate
+Task 276 | 3 task | Episode 1: Success | steps 76 | pick up the black bowl between the plate and the ramekin and place it on the plate
+Task 282 | 4 task | Episode 1: Success | steps 75 | pick up the black bowl between the plate and the ramekin and place it on the plate
+Task 288 | 5 task | Episode 1: Success | steps 76 | pick up the black bowl between the plate and the ramekin and place it on the plate
+Task 294 | 6 task | Episode 1: Success | steps 108 | pick up the black bowl next to the ramekin and place it on the plate
+Task 300 | 7 task | Episode 1: Success | steps 110 | pick up the black bowl next to the ramekin and place it on the plate
+Task 306 | 8 task | Episode 1: Success | steps 110 | pick up the black bowl next to the ramekin and place it on the plate
+Task 312 | 9 task | Episode 1: Success | steps 109 | pick up the black bowl next to the ramekin and place it on the plate
+Task 318 | 10 task | Episode 1: Success | steps 108 | pick up the black bowl next to the ramekin and place it on the plate
+Task 324 | 11 task | Episode 1: Success | steps 109 | pick up the black bowl next to the ramekin and place it on the plate
+Task 330 | 12 task | Episode 1: Success | steps 99 | pick up the black bowl from table center and place it on the plate
+Task 336 | 13 task | Episode 1: Success | steps 98 | pick up the black bowl from table center and place it on the plate
+Task 342 | 14 task | Episode 1: Success | steps 98 | pick up the black bowl from table center and place it on the plate
+Task 348 | 15 task | Episode 1: Success | steps 98 | pick up the black bowl from table center and place it on the plate
+Task 354 | 16 task | Episode 1: Success | steps 97 | pick up the black bowl from table center and place it on the plate
+Task 360 | 17 task | Episode 1: Success | steps 97 | pick up the black bowl from table center and place it on the plate
+Task 366 | 18 task | Episode 1: Success | steps 88 | pick up the black bowl on the cookie box and place it on the plate
+Task 372 | 19 task | Episode 1: Success | steps 84 | pick up the black bowl on the cookie box and place it on the plate
+Task 378 | 20 task | Episode 1: Success | steps 87 | pick up the black bowl on the cookie box and place it on the plate
+Task 384 | 21 task | Episode 1: Success | steps 84 | pick up the black bowl on the cookie box and place it on the plate
+Task 390 | 22 task | Episode 1: Fail | steps 280 | pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Task 396 | 23 task | Episode 1: Fail | steps 280 | pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Task 402 | 24 task | Episode 1: Fail | steps 280 | pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Task 408 | 25 task | Episode 1: Fail | steps 280 | pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Task 414 | 26 task | Episode 1: Fail | steps 280 | pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Task 420 | 27 task | Episode 1: Fail | steps 280 | pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Task 426 | 28 task | Episode 1: Fail | steps 280 | pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate
+Task 432 | 29 task | Episode 1: Fail | steps 280 | pick up the black bowl on the ramekin and place it on the plate
+Task 438 | 30 task | Episode 1: Fail | steps 280 | pick up the black bowl on the ramekin and place it on the plate
+Task 444 | 31 task | Episode 1: Fail | steps 280 | pick up the black bowl on the ramekin and place it on the plate
+Task 450 | 32 task | Episode 1: Fail | steps 280 | pick up the black bowl on the ramekin and place it on the plate
+Task 456 | 33 task | Episode 1: Fail | steps 280 | pick up the black bowl on the ramekin and place it on the plate
+Task 462 | 34 task | Episode 1: Success | steps 106 | pick up the black bowl next to the cookie box and place it on the plate
+Task 468 | 35 task | Episode 1: Success | steps 133 | pick up the black bowl next to the cookie box and place it on the plate
+Task 474 | 36 task | Episode 1: Success | steps 133 | pick up the black bowl next to the cookie box and place it on the plate
+Task 480 | 37 task | Episode 1: Success | steps 135 | pick up the black bowl next to the cookie box and place it on the plate
+Task 486 | 38 task | Episode 1: Fail | steps 280 | pick up the black bowl on the stove and place it on the plate
+Task 492 | 39 task | Episode 1: Fail | steps 280 | pick up the black bowl on the stove and place it on the plate
+Task 498 | 40 task | Episode 1: Success | steps 159 | pick up the black bowl on the stove and place it on the plate
+Task 504 | 41 task | Episode 1: Success | steps 159 | pick up the black bowl on the stove and place it on the plate
+Task 510 | 42 task | Episode 1: Success | steps 144 | pick up the black bowl on the stove and place it on the plate
+Task 516 | 43 task | Episode 1: Success | steps 153 | pick up the black bowl on the stove and place it on the plate
+Task 522 | 44 task | Episode 1: Success | steps 161 | pick up the black bowl on the stove and place it on the plate
+Task 528 | 45 task | Episode 1: Success | steps 149 | pick up the black bowl on the stove and place it on the plate
+Task 534 | 46 task | Episode 1: Success | steps 93 | pick up the black bowl next to the plate and place it on the plate
+Task 540 | 47 task | Episode 1: Success | steps 92 | pick up the black bowl next to the plate and place it on the plate
+Task 546 | 48 task | Episode 1: Success | steps 93 | pick up the black bowl next to the plate and place it on the plate
+Task 552 | 49 task | Episode 1: Success | steps 93 | pick up the black bowl next to the plate and place it on the plate
+Task 558 | 50 task | Episode 1: Success | steps 94 | pick up the black bowl next to the plate and place it on the plate
+Task 564 | 51 task | Episode 1: Success | steps 93 | pick up the black bowl next to the plate and place it on the plate
+Task 570 | 52 task | Episode 1: Success | steps 119 | pick up the black bowl on the wooden cabinet and place it on the plate
+Task 576 | 53 task | Episode 1: Success | steps 117 | pick up the black bowl on the wooden cabinet and place it on the plate
+Task 582 | 54 task | Episode 1: Success | steps 117 | pick up the black bowl on the wooden cabinet and place it on the plate
+Task 588 | 55 task | Episode 1: Success | steps 117 | pick up the black bowl on the wooden cabinet and place it on the plate
+Task 594 | 56 task | Episode 1: Success | steps 114 | pick up the black bowl on the wooden cabinet and place it on the plate
+Task 600 | 57 task | Episode 1: Success | steps 115 | pick up the black bowl on the wooden cabinet and place it on the plate
+Task 606 | 58 task | Episode 1: Success | steps 116 | pick up the black bowl on the wooden cabinet and place it on the plate

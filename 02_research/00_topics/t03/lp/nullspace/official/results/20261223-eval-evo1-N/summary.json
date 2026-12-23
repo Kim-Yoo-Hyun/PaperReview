@@ -1,0 +1,15 @@
+{
+ "policy": "evo1",
+ "tasks": 350,
+ "success": 190,
+ "missing": [],
+ "repeated_or_unexpected": [],
+ "shim_lines": 350,
+ "median_at_policy_start": {
+  "gap_before": 0.231,
+  "gap_after": 0.231,
+  "joint_move": 0.25487,
+  "hand_deg": 16.98765,
+  "hand_cm": 1.22547
+ }
+}

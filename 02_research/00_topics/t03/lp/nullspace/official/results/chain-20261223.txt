@@ -1,0 +1,83 @@
+2026-12-23T11:45:09 chain start (commit 40e6020d, dirty: 0, pid 222861, waiting for t05 pid 184144)
+2026-12-23T15:22:09 t05 chain ended: 2026-12-23T15:21:59 chain done (analyze rc=0)
+2026-12-23T15:24:09 gate smoke evo1 N: pass (host 6.9 GiB, waited 0 min)
+2026-12-23T15:24:09 notice: smoke evo1 N 시작
+started t03-lpo-smoke-evo1-N -> /home/hlab/hlab/01_self/02_research/00_topics/t03/lp/nullspace/official/results/20261223-smoke-evo1-N
+exit 3 hours 0.002
+2026-12-23T15:24:16 smoke evo1 N end rc=1
+2026-12-23T15:24:16 notice: 멈춤: smoke evo1 N exit 1
+2026-12-23T15:24:16 chain stop: smoke evo1 N exit 1
+2026-12-23T15:25:29 chain start (commit 610798c1, dirty: 0, pid 392734, waiting for t05 pid 184144)
+2026-12-23T15:25:29 t05 chain ended: 2026-12-23T15:21:59 chain done (analyze rc=0)
+2026-12-23T15:27:29 gate smoke evo1 N: pass (host 6.9 GiB, waited 0 min)
+2026-12-23T15:27:29 notice: smoke evo1 N 시작
+started t03-lpo-smoke-evo1-N -> /home/hlab/hlab/01_self/02_research/00_topics/t03/lp/nullspace/official/results/20261223-smoke-evo1-N
+exit 1 hours 0.007
+2026-12-23T15:27:54 smoke evo1 N end rc=1
+2026-12-23T15:27:54 notice: 멈춤: smoke evo1 N exit 1
+2026-12-23T15:27:54 chain stop: smoke evo1 N exit 1
+2026-12-23T15:29:56 chain start (commit 08acc54e, dirty: 0, pid 396710, waiting for t05 pid 184144)
+2026-12-23T15:29:56 t05 chain ended: 2026-12-23T15:21:59 chain done (analyze rc=0)
+2026-12-23T15:31:56 gate smoke evo1 N: pass (host 6.9 GiB, waited 0 min)
+2026-12-23T15:31:56 notice: smoke evo1 N 시작
+started t03-lpo-smoke-evo1-N -> /home/hlab/hlab/01_self/02_research/00_topics/t03/lp/nullspace/official/results/20261223-smoke-evo1-N
+exit 0 hours 0.027
+2026-12-23T15:33:34 smoke evo1 N end rc=0
+2026-12-23T15:33:34 smoke evo1 11/12
+2026-12-23T15:35:34 gate smoke smolvla N: pass (host 6.9 GiB, waited 0 min)
+2026-12-23T15:35:34 notice: smoke smolvla N 시작
+started t03-lpo-smoke-smolvla-N -> /home/hlab/hlab/01_self/02_research/00_topics/t03/lp/nullspace/official/results/20261223-smoke-smolvla-N
+exit 0 hours 0.016
+2026-12-23T15:36:32 smoke smolvla N end rc=0
+2026-12-23T15:36:32 smoke smolvla 11/12
+2026-12-23T15:38:32 gate eval evo1 N: pass (host 6.9 GiB, waited 0 min)
+2026-12-23T15:38:32 notice: eval evo1 N 시작
+started t03-lpo-eval-evo1-N -> /home/hlab/hlab/01_self/02_research/00_topics/t03/lp/nullspace/official/results/20261223-eval-evo1-N
+exit 0 hours 1.385
+2026-12-23T17:01:40 eval evo1 N end rc=0
+2026-12-23T17:01:40 gate eval evo1 U: waiting (host 30.7 GiB, GPU processes 0, t05 containers 8)
+2026-12-23T17:11:41 gate eval evo1 U: waiting (host 22.6 GiB, GPU processes 0, t05 containers 5)
+2026-12-23T17:21:42 gate eval evo1 U: waiting (host 15.3 GiB, GPU processes 0, t05 containers 3)
+2026-12-23T17:32:42 gate eval evo1 U: pass (host 6.4 GiB, waited 29 min)
+2026-12-23T17:32:42 notice: eval evo1 U 시작
+started t03-lpo-eval-evo1-U -> /home/hlab/hlab/01_self/02_research/00_topics/t03/lp/nullspace/official/results/20261223-eval-evo1-U
+exit 0 hours 0.433
+2026-12-23T17:58:41 eval evo1 U end rc=0
+2026-12-23T18:00:41 gate eval smolvla N: pass (host 6.2 GiB, waited 0 min)
+2026-12-23T18:00:41 notice: eval smolvla N 시작
+started t03-lpo-eval-smolvla-N -> /home/hlab/hlab/01_self/02_research/00_topics/t03/lp/nullspace/official/results/20261223-eval-smolvla-N
+exit 0 hours 0.438
+2026-12-23T18:26:59 eval smolvla N end rc=0
+2026-12-23T18:28:59 gate eval smolvla U: pass (host 6.0 GiB, waited 0 min)
+2026-12-23T18:28:59 notice: eval smolvla U 시작
+started t03-lpo-eval-smolvla-U -> /home/hlab/hlab/01_self/02_research/00_topics/t03/lp/nullspace/official/results/20261223-eval-smolvla-U
+exit 0 hours 0.363
+2026-12-23T18:50:46 eval smolvla U end rc=0
+# (c) 4절 판정: **공식 경로에도 있고, 정책 둘에서 확인**
+
+규칙: nullspace/README.md 4절. 입력: 20261223-eval-evo1-N, 20261223-eval-evo1-U, 20261223-eval-smolvla-N, 20261223-eval-smolvla-U
+
+| 정책 (경로) | N | U | U − N | U만 / N만 성공 | p | 판정 |
+|---|---|---|---|---|---|---|
+| Evo-1 (공식 클라이언트) | 190/350 (54.3%) | 322/350 (92.0%) | +37.71%p | 149 / 17 | 1.6e-27 | 기전 확인 |
+| SmolVLA (LeRobot 설정) | 203/350 (58.0%) | 269/350 (76.9%) | +18.86%p | 88 / 22 | 1.55e-10 | 기전 확인 |
+
+- 공개된 값 49.14% 재현: 예 (N − 공개 값 +5.15%p, 기준 ±7.5%p)
+- evo1 N, 정책 시작 때 복원 자세에서 벗어난 정도(중앙값): 관절 0.255 rad, 손끝 17.0°, 1.23 cm
+- smolvla N, 정책 시작 때 복원 자세에서 벗어난 정도(중앙값): 관절 0.255 rad, 손끝 17.0°, 1.23 cm
+
+| 원 과제 | n | Evo-1 N | Evo-1 U | SmolVLA N | SmolVLA U |
+|---|---|---|---|---|---|
+| between_the_plate_and_the_ramekin | 32 | 21 | 22 | 31 | 32 |
+| from_table_center | 35 | 28 | 35 | 31 | 35 |
+| in_the_top_drawer_of_the_wooden_cabinet | 40 | 14 | 40 | 16 | 0 |
+| next_to_the_cookie_box | 27 | 19 | 25 | 14 | 27 |
+| next_to_the_plate | 37 | 30 | 32 | 25 | 37 |
+| next_to_the_ramekin | 38 | 17 | 38 | 17 | 38 |
+| on_the_cookie_box | 24 | 19 | 24 | 19 | 24 |
+| on_the_ramekin | 32 | 11 | 24 | 3 | 1 |
+| on_the_stove | 43 | 17 | 43 | 15 | 33 |
+| on_the_wooden_cabinet | 42 | 14 | 39 | 32 | 42 |
+
+2026-12-23T18:50:46 notice: 판정: # (c) 4절 판정: **공식 경로에도 있고, 정책 둘에서 확인**
+2026-12-23T18:50:46 chain done

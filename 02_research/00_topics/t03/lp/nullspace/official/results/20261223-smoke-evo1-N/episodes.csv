@@ -1,0 +1,13 @@
+task_id,name,trial_id,seed,success,steps,success_criterion,failure_code
+2110,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_1,0,0,1,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+2111,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_10,0,0,1,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+2112,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_11,0,0,0,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+2113,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_12,0,0,1,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+2114,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_13,0,0,1,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+2115,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_14,0,0,1,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+2116,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_15,0,0,1,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+2117,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_16,0,0,1,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+2118,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_17,0,0,1,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+2119,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_18,0,0,1,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+2120,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_19,0,0,1,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+2121,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_2,0,0,1,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
