@@ -1,0 +1,15 @@
+{
+  "step": "train",
+  "name": "ir-r50-s1",
+  "container": "t05-train-ir-r50-s1",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "bf4f1a7f56a608f24ead2254101ab3a5c9b1299b",
+  "dirty_files_in_smoke": 14,
+  "gpu": true,
+  "args": [
+    "ir_r50",
+    "1"
+  ],
+  "launched": "2026-12-21T20:45:17+09:00"
+}

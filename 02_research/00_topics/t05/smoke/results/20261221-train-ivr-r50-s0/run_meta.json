@@ -1,0 +1,21 @@
+{
+  "commit": "bf83d3294dbadb70aa6a286e4af5ec6872927d8d",
+  "dirty_files_in_smoke": 8,
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "config": {
+    "step": "train",
+    "name": "ivr-r50-s0",
+    "args": [
+      "ivr_r50_d30",
+      "0"
+    ]
+  },
+  "seed": "0",
+  "start": "2026-12-21T10:31:56+09:00",
+  "end": "2026-12-21T13:45:08+09:00",
+  "exit_code": 0,
+  "oom_killed_by_docker": false,
+  "gpu_hours": 3.22,
+  "gpu_hours_note": "wall time on one GPU"
+}

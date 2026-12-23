@@ -1,0 +1,1 @@
+c6a2c4fc2e79ff835d4d9223c20a1ecc07dca2aea8ece69deabb015fdfa80287  /derived/train/ivr-r50-s0/checkpoints/last/pretrained_model/model.safetensors

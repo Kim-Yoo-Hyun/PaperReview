@@ -1,0 +1,17 @@
+{
+  "step": "convert",
+  "name": "ivr-r50",
+  "container": "t05-convert-ivr-r50",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "bf83d3294dbadb70aa6a286e4af5ec6872927d8d",
+  "dirty_files_in_smoke": 8,
+  "gpu": false,
+  "args": [
+    "--src",
+    "/derived/render/ivr_r50_d30",
+    "--out",
+    "/derived/lerobot/ivr_r50_d30"
+  ],
+  "launched": "2026-12-21T10:12:12+09:00"
+}

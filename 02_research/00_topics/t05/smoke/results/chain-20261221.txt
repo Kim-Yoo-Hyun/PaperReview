@@ -1,0 +1,66 @@
+2026-12-21T09:35:21 stage R chain start (commit 2d3c7bd7, dirty files in smoke: 3, pid 1207876)
+2026-12-21T09:35:21 start check: GPU 1403 MiB, 32607 MiB, 0 %, host RAM used 7.0 of 62.4 GiB
+2026-12-21T09:35:21 render ir-r50 start
+started t05-render-ir-r50 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-render-ir-r50
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-render-ir-r50
+2026-12-21T09:44:39 render ir-r50 end rc=0 exit=0 (results/20261221-render-ir-r50)
+2026-12-21T09:44:39 render ivr-r50-d30 start
+started t05-render-ivr-r50-d30 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-render-ivr-r50-d30
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-render-ivr-r50-d30
+2026-12-21T09:53:51 render ivr-r50-d30 end rc=0 exit=0 (results/20261221-render-ivr-r50-d30)
+2026-12-21T09:53:51 rendering QA start
+QA ir: demos 482, IK-flagged demos 0, excess-over-flag demos 0, left out 18, demos with clipped actions 0, max |u - u(B1)| 0.00e+00, tasks 10
+QA ivr: demos 482, IK-flagged demos 0, excess-over-flag demos 0, left out 18, demos with clipped actions 0, max |u - u(B1)| 0.00e+00, tasks 10
+QA result: ok
+2026-12-21T09:53:51 rendering QA ok
+2026-12-21T09:53:51 convert ir-r50 start
+started t05-convert-ir-r50 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-convert-ir-r50
+EOF
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-convert-ir-r50
+2026-12-21T10:12:11 convert ir-r50 end rc=0 exit=0 (results/20261221-convert-ir-r50)
+2026-12-21T10:12:11 convert ivr-r50 start
+started t05-convert-ivr-r50 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-convert-ivr-r50
+EOF
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-convert-ivr-r50
+2026-12-21T10:31:56 convert ivr-r50 end rc=0 exit=0 (results/20261221-convert-ivr-r50)
+2026-12-21T10:31:56 stage_a.sh --stage r start
+2026-12-21T10:31:56 chain start (commit bf83d329, dirty files in smoke: 8, pid 1258610, stage r, runs: ivr-r50-s0 ivr_r50_d30 0 ir-r50-s0 ir_r50 0 ivr-r50-s1 ivr_r50_d30 1 ir-r50-s1 ir_r50 1, inputs: i:0:20261214-eval-i-s0 i:1:20261215-eval-i-s1, repeat: none, trained:, evaluated:)
+2026-12-21T10:31:56 train ivr-r50-s0 start
+started t05-train-ivr-r50-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-train-ivr-r50-s0
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-train-ivr-r50-s0
+2026-12-21T13:45:10 train ivr-r50-s0 end rc=0 exit=0 (results/20261221-train-ivr-r50-s0)
+2026-12-21T13:45:10 train ir-r50-s0 start
+started t05-train-ir-r50-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-train-ir-r50-s0
+2026-12-21T13:45:27 eval ivr-r50-s0 start
+started t05-eval-ivr-r50-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-eval-ivr-r50-s0
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-eval-ivr-r50-s0
+2026-12-21T15:35:45 eval ivr-r50-s0 end rc=0 success=0.93 (results/20261221-eval-ivr-r50-s0)
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-train-ir-r50-s0
+2026-12-21T17:17:29 train ir-r50-s0 end rc=0 exit=0 (results/20261221-train-ir-r50-s0)
+2026-12-21T17:17:29 train ivr-r50-s1 start
+started t05-train-ivr-r50-s1 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-train-ivr-r50-s1
+2026-12-21T17:17:45 eval ir-r50-s0 start
+started t05-eval-ir-r50-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-eval-ir-r50-s0
+EOF
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-eval-ir-r50-s0
+2026-12-21T19:02:05 eval ir-r50-s0 end rc=0 success=0.948 (results/20261221-eval-ir-r50-s0)
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-train-ivr-r50-s1
+2026-12-21T20:45:16 train ivr-r50-s1 end rc=0 exit=0 (results/20261221-train-ivr-r50-s1)
+2026-12-21T20:45:16 train ir-r50-s1 start
+started t05-train-ir-r50-s1 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-train-ir-r50-s1
+2026-12-21T20:45:36 eval ivr-r50-s1 start
+started t05-eval-ivr-r50-s1 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-eval-ivr-r50-s1
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-eval-ivr-r50-s1
+2026-12-21T22:37:02 eval ivr-r50-s1 end rc=0 success=0.92 (results/20261221-eval-ivr-r50-s1)
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261221-train-ir-r50-s1
+2026-12-22T00:13:44 train ir-r50-s1 end rc=0 exit=0 (results/20261221-train-ir-r50-s1)
+2026-12-22T00:14:03 eval ir-r50-s1 start
+started t05-eval-ir-r50-s1 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261222-eval-ir-r50-s1
+EOF
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261222-eval-ir-r50-s1
+2026-12-22T01:00:06 eval ir-r50-s1 end rc=0 success=0.934 (results/20261222-eval-ir-r50-s1)
+2026-12-22T01:00:06 analyze start
+started t05-analyze-stage-r -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261222-analyze-stage-r
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261222-analyze-stage-r
+2026-12-22T01:00:06 chain done (analyze rc=0)
+2026-12-22T01:00:06 stage R chain end (stage_a.sh rc=0)

@@ -1,0 +1,21 @@
+{
+  "step": "render",
+  "name": "ivr-r50-d30",
+  "container": "t05-render-ivr-r50-d30",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "09db0935137e23b1249699f37afe10cd2f47e8a0",
+  "dirty_files_in_smoke": 3,
+  "gpu": true,
+  "args": [
+    "--condition",
+    "ivr",
+    "--delta-mm",
+    "30",
+    "--radius-mm",
+    "50",
+    "--shifts",
+    "/smoke/results/20261217-plan-r50/summary.json"
+  ],
+  "launched": "2026-12-21T09:44:39+09:00"
+}

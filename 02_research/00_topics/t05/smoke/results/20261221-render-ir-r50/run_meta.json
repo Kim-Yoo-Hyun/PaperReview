@@ -1,0 +1,27 @@
+{
+  "commit": "2d3c7bd7f26e5fa9595cdc184369a35e5b349bdd",
+  "dirty_files_in_smoke": 3,
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "config": {
+    "step": "render",
+    "name": "ir-r50",
+    "args": [
+      "--condition",
+      "ir",
+      "--delta-mm",
+      "30",
+      "--radius-mm",
+      "50",
+      "--shifts",
+      "/smoke/results/20261217-plan-r50/summary.json"
+    ]
+  },
+  "seed": null,
+  "start": "2026-12-21T09:35:21+09:00",
+  "end": "2026-12-21T09:44:38+09:00",
+  "exit_code": 0,
+  "oom_killed_by_docker": false,
+  "gpu_hours": 0.155,
+  "gpu_hours_note": "wall time on one GPU"
+}

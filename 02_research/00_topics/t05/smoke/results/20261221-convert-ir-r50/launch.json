@@ -1,0 +1,17 @@
+{
+  "step": "convert",
+  "name": "ir-r50",
+  "container": "t05-convert-ir-r50",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "58003ec8c93016bb1f1ab088d1e8d961f5bd181c",
+  "dirty_files_in_smoke": 4,
+  "gpu": false,
+  "args": [
+    "--src",
+    "/derived/render/ir_r50",
+    "--out",
+    "/derived/lerobot/ir_r50"
+  ],
+  "launched": "2026-12-21T09:53:52+09:00"
+}

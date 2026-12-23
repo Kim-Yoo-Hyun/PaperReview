@@ -1,0 +1,1 @@
+4f358f404997b52083cd9f0eed5be80e5e769963c537e45b99f8112193ddf73f  /derived/train/ir-r50-s0/checkpoints/last/pretrained_model/model.safetensors
