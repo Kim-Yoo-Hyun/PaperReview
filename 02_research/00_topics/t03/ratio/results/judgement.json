@@ -1,0 +1,83 @@
+{
+ "n": 2402,
+ "A": 1618,
+ "T": 1482,
+ "C": 1561,
+ "T_minus_A_pct": -5.661948376353039,
+ "T_minus_C_pct": -3.288925895087427,
+ "collapsed_base_tasks_T": [],
+ "row": "하락",
+ "aux_collapsed_base_tasks_C": [],
+ "aux_per_base": {
+  "between_the_plate_and_the_ramekin": {
+   "n": 231,
+   "A": 200,
+   "T": 200,
+   "C": 154,
+   "T_minus_C_pct": 19.9
+  },
+  "from_table_center": {
+   "n": 267,
+   "A": 230,
+   "T": 202,
+   "C": 218,
+   "T_minus_C_pct": -6.0
+  },
+  "in_the_top_drawer_of_the_wooden_cabinet": {
+   "n": 280,
+   "A": 112,
+   "T": 104,
+   "C": 166,
+   "T_minus_C_pct": -22.1
+  },
+  "next_to_the_cookie_box": {
+   "n": 232,
+   "A": 173,
+   "T": 167,
+   "C": 174,
+   "T_minus_C_pct": -3.0
+  },
+  "next_to_the_plate": {
+   "n": 180,
+   "A": 110,
+   "T": 113,
+   "C": 76,
+   "T_minus_C_pct": 20.6
+  },
+  "next_to_the_ramekin": {
+   "n": 198,
+   "A": 152,
+   "T": 119,
+   "C": 134,
+   "T_minus_C_pct": -7.6
+  },
+  "on_the_cookie_box": {
+   "n": 246,
+   "A": 161,
+   "T": 154,
+   "C": 141,
+   "T_minus_C_pct": 5.3
+  },
+  "on_the_ramekin": {
+   "n": 256,
+   "A": 166,
+   "T": 149,
+   "C": 170,
+   "T_minus_C_pct": -8.2
+  },
+  "on_the_stove": {
+   "n": 269,
+   "A": 168,
+   "T": 133,
+   "C": 180,
+   "T_minus_C_pct": -17.5
+  },
+  "on_the_wooden_cabinet": {
+   "n": 243,
+   "A": 146,
+   "T": 141,
+   "C": 148,
+   "T_minus_C_pct": -2.9
+  }
+ }
+}

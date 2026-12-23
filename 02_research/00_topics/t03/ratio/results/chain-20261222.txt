@@ -1,0 +1,96 @@
+2026-12-22T09:39:03 chain start (commit 4325829e, dirty in t03: 0, pid 2048967, t05 pid 1207876)
+2026-12-22T09:39:03 t05 stage R ended: 2026-12-22T01:00:06 chain done (analyze rc=0)|2026-12-22T01:00:06 stage R chain end (stage_a.sh rc=0)
+2026-12-22T09:41:04 gate (c) eval N: pass (host used 6.4 GiB <= 8.5, waited 0 min)
+2026-12-22T09:41:04 (c) eval N start: ./run_eval.sh eval N
+2026-12-22T09:41:04 notice: (c) eval N 시작
+started t03-ns-eval-N -> /home/hlab/hlab/01_self/02_research/00_topics/t03/lp/nullspace/results/20261222-eval-N
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t03/lp/nullspace/results/20261222-eval-N/run_meta.json (exit 0)
+2026-12-22T10:03:56 (c) eval N end rc=0
+2026-12-22T10:05:56 gate (c) eval U: pass (host used 6.3 GiB <= 8.5, waited 0 min)
+2026-12-22T10:05:56 (c) eval U start: ./run_eval.sh eval U
+2026-12-22T10:05:56 notice: (c) eval U 시작
+started t03-ns-eval-U -> /home/hlab/hlab/01_self/02_research/00_topics/t03/lp/nullspace/results/20261222-eval-U
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t03/lp/nullspace/results/20261222-eval-U/run_meta.json (exit 0)
+2026-12-22T10:28:28 (c) eval U end rc=0
+# (c) GPU 평가 판정: **기전 확인**
+
+규칙: nullspace/README.md 2절(사전 기록 bf83d329, 평가 순서 고침 212d363f). 입력: 20261222-eval-N, 20261222-eval-U
+
+- Robot 350개 과제: N 172 (49.1%), U 323 (92.3%)
+- U만 성공 b = 164, N만 성공 c = 13, U − N = +43.14%p, 정확 McNemar 양측 p = 1.938e-34
+
+보조(판정 아님):
+- N과 A의 Robot 부분: A 182, 엇갈림 78, N − A -2.86%p
+- A의 다른 범주 성공률(%): {'Background Textures': 90.7, 'Camera Viewpoints': 35.11, 'Language Instructions': 68.72, 'Light Conditions': 87.33, 'Objects Layout': 68.83, 'Sensor Noise': 80.34}
+
+| 원 과제 | n | N | U | U − N (%p) |
+|---|---|---|---|---|
+| between_the_plate_and_the_ramekin | 32 | 14 | 31 | +53.1 |
+| from_table_center | 35 | 26 | 35 | +25.7 |
+| in_the_top_drawer_of_the_wooden_cabinet | 40 | 8 | 32 | +60.0 |
+| next_to_the_cookie_box | 27 | 16 | 27 | +40.7 |
+| next_to_the_plate | 37 | 31 | 31 | +0.0 |
+| next_to_the_ramekin | 38 | 19 | 36 | +44.7 |
+| on_the_cookie_box | 24 | 14 | 24 | +41.7 |
+| on_the_ramekin | 32 | 19 | 30 | +34.4 |
+| on_the_stove | 43 | 16 | 43 | +62.8 |
+| on_the_wooden_cabinet | 42 | 9 | 34 | +59.5 |
+
+2026-12-22T10:28:28 notice: (c) 판정: # (c) GPU 평가 판정: **기전 확인**
+2026-12-22T10:30:29 gate (b) train ups100-s0: pass (host used 6.5 GiB <= 16.0, waited 0 min)
+2026-12-22T10:30:29 (b) train ups100-s0 start: ./run.sh train ups100-s0 runner.max_steps=20 runner.save_interval=10 env.train.seed=0 actor.seed=0 algorithm.update_epoch=10
+2026-12-22T10:30:29 notice: (b) train ups100-s0 시작
+started t03-rt-ups100-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261222-ups100-s0
+permission denied while trying to connect to the docker API at unix:///var/run/docker.sock
+2026-12-22T11:49:18 (b) train ups100-s0 end rc=1
+2026-12-22T11:49:18 notice: 멈춤: (b) train ups100-s0 exit 1
+2026-12-22T11:49:18 chain stop: (b) train ups100-s0 exit 1
+2026-12-22T13:10:43 chain start (commit e7994137, dirty in t03: 0, pid 2268914, t05 pid 1207876, start at b)
+2026-12-22T13:10:43 t05 stage R ended: 2026-12-22T01:00:06 chain done (analyze rc=0)|2026-12-22T01:00:06 stage R chain end (stage_a.sh rc=0)
+2026-12-22T13:10:43 (c) already judged, skipped
+2026-12-22T13:12:44 gate (b) train ups100-s0: pass (host used 7.5 GiB <= 16.0, waited 0 min)
+2026-12-22T13:12:44 (b) train ups100-s0 start: ./run.sh train ups100-s0 runner.max_steps=20 runner.save_interval=10 env.train.seed=0 actor.seed=0 algorithm.update_epoch=10
+2026-12-22T13:12:44 notice: (b) train ups100-s0 시작
+started t03-rt-ups100-s0 -> /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261222-ups100-s0
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261222-ups100-s0/run_meta.json (exit 0)
+2026-12-23T02:02:30 (b) train ups100-s0 end rc=0
+clip record: /home/hlab/hlab/01_self/02_research/00_topics/t03/ratio/results/clip-per-update.csv, .md
+2026-12-23T02:04:30 gate (b) eval T ups100-s0-u20: pass (host used 3.7 GiB <= 8.5, waited 0 min)
+2026-12-23T02:04:30 (b) eval T ups100-s0-u20 start: ./run.sh eval ups100-s0-u20 runner.ckpt_path=/data/runs/rt-ups100-s0/libero_spatial_grpo_evo1/checkpoints/global_step_20/actor/model_state_dict/full_weights.pt
+2026-12-23T02:04:30 notice: (b) eval T ups100-s0-u20 시작
+started t03-rt-ups100-s0-u20 -> /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261223-ups100-s0-u20
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261223-ups100-s0-u20/run_meta.json (exit 0)
+2026-12-23T05:42:42 (b) eval T ups100-s0-u20 end rc=0
+2026-12-23T05:44:42 gate (b) eval C s0-u20: pass (host used 3.7 GiB <= 8.5, waited 0 min)
+2026-12-23T05:44:42 (b) eval C s0-u20 start: ./run.sh eval s0-u20 runner.ckpt_path=/data/runs/rt-s0r2/libero_spatial_grpo_evo1/checkpoints/global_step_20/actor/model_state_dict/full_weights.pt
+2026-12-23T05:44:42 notice: (b) eval C s0-u20 시작
+started t03-rt-s0-u20 -> /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261223-s0-u20
+run_meta: /home/hlab/hlab/01_self/02_research/00_topics/t03/retest/results/20261223-s0-u20/run_meta.json (exit 0)
+2026-12-23T09:20:43 (b) eval C s0-u20 end rc=0
+# (b) 판정: **하락**
+
+규칙: ratio/README.md(사전 기록 bf83d329, 겹침 순서 결과 전 고정). 입력: 20261223-ups100-s0-u20, 20261223-s0-u20
+
+- 집계(2402개 과제): A 1618 (67.4%), T 1482 (61.7%), C 1561 (65.0%)
+- T − A -5.66%p, T − C -3.29%p
+- T의 원 과제 붕괴: 없음
+
+보조(판정 아님):
+- C의 원 과제 붕괴: 없음
+
+| 원 과제 | n | A | T | C | T − C (%p) |
+|---|---|---|---|---|---|
+| between_the_plate_and_the_ramekin | 231 | 200 | 200 | 154 | +19.9 |
+| from_table_center | 267 | 230 | 202 | 218 | -6.0 |
+| in_the_top_drawer_of_the_wooden_cabinet | 280 | 112 | 104 | 166 | -22.1 |
+| next_to_the_cookie_box | 232 | 173 | 167 | 174 | -3.0 |
+| next_to_the_plate | 180 | 110 | 113 | 76 | +20.6 |
+| next_to_the_ramekin | 198 | 152 | 119 | 134 | -7.6 |
+| on_the_cookie_box | 246 | 161 | 154 | 141 | +5.3 |
+| on_the_ramekin | 256 | 166 | 149 | 170 | -8.2 |
+| on_the_stove | 269 | 168 | 133 | 180 | -17.5 |
+| on_the_wooden_cabinet | 243 | 146 | 141 | 148 | -2.9 |
+
+2026-12-23T09:20:43 notice: (b) 판정: # (b) 판정: **하락**
+2026-12-23T09:20:43 chain done
+2026-12-23T09:20:43 notice: 연쇄 끝
