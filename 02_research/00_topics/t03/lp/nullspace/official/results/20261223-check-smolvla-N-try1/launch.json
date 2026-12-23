@@ -1,0 +1,28 @@
+{
+ "commit": "517b99ba7ce86cedec0d559d8cb65542a44cc6d4",
+ "dirty": [
+  "?? 02_research/00_topics/t03/lp/nullspace/official/"
+ ],
+ "image": "t03-lpo:0.1",
+ "image_id": "sha256:19e9506e18140db685e87891396d26b52fe0d291b37ee3464fdc71bd2019caf3",
+ "mode": "check",
+ "policy": "smolvla",
+ "condition": "N",
+ "seed": 1000,
+ "config": "inside.sh; official defaults of each client",
+ "sha256": {
+  ".dockerignore": "f14482a6b2894ad191ac797d2ad5bd588d2b48c3d06c7ea8a3866d821d28f98d",
+  "Dockerfile": "f3fa1dda10ee4dc3f9e6c14123289c57cd6f54bb831fa0086d578e8ea9ec7f0c",
+  "build.sh": "4e02193285714def18261057b1bb88c62f3e7c67ba685e89d993cf962eadce08",
+  "evo1_client.py": "68c927d660b5d67b32976122e10baed4aa7439ad5594b5ea0f66a2bedca5f42c",
+  "evo1_server.py": "dbfb4f68692a33430bd0eea04c5ec8589fcb50bafe05a114b4a9eee1136d4f9c",
+  "inside.sh": "c35acd3b9e3605990bfde95cea1fe8039f61c988d7e28d51973b3c7498d914fd",
+  "parse.py": "0d307cf64658b5b36a08d0288dfa7b67c10e565c5c011a3df6edbe6140baa420",
+  "run.sh": "5ec4546a2227b6d60a0a113a85aa650d9f2d59a9b7047bda44c37a7d52fbb854",
+  "sitecustomize.py": "88f21e324e027731072cf3352169b1cadb589dfaeb054a8d94346ed477f44995",
+  "smolvla_client.py": "f5ff614528aa877dc7e0d339b9fe242e662d0b8cf9ac0de3cf00b057d0493841",
+  "smolvla_server.py": "9a2a4427145d942cf67ebea760a7b6c30c5b53524b593010216efd5ff5892ed6",
+  "null_target.py": "4cc1fd3a61a9ace67217de3df17bf3def6bfcf25dfbe79434eea04b781ef3ea5",
+  "common.py": "53add89485cac1c45b088bfbb4b57dda958672a1fb54bd6772eccb2bc7b6b9b4"
+ }
+}

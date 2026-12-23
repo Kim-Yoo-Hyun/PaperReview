@@ -1,0 +1,3 @@
+task_id,name,trial_id,seed,success,steps,success_criterion,failure_code
+258,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_1,0,1000,0,11,check_success() within 280 steps after 10 no-op steps (LeRobot 0.4.4 libero_spatial),
+259,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_11,0,1000,0,11,check_success() within 280 steps after 10 no-op steps (LeRobot 0.4.4 libero_spatial),

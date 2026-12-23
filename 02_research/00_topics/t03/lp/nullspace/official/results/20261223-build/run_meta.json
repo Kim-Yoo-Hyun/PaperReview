@@ -1,0 +1,12 @@
+{
+ "name": "build",
+ "image": "t03-lpo:0.1",
+ "image_id": "sha256:19e9506e18140db685e87891396d26b52fe0d291b37ee3464fdc71bd2019caf3",
+ "dockerfile_sha256": "f3fa1dda10ee4dc3f9e6c14123289c57cd6f54bb831fa0086d578e8ea9ec7f0c",
+ "base": "t05:0.1 sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+ "start": "2026-12-23T11:29:42+09:00",
+ "end": "2026-12-23T11:30:13+09:00",
+ "exit_code": 0,
+ "gpu_hours": 0,
+ "note": "network on; package list in /opt/lpo/freeze.txt of the image"
+}

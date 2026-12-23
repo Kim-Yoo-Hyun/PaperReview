@@ -1,0 +1,2814 @@
+{
+"summary": {
+"tasks": 350,
+"same_state_as_light_task": 350,
+"median": {
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.2310013299466952,
+"named_vs_standard_rad": 0.22975795669872406
+},
+"max_saved_vs_standard_rad": 0.04125867495373735
+},
+"tasks": [
+{
+"task_id": 258,
+"k": 1,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.07682634620591378,
+"named_vs_standard_rad": 0.06668319660255173
+},
+{
+"task_id": 259,
+"k": 11,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.08005715672025837,
+"named_vs_standard_rad": 0.07412213
+},
+{
+"task_id": 260,
+"k": 101,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.11410625672025837,
+"named_vs_standard_rad": 0.10817123
+},
+{
+"task_id": 261,
+"k": 121,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.11420097253164391,
+"named_vs_standard_rad": 0.15075857
+},
+{
+"task_id": 262,
+"k": 131,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.1902806262059138,
+"named_vs_standard_rad": 0.1777651200000001
+},
+{
+"task_id": 263,
+"k": 141,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.11615782183590595,
+"named_vs_standard_rad": 0.13014309660255174
+},
+{
+"task_id": 264,
+"k": 151,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.1143173174683561,
+"named_vs_standard_rad": 0.10571266000000001
+},
+{
+"task_id": 265,
+"k": 161,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.10665212327974162,
+"named_vs_standard_rad": 0.11258715
+},
+{
+"task_id": 266,
+"k": 171,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.1486071067202584,
+"named_vs_standard_rad": 0.14267208
+},
+{
+"task_id": 267,
+"k": 211,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.21193625394136947,
+"named_vs_standard_rad": 0.2117978
+},
+{
+"task_id": 268,
+"k": 221,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.2162826574683561,
+"named_vs_standard_rad": 0.19173288900000002
+},
+{
+"task_id": 269,
+"k": 231,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.2509790029740979,
+"named_vs_standard_rad": 0.2594467699999998
+},
+{
+"task_id": 270,
+"k": 241,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.18057712672025839,
+"named_vs_standard_rad": 0.17592181000000018
+},
+{
+"task_id": 271,
+"k": 271,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.19427849394136948,
+"named_vs_standard_rad": 0.19414004
+},
+{
+"task_id": 272,
+"k": 281,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.19475994620591397,
+"named_vs_standard_rad": 0.18224444000000029
+},
+{
+"task_id": 273,
+"k": 291,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.24143229297409796,
+"named_vs_standard_rad": 0.24990005999999987
+},
+{
+"task_id": 274,
+"k": 301,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.22527010297409822,
+"named_vs_standard_rad": 0.23373787000000013
+},
+{
+"task_id": 275,
+"k": 311,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.2740226029740982,
+"named_vs_standard_rad": 0.2824903700000001
+},
+{
+"task_id": 276,
+"k": 331,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.33840958526998577,
+"named_vs_standard_rad": 0.322712499
+},
+{
+"task_id": 277,
+"k": 341,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.23917085605863053,
+"named_vs_standard_rad": 0.23930931
+},
+{
+"task_id": 278,
+"k": 351,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.25595194297409796,
+"named_vs_standard_rad": 0.26441970999999986
+},
+{
+"task_id": 279,
+"k": 361,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.3853514252699857,
+"named_vs_standard_rad": 0.369654339
+},
+{
+"task_id": 280,
+"k": 371,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.32859540702590184,
+"named_vs_standard_rad": 0.32012763999999994
+},
+{
+"task_id": 281,
+"k": 401,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.4112634152699857,
+"named_vs_standard_rad": 0.395566329
+},
+{
+"task_id": 282,
+"k": 411,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.35731162253164395,
+"named_vs_standard_rad": 0.39386922
+},
+{
+"task_id": 283,
+"k": 421,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.3350892170259019,
+"named_vs_standard_rad": 0.32662145
+},
+{
+"task_id": 284,
+"k": 431,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.265780328164094,
+"named_vs_standard_rad": 0.25179505339744823
+},
+{
+"task_id": 285,
+"k": 441,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.3430671525316439,
+"named_vs_standard_rad": 0.37962475
+},
+{
+"task_id": 286,
+"k": 451,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.3424505525316439,
+"named_vs_standard_rad": 0.37900815
+},
+{
+"task_id": 287,
+"k": 471,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.30159019473001425,
+"named_vs_standard_rad": 0.31728728100000003
+},
+{
+"task_id": 288,
+"k": 481,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.25417454297409803,
+"named_vs_standard_rad": 0.26264230999999993
+},
+{
+"task_id": 289,
+"k": 491,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.0365575974683561,
+"saved_vs_named_rad": 0.38160538327974164,
+"named_vs_standard_rad": 0.38754041
+},
+{
+"task_id": 290,
+"k": 42,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.08042090066491003,
+"named_vs_standard_rad": 0.05769645660255174
+},
+{
+"task_id": 291,
+"k": 62,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.07167113593606789,
+"named_vs_standard_rad": 0.06196554
+},
+{
+"task_id": 292,
+"k": 102,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.10126578034925923,
+"named_vs_standard_rad": 0.12669148100000002
+},
+{
+"task_id": 293,
+"k": 112,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.16823260117003955,
+"named_vs_standard_rad": 0.1600585
+},
+{
+"task_id": 294,
+"k": 132,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.12698211117003957,
+"named_vs_standard_rad": 0.12426123000000011
+},
+{
+"task_id": 295,
+"k": 142,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.18138892117003955,
+"named_vs_standard_rad": 0.17321482
+},
+{
+"task_id": 296,
+"k": 152,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.15594298117003955,
+"named_vs_standard_rad": 0.14776888
+},
+{
+"task_id": 297,
+"k": 162,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.16792636762042612,
+"named_vs_standard_rad": 0.16617278000000013
+},
+{
+"task_id": 298,
+"k": 192,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.19522945066491004,
+"named_vs_standard_rad": 0.17250500660255175
+},
+{
+"task_id": 299,
+"k": 202,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.23468547066490997,
+"named_vs_standard_rad": 0.21196102660255167
+},
+{
+"task_id": 300,
+"k": 212,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.2344300576204259,
+"named_vs_standard_rad": 0.2326764699999999
+},
+{
+"task_id": 301,
+"k": 222,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.18966128034925922,
+"named_vs_standard_rad": 0.19162982
+},
+{
+"task_id": 302,
+"k": 232,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.19319199117003955,
+"named_vs_standard_rad": 0.18501789
+},
+{
+"task_id": 303,
+"k": 242,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.19860933933508995,
+"named_vs_standard_rad": 0.22133378339744825
+},
+{
+"task_id": 304,
+"k": 252,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.18502384593606788,
+"named_vs_standard_rad": 0.14801354
+},
+{
+"task_id": 305,
+"k": 262,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.21178835788572678,
+"named_vs_standard_rad": 0.22472723
+},
+{
+"task_id": 306,
+"k": 272,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.2001057578857268,
+"named_vs_standard_rad": 0.21304463
+},
+{
+"task_id": 307,
+"k": 282,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.2764368111700396,
+"named_vs_standard_rad": 0.26826271
+},
+{
+"task_id": 308,
+"k": 292,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.25680152965074077,
+"named_vs_standard_rad": 0.25483299
+},
+{
+"task_id": 309,
+"k": 302,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.24705625933509,
+"named_vs_standard_rad": 0.2697807033974483
+},
+{
+"task_id": 310,
+"k": 312,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.3643195059360679,
+"named_vs_standard_rad": 0.32481039899999997
+},
+{
+"task_id": 311,
+"k": 322,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.21930438882996045,
+"named_vs_standard_rad": 0.22747849
+},
+{
+"task_id": 312,
+"k": 332,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.30286816066491007,
+"named_vs_standard_rad": 0.2801437166025518
+},
+{
+"task_id": 313,
+"k": 342,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.23643255090475623,
+"named_vs_standard_rad": 0.2376874499999997
+},
+{
+"task_id": 314,
+"k": 352,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.27044935933508996,
+"named_vs_standard_rad": 0.29317380339744825
+},
+{
+"task_id": 315,
+"k": 362,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.3283400159360679,
+"named_vs_standard_rad": 0.28883090899999997
+},
+{
+"task_id": 316,
+"k": 372,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.27372771090475645,
+"named_vs_standard_rad": 0.2749826099999999
+},
+{
+"task_id": 317,
+"k": 382,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.2803898021142732,
+"named_vs_standard_rad": 0.26745093
+},
+{
+"task_id": 318,
+"k": 392,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.35182636593606786,
+"named_vs_standard_rad": 0.312317259
+},
+{
+"task_id": 319,
+"k": 402,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.3766493576204262,
+"named_vs_standard_rad": 0.3748957700000002
+},
+{
+"task_id": 320,
+"k": 412,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.34165143090475647,
+"named_vs_standard_rad": 0.3429063299999999
+},
+{
+"task_id": 321,
+"k": 422,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.38416878211427324,
+"named_vs_standard_rad": 0.37122991
+},
+{
+"task_id": 322,
+"k": 432,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.42719911211427325,
+"named_vs_standard_rad": 0.41426024
+},
+{
+"task_id": 323,
+"k": 452,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.4141521759360679,
+"named_vs_standard_rad": 0.374643069
+},
+{
+"task_id": 324,
+"k": 462,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.31017379117003957,
+"named_vs_standard_rad": 0.30199969
+},
+{
+"task_id": 325,
+"k": 472,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.2380951603492592,
+"named_vs_standard_rad": 0.24344856099999998
+},
+{
+"task_id": 326,
+"k": 482,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.36388635066491004,
+"named_vs_standard_rad": 0.34116190660255175
+},
+{
+"task_id": 327,
+"k": 492,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03950910693606788,
+"saved_vs_named_rad": 0.33877774066491007,
+"named_vs_standard_rad": 0.31605329660255177
+},
+{
+"task_id": 328,
+"k": 13,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.06897612102546252,
+"named_vs_standard_rad": 0.05902782
+},
+{
+"task_id": 329,
+"k": 23,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.07995925102546253,
+"named_vs_standard_rad": 0.07001095
+},
+{
+"task_id": 330,
+"k": 43,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.08496001477294374,
+"named_vs_standard_rad": 0.04985707
+},
+{
+"task_id": 331,
+"k": 83,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.06969762075482899,
+"named_vs_standard_rad": 0.070503641
+},
+{
+"task_id": 332,
+"k": 103,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.21195222186607027,
+"named_vs_standard_rad": 0.181104849
+},
+{
+"task_id": 333,
+"k": 123,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.13524216187298138,
+"named_vs_standard_rad": 0.1419553
+},
+{
+"task_id": 334,
+"k": 133,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.15853802477294374,
+"named_vs_standard_rad": 0.11862795
+},
+{
+"task_id": 335,
+"k": 153,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.10886289897453748,
+"named_vs_standard_rad": 0.1188112
+},
+{
+"task_id": 336,
+"k": 173,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.16089899075482927,
+"named_vs_standard_rad": 0.12767079000000026
+},
+{
+"task_id": 337,
+"k": 183,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.18311040102546253,
+"named_vs_standard_rad": 0.1731621
+},
+{
+"task_id": 338,
+"k": 193,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.12759961897453748,
+"named_vs_standard_rad": 0.13754792
+},
+{
+"task_id": 339,
+"k": 203,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.26274764477294377,
+"named_vs_standard_rad": 0.22283757
+},
+{
+"task_id": 340,
+"k": 223,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.26471248477294373,
+"named_vs_standard_rad": 0.22480241
+},
+{
+"task_id": 341,
+"k": 233,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.19872051187298137,
+"named_vs_standard_rad": 0.20543365
+},
+{
+"task_id": 342,
+"k": 253,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.27952592102546253,
+"named_vs_standard_rad": 0.26957762
+},
+{
+"task_id": 343,
+"k": 273,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.16339436367579618,
+"named_vs_standard_rad": 0.17936737660255175
+},
+{
+"task_id": 344,
+"k": 283,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.17814774102546252,
+"named_vs_standard_rad": 0.16819944
+},
+{
+"task_id": 345,
+"k": 293,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.23381347186607027,
+"named_vs_standard_rad": 0.202966099
+},
+{
+"task_id": 346,
+"k": 303,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.23944145367579617,
+"named_vs_standard_rad": 0.27126457
+},
+{
+"task_id": 347,
+"k": 313,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.25768908812701863,
+"named_vs_standard_rad": 0.25097595
+},
+{
+"task_id": 348,
+"k": 323,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.29495953522705626,
+"named_vs_standard_rad": 0.33486961
+},
+{
+"task_id": 349,
+"k": 333,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.2388706989745375,
+"named_vs_standard_rad": 0.248819
+},
+{
+"task_id": 350,
+"k": 343,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.24144761813392976,
+"named_vs_standard_rad": 0.272294991
+},
+{
+"task_id": 351,
+"k": 353,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.21318464186607025,
+"named_vs_standard_rad": 0.2204957766025517
+},
+{
+"task_id": 352,
+"k": 363,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.20571595522705627,
+"named_vs_standard_rad": 0.24562603
+},
+{
+"task_id": 353,
+"k": 373,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.314484716942649,
+"named_vs_standard_rad": 0.30244802999999987
+},
+{
+"task_id": 354,
+"k": 383,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.24706306813392973,
+"named_vs_standard_rad": 0.27791044099999995
+},
+{
+"task_id": 355,
+"k": 403,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.3106017518729814,
+"named_vs_standard_rad": 0.3337845399999999
+},
+{
+"task_id": 356,
+"k": 413,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.43438901812701863,
+"named_vs_standard_rad": 0.42767588
+},
+{
+"task_id": 357,
+"k": 423,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.3383597118660703,
+"named_vs_standard_rad": 0.30751233899999997
+},
+{
+"task_id": 358,
+"k": 433,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.40293061632420385,
+"named_vs_standard_rad": 0.3869576033974483
+},
+{
+"task_id": 359,
+"k": 453,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.33748055813392974,
+"named_vs_standard_rad": 0.36832793100000005
+},
+{
+"task_id": 360,
+"k": 473,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.3669374547729437,
+"named_vs_standard_rad": 0.32702738
+},
+{
+"task_id": 361,
+"k": 483,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.3203123036757961,
+"named_vs_standard_rad": 0.3362853166025517
+},
+{
+"task_id": 362,
+"k": 493,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.039910074772943734,
+"saved_vs_named_rad": 0.2987848681339298,
+"named_vs_standard_rad": 0.329632241
+},
+{
+"task_id": 363,
+"k": 114,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.10127680151674717,
+"named_vs_standard_rad": 0.12049627
+},
+{
+"task_id": 364,
+"k": 164,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.13083318298911673,
+"named_vs_standard_rad": 0.12585845339744828
+},
+{
+"task_id": 365,
+"k": 184,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.16948027298911672,
+"named_vs_standard_rad": 0.13446002000000012
+},
+{
+"task_id": 366,
+"k": 194,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.15769756220854628,
+"named_vs_standard_rad": 0.15205696
+},
+{
+"task_id": 367,
+"k": 204,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.1732239122085463,
+"named_vs_standard_rad": 0.17524085000000023
+},
+{
+"task_id": 368,
+"k": 214,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.18253503965434706,
+"named_vs_standard_rad": 0.17602439
+},
+{
+"task_id": 369,
+"k": 224,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.2503861555860081,
+"named_vs_standard_rad": 0.255386581
+},
+{
+"task_id": 370,
+"k": 284,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.17851516034565296,
+"named_vs_standard_rad": 0.18502581
+},
+{
+"task_id": 371,
+"k": 294,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.17990425410105004,
+"named_vs_standard_rad": 0.18523544000000003
+},
+{
+"task_id": 372,
+"k": 324,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.2867380129891166,
+"named_vs_standard_rad": 0.25171776
+},
+{
+"task_id": 373,
+"k": 334,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.3059161055860081,
+"named_vs_standard_rad": 0.31091653100000005
+},
+{
+"task_id": 374,
+"k": 344,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.25175761589895007,
+"named_vs_standard_rad": 0.24642643000000009
+},
+{
+"task_id": 375,
+"k": 374,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.27116274034565296,
+"named_vs_standard_rad": 0.27767339
+},
+{
+"task_id": 376,
+"k": 384,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.31296366488268307,
+"named_vs_standard_rad": 0.3271150233974483
+},
+{
+"task_id": 377,
+"k": 394,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.34109115965434705,
+"named_vs_standard_rad": 0.33458051
+},
+{
+"task_id": 378,
+"k": 414,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.3642483777914537,
+"named_vs_standard_rad": 0.36988898
+},
+{
+"task_id": 379,
+"k": 424,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.31991535589895026,
+"named_vs_standard_rad": 0.3145841700000003
+},
+{
+"task_id": 380,
+"k": 434,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.33218887151674714,
+"named_vs_standard_rad": 0.35140834
+},
+{
+"task_id": 381,
+"k": 444,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.3110532644139919,
+"named_vs_standard_rad": 0.306052839
+},
+{
+"task_id": 382,
+"k": 454,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.3187681729891165,
+"named_vs_standard_rad": 0.28374791999999993
+},
+{
+"task_id": 383,
+"k": 464,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.3969831096543471,
+"named_vs_standard_rad": 0.39047246
+},
+{
+"task_id": 384,
+"k": 474,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.4033661744139919,
+"named_vs_standard_rad": 0.398365749
+},
+{
+"task_id": 385,
+"k": 484,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.28019885965434704,
+"named_vs_standard_rad": 0.27368821
+},
+{
+"task_id": 386,
+"k": 494,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.035020252989116596,
+"saved_vs_named_rad": 0.3605147741010497,
+"named_vs_standard_rad": 0.3658459599999997
+},
+{
+"task_id": 387,
+"k": 55,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.0900405322024006,
+"named_vs_standard_rad": 0.06354166
+},
+{
+"task_id": 388,
+"k": 65,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.07891748220240061,
+"named_vs_standard_rad": 0.054271491000000005
+},
+{
+"task_id": 389,
+"k": 95,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.06718121384410357,
+"named_vs_standard_rad": 0.05834473339744828
+},
+{
+"task_id": 390,
+"k": 105,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.1416826657072905,
+"named_vs_standard_rad": 0.13881549999999976
+},
+{
+"task_id": 391,
+"k": 115,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.13001294615589643,
+"named_vs_standard_rad": 0.15024129
+},
+{
+"task_id": 392,
+"k": 125,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.1301674349584063,
+"named_vs_standard_rad": 0.146017539
+},
+{
+"task_id": 393,
+"k": 135,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.15306500639704557,
+"named_vs_standard_rad": 0.14353611660255172
+},
+{
+"task_id": 394,
+"k": 145,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.11441249639704554,
+"named_vs_standard_rad": 0.12538329
+},
+{
+"task_id": 395,
+"k": 165,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.1310165779002319,
+"named_vs_standard_rad": 0.11620951999999996
+},
+{
+"task_id": 396,
+"k": 175,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.14172516495840629,
+"named_vs_standard_rad": 0.157575269
+},
+{
+"task_id": 397,
+"k": 185,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.1356021650415937,
+"named_vs_standard_rad": 0.13867023000000023
+},
+{
+"task_id": 398,
+"k": 195,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.11709745639704561,
+"named_vs_standard_rad": 0.13295018
+},
+{
+"task_id": 399,
+"k": 205,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.1585045420997684,
+"named_vs_standard_rad": 0.18281628
+},
+{
+"task_id": 400,
+"k": 215,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.2031878523421285,
+"named_vs_standard_rad": 0.17714071
+},
+{
+"task_id": 401,
+"k": 225,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.15632836790023186,
+"named_vs_standard_rad": 0.17630184
+},
+{
+"task_id": 402,
+"k": 235,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.2354857923421285,
+"named_vs_standard_rad": 0.20943865
+},
+{
+"task_id": 403,
+"k": 245,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.25983448220240063,
+"named_vs_standard_rad": 0.23142318
+},
+{
+"task_id": 404,
+"k": 255,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.2209474722024006,
+"named_vs_standard_rad": 0.19253617
+},
+{
+"task_id": 405,
+"k": 265,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.17393647209976804,
+"named_vs_standard_rad": 0.18874353
+},
+{
+"task_id": 406,
+"k": 275,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.20580605384410358,
+"named_vs_standard_rad": 0.19446447660255173
+},
+{
+"task_id": 407,
+"k": 285,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.1534518477975994,
+"named_vs_standard_rad": 0.18186315
+},
+{
+"task_id": 408,
+"k": 295,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.22508144615589643,
+"named_vs_standard_rad": 0.24530979
+},
+{
+"task_id": 409,
+"k": 305,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.2212679323421285,
+"named_vs_standard_rad": 0.195986089
+},
+{
+"task_id": 410,
+"k": 315,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.25165188615589645,
+"named_vs_standard_rad": 0.27188023
+},
+{
+"task_id": 411,
+"k": 335,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.3348040036029544,
+"named_vs_standard_rad": 0.34433289339744827
+},
+{
+"task_id": 412,
+"k": 345,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.20067780209976815,
+"named_vs_standard_rad": 0.2154848600000001
+},
+{
+"task_id": 413,
+"k": 355,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.21807627779759942,
+"named_vs_standard_rad": 0.24648758
+},
+{
+"task_id": 414,
+"k": 365,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.20362431790023194,
+"named_vs_standard_rad": 0.209760589
+},
+{
+"task_id": 415,
+"k": 375,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.23529334429270943,
+"named_vs_standard_rad": 0.245820219
+},
+{
+"task_id": 416,
+"k": 385,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.29615859384410353,
+"named_vs_standard_rad": 0.27593025
+},
+{
+"task_id": 417,
+"k": 395,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.2008162476578715,
+"named_vs_standard_rad": 0.22686339
+},
+{
+"task_id": 418,
+"k": 405,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.3339508238441036,
+"named_vs_standard_rad": 0.31372248
+},
+{
+"task_id": 419,
+"k": 425,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.2785365638441035,
+"named_vs_standard_rad": 0.2684420900000002
+},
+{
+"task_id": 420,
+"k": 435,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.2933409776578715,
+"named_vs_standard_rad": 0.31938812
+},
+{
+"task_id": 421,
+"k": 445,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.3734827350415937,
+"named_vs_standard_rad": 0.357632631
+},
+{
+"task_id": 422,
+"k": 455,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.2919898922024006,
+"named_vs_standard_rad": 0.26357859
+},
+{
+"task_id": 423,
+"k": 465,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.4077151650415938,
+"named_vs_standard_rad": 0.39186506100000007
+},
+{
+"task_id": 424,
+"k": 475,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.3310614449584063,
+"named_vs_standard_rad": 0.346911549
+},
+{
+"task_id": 425,
+"k": 485,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.3627765863970456,
+"named_vs_standard_rad": 0.35324769660255173
+},
+{
+"task_id": 426,
+"k": 495,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.028411302202400606,
+"saved_vs_named_rad": 0.3022684820997683,
+"named_vs_standard_rad": 0.31707554000000027
+},
+{
+"task_id": 427,
+"k": 16,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.06289393851914094,
+"named_vs_standard_rad": 0.07003704999999982
+},
+{
+"task_id": 428,
+"k": 106,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.11589137045961717,
+"named_vs_standard_rad": 0.11594422999999976
+},
+{
+"task_id": 429,
+"k": 116,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.15649066045961701,
+"named_vs_standard_rad": 0.1454962700000002
+},
+{
+"task_id": 430,
+"k": 126,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.15541344148085878,
+"named_vs_standard_rad": 0.1482703299999999
+},
+{
+"task_id": 431,
+"k": 136,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.15910974051830903,
+"named_vs_standard_rad": 0.14897403099999998
+},
+{
+"task_id": 432,
+"k": 146,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.11369574051830908,
+"named_vs_standard_rad": 0.10356003100000002
+},
+{
+"task_id": 433,
+"k": 196,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.15385898102620776,
+"named_vs_standard_rad": 0.1556726366025517
+},
+{
+"task_id": 434,
+"k": 206,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.20658280925133884,
+"named_vs_standard_rad": 0.20900656
+},
+{
+"task_id": 435,
+"k": 226,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.19986304051830903,
+"named_vs_standard_rad": 0.18972733099999997
+},
+{
+"task_id": 436,
+"k": 236,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.20756436504626263,
+"named_vs_standard_rad": 0.24882304
+},
+{
+"task_id": 437,
+"k": 246,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.20706588045961682,
+"named_vs_standard_rad": 0.19607149000000001
+},
+{
+"task_id": 438,
+"k": 266,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.22060067948169093,
+"named_vs_standard_rad": 0.230736389
+},
+{
+"task_id": 439,
+"k": 276,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.21203777051830905,
+"named_vs_standard_rad": 0.201902061
+},
+{
+"task_id": 440,
+"k": 296,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.22451503051830904,
+"named_vs_standard_rad": 0.21437932099999998
+},
+{
+"task_id": 441,
+"k": 306,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.2722574549537373,
+"named_vs_standard_rad": 0.24382665
+},
+{
+"task_id": 442,
+"k": 316,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.26728147948169095,
+"named_vs_standard_rad": 0.277417189
+},
+{
+"task_id": 443,
+"k": 326,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.252741348519141,
+"named_vs_standard_rad": 0.2598844599999999
+},
+{
+"task_id": 444,
+"k": 336,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.21121869148085892,
+"named_vs_standard_rad": 0.21124105
+},
+{
+"task_id": 445,
+"k": 346,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.2816711049537374,
+"named_vs_standard_rad": 0.24041243
+},
+{
+"task_id": 446,
+"k": 356,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.3828704749537374,
+"named_vs_standard_rad": 0.3416118
+},
+{
+"task_id": 447,
+"k": 366,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.35716107051830903,
+"named_vs_standard_rad": 0.34702536100000003
+},
+{
+"task_id": 448,
+"k": 376,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.27314630948169094,
+"named_vs_standard_rad": 0.283282019
+},
+{
+"task_id": 449,
+"k": 396,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.2414088972051513,
+"named_vs_standard_rad": 0.24554022
+},
+{
+"task_id": 450,
+"k": 406,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.3107719604596171,
+"named_vs_standard_rad": 0.29977757000000027
+},
+{
+"task_id": 451,
+"k": 416,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.2777507907486612,
+"named_vs_standard_rad": 0.30628843
+},
+{
+"task_id": 452,
+"k": 426,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.30327031102620783,
+"named_vs_standard_rad": 0.30508396660255177
+},
+{
+"task_id": 453,
+"k": 446,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.32450451504626265,
+"named_vs_standard_rad": 0.36576319
+},
+{
+"task_id": 454,
+"k": 456,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.2667468350462626,
+"named_vs_standard_rad": 0.30800551
+},
+{
+"task_id": 455,
+"k": 466,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.2853269150462626,
+"named_vs_standard_rad": 0.32658559
+},
+{
+"task_id": 456,
+"k": 476,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.32590315897379224,
+"named_vs_standard_rad": 0.3240895033974483
+},
+{
+"task_id": 457,
+"k": 486,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.36516227045961713,
+"named_vs_standard_rad": 0.3541678800000003
+},
+{
+"task_id": 458,
+"k": 496,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.04125867495373735,
+"saved_vs_named_rad": 0.45038564279484866,
+"named_vs_standard_rad": 0.44625432
+},
+{
+"task_id": 459,
+"k": 17,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.08627372855272011,
+"named_vs_standard_rad": 0.082697409
+},
+{
+"task_id": 460,
+"k": 47,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.07010575855272012,
+"named_vs_standard_rad": 0.06652943900000001
+},
+{
+"task_id": 461,
+"k": 107,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.11941065603388257,
+"named_vs_standard_rad": 0.10267124999999977
+},
+{
+"task_id": 462,
+"k": 117,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.14868044737748887,
+"named_vs_standard_rad": 0.11862201999999966
+},
+{
+"task_id": 463,
+"k": 147,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.1535932385527201,
+"named_vs_standard_rad": 0.150016919
+},
+{
+"task_id": 464,
+"k": 157,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.1352737645068265,
+"named_vs_standard_rad": 0.16433346999999987
+},
+{
+"task_id": 465,
+"k": 177,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.14431009855272012,
+"named_vs_standard_rad": 0.140733779
+},
+{
+"task_id": 466,
+"k": 237,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.25206069549317345,
+"named_vs_standard_rad": 0.22300099000000007
+},
+{
+"task_id": 467,
+"k": 247,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.15035921696054108,
+"named_vs_standard_rad": 0.1618080700000002
+},
+{
+"task_id": 468,
+"k": 257,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.2130341667156218,
+"named_vs_standard_rad": 0.18697874660255176
+},
+{
+"task_id": 469,
+"k": 287,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.25418218696054107,
+"named_vs_standard_rad": 0.24320053
+},
+{
+"task_id": 470,
+"k": 317,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.3724651267156218,
+"named_vs_standard_rad": 0.34640970660255177
+},
+{
+"task_id": 471,
+"k": 327,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.2765138673774889,
+"named_vs_standard_rad": 0.24337463
+},
+{
+"task_id": 472,
+"k": 337,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.23905986328437823,
+"named_vs_standard_rad": 0.2651152833974483
+},
+{
+"task_id": 473,
+"k": 347,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.307761896960541,
+"named_vs_standard_rad": 0.29678024
+},
+{
+"task_id": 474,
+"k": 357,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.2532745885527201,
+"named_vs_standard_rad": 0.249698269
+},
+{
+"task_id": 475,
+"k": 367,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.19684310671562177,
+"named_vs_standard_rad": 0.19811613
+},
+{
+"task_id": 476,
+"k": 377,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.26293769303945896,
+"named_vs_standard_rad": 0.27391935
+},
+{
+"task_id": 477,
+"k": 387,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.35139082737748883,
+"named_vs_standard_rad": 0.31825159
+},
+{
+"task_id": 478,
+"k": 407,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.32939498737748885,
+"named_vs_standard_rad": 0.29625575
+},
+{
+"task_id": 479,
+"k": 427,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.36122309696054106,
+"named_vs_standard_rad": 0.35024144
+},
+{
+"task_id": 480,
+"k": 447,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.37346069947017846,
+"named_vs_standard_rad": 0.37960543
+},
+{
+"task_id": 481,
+"k": 457,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.32132366737748885,
+"named_vs_standard_rad": 0.28818443
+},
+{
+"task_id": 482,
+"k": 467,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.33669492396611744,
+"named_vs_standard_rad": 0.35746287
+},
+{
+"task_id": 483,
+"k": 477,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.30175171737748885,
+"named_vs_standard_rad": 0.26861248
+},
+{
+"task_id": 484,
+"k": 487,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.49324918603388257,
+"named_vs_standard_rad": 0.47248124
+},
+{
+"task_id": 485,
+"k": 497,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03313923737748887,
+"saved_vs_named_rad": 0.3036639945068267,
+"named_vs_standard_rad": 0.33272370000000007
+},
+{
+"task_id": 486,
+"k": 8,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.10282366552412103,
+"named_vs_standard_rad": 0.07124198
+},
+{
+"task_id": 487,
+"k": 58,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.08873446907983126,
+"named_vs_standard_rad": 0.071117651
+},
+{
+"task_id": 488,
+"k": 78,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.09423716263400772,
+"named_vs_standard_rad": 0.07317072999999974
+},
+{
+"task_id": 489,
+"k": 88,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.05622503736599205,
+"named_vs_standard_rad": 0.07729147000000003
+},
+{
+"task_id": 490,
+"k": 108,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.15566612924641143,
+"named_vs_standard_rad": 0.13801512660255177
+},
+{
+"task_id": 491,
+"k": 118,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.17633276066909653,
+"named_vs_standard_rad": 0.13790058000000016
+},
+{
+"task_id": 492,
+"k": 128,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.11908839066909671,
+"named_vs_standard_rad": 0.10451144000000001
+},
+{
+"task_id": 493,
+"k": 138,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.14641420924641135,
+"named_vs_standard_rad": 0.1287632066025517
+},
+{
+"task_id": 494,
+"k": 148,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.14304077788559585,
+"named_vs_standard_rad": 0.1244929
+},
+{
+"task_id": 495,
+"k": 158,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.16248777788559587,
+"named_vs_standard_rad": 0.1439399
+},
+{
+"task_id": 496,
+"k": 178,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.10001764447587894,
+"named_vs_standard_rad": 0.13159933
+},
+{
+"task_id": 497,
+"k": 188,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.16456011066909637,
+"named_vs_standard_rad": 0.12612793
+},
+{
+"task_id": 498,
+"k": 198,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.1770154406690967,
+"named_vs_standard_rad": 0.13858326000000032
+},
+{
+"task_id": 499,
+"k": 208,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.21920709297307006,
+"named_vs_standard_rad": 0.21450078
+},
+{
+"task_id": 500,
+"k": 218,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.17067426447587894,
+"named_vs_standard_rad": 0.20225595
+},
+{
+"task_id": 501,
+"k": 228,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.22924483788559585,
+"named_vs_standard_rad": 0.21069696
+},
+{
+"task_id": 502,
+"k": 238,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.16698890933090338,
+"named_vs_standard_rad": 0.20542108999999975
+},
+{
+"task_id": 503,
+"k": 248,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.17842155447587896,
+"named_vs_standard_rad": 0.21000324
+},
+{
+"task_id": 504,
+"k": 258,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.1761116626340078,
+"named_vs_standard_rad": 0.163476269
+},
+{
+"task_id": 505,
+"k": 268,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.19143185924641137,
+"named_vs_standard_rad": 0.17378085660255171
+},
+{
+"task_id": 506,
+"k": 278,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.1681635773659922,
+"named_vs_standard_rad": 0.18923001000000017
+},
+{
+"task_id": 507,
+"k": 288,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.21059146907983123,
+"named_vs_standard_rad": 0.19297465099999997
+},
+{
+"task_id": 508,
+"k": 298,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.21630618702692994,
+"named_vs_standard_rad": 0.2210125
+},
+{
+"task_id": 509,
+"k": 308,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.271376195524121,
+"named_vs_standard_rad": 0.24246235
+},
+{
+"task_id": 510,
+"k": 318,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.3058573992464113,
+"named_vs_standard_rad": 0.28820639660255165
+},
+{
+"task_id": 511,
+"k": 328,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.23422077092016874,
+"named_vs_standard_rad": 0.251837589
+},
+{
+"task_id": 512,
+"k": 338,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.2181739892464114,
+"named_vs_standard_rad": 0.20052298660255174
+},
+{
+"task_id": 513,
+"k": 348,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.33244209788559587,
+"named_vs_standard_rad": 0.31389422
+},
+{
+"task_id": 514,
+"k": 358,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.24605361263400782,
+"named_vs_standard_rad": 0.22498717999999984
+},
+{
+"task_id": 515,
+"k": 368,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.3047513073659922,
+"named_vs_standard_rad": 0.3258177400000002
+},
+{
+"task_id": 516,
+"k": 378,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.26787289092016875,
+"named_vs_standard_rad": 0.28548970900000004
+},
+{
+"task_id": 517,
+"k": 388,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.2226913307535886,
+"named_vs_standard_rad": 0.24034233339744826
+},
+{
+"task_id": 518,
+"k": 398,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.19603040702692998,
+"named_vs_standard_rad": 0.23178147999999998
+},
+{
+"task_id": 519,
+"k": 408,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.27254634736599215,
+"named_vs_standard_rad": 0.29361278000000013
+},
+{
+"task_id": 520,
+"k": 418,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.35120919447587895,
+"named_vs_standard_rad": 0.38279088
+},
+{
+"task_id": 521,
+"k": 428,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.36087371447587896,
+"named_vs_standard_rad": 0.3924554
+},
+{
+"task_id": 522,
+"k": 438,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.454367452634008,
+"named_vs_standard_rad": 0.43330102000000004
+},
+{
+"task_id": 523,
+"k": 448,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.32707167933090364,
+"named_vs_standard_rad": 0.36550386
+},
+{
+"task_id": 524,
+"k": 458,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.3486328329730701,
+"named_vs_standard_rad": 0.34392652
+},
+{
+"task_id": 525,
+"k": 468,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.3148451792464113,
+"named_vs_standard_rad": 0.29719417660255165
+},
+{
+"task_id": 526,
+"k": 478,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.2759980992464113,
+"named_vs_standard_rad": 0.28498223
+},
+{
+"task_id": 527,
+"k": 488,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.3566755706690965,
+"named_vs_standard_rad": 0.32708156
+},
+{
+"task_id": 528,
+"k": 498,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03843218066909637,
+"saved_vs_named_rad": 0.42586474788559586,
+"named_vs_standard_rad": 0.40731687
+},
+{
+"task_id": 529,
+"k": 19,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.06191905509751365,
+"named_vs_standard_rad": 0.06864421
+},
+{
+"task_id": 530,
+"k": 89,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.09709274634209863,
+"named_vs_standard_rad": 0.08245815660255174
+},
+{
+"task_id": 531,
+"k": 99,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.06326875422198139,
+"named_vs_standard_rad": 0.06158185000000005
+},
+{
+"task_id": 532,
+"k": 109,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.19124447634209862,
+"named_vs_standard_rad": 0.17660988660255172
+},
+{
+"task_id": 533,
+"k": 119,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.13647653022163775,
+"named_vs_standard_rad": 0.12219294
+},
+{
+"task_id": 534,
+"k": 129,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.1792282742219814,
+"named_vs_standard_rad": 0.15372464
+},
+{
+"task_id": 535,
+"k": 139,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.1538055425619151,
+"named_vs_standard_rad": 0.136759559
+},
+{
+"task_id": 536,
+"k": 149,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.11896562490248634,
+"named_vs_standard_rad": 0.11224047
+},
+{
+"task_id": 537,
+"k": 159,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.15052623122505215,
+"named_vs_standard_rad": 0.1515730500000001
+},
+{
+"task_id": 538,
+"k": 169,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.10630143977836225,
+"named_vs_standard_rad": 0.12058503
+},
+{
+"task_id": 539,
+"k": 189,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.13933849977836224,
+"named_vs_standard_rad": 0.15362209
+},
+{
+"task_id": 540,
+"k": 199,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.14579145634209867,
+"named_vs_standard_rad": 0.13115686660255177
+},
+{
+"task_id": 541,
+"k": 229,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.2426128525619151,
+"named_vs_standard_rad": 0.225566869
+},
+{
+"task_id": 542,
+"k": 239,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.1817800242219814,
+"named_vs_standard_rad": 0.18577638
+},
+{
+"task_id": 543,
+"k": 249,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.20632692122505203,
+"named_vs_standard_rad": 0.20737373999999997
+},
+{
+"task_id": 544,
+"k": 259,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.20455504634209865,
+"named_vs_standard_rad": 0.18992045660255175
+},
+{
+"task_id": 545,
+"k": 269,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.16218358310882053,
+"named_vs_standard_rad": 0.16921222
+},
+{
+"task_id": 546,
+"k": 279,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.19474811509751366,
+"named_vs_standard_rad": 0.20147327
+},
+{
+"task_id": 547,
+"k": 289,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.1960709574380849,
+"named_vs_standard_rad": 0.21311694099999998
+},
+{
+"task_id": 548,
+"k": 299,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.24332992122505237,
+"named_vs_standard_rad": 0.24437674000000031
+},
+{
+"task_id": 549,
+"k": 309,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.29060409422198136,
+"named_vs_standard_rad": 0.26510046
+},
+{
+"task_id": 550,
+"k": 319,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.21428913365790137,
+"named_vs_standard_rad": 0.22892372339744826
+},
+{
+"task_id": 551,
+"k": 329,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.2278659725619151,
+"named_vs_standard_rad": 0.22608425
+},
+{
+"task_id": 552,
+"k": 339,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.2544737674380849,
+"named_vs_standard_rad": 0.27151975100000003
+},
+{
+"task_id": 553,
+"k": 349,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.22681499490248636,
+"named_vs_standard_rad": 0.22008984
+},
+{
+"task_id": 554,
+"k": 359,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.3224432402216378,
+"named_vs_standard_rad": 0.30815965
+},
+{
+"task_id": 555,
+"k": 379,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.24151980310882015,
+"named_vs_standard_rad": 0.24172789999999988
+},
+{
+"task_id": 556,
+"k": 389,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.30788106490248635,
+"named_vs_standard_rad": 0.30115591
+},
+{
+"task_id": 557,
+"k": 399,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.26624881743808493,
+"named_vs_standard_rad": 0.28329480100000004
+},
+{
+"task_id": 558,
+"k": 409,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.33094945422198135,
+"named_vs_standard_rad": 0.30544582
+},
+{
+"task_id": 559,
+"k": 419,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.3690643142219814,
+"named_vs_standard_rad": 0.34356068
+},
+{
+"task_id": 560,
+"k": 429,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.3734626650975137,
+"named_vs_standard_rad": 0.38018782
+},
+{
+"task_id": 561,
+"k": 439,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.3214314002216378,
+"named_vs_standard_rad": 0.30714781
+},
+{
+"task_id": 562,
+"k": 459,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.3118113163420987,
+"named_vs_standard_rad": 0.2971767266025518
+},
+{
+"task_id": 563,
+"k": 469,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.38991146365790136,
+"named_vs_standard_rad": 0.40454605339744826
+},
+{
+"task_id": 564,
+"k": 489,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.33244018577801865,
+"named_vs_standard_rad": 0.35794382
+},
+{
+"task_id": 565,
+"k": 499,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.025503634221981392,
+"saved_vs_named_rad": 0.31233494022163777,
+"named_vs_standard_rad": 0.31118029999999974
+},
+{
+"task_id": 566,
+"k": 10,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.06057303706887898,
+"named_vs_standard_rad": 0.05788439
+},
+{
+"task_id": 567,
+"k": 50,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.055651790502399656,
+"named_vs_standard_rad": 0.06367226999999964
+},
+{
+"task_id": 568,
+"k": 80,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.06327915681391025,
+"named_vs_standard_rad": 0.04636441999999974
+},
+{
+"task_id": 569,
+"k": 90,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.08799250708876294,
+"named_vs_standard_rad": 0.061072389000000005
+},
+{
+"task_id": 570,
+"k": 100,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.06988755708876294,
+"named_vs_standard_rad": 0.06798499
+},
+{
+"task_id": 571,
+"k": 110,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.1320899528046275,
+"named_vs_standard_rad": 0.12332485660255177
+},
+{
+"task_id": 572,
+"k": 120,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.14586293949760032,
+"named_vs_standard_rad": 0.13784246000000033
+},
+{
+"task_id": 573,
+"k": 130,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.12912441852658263,
+"named_vs_standard_rad": 0.14283080660255176
+},
+{
+"task_id": 574,
+"k": 140,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.12749841681391025,
+"named_vs_standard_rad": 0.13261829
+},
+{
+"task_id": 575,
+"k": 150,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.11679048726879238,
+"named_vs_standard_rad": 0.11283356
+},
+{
+"task_id": 576,
+"k": 160,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.18561857949759997,
+"named_vs_standard_rad": 0.17759809999999998
+},
+{
+"task_id": 577,
+"k": 190,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.17485634681391024,
+"named_vs_standard_rad": 0.15074083
+},
+{
+"task_id": 578,
+"k": 200,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.120487157268792,
+"named_vs_standard_rad": 0.12275174
+},
+{
+"task_id": 579,
+"k": 220,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.25317056147341743,
+"named_vs_standard_rad": 0.2394641733974483
+},
+{
+"task_id": 580,
+"k": 230,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.23877116280462748,
+"named_vs_standard_rad": 0.22717221
+},
+{
+"task_id": 581,
+"k": 240,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.19169664706887898,
+"named_vs_standard_rad": 0.165802249
+},
+{
+"task_id": 582,
+"k": 250,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.20060635708876295,
+"named_vs_standard_rad": 0.16418848
+},
+{
+"task_id": 583,
+"k": 260,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.22257171050239988,
+"named_vs_standard_rad": 0.23059218999999986
+},
+{
+"task_id": 584,
+"k": 270,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.1909407705024,
+"named_vs_standard_rad": 0.19896124999999998
+},
+{
+"task_id": 585,
+"k": 280,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.23198885280462747,
+"named_vs_standard_rad": 0.2203899
+},
+{
+"task_id": 586,
+"k": 290,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.201089142931121,
+"named_vs_standard_rad": 0.22698354099999998
+},
+{
+"task_id": 587,
+"k": 300,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.1642761627312077,
+"named_vs_standard_rad": 0.17538018999999982
+},
+{
+"task_id": 588,
+"k": 310,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.25925425706887895,
+"named_vs_standard_rad": 0.233359859
+},
+{
+"task_id": 589,
+"k": 320,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.20771130708876295,
+"named_vs_standard_rad": 0.232429321
+},
+{
+"task_id": 590,
+"k": 330,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.29503745318608976,
+"named_vs_standard_rad": 0.31915297
+},
+{
+"task_id": 591,
+"k": 340,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.21803676318608975,
+"named_vs_standard_rad": 0.24215228
+},
+{
+"task_id": 592,
+"k": 350,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.23001380708876296,
+"named_vs_standard_rad": 0.21999727999999985
+},
+{
+"task_id": 593,
+"k": 360,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.3539124371953725,
+"named_vs_standard_rad": 0.36551139
+},
+{
+"task_id": 594,
+"k": 370,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.24479722708876295,
+"named_vs_standard_rad": 0.2246737999999997
+},
+{
+"task_id": 595,
+"k": 380,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.22977028708876296,
+"named_vs_standard_rad": 0.20486322
+},
+{
+"task_id": 596,
+"k": 390,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.278520887068879,
+"named_vs_standard_rad": 0.252626489
+},
+{
+"task_id": 597,
+"k": 400,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.29818577719537254,
+"named_vs_standard_rad": 0.30978473
+},
+{
+"task_id": 598,
+"k": 410,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.29308621852658256,
+"named_vs_standard_rad": 0.3067926066025517
+},
+{
+"task_id": 599,
+"k": 420,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.2963612627312078,
+"named_vs_standard_rad": 0.3074652899999999
+},
+{
+"task_id": 600,
+"k": 430,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.33976218708876293,
+"named_vs_standard_rad": 0.30334431
+},
+{
+"task_id": 601,
+"k": 440,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.33378051708876294,
+"named_vs_standard_rad": 0.33129357
+},
+{
+"task_id": 602,
+"k": 450,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.2919936114734174,
+"named_vs_standard_rad": 0.27828722339744827
+},
+{
+"task_id": 603,
+"k": 460,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.2758680870887629,
+"named_vs_standard_rad": 0.2800954
+},
+{
+"task_id": 604,
+"k": 470,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.290285322931121,
+"named_vs_standard_rad": 0.316179721
+},
+{
+"task_id": 605,
+"k": 480,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.41958208719537254,
+"named_vs_standard_rad": 0.43118104
+},
+{
+"task_id": 606,
+"k": 490,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.291007542931121,
+"named_vs_standard_rad": 0.316901941
+},
+{
+"task_id": 607,
+"k": 500,
+"same_state_as_light_task": true,
+"saved_vs_standard_rad": 0.03641787708876294,
+"saved_vs_named_rad": 0.40344992318608974,
+"named_vs_standard_rad": 0.42756544
+}
+]
+}
