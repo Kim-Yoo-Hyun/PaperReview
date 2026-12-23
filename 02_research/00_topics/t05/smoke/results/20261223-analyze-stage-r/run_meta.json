@@ -1,0 +1,37 @@
+{
+  "commit": "9228b01568c97a3b007b307b7252a90379d4f54f",
+  "dirty_files_in_smoke": 5,
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "config": {
+    "step": "analyze",
+    "name": "stage-r",
+    "args": [
+      "--stage",
+      "r",
+      "--delta-mm",
+      "30",
+      "--run",
+      "i:0:/smoke/results/20261214-eval-i-s0",
+      "--run",
+      "i:1:/smoke/results/20261215-eval-i-s1",
+      "--run",
+      "ir:0:/smoke/results/20261221-eval-ir-r50-s0",
+      "--run",
+      "ir:1:/smoke/results/20261222-eval-ir-r50-s1",
+      "--run",
+      "ivr:0:/smoke/results/20261221-eval-ivr-r50-s0",
+      "--run",
+      "ivr:1:/smoke/results/20261221-eval-ivr-r50-s1",
+      "--run",
+      "ivr:2:/smoke/results/20261223-eval-ivr-r50-s2"
+    ]
+  },
+  "seed": null,
+  "start": "2026-12-23T15:21:59+09:00",
+  "end": "2026-12-23T15:21:59+09:00",
+  "exit_code": 0,
+  "oom_killed_by_docker": false,
+  "gpu_hours": 0.0,
+  "gpu_hours_note": "CPU only"
+}

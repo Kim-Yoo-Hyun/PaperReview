@@ -1,0 +1,3 @@
+2026-12-23T11:14:10 watching results/chain-20261223.txt (pid 184144), notifier pid 184462
+2026-12-23T15:22:10 2026-12-23T15:21:59 chain done (analyze rc=0)
+2026-12-23T15:22:11 notify-send exit 0

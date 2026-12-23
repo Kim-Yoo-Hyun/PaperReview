@@ -1,0 +1,15 @@
+{
+  "step": "train",
+  "name": "ivr-r50-s2",
+  "container": "t05-train-ivr-r50-s2",
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "commit": "0b53bf5d7b7eef33c593964f3541506b9d774c48",
+  "dirty_files_in_smoke": 1,
+  "gpu": true,
+  "args": [
+    "ivr_r50_d30",
+    "2"
+  ],
+  "launched": "2026-12-23T11:14:07+09:00"
+}

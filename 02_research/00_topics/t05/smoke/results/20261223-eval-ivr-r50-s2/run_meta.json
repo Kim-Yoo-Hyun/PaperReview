@@ -1,0 +1,25 @@
+{
+  "commit": "40e6020d0443ad510bdbce0f8359c3a10cc8af5a",
+  "dirty_files_in_smoke": 4,
+  "image": "t05:0.1",
+  "image_id": "sha256:2398a8ecc6f582f216d89bc91174e1c97e5cab202d0b0d678eaa5d3e5f4f505f",
+  "config": {
+    "step": "eval",
+    "name": "ivr-r50-s2",
+    "args": [
+      "--checkpoint",
+      "/derived/train/ivr-r50-s2/checkpoints/last/pretrained_model",
+      "--render-summary",
+      "/smoke/results/20261214-render-i/summary.json",
+      "--seed",
+      "2"
+    ]
+  },
+  "seed": "2",
+  "start": "2026-12-23T14:33:38+09:00",
+  "end": "2026-12-23T15:21:58+09:00",
+  "exit_code": 0,
+  "oom_killed_by_docker": false,
+  "gpu_hours": 0.805,
+  "gpu_hours_note": "wall time on one GPU"
+}

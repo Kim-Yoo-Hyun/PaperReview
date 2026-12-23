@@ -1,0 +1,14 @@
+2026-12-23T11:14:07 chain start (commit 0b53bf5d, dirty files in smoke: 1, pid 184144, stage r, runs: ivr-r50-s2 ivr_r50_d30 2, inputs: i:0:20261214-eval-i-s0 i:1:20261215-eval-i-s1 ir:0:20261221-eval-ir-r50-s0 ir:1:20261222-eval-ir-r50-s1 ivr:0:20261221-eval-ivr-r50-s0 ivr:1:20261221-eval-ivr-r50-s1, repeat: none, trained:, evaluated:)
+2026-12-23T11:14:07 train ivr-r50-s2 start
+started t05-train-ivr-r50-s2 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261223-train-ivr-r50-s2
+EOF
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261223-train-ivr-r50-s2
+2026-12-23T14:33:26 train ivr-r50-s2 end rc=0 exit=0 (results/20261223-train-ivr-r50-s2)
+2026-12-23T14:33:38 eval ivr-r50-s2 start
+started t05-eval-ivr-r50-s2 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261223-eval-ivr-r50-s2
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261223-eval-ivr-r50-s2
+2026-12-23T15:21:59 eval ivr-r50-s2 end rc=0 success=0.916 (results/20261223-eval-ivr-r50-s2)
+2026-12-23T15:21:59 analyze start
+started t05-analyze-stage-r -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261223-analyze-stage-r
+exit 0 -> /home/hlab/hlab/01_self/02_research/00_topics/t05/smoke/results/20261223-analyze-stage-r
+2026-12-23T15:21:59 chain done (analyze rc=0)
