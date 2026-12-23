@@ -1,0 +1,23 @@
+{
+ "name": "settle-probe",
+ "purpose": "where the 15 settling steps move the arm under four controller-target variants (README.md section 3 background; exploration)",
+ "commit": "45be23120f946922013734d2f5ed5abf208fa49b",
+ "dirty": [
+  "settle_probe.py not yet committed when it ran; committed unchanged right after"
+ ],
+ "sha256": {
+  "phase/settle_probe.py": "8064fe431c934dff64f22970f4ec708b71337e65d13beed68d1f54ba5eefebc6",
+  "null_target.py": "4cc1fd3a61a9ace67217de3df17bf3def6bfcf25dfbe79434eea04b781ef3ea5",
+  "probe.json": "2936729a15be6eb496dbd3d2ac75b4ba123a36cee6112caae6694480267e5d37"
+ },
+ "image": "t03-lp:0.1.5",
+ "image_id": "sha256:3b04df5ec77a10aa7ddcfd6d2b205328007b2bac23d0944f80bae8b95dcae162",
+ "device": "CPU (no GPU), --cpus 14 --memory 24g --network none, 13 workers",
+ "seed": "env.seed(0), trial 0, every 7th of the 350 Robot tasks",
+ "command": "python /lp/nullspace/phase/settle_probe.py /lp/spatial_categories.csv /out/probe.json 13",
+ "start": "2026-12-23T09:42:39+09:00",
+ "end": "2026-12-23T09:43:03+09:00",
+ "exit_code": 0,
+ "gpu_hours": 0,
+ "note": "written by hand after the run (docker run --rm, no docker_inspect.json)"
+}
