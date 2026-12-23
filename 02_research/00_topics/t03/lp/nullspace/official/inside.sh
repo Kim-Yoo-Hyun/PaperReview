@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Runs in t03-lpo:0.1 (called by run.sh): policy servers on localhost, then the simulator clients in
-# shards, then parse.py. LPO_COND=N|U is read by shim/ (clients only).
+# shards, then parse.py. LPO_COND=N|U|I is read by shim/ (clients only).
 #   inside.sh check evo1|smolvla   CPU: Evo-1 4 Robot tasks, 30 steps, stub server; SmolVLA 2 tasks, 11 steps, model on CPU
 #   inside.sh smoke evo1|smolvla   GPU: first 12 Light Conditions tasks, full length (no Robot task)
 #   inside.sh eval  evo1|smolvla   GPU: the 350 Robot tasks

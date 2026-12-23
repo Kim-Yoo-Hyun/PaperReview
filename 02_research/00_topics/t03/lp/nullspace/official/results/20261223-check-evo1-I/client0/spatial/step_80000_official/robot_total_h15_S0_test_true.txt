@@ -1,0 +1,7 @@
+2026-12-23 10:03:58,119 [INFO] category=robot suites=libero_spatial server=ws://127.0.0.1:9003 output=/out/client0
+2026-12-23 10:03:58,152 [INFO] Start task suite libero_spatial
+2026-12-23 10:04:12,832 [INFO] Task 258 | 0 task | Episode 1: Fail
+2026-12-23 10:04:21,127 [INFO] Task 260 | 1 task | Episode 1: Fail
+2026-12-23 10:04:21,281 [INFO] All tasks summary
+2026-12-23 10:04:21,281 [INFO] Successful episodes: 0/2 | Success rate: 0.00%
+2026-12-23 10:04:21,281 [INFO] Average steps: 0.00

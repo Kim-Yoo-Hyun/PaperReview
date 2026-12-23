@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # README.md section 4 launcher (host side; nothing is installed on the host).
-#   run.sh check|smoke|eval  evo1|smolvla  N|U     -> results/<date>-<mode>-<policy>-<cond>/
+#   run.sh check|smoke|eval  evo1|smolvla  N|U|I   -> results/<date>-<mode>-<policy>-<cond>/
 # check: CPU only (4 CPUs, 8 GB). smoke, eval: GPU. Container t03-lpo-<mode>-<policy>-<cond>, no network.
 set -uo pipefail
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd); NS=$(dirname "$HERE"); LP=$(dirname "$NS"); T=$(cd "$LP/../.." && pwd)
 IMG=t03-lpo:0.1
 D=(env -u DOCKER_CONTEXT -u DOCKER_HOST docker --host unix:///var/run/docker.sock)
 MODE=${1:?mode}; POL=${2:?policy}; COND=${3:?condition}
-[[ $MODE =~ ^(check|smoke|eval)$ && $POL =~ ^(evo1|smolvla)$ && $COND =~ ^(N|U)$ ]] || { echo "bad arguments" >&2; exit 2; }
+[[ $MODE =~ ^(check|smoke|eval)$ && $POL =~ ^(evo1|smolvla)$ && $COND =~ ^(N|U|I)$ ]] || { echo "bad arguments" >&2; exit 2; }
 NAME=$MODE-$POL-$COND; OUT=$HERE/results/$(date +%Y%m%d)-$NAME; C=t03-lpo-$NAME
 [ -e "$OUT/launch.json" ] && { echo "exists: $OUT" >&2; exit 2; }
 mkdir -p "$OUT"

@@ -1,0 +1,5 @@
+task_id,name,trial_id,seed,success,steps,success_criterion,failure_code
+258,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_1,0,0,0,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+259,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_11,0,0,0,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+260,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_101,0,0,0,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),
+261,pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_121,0,0,0,,env.step done within 660 steps after 10 no-op steps (Evo-1 libero-plus-eval 2e245dc8),

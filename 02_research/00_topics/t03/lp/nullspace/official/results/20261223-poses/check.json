@@ -1,0 +1,105 @@
+{
+ "tasks": [
+  350,
+  350
+ ],
+ "I_arm_vs_named_max": 0.0,
+ "I_rest_vs_saved_max": 0.0,
+ "U_arm_vs_saved_max": 0.0,
+ "arm_moves_in_settling_max": {
+  "I": 1.2252132384968362e-06,
+  "U": 4.015309766972064e-09
+ },
+ "rest_differs_I_from_U_after_settling": {
+  "max": 0.048045000000000004,
+  "tasks_over_0.001": 2
+ },
+ "touching_at_start": {
+  "518": [
+   "MountedPanda398",
+   [
+    [
+     "akita_black_bowl_1_g34",
+     "gripper0_hand_collision",
+     -0.00368
+    ],
+    [
+     "akita_black_bowl_1_g35",
+     "gripper0_hand_collision",
+     -0.00331
+    ]
+   ]
+  ],
+  "516": [
+   "MountedPanda378",
+   [
+    [
+     "akita_black_bowl_1_g30",
+     "gripper0_hand_collision",
+     -0.00071
+    ],
+    [
+     "akita_black_bowl_1_g31",
+     "gripper0_hand_collision",
+     -0.00071
+    ],
+    [
+     "akita_black_bowl_1_g32",
+     "gripper0_hand_collision",
+     -0.01037
+    ],
+    [
+     "akita_black_bowl_1_g33",
+     "gripper0_hand_collision",
+     -0.00918
+    ]
+   ]
+  ],
+  "479": [
+   "MountedPanda427",
+   [
+    [
+     "akita_black_bowl_2_g33",
+     "gripper0_finger1_collision",
+     -0.00019
+    ]
+   ]
+  ]
+ },
+ "distance_from_saved_pose_at_policy_start": {
+  "I": {
+   "joint": {
+    "median": 0.231,
+    "min": 0.056,
+    "max": 0.493
+   },
+   "deg": {
+    "median": 17.742,
+    "min": 2.272,
+    "max": 50.34
+   },
+   "cm": {
+    "median": 11.859,
+    "min": 0.894,
+    "max": 33.811
+   }
+  },
+  "N": {
+   "joint": {
+    "median": 0.255,
+    "min": 0.044,
+    "max": 0.547
+   },
+   "deg": {
+    "median": 16.988,
+    "min": 2.201,
+    "max": 40.409
+   },
+   "cm": {
+    "median": 1.225,
+    "min": 0.109,
+    "max": 14.252
+   }
+  }
+ }
+}
