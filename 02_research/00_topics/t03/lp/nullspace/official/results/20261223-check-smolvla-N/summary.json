@@ -1,0 +1,15 @@
+{
+ "policy": "smolvla",
+ "tasks": 2,
+ "success": 0,
+ "missing": [],
+ "repeated_or_unexpected": [],
+ "shim_lines": 2,
+ "median_at_policy_start": {
+  "gap_before": 0.07844,
+  "gap_after": 0.07844,
+  "joint_move": 0.07017,
+  "hand_deg": 5.45206,
+  "hand_cm": 0.21936
+ }
+}
