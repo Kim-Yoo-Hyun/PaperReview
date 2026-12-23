@@ -25,8 +25,9 @@ esac
 
 unset VIRTUAL_ENV PYTHONPATH
 pids=()
+# transformers copies InternVL3's model code into HF_MODULES_CACHE (default HF_HOME/modules, read-only here).
 for ((s = 0; s < SERVERS; s++)); do
-  "${SRV[@]}" $((9003 + s)) $FLAG > $OUT/server$s.log 2>&1 &
+  HF_MODULES_CACHE=/tmp/hf_modules$s "${SRV[@]}" $((9003 + s)) $FLAG > $OUT/server$s.log 2>&1 &
   pids+=($!)
 done
 for ((s = 0; s < SERVERS; s++)); do
