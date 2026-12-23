@@ -26,8 +26,11 @@ esac
 unset VIRTUAL_ENV PYTHONPATH
 pids=()
 # transformers copies InternVL3's model code into HF_MODULES_CACHE (default HF_HOME/modules, read-only here).
+# Evo-1 server only: /pyshim is t03/smoke/pyshim, as in sections 1-3 (the image's flash-attn has no RTX 5090
+# kernels, so standard attention with flash-attn's masking; its RLinf patches never load here).
+[ "$POL" = evo1 ] && SHIM=/pyshim || SHIM=
 for ((s = 0; s < SERVERS; s++)); do
-  HF_MODULES_CACHE=/tmp/hf_modules$s "${SRV[@]}" $((9003 + s)) $FLAG > $OUT/server$s.log 2>&1 &
+  PYTHONPATH=$SHIM HF_MODULES_CACHE=/tmp/hf_modules$s "${SRV[@]}" $((9003 + s)) $FLAG > $OUT/server$s.log 2>&1 &
   pids+=($!)
 done
 for ((s = 0; s < SERVERS; s++)); do
