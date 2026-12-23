@@ -1,0 +1,172 @@
+{
+ "pass": false,
+ "rules": {
+  "N: 평가 순서 처음 350개가 Robot 과제 350개의 trial 0": {
+   "pass": true,
+   "detail": ""
+  },
+  "N: 로그의 목표가 조건과 같고, 전환·확인 줄이 reset마다 하나": {
+   "pass": true,
+   "detail": {
+    "counts": {
+     "switch": 8,
+     "probe": 8,
+     "first": 8,
+     "sync": 8,
+     "first_rot_zero": 0
+    },
+    "bad": []
+   }
+  },
+  "U: 평가 순서 처음 350개가 Robot 과제 350개의 trial 0": {
+   "pass": true,
+   "detail": ""
+  },
+  "U: 로그의 목표가 조건과 같고, 전환·확인 줄이 reset마다 하나": {
+   "pass": true,
+   "detail": {
+    "counts": {
+     "switch": 8,
+     "probe": 8,
+     "first": 8,
+     "sync": 8,
+     "first_rot_zero": 0
+    },
+    "bad": []
+   }
+  },
+  "S: 평가 순서 처음 350개가 Robot 과제 350개의 trial 0": {
+   "pass": true,
+   "detail": ""
+  },
+  "S: 로그의 목표가 조건과 같고, 전환·확인 줄이 reset마다 하나": {
+   "pass": true,
+   "detail": {
+    "counts": {
+     "switch": 8,
+     "probe": 8,
+     "first": 8,
+     "sync": 8,
+     "first_rot_zero": 0
+    },
+    "bad": []
+   }
+  },
+  "P: 평가 순서 처음 350개가 Robot 과제 350개의 trial 0": {
+   "pass": true,
+   "detail": ""
+  },
+  "P: 로그의 목표가 조건과 같고, 전환·확인 줄이 reset마다 하나": {
+   "pass": true,
+   "detail": {
+    "counts": {
+     "switch": 8,
+     "probe": 8,
+     "first": 8,
+     "sync": 8,
+     "first_rot_zero": 0
+    },
+    "bad": []
+   }
+  },
+  "네 조건이 같은 (과제, trial)을 reset": {
+   "pass": true,
+   "detail": [
+    258,
+    259,
+    260,
+    261
+   ]
+  },
+  "1회째: 안정화 뒤 관절이 S = N (0.005 rad 안)": {
+   "pass": true,
+   "detail": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "1회째: 안정화 뒤 관절이 P = U (0.005 rad 안)": {
+   "pass": true,
+   "detail": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "1회째: 행동 60 step 뒤 S ≠ N (0.005 rad 초과)": {
+   "pass": false,
+   "detail": [
+    0.00201,
+    0.00062,
+    0.00693,
+    0.01697
+   ]
+  },
+  "1회째: 행동 60 step 뒤 P ≠ U (0.005 rad 초과)": {
+   "pass": false,
+   "detail": [
+    0.00428,
+    0.00616,
+    0.02371,
+    0.02056
+   ]
+  },
+  "2회째: 안정화 뒤 관절이 S = N (0.005 rad 안)": {
+   "pass": true,
+   "detail": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "2회째: 안정화 뒤 관절이 P = U (0.005 rad 안)": {
+   "pass": true,
+   "detail": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "2회째: 행동 60 step 뒤 S ≠ N (0.005 rad 초과)": {
+   "pass": false,
+   "detail": [
+    0.00201,
+    0.00062,
+    0.00693,
+    0.01697
+   ]
+  },
+  "2회째: 행동 60 step 뒤 P ≠ U (0.005 rad 초과)": {
+   "pass": false,
+   "detail": [
+    0.00428,
+    0.00616,
+    0.02371,
+    0.02056
+   ]
+  },
+  "N: 안정화 뒤 관절이 2절 확인(20261221-check-N)과 같음 (0.005 rad 안)": {
+   "pass": true,
+   "detail": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "U: 안정화 뒤 관절이 2절 확인(20261221-check-U)과 같음 (0.005 rad 안)": {
+   "pass": true,
+   "detail": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

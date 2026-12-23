@@ -88,6 +88,7 @@ def compare(root, date, cats, json_out=None):
     d = {c: json.load(open(f"{root}/{date}-check-{c}/check.json")) for c in "NUSP"}
     log = {c: open(f"{root}/{date}-check-{c}/check.log", errors="replace").read() for c in "NUSP"}
     old = {c: json.load(open(f"{root}/../../results/20261221-check-{c}/check.json")) for c in "NU"}
+    probe = {t["task_id"]: t for t in json.load(open(f"{root}/{date}-switch-probe/probe.json"))["tasks"]}
     res, ok = {}, True
 
     def rule(name, passed, detail):
@@ -118,7 +119,11 @@ def compare(root, date, cats, json_out=None):
             rule(f"{k + 1}회째: 안정화 뒤 관절이 {a} = {b} (0.005 rad 안)", max(g) <= TOL, g)
         for a, b in (("S", "N"), ("P", "U")):
             g = gaps(r[a]["after_actions"], r[b]["after_actions"])
-            rule(f"{k + 1}회째: 행동 60 step 뒤 {a} ≠ {b} (0.005 rad 초과)", min(g) > TOL, g)
+            # 2026-12-23: replaces "min(g) > 0.005 rad", which had no basis (README.md section 3)
+            want = [probe[t][f"{a}_{b}_rad"] for t in d["N"]["rounds"][k]["task_ids"]]
+            rule(f"{k + 1}회째: 행동 60 step 뒤 {a} − {b}가 shim 없는 구현과 같고(0.0005 rad 안) 0보다 큼",
+                 all(abs(x - y) <= 0.0005 and x > 0 for x, y in zip(g, want)), {"shim": g, "probe": [round(y, 5) for y in want]})
+    rule("shim 없는 구현에서 N을 두 번 돌린 차이가 0", all(t["repeat_N_rad"] == 0 for t in probe.values()), {"tasks": len(probe)})
     for c in "NU":
         g = gaps(d[c]["rounds"][0]["after_reset"], old[c]["joint_pos"])
         rule(f"{c}: 안정화 뒤 관절이 2절 확인(20261221-check-{c})과 같음 (0.005 rad 안)",

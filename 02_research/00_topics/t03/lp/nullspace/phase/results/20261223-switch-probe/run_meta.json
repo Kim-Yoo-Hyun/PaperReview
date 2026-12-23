@@ -1,0 +1,22 @@
+{
+ "name": "switch-probe",
+ "purpose": "the four conditions written a second time without the shim, compared with the shim check (README.md section 3)",
+ "commit": "1308146d00442fe9bd5d91e283e7b14cefc1a307",
+ "dirty": [
+  "switch_probe.py not yet committed when it ran; committed unchanged right after"
+ ],
+ "sha256": {
+  "phase/switch_probe.py": "01295306f23bd88d4eb2d73adc1635e555055c5fdf8881618a7ecffe42700f4a",
+  "probe.json": "c003a5410e62ea18438b87d7ea6007aef5ddac41206a87fa71b73839f4e0dd8f"
+ },
+ "image": "t03-lp:0.1.5",
+ "image_id": "sha256:3b04df5ec77a10aa7ddcfd6d2b205328007b2bac23d0944f80bae8b95dcae162",
+ "device": "CPU (no GPU), --cpus 18 --memory 28g --network none, 17 workers",
+ "seed": "env.seed(0), trial 0; tasks 258-261 and every 7th Robot task",
+ "command": "python /lp/nullspace/phase/switch_probe.py /lp/spatial_categories.csv /out/probe.json 17",
+ "start": "2026-12-23T09:49:09+09:00",
+ "end": "2026-12-23T09:49:43+09:00",
+ "exit_code": 0,
+ "gpu_hours": 0,
+ "note": "written by hand after the run (docker run --rm, no docker_inspect.json)"
+}
