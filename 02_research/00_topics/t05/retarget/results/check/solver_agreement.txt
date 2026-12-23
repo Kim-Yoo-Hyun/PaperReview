@@ -1,0 +1,4 @@
+episode assemble_disassemble_furniture_bench_lamp__0__32.hdf5 frames 94
+pinch midpoint residual, cholmod vs CG, mm: median 0.541 max 3.596 at grasp 0.234
+fingertips mm: median 35.705 max 41.480
+sanity: hand depth in camera 0.28 m, finite True

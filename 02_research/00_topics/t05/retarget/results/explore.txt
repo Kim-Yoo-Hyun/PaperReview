@@ -1,0 +1,9 @@
+scene, 23 tasks x 4: const 0.483 task 0.101 demo 0.416 | mean [-7.   4.6 -2.4] (size 8.7) sd [3.6 5.2 6.2] median size 11.8 rms 12.4 within-task rms 8.0 | within 60 deg of the mean 0.82
+hand, 23 tasks x 4: const 0.540 task 0.127 demo 0.333 | mean [-5.2  4.1 -6.4] (size 9.2) sd [4.1 5.2 5.2] median size 11.8 rms 12.4 within-task rms 7.1 | within 60 deg of the mean 0.90
+camera, 23 tasks x 4: const 0.468 task 0.123 demo 0.409 | mean [-5.3  4.9 -4.6] (size 8.6) sd [5.3 6.2 3.9] median size 11.8 rms 12.4 within-task rms 7.9 | within 60 deg of the mean 0.82
+scene, all 29 tasks, 109 episodes: const 0.473 task 0.072 demo 0.455 | mean [-7.1  4.2 -2.5] (size 8.6) sd [3.5 5.3 6.4] median size 12.0 rms 12.3 within-task rms 8.3 | within 60 deg of the mean 0.82
+hand, all 29 tasks, 109 episodes: const 0.522 task 0.103 demo 0.376 | mean [-4.9  4.4 -6.1] (size 9.0) sd [4.  5.3 5.3] median size 12.0 rms 12.3 within-task rms 7.6 | within 60 deg of the mean 0.89
+camera frame, adding a +26 mm depth bias: mean [-5.3  4.9 21.4] size 22.6, median size 24.0
+camera frame, adding a -26 mm depth bias: mean [ -5.3   4.9 -30.6] size 31.4, median size 32.5
+thumb-index opening at the grasp: human 26.8 robot 56.4 median difference 28.8 mm, p10-p90 [19.1 37.5], robot wider by > 20 mm in 0.87
+time-constant share of the residual within a segment 0.53
