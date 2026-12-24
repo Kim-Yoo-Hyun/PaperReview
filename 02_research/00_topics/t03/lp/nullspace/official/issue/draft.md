@@ -14,13 +14,13 @@ With the usual evaluation order (`env.reset()` → `set_init_state()` → 10 no-
 
 The policy therefore starts from a pose that is neither the standard one nor the perturbed one. Over the 350 `libero_spatial` Robot tasks, the hand is a median of 17° (max 40°) and 1.2 cm (max 14 cm) away from the saved pose when the policy takes over. The perturbed pose itself is a median of 17.7° and 11.9 cm away from the saved pose.
 
-The answers in #18 and #26 say that the init files contain only object placements. In the released files the saved states also contain the arm joints. In all 1,550 Robot tasks of the four suites, no saved state matches the perturbed pose of its task (smallest gap 0.022 rad, median about 0.18-0.19 rad per suite), and all of them are within 0.082 rad of the standard pose.
+The answers in #18 and #26 say that the init files contain only "object placements and scene configurations" and that robot states are not included. In the released files the saved states also contain the arm joints. In all 1,550 Robot tasks of the four suites, no saved state matches the perturbed pose of its task (smallest gap 0.022 rad, median about 0.18-0.19 rad per suite), and all of them are within 0.082 rad of the standard pose.
 
-**Credit:** the underlying cause in step 3, controller state that stays stale after `set_state_from_flattened`, was reported first in ARISE-Initiative/robosuite#868, which also describes LIBERO's reset → `set_init_state` → no-op order. That PR is still open. What is specific to LIBERO-Plus is that the restore also removes the perturbation, and that the stale targets are those of the perturbed pose, so the drift is larger (that PR measured 0.43-0.65 cm on four unperturbed `libero_spatial` tasks).
+**Credit:** the underlying cause in step 3, controller state that stays stale after `set_state_from_flattened`, was reported first in ARISE-Initiative/robosuite#868, which also describes LIBERO's reset → `set_init_state` → no-op order. That PR is still open, as a draft. What is specific to LIBERO-Plus is that the restore also removes the perturbation, and that the stale targets are those of the perturbed pose, so the drift is larger (that PR measured 0.43-0.65 cm on four unperturbed `libero_spatial` tasks).
 
 ### How to reproduce
 
-CPU only, no policy and no rendering:
+CPU only, no policy and no rendering. I ran this on an unmodified checkout of this repository at 4976dc30028e805ff8094b55501d532c48fec182 (latest `main` on 2026-12-24):
 
 ```python
 import os
@@ -61,6 +61,8 @@ after set_init_state() |q - init_qpos| 0.208 rad   hand [-0.215  0.007  1.164]  
 after 10 no-op steps   |q - init_qpos| 0.228 rad   hand [-0.206  0.007  1.171]   hand vs. controller goal  0.4 deg
 ```
 
+The output is identical in two environments: an install from `requirements.txt` with Python 3.8 and PyTorch 1.11 (robosuite 1.4.0, MuJoCo 3.2.3), and Python 3.10 with PyTorch 2.9.1 (robosuite 1.4.0, MuJoCo 3.4.0). With PyTorch 2.6 or later, `torch.load` in `benchmark/__init__.py` rejects the init files, so set `TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD=1` before running the script.
+
 ### Effect on success rates
 
 All 350 Robot Initial States tasks of `libero_spatial`, one episode each, with the same tasks and saved states in every row:
@@ -83,7 +85,8 @@ All 350 Robot Initial States tasks of `libero_spatial`, one episode each, with t
 - For the other three suites I checked the saved states and ran the simulator on two Robot tasks each. The same thing happens there, but I did not measure success rates.
 - I did not run other leaderboard models. Any evaluation that uses this order should be affected, but I do not know by how much.
 - In 3 of the 350 tasks (`task_id` 479, 516 and 518, counting from 0) the gripper overlaps a bowl by up to 1 cm when the perturbed pose is kept. Leaving them out changes the differences between rows by at most 0.5 points.
-- Setup: the LIBERO-Plus fork and patch that the Evo-1 instructions use (LinqingZhong/LIBERO-plus@5234ffb), robosuite 1.4.0, MuJoCo 3.4.0. The code linked above works the same way in that fork. Evo-1 ran with standard attention instead of flash-attn because of my GPU.
+- The Evo-1 instructions pin MuJoCo 3.4.0. From that version on, the bowl does not seat properly on the ramekin in one base task (huggingface/lerobot#4390), which affects 32 of the 350 tasks. Without them the three rows are 56.3%, 33.0% and 93.7% for Evo-1 and 62.9%, 36.8% and 84.3% for SmolVLA, so the differences do not come from that problem.
+- The success rates were measured with the LIBERO-Plus fork and patch that the Evo-1 instructions use (LinqingZhong/LIBERO-plus@5234ffb), robosuite 1.4.0 and MuJoCo 3.4.0, not with this repository directly. The code linked above works the same way in that fork, and the script above prints the same output. Evo-1 ran with standard attention instead of flash-attn because of my GPU.
 
 ### Possible fix
 
@@ -106,7 +109,7 @@ def set_init_state(self, init_state):
     return self.env._get_observations()
 ```
 
-With this version the script above prints 0.000 rad and 0.0 deg at all three points. On two Robot tasks from each of the four suites, the arm stays at `init_qpos` and everything else stays at the saved state.
+I applied this to the same commit (4976dc3) and ran it in both environments. The script above then prints 0.000 rad and 0.0 deg at all three points. On two Robot tasks from each of the four suites, the arm stays at `init_qpos` and everything else stays at the saved state.
 
 Two things to consider:
 

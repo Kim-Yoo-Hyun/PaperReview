@@ -1,0 +1,10 @@
+between_the_plate_and_the_ramekin: seed 0: 4 tasks, largest spread of any object 0.0000 cm; seed 1000: 4 tasks, largest spread of any object 0.0000 cm; seed 0 against 1000: flat_stove_1 1.54 cm, wooden_cabinet_1 0.51 cm
+from_table_center: seed 0: 4 tasks, largest spread of any object 0.0000 cm; seed 1000: 4 tasks, largest spread of any object 0.0000 cm; seed 0 against 1000: flat_stove_1 1.54 cm, wooden_cabinet_1 0.51 cm
+in_the_top_drawer_of_the_wooden_cabinet: seed 0: 40 tasks, largest spread of any object 0.0000 cm; seed 1000: 40 tasks, largest spread of any object 0.0000 cm; seed 0 against 1000: flat_stove_1 0.28 cm, wooden_cabinet_1 2.11 cm
+next_to_the_cookie_box: seed 0: 4 tasks, largest spread of any object 0.0000 cm; seed 1000: 4 tasks, largest spread of any object 0.0000 cm; seed 0 against 1000: flat_stove_1 0.51 cm, wooden_cabinet_1 1.93 cm
+next_to_the_plate: seed 0: 4 tasks, largest spread of any object 0.0000 cm; seed 1000: 4 tasks, largest spread of any object 0.0000 cm; seed 0 against 1000: flat_stove_1 1.54 cm, wooden_cabinet_1 0.51 cm
+next_to_the_ramekin: seed 0: 4 tasks, largest spread of any object 0.0000 cm; seed 1000: 4 tasks, largest spread of any object 0.0000 cm; seed 0 against 1000: flat_stove_1 1.54 cm, wooden_cabinet_1 0.51 cm
+on_the_cookie_box: seed 0: 4 tasks, largest spread of any object 0.0000 cm; seed 1000: 4 tasks, largest spread of any object 0.0000 cm; seed 0 against 1000: flat_stove_1 1.93 cm, wooden_cabinet_1 0.39 cm
+on_the_ramekin: seed 0: 4 tasks, largest spread of any object 0.0000 cm; seed 1000: 4 tasks, largest spread of any object 0.0000 cm; seed 0 against 1000: flat_stove_1 1.93 cm, wooden_cabinet_1 0.39 cm
+on_the_stove: seed 0: 4 tasks, largest spread of any object 0.0000 cm; seed 1000: 4 tasks, largest spread of any object 0.0000 cm; seed 0 against 1000: flat_stove_1 1.93 cm, wooden_cabinet_1 0.39 cm
+on_the_wooden_cabinet: seed 0: 4 tasks, largest spread of any object 0.0000 cm; seed 1000: 4 tasks, largest spread of any object 0.0000 cm; seed 0 against 1000: flat_stove_1 1.93 cm, wooden_cabinet_1 0.39 cm

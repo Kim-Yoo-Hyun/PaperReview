@@ -1,0 +1,128 @@
+== repository: sylvestf/LIBERO-plus 4976dc30028e805ff8094b55501d532c48fec182; files changed for the fix:
+Files /src/libero/libero/envs/env_wrapper.py and /w/fixed/libero/libero/envs/env_wrapper.py differ
+== environment B install rc=0
+== A without TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD: rc 1
+    raise pickle.UnpicklingError(_get_wo_message(str(e))) from None
+_pickle.UnpicklingError: Weights only load failed. This file can still be loaded, to do so you have two options, [1mdo those steps only if you trust the source
+
+######## environment A
+V /w/plain/libero/libero/benchmark/__init__.py /w/plain/libero/libero/envs/env_wrapper.py
+V python 3.10.12 robosuite 1.4.0 mujoco 3.4.0 numpy 1.26.4 torch 2.9.1+cpu
+== repro.py, plain (rc 0)
+MountedPanda236
+after reset()          |q - init_qpos| 0.000 rad   hand [-0.161  0.091  1.24 ]   hand vs. controller goal  0.0 deg
+after set_init_state() |q - init_qpos| 0.208 rad   hand [-0.215  0.007  1.164]   hand vs. controller goal 14.8 deg
+after 10 no-op steps   |q - init_qpos| 0.228 rad   hand [-0.206  0.007  1.171]   hand vs. controller goal  0.4 deg
+== repro.py, fixed (rc 0)
+MountedPanda236
+after reset()          |q - init_qpos| 0.000 rad   hand [-0.161  0.091  1.24 ]   hand vs. controller goal  0.0 deg
+after set_init_state() |q - init_qpos| 0.000 rad   hand [-0.161  0.091  1.24 ]   hand vs. controller goal  0.0 deg
+after 10 no-op steps   |q - init_qpos| 0.000 rad   hand [-0.161  0.091  1.24 ]   hand vs. controller goal  0.0 deg
+== two Robot tasks per suite, plain (rc 0)
+R orig libero_spatial MountedPanda293      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.2338 +10 0.1935  rest-saved 0.0e+00
+R orig libero_spatial MountedPanda418      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.3512 +10 0.3680  rest-saved 0.0e+00
+R orig libero_object  OnTheGroundPanda263  arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.2559 +10 0.2259  rest-saved 0.0e+00
+R orig libero_object  OnTheGroundPanda318  arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.3130 +10 0.1924  rest-saved 0.0e+00
+R orig libero_goal    MountedPanda243      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.2127 +10 0.2137  rest-saved 0.0e+00
+R orig libero_goal    MountedPanda208      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.2050 +10 0.1286  rest-saved 0.0e+00
+R orig libero_10      MountedPanda263      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.2807 +10 0.2513  rest-saved 0.0e+00
+R orig libero_10      OnTheGroundPanda258  arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.1544 +10 0.1107  rest-saved 0.0e+00
+== two Robot tasks per suite, fixed (rc 0)
+R orig libero_spatial MountedPanda293      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_spatial MountedPanda418      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_object  OnTheGroundPanda263  arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_object  OnTheGroundPanda318  arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_goal    MountedPanda243      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_goal    MountedPanda208      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_10      MountedPanda263      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_10      OnTheGroundPanda258  arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+== saved states of all Robot tasks (rc 0)
+A libero_spatial tasks 350 skipped 0 | min over states of |saved arm - named pose|: min 0.0222 median 0.1895 max 0.4450 | max |saved arm - standard pose| 0.0773 | distinct first states 10
+A libero_object  tasks 398 skipped 0 | min over states of |saved arm - named pose|: min 0.0326 median 0.1894 max 0.4103 | max |saved arm - standard pose| 0.0726 | distinct first states 10
+A libero_goal    tasks 409 skipped 0 | min over states of |saved arm - named pose|: min 0.0276 median 0.1765 max 0.4439 | max |saved arm - standard pose| 0.0816 | distinct first states 10
+A libero_10      tasks 393 skipped 0 | min over states of |saved arm - named pose|: min 0.0280 median 0.1835 max 0.4260 | max |saved arm - standard pose| 0.0769 | distinct first states 10
+== objects after 10 no-op steps, plain (rc 0)
+B bowl - ramekin, horizontal: 3.72 cm
+B base tasks 10
+== objects after 10 no-op steps, fixed (rc 0)
+B bowl - ramekin, horizontal: 3.72 cm
+B base tasks 10
+
+######## environment B
+V /w/plain/libero/libero/benchmark/__init__.py /w/plain/libero/libero/envs/env_wrapper.py
+V python 3.8.20 robosuite 1.4.0 mujoco 3.2.3 numpy 1.22.4 torch 1.11.0+cpu
+== repro.py, plain (rc 0)
+MountedPanda236
+after reset()          |q - init_qpos| 0.000 rad   hand [-0.161  0.091  1.24 ]   hand vs. controller goal  0.0 deg
+after set_init_state() |q - init_qpos| 0.208 rad   hand [-0.215  0.007  1.164]   hand vs. controller goal 14.8 deg
+after 10 no-op steps   |q - init_qpos| 0.228 rad   hand [-0.206  0.007  1.171]   hand vs. controller goal  0.4 deg
+== repro.py, fixed (rc 0)
+MountedPanda236
+after reset()          |q - init_qpos| 0.000 rad   hand [-0.161  0.091  1.24 ]   hand vs. controller goal  0.0 deg
+after set_init_state() |q - init_qpos| 0.000 rad   hand [-0.161  0.091  1.24 ]   hand vs. controller goal  0.0 deg
+after 10 no-op steps   |q - init_qpos| 0.000 rad   hand [-0.161  0.091  1.24 ]   hand vs. controller goal  0.0 deg
+== two Robot tasks per suite, plain (rc 134)
+R orig libero_spatial MountedPanda293      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.2338 +10 0.1935  rest-saved 0.0e+00
+R orig libero_spatial MountedPanda418      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.3512 +10 0.3680  rest-saved 0.0e+00
+R orig libero_object  OnTheGroundPanda263  arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.2559 +10 0.2259  rest-saved 0.0e+00
+R orig libero_object  OnTheGroundPanda318  arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.3130 +10 0.1924  rest-saved 0.0e+00
+R orig libero_goal    MountedPanda243      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.2127 +10 0.2137  rest-saved 0.0e+00
+R orig libero_goal    MountedPanda208      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.2050 +10 0.1286  rest-saved 0.0e+00
+R orig libero_10      MountedPanda263      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.2807 +10 0.2513  rest-saved 0.0e+00
+R orig libero_10      OnTheGroundPanda258  arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.1544 +10 0.1107  rest-saved 0.0e+00
+== two Robot tasks per suite, fixed (rc 134)
+R orig libero_spatial MountedPanda293      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_spatial MountedPanda418      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_object  OnTheGroundPanda263  arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_object  OnTheGroundPanda318  arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_goal    MountedPanda243      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_goal    MountedPanda208      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_10      MountedPanda263      arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+R orig libero_10      OnTheGroundPanda258  arm idx 0-6 |q-init_qpos| reset 0.0000 restored 0.0000 +10 0.0000  rest-saved 0.0e+00
+== saved states of all Robot tasks (rc 0)
+A libero_spatial tasks 350 skipped 0 | min over states of |saved arm - named pose|: min 0.0222 median 0.1895 max 0.4450 | max |saved arm - standard pose| 0.0773 | distinct first states 10
+A libero_object  tasks 398 skipped 0 | min over states of |saved arm - named pose|: min 0.0326 median 0.1894 max 0.4103 | max |saved arm - standard pose| 0.0726 | distinct first states 10
+A libero_goal    tasks 409 skipped 0 | min over states of |saved arm - named pose|: min 0.0276 median 0.1765 max 0.4439 | max |saved arm - standard pose| 0.0816 | distinct first states 10
+A libero_10      tasks 393 skipped 0 | min over states of |saved arm - named pose|: min 0.0280 median 0.1835 max 0.4260 | max |saved arm - standard pose| 0.0769 | distinct first states 10
+== objects after 10 no-op steps, plain (rc 0)
+B bowl - ramekin, horizontal: 1.45 cm
+B base tasks 10
+== objects after 10 no-op steps, fixed (rc 0)
+B bowl - ramekin, horizontal: 1.45 cm
+B base tasks 10
+NONZERO 134 /w/B-fixed-suites
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /w/venvB/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+free(): invalid pointer
+NONZERO 134 /w/B-plain-suites
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /w/venvB/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+free(): invalid pointer
+NONZERO 134 /w/B-plain-ver
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /w/venvB/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+free(): invalid pointer
+
+== objects after 10 no-op steps: environment A against B, with the fix
+C between_the_plate_and_the_ramekin          largest differences: flat_stove_1 horizontal 1.61 cm, height 0.00 cm; wooden_cabinet_1 horizontal 0.61 cm, height 0.00 cm
+C next_to_the_ramekin                        largest differences: flat_stove_1 horizontal 1.26 cm, height 0.00 cm; wooden_cabinet_1 horizontal 0.24 cm, height 0.00 cm
+C from_table_center                          largest differences: flat_stove_1 horizontal 0.78 cm, height 0.00 cm; wooden_cabinet_1 horizontal 0.49 cm, height 0.00 cm
+C on_the_cookie_box                          largest differences: wooden_cabinet_1 horizontal 2.19 cm, height 0.00 cm; flat_stove_1 horizontal 1.18 cm, height 0.00 cm
+C in_the_top_drawer_of_the_wooden_cabinet    largest differences: flat_stove_1 horizontal 1.10 cm, height 0.00 cm; wooden_cabinet_1 horizontal 0.35 cm, height 0.00 cm
+C on_the_ramekin                             largest differences: akita_black_bowl_1 horizontal 3.43 cm, height 0.84 cm; wooden_cabinet_1 horizontal 1.12 cm, height 0.00 cm
+C next_to_the_cookie_box                     largest differences: wooden_cabinet_1 horizontal 1.53 cm, height 0.00 cm; flat_stove_1 horizontal 1.27 cm, height 0.00 cm
+C on_the_stove                               largest differences: wooden_cabinet_1 horizontal 1.31 cm, height 0.00 cm; flat_stove_1 horizontal 0.70 cm, height 0.00 cm
+C next_to_the_plate                          largest differences: wooden_cabinet_1 horizontal 1.44 cm, height 0.00 cm; flat_stove_1 horizontal 0.36 cm, height 0.00 cm
+C on_the_wooden_cabinet                      largest differences: wooden_cabinet_1 horizontal 1.12 cm, height 0.00 cm; flat_stove_1 horizontal 0.73 cm, height 0.00 cm
