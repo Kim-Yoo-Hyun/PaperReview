@@ -1,0 +1,220 @@
+{
+ "evo1": {
+  "n": 350,
+  "success": {
+   "N": 190,
+   "U": 322,
+   "I": 117
+  },
+  "dirs": {
+   "N": "20261223-eval-evo1-N",
+   "U": "20261223-eval-evo1-U",
+   "I": "20261223-eval-evo1-I"
+  },
+  "I_minus_N": {
+   "verdict": "N이 의도한 교란의 값보다 높음",
+   "diff_pct": -20.857142857142858,
+   "p": 2.0557364040428807e-10,
+   "hi_only": 31,
+   "lo_only": 104,
+   "by_original_task": {
+    "up": 1,
+    "down": 9,
+    "p": 0.021484375
+   },
+   "without_overlap": {
+    "n": 347,
+    "diff_pct": -20.7492795389049,
+    "p": 3.179542049997831e-10
+   }
+  },
+  "U_minus_I": {
+   "verdict": "의도한 교란이 성공률을 낮춤",
+   "diff_pct": 58.57142857142857,
+   "p": 1.6558836956688784e-48,
+   "hi_only": 219,
+   "lo_only": 14,
+   "by_original_task": {
+    "up": 10,
+    "down": 0,
+    "p": 0.001953125
+   },
+   "without_overlap": {
+    "n": 347,
+    "diff_pct": 58.21325648414986,
+    "p": 1.1000893399438727e-47
+   }
+  },
+  "per_original_task": {
+   "between_the_plate_and_the_ramekin": {
+    "n": 32,
+    "N": 21,
+    "I": 18,
+    "U": 22
+   },
+   "from_table_center": {
+    "n": 35,
+    "N": 28,
+    "I": 17,
+    "U": 35
+   },
+   "in_the_top_drawer_of_the_wooden_cabinet": {
+    "n": 40,
+    "N": 14,
+    "I": 7,
+    "U": 40
+   },
+   "next_to_the_cookie_box": {
+    "n": 27,
+    "N": 19,
+    "I": 4,
+    "U": 25
+   },
+   "next_to_the_plate": {
+    "n": 37,
+    "N": 30,
+    "I": 19,
+    "U": 32
+   },
+   "next_to_the_ramekin": {
+    "n": 38,
+    "N": 17,
+    "I": 16,
+    "U": 38
+   },
+   "on_the_cookie_box": {
+    "n": 24,
+    "N": 19,
+    "I": 9,
+    "U": 24
+   },
+   "on_the_ramekin": {
+    "n": 32,
+    "N": 11,
+    "I": 12,
+    "U": 24
+   },
+   "on_the_stove": {
+    "n": 43,
+    "N": 17,
+    "I": 9,
+    "U": 43
+   },
+   "on_the_wooden_cabinet": {
+    "n": 42,
+    "N": 14,
+    "I": 6,
+    "U": 39
+   }
+  }
+ },
+ "smolvla": {
+  "n": 350,
+  "success": {
+   "N": 203,
+   "U": 269,
+   "I": 120
+  },
+  "dirs": {
+   "N": "20261223-eval-smolvla-N",
+   "U": "20261223-eval-smolvla-U",
+   "I": "20261223-eval-smolvla-I"
+  },
+  "I_minus_N": {
+   "verdict": "N이 의도한 교란의 값보다 높음",
+   "diff_pct": -23.714285714285715,
+   "p": 2.766311459016305e-13,
+   "hi_only": 26,
+   "lo_only": 109,
+   "by_original_task": {
+    "up": 0,
+    "down": 9,
+    "p": 0.00390625
+   },
+   "without_overlap": {
+    "n": 347,
+    "diff_pct": -23.631123919308358,
+    "p": 4.4793136355987496e-13
+   }
+  },
+  "U_minus_I": {
+   "verdict": "의도한 교란이 성공률을 낮춤",
+   "diff_pct": 42.57142857142857,
+   "p": 1.9543714765624705e-31,
+   "hi_only": 167,
+   "lo_only": 18,
+   "by_original_task": {
+    "up": 8,
+    "down": 2,
+    "p": 0.109375
+   },
+   "without_overlap": {
+    "n": 347,
+    "diff_pct": 42.07492795389049,
+    "p": 1.1505290637140604e-30
+   }
+  },
+  "per_original_task": {
+   "between_the_plate_and_the_ramekin": {
+    "n": 32,
+    "N": 31,
+    "I": 21,
+    "U": 32
+   },
+   "from_table_center": {
+    "n": 35,
+    "N": 31,
+    "I": 10,
+    "U": 35
+   },
+   "in_the_top_drawer_of_the_wooden_cabinet": {
+    "n": 40,
+    "N": 16,
+    "I": 12,
+    "U": 0
+   },
+   "next_to_the_cookie_box": {
+    "n": 27,
+    "N": 14,
+    "I": 8,
+    "U": 27
+   },
+   "next_to_the_plate": {
+    "n": 37,
+    "N": 25,
+    "I": 19,
+    "U": 37
+   },
+   "next_to_the_ramekin": {
+    "n": 38,
+    "N": 17,
+    "I": 13,
+    "U": 38
+   },
+   "on_the_cookie_box": {
+    "n": 24,
+    "N": 19,
+    "I": 11,
+    "U": 24
+   },
+   "on_the_ramekin": {
+    "n": 32,
+    "N": 3,
+    "I": 3,
+    "U": 1
+   },
+   "on_the_stove": {
+    "n": 43,
+    "N": 15,
+    "I": 7,
+    "U": 33
+   },
+   "on_the_wooden_cabinet": {
+    "n": 42,
+    "N": 32,
+    "I": 16,
+    "U": 42
+   }
+  }
+ }
+}
