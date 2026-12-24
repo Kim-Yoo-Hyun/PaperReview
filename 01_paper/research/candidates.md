@@ -153,6 +153,15 @@
 | 2026-12-23 | [EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351) | 재표적화 오차의 방향·행동 라벨 편향 선행 확인(arXiv·WebSearch) | T4-C4a · BS-003 | 재표적화 오차가 작은 에피소드만 행동 학습에 쓰면 전체 과제 성공이 22 → 50%다(§7.4 그림 28). BS-003의 해결 쪽 선행 | 보류 |
 | 2026-12-23 | [EgoForesight: Effectively Scaling Policy Learning with Noisy Egocentric Actions](https://arxiv.org/abs/2610.31845) | 재표적화 오차의 방향·행동 라벨 편향 선행 확인(arXiv·WebSearch) | T4-C4a · BS-003 | 평균 0인 라벨 잡음을 가정하고, 계통적 재표적화 편향은 가중치만으로 고쳐지지 않는다고 한계에 적었다(부록 F). BS-003의 원인을 미해결 한계로 언급 | 보류 |
 | 2026-12-23 | [Robotizing Human Videos with Physically Consistent Interactions](https://arxiv.org/abs/2610.06137) | 재표적화 오차의 방향·행동 라벨 편향 선행 확인(arXiv·WebSearch) | T4-C4a · BS-003 | 접촉 기준 재표적화와 깊이 기준 가림 처리로 OOD 성공이 Masquerade보다 평균 22.25·15.5%p 높다. BS-003의 해결 쪽 선행 | 보류 |
+| 2026-12-24 | [Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World](https://arxiv.org/abs/2612.11498) | 사용자 지정 후보 | T2-H · BS-004 | VLA·WAM 가중치와 단계 정의를 공개한 G1 벤치마크. 6단계 확인용(본문·저장소 확인) | 보류 |
+| 2026-12-24 | [HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks](https://arxiv.org/abs/2612.11989) | 사용자 지정 후보 | T2-H · BS-004 | VLA·WAM·agentic 정책의 실패를 단계별로 분석한 직접 선행(본문 확인) | 보류 |
+| 2026-12-24 | [BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for Humanoid Household Manipulation](https://arxiv.org/abs/2610.07594) | 사용자 지정 후보 | T2-H · BS-004 | 학습 정책과 agent가 쓴 프로그램을 같은 과제에서 비교(본문 일부 확인) | 보류 |
+| 2026-12-24 | [Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://arxiv.org/abs/2611.26444) | arXiv · VLA AND WAM, failure modes | T2-H · BS-004 | 실패를 추론·실행·결합으로 나눈 직접 선행(초록) | 보류 |
+| 2026-12-24 | [Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies](https://arxiv.org/abs/2611.33010) | arXiv · VLA AND WAM, RoboDojo | T2-H · BS-004 | 여러 갈래의 정책이 거울 장면에서 함께 실패한다는 직접 선행(초록) | 보류 |
+| 2026-12-24 | [PACE-Bench: Physical-interaction Attribution and Capability Evaluation for Vision-Language-Action Policies](https://arxiv.org/abs/2611.36256) | arXiv · failure modes AND VLA | T2-H · BS-004 | 실패를 물리 상호작용 단계로 나눈 직접 선행(초록) | 보류 |
+| 2026-12-24 | [Closing the Loop in Humanoid VLA: Persistent 3D Object Tokens for Verifiable Loco-Manipulation](https://arxiv.org/abs/2607.18016) | 사용자 지정 | T2-I · BS-004 | 원인과 해결이 이미 나온 선행: 행동과 성공 판단이 쓰는 물체 상태의 어긋남 → 유지되는 3D 물체 토큰(POT-VLA, 초록) | 보류 |
+| 2026-12-24 | [Memory before Goal: Role of Pre-History Memory for Humanoid Loco-Manipulation](https://arxiv.org/abs/2610.31166) | 사용자 지정 | T2-I · BS-004 | 원인과 해결이 이미 나온 선행: 사라진 단서를 잊음 → 물체 기준 기억(WholeBodyMem). SIMPLE에서도 평가(초록) | 보류 |
+| 2026-12-24 | [PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.26596) | 사용자 지정 | T2-I · BS-004 | 원인과 해결이 이미 나온 선행: 단계 전환·정밀 제어가 한 모델에 얽힘 → 상태 기계와 세계 좌표 고정(초록) | 보류 |
 
 상태는 `보류`(근거 부족·판본 미확인), `등록 대기`(BS 핵심 근거), `등록 pr-XXXX`, `제외(이유)` 중 하나로 적는다.
 

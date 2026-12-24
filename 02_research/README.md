@@ -13,6 +13,7 @@
 | t03 | park | [작은 VLM 기반 VLA를 자기 경험 RL로 BC 위로 올리기: 과제 붕괴의 원인 가르기](./00_topics/t03/README.md) |
 | t04 | park | [같은 지연에서 작은 VLA의 표본 수가 대형 단발을 따라잡을 여지가 있는가: BS-002 단계 0 측정](./00_topics/t04/README.md) |
 | t05 | park | [재표적화 잔차가 물체 기준 파지 오프셋으로 학습되는가: BS-003 존재 확인](./00_topics/t05/README.md) |
+| t06 | exploring | [공개된 강한 VLA는 휴머노이드 이동 조작에서 어디서 막히는가: BS-004의 0~3단계](./00_topics/t06/README.md) |
 
 규칙 이전에 판정한 그 밖의 후보: [종료·보류 결과](./00_topics/RESULTS.md)
 
