@@ -1,0 +1,25 @@
+{
+  "commit": "e364607acd705f7ceb086119295760ecfeec1d52",
+  "dirty_files_in_smoke": 1,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": null,
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "config": {
+    "kind": "replay",
+    "set": "2026-11-12",
+    "first": 10,
+    "episodes": 5,
+    "server_cmd": "",
+    "sim_cmd": "replay-decoupled-wbc simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 --data-dir=/official/demos/2026-11-12/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 --sim-mode=mujoco_isaac --headless --render-hz=50 --save-dir=/runs/20261224-replay-demo10/out --replay-dir=/runs/20261224-replay-demo10/videos --no-record --success-criteria=0.4 --episode-start=10 --num-episodes=5"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-24T16:03:48+09:00",
+  "end": "2026-12-24T16:25:50+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.367,
+  "gpu_mib_idle_before": 1617,
+  "gpu_mib_peak": 8858,
+  "gpu_mib_peak_before_simulator": 1617,
+  "host_ram_gib_peak": 24.58
+}

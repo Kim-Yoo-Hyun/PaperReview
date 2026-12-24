@@ -1,0 +1,22 @@
+INFO:root:Loading model...
+INFO:root:Is PyTorch model: True
+INFO:root:Loaded norm stats from /cache/psi_home/data/simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0
+INFO:root:Loaded norm stats from /cache/psi_home/data/simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0
+INFO:root:Creating server (host: fbc82157fdb8, ip: 172.17.0.2)
+INFO:websockets.server:server listening on 0.0.0.0:9000
+INFO:websockets.server:HTTP response sent (200 OK)
+INFO:websockets.server:connection closed
+INFO:websockets.server:connection rejected (426 Upgrade Required)
+INFO:websockets.server:connection closed
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 38810) opened
+AUTOTUNE addmm(256x2048, 256x1152, 1152x2048)
+  addmm 0.0204 ms 100.0% 
+  bias_addmm 0.0225 ms 90.8% 
+SingleProcess AUTOTUNE benchmarking takes 0.0394 seconds and 0.0002 seconds precompiling for 2 choices
+AUTOTUNE addmm(30x36, 30x1024, 1024x36)
+  bias_addmm 0.0075 ms 100.0% 
+  addmm 0.0108 ms 69.9% 
+SingleProcess AUTOTUNE benchmarking takes 0.0288 seconds and 0.0003 seconds precompiling for 2 choices
+INFO:websockets.server:connection closed
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 38810) closed

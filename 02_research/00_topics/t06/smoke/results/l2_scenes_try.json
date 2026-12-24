@@ -1,0 +1,685 @@
+{
+ "summary": {
+  "made": 60,
+  "distinct": 60,
+  "reloaded_identically": 60,
+  "target_x": [
+   -0.32894,
+   -0.31024
+  ],
+  "target_y": [
+   -0.03976,
+   0.03977
+  ],
+  "container_x": [
+   -2.49583,
+   -2.45005
+  ],
+  "container_y": [
+   0.15552,
+   0.24969
+  ]
+ },
+ "scenes": [
+  {
+   "seed": 1000,
+   "source_demo": 0,
+   "target_container_xy": [
+    -0.32036,
+    0.0298,
+    -2.48268,
+    0.1615
+   ],
+   "moved_cm": 5.08
+  },
+  {
+   "seed": 1001,
+   "source_demo": 1,
+   "target_container_xy": [
+    -0.32139,
+    -0.03815,
+    -2.46531,
+    0.17651
+   ],
+   "moved_cm": 1.28
+  },
+  {
+   "seed": 1002,
+   "source_demo": 2,
+   "target_container_xy": [
+    -0.31795,
+    -0.02535,
+    -2.45645,
+    0.19612
+   ],
+   "moved_cm": 1.17
+  },
+  {
+   "seed": 1003,
+   "source_demo": 3,
+   "target_container_xy": [
+    -0.31807,
+    0.0316,
+    -2.47989,
+    0.19359
+   ],
+   "moved_cm": 1.41
+  },
+  {
+   "seed": 1004,
+   "source_demo": 4,
+   "target_container_xy": [
+    -0.31272,
+    0.0048,
+    -2.45195,
+    0.23565
+   ],
+   "moved_cm": 2.21
+  },
+  {
+   "seed": 1005,
+   "source_demo": 5,
+   "target_container_xy": [
+    -0.31314,
+    -0.02599,
+    -2.48296,
+    0.15708
+   ],
+   "moved_cm": 1.34
+  },
+  {
+   "seed": 1006,
+   "source_demo": 6,
+   "target_container_xy": [
+    -0.31235,
+    0.01926,
+    -2.48716,
+    0.17264
+   ],
+   "moved_cm": 4.85
+  },
+  {
+   "seed": 1007,
+   "source_demo": 7,
+   "target_container_xy": [
+    -0.31569,
+    0.0027,
+    -2.47741,
+    0.22972
+   ],
+   "moved_cm": 2.81
+  },
+  {
+   "seed": 1008,
+   "source_demo": 8,
+   "target_container_xy": [
+    -0.31767,
+    -0.01216,
+    -2.4807,
+    0.24297
+   ],
+   "moved_cm": 1.06
+  },
+  {
+   "seed": 1009,
+   "source_demo": 9,
+   "target_container_xy": [
+    -0.32453,
+    0.02361,
+    -2.48074,
+    0.16646
+   ],
+   "moved_cm": 3.68
+  },
+  {
+   "seed": 1010,
+   "source_demo": 10,
+   "target_container_xy": [
+    -0.32616,
+    -0.00802,
+    -2.46971,
+    0.16756
+   ],
+   "moved_cm": 4.47
+  },
+  {
+   "seed": 1011,
+   "source_demo": 11,
+   "target_container_xy": [
+    -0.32776,
+    0.02464,
+    -2.48278,
+    0.18857
+   ],
+   "moved_cm": 6.19
+  },
+  {
+   "seed": 1012,
+   "source_demo": 12,
+   "target_container_xy": [
+    -0.31405,
+    -0.01542,
+    -2.45134,
+    0.22928
+   ],
+   "moved_cm": 1.18
+  },
+  {
+   "seed": 1013,
+   "source_demo": 13,
+   "target_container_xy": [
+    -0.31281,
+    -0.00639,
+    -2.47785,
+    0.15552
+   ],
+   "moved_cm": 1.61
+  },
+  {
+   "seed": 1014,
+   "source_demo": 14,
+   "target_container_xy": [
+    -0.32818,
+    0.01766,
+    -2.46159,
+    0.22022
+   ],
+   "moved_cm": 0.72
+  },
+  {
+   "seed": 1015,
+   "source_demo": 15,
+   "target_container_xy": [
+    -0.31703,
+    0.02561,
+    -2.48138,
+    0.16394
+   ],
+   "moved_cm": 1.18
+  },
+  {
+   "seed": 1016,
+   "source_demo": 16,
+   "target_container_xy": [
+    -0.31641,
+    0.01606,
+    -2.49193,
+    0.22072
+   ],
+   "moved_cm": 0.6
+  },
+  {
+   "seed": 1017,
+   "source_demo": 17,
+   "target_container_xy": [
+    -0.31682,
+    0.02265,
+    -2.45563,
+    0.24205
+   ],
+   "moved_cm": 0.53
+  },
+  {
+   "seed": 1018,
+   "source_demo": 18,
+   "target_container_xy": [
+    -0.32041,
+    -0.02745,
+    -2.45405,
+    0.24449
+   ],
+   "moved_cm": 4.63
+  },
+  {
+   "seed": 1019,
+   "source_demo": 19,
+   "target_container_xy": [
+    -0.31277,
+    0.02276,
+    -2.4662,
+    0.16177
+   ],
+   "moved_cm": 1.85
+  },
+  {
+   "seed": 1020,
+   "source_demo": 20,
+   "target_container_xy": [
+    -0.3238,
+    -0.03802,
+    -2.48795,
+    0.16667
+   ],
+   "moved_cm": 7.57
+  },
+  {
+   "seed": 1021,
+   "source_demo": 21,
+   "target_container_xy": [
+    -0.32555,
+    0.02996,
+    -2.48501,
+    0.23719
+   ],
+   "moved_cm": 6.88
+  },
+  {
+   "seed": 1022,
+   "source_demo": 22,
+   "target_container_xy": [
+    -0.32617,
+    -0.03832,
+    -2.45684,
+    0.24807
+   ],
+   "moved_cm": 6.83
+  },
+  {
+   "seed": 1023,
+   "source_demo": 23,
+   "target_container_xy": [
+    -0.32894,
+    -0.0368,
+    -2.4957,
+    0.21301
+   ],
+   "moved_cm": 3.33
+  },
+  {
+   "seed": 1024,
+   "source_demo": 24,
+   "target_container_xy": [
+    -0.31684,
+    0.00793,
+    -2.48238,
+    0.24969
+   ],
+   "moved_cm": 2.96
+  },
+  {
+   "seed": 1025,
+   "source_demo": 25,
+   "target_container_xy": [
+    -0.32053,
+    -0.01935,
+    -2.48011,
+    0.21155
+   ],
+   "moved_cm": 4.02
+  },
+  {
+   "seed": 1026,
+   "source_demo": 26,
+   "target_container_xy": [
+    -0.32627,
+    -0.00879,
+    -2.46758,
+    0.23407
+   ],
+   "moved_cm": 1.96
+  },
+  {
+   "seed": 1027,
+   "source_demo": 27,
+   "target_container_xy": [
+    -0.32848,
+    0.03698,
+    -2.45548,
+    0.21025
+   ],
+   "moved_cm": 6.3
+  },
+  {
+   "seed": 1028,
+   "source_demo": 28,
+   "target_container_xy": [
+    -0.31791,
+    -0.03976,
+    -2.48604,
+    0.16196
+   ],
+   "moved_cm": 4.37
+  },
+  {
+   "seed": 1029,
+   "source_demo": 29,
+   "target_container_xy": [
+    -0.312,
+    -0.03031,
+    -2.45205,
+    0.19098
+   ],
+   "moved_cm": 6.06
+  },
+  {
+   "seed": 1030,
+   "source_demo": 30,
+   "target_container_xy": [
+    -0.31767,
+    0.03666,
+    -2.47275,
+    0.18948
+   ],
+   "moved_cm": 6.27
+  },
+  {
+   "seed": 1031,
+   "source_demo": 31,
+   "target_container_xy": [
+    -0.32164,
+    0.02168,
+    -2.45005,
+    0.17563
+   ],
+   "moved_cm": 1.78
+  },
+  {
+   "seed": 1032,
+   "source_demo": 32,
+   "target_container_xy": [
+    -0.31779,
+    0.00913,
+    -2.47136,
+    0.20594
+   ],
+   "moved_cm": 2.61
+  },
+  {
+   "seed": 1033,
+   "source_demo": 33,
+   "target_container_xy": [
+    -0.31823,
+    -0.03272,
+    -2.47435,
+    0.20874
+   ],
+   "moved_cm": 3.41
+  },
+  {
+   "seed": 1034,
+   "source_demo": 34,
+   "target_container_xy": [
+    -0.32495,
+    -0.02485,
+    -2.49029,
+    0.1955
+   ],
+   "moved_cm": 2.52
+  },
+  {
+   "seed": 1035,
+   "source_demo": 35,
+   "target_container_xy": [
+    -0.32061,
+    -0.03624,
+    -2.45063,
+    0.22441
+   ],
+   "moved_cm": 7.43
+  },
+  {
+   "seed": 1036,
+   "source_demo": 36,
+   "target_container_xy": [
+    -0.31847,
+    0.01921,
+    -2.48799,
+    0.19666
+   ],
+   "moved_cm": 5.5
+  },
+  {
+   "seed": 1037,
+   "source_demo": 37,
+   "target_container_xy": [
+    -0.31311,
+    0.01531,
+    -2.47982,
+    0.22459
+   ],
+   "moved_cm": 3.57
+  },
+  {
+   "seed": 1038,
+   "source_demo": 38,
+   "target_container_xy": [
+    -0.31553,
+    0.03354,
+    -2.49022,
+    0.24784
+   ],
+   "moved_cm": 2.43
+  },
+  {
+   "seed": 1039,
+   "source_demo": 39,
+   "target_container_xy": [
+    -0.31176,
+    -0.02869,
+    -2.47273,
+    0.22844
+   ],
+   "moved_cm": 5.3
+  },
+  {
+   "seed": 1040,
+   "source_demo": 40,
+   "target_container_xy": [
+    -0.31569,
+    0.02251,
+    -2.49151,
+    0.19761
+   ],
+   "moved_cm": 0.91
+  },
+  {
+   "seed": 1041,
+   "source_demo": 41,
+   "target_container_xy": [
+    -0.31041,
+    0.02624,
+    -2.45108,
+    0.20639
+   ],
+   "moved_cm": 1.62
+  },
+  {
+   "seed": 1042,
+   "source_demo": 42,
+   "target_container_xy": [
+    -0.32677,
+    0.03601,
+    -2.46602,
+    0.16449
+   ],
+   "moved_cm": 0.25
+  },
+  {
+   "seed": 1043,
+   "source_demo": 43,
+   "target_container_xy": [
+    -0.31124,
+    -0.03535,
+    -2.47756,
+    0.24576
+   ],
+   "moved_cm": 1.25
+  },
+  {
+   "seed": 1044,
+   "source_demo": 44,
+   "target_container_xy": [
+    -0.31756,
+    -0.0291,
+    -2.45579,
+    0.18813
+   ],
+   "moved_cm": 5.33
+  },
+  {
+   "seed": 1045,
+   "source_demo": 45,
+   "target_container_xy": [
+    -0.3148,
+    0.03278,
+    -2.48773,
+    0.20351
+   ],
+   "moved_cm": 5.62
+  },
+  {
+   "seed": 1046,
+   "source_demo": 46,
+   "target_container_xy": [
+    -0.312,
+    0.03597,
+    -2.45009,
+    0.16436
+   ],
+   "moved_cm": 7.38
+  },
+  {
+   "seed": 1047,
+   "source_demo": 47,
+   "target_container_xy": [
+    -0.32191,
+    0.03977,
+    -2.49011,
+    0.2419
+   ],
+   "moved_cm": 1.41
+  },
+  {
+   "seed": 1048,
+   "source_demo": 48,
+   "target_container_xy": [
+    -0.31335,
+    0.01896,
+    -2.47826,
+    0.20458
+   ],
+   "moved_cm": 1.89
+  },
+  {
+   "seed": 1049,
+   "source_demo": 49,
+   "target_container_xy": [
+    -0.32301,
+    0.01146,
+    -2.48751,
+    0.2345
+   ],
+   "moved_cm": 4.59
+  },
+  {
+   "seed": 1050,
+   "source_demo": 50,
+   "target_container_xy": [
+    -0.32395,
+    0.0143,
+    -2.49583,
+    0.16336
+   ],
+   "moved_cm": 1.66
+  },
+  {
+   "seed": 1051,
+   "source_demo": 51,
+   "target_container_xy": [
+    -0.32021,
+    -0.00084,
+    -2.47534,
+    0.15787
+   ],
+   "moved_cm": 1.33
+  },
+  {
+   "seed": 1052,
+   "source_demo": 52,
+   "target_container_xy": [
+    -0.32668,
+    0.02087,
+    -2.48328,
+    0.18809
+   ],
+   "moved_cm": 3.6
+  },
+  {
+   "seed": 1053,
+   "source_demo": 53,
+   "target_container_xy": [
+    -0.32197,
+    0.0301,
+    -2.48221,
+    0.16141
+   ],
+   "moved_cm": 2.61
+  },
+  {
+   "seed": 1054,
+   "source_demo": 54,
+   "target_container_xy": [
+    -0.32757,
+    0.002,
+    -2.49253,
+    0.17476
+   ],
+   "moved_cm": 2.53
+  },
+  {
+   "seed": 1055,
+   "source_demo": 55,
+   "target_container_xy": [
+    -0.31024,
+    -0.02799,
+    -2.46791,
+    0.16027
+   ],
+   "moved_cm": 1.84
+  },
+  {
+   "seed": 1056,
+   "source_demo": 56,
+   "target_container_xy": [
+    -0.31766,
+    0.03014,
+    -2.46911,
+    0.17311
+   ],
+   "moved_cm": 5.46
+  },
+  {
+   "seed": 1057,
+   "source_demo": 57,
+   "target_container_xy": [
+    -0.31039,
+    0.03251,
+    -2.46737,
+    0.22625
+   ],
+   "moved_cm": 3.77
+  },
+  {
+   "seed": 1058,
+   "source_demo": 58,
+   "target_container_xy": [
+    -0.31651,
+    0.0201,
+    -2.45837,
+    0.18993
+   ],
+   "moved_cm": 5.21
+  },
+  {
+   "seed": 1059,
+   "source_demo": 59,
+   "target_container_xy": [
+    -0.32542,
+    -0.02785,
+    -2.46759,
+    0.23979
+   ],
+   "moved_cm": 4.68
+  }
+ ]
+}

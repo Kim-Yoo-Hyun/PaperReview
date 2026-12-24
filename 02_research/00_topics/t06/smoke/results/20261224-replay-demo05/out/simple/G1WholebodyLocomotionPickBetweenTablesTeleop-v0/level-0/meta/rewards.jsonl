@@ -1,0 +1,5 @@
+{"episode": 5, "success": true, "steps": 749, "data_rows": 781, "max": 0.38000000000000006, "argmax": 748, "final": 0.38000000000000006, "at_data_end": 0.38000000000000006}
+{"episode": 6, "success": true, "steps": 621, "data_rows": 652, "max": 0.38000000000000006, "argmax": 620, "final": 0.38000000000000006, "at_data_end": 0.38000000000000006}
+{"episode": 7, "success": false, "steps": 708, "data_rows": 708, "max": 0.14, "argmax": 612, "final": 0.0, "at_data_end": 0.0}
+{"episode": 8, "success": true, "steps": 607, "data_rows": 689, "max": 0.38000000000000006, "argmax": 606, "final": 0.38000000000000006, "at_data_end": 0.38000000000000006}
+{"episode": 9, "success": true, "steps": 581, "data_rows": 601, "max": 0.38000000000000006, "argmax": 580, "final": 0.38000000000000006, "at_data_end": 0.38000000000000006}

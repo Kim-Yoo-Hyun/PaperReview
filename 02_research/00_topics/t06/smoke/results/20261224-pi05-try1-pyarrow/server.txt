@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/pinned/Psi0/src/openpi/deploy/serve_policy.py", line 12, in <module>
+    from openpi.policies import policy_config as _policy_config
+  File "/pinned/Psi0/src/openpi/policies/policy_config.py", line 11, in <module>
+    from openpi.training import checkpoints as _checkpoints
+  File "/pinned/Psi0/src/openpi/training/checkpoints.py", line 16, in <module>
+    import openpi.training.data_loader as _data_loader
+  File "/pinned/Psi0/src/openpi/training/data_loader.py", line 17, in <module>
+    from psi.data.lerobot.compat import LeRobotDataset, LeRobotDatasetMetadata
+  File "/pinned/Psi0/src/psi/data/lerobot/__init__.py", line 1, in <module>
+    from .lerobot_ext import LeRobotDatasetWrapper
+  File "/pinned/Psi0/src/psi/data/lerobot/lerobot_ext.py", line 45, in <module>
+    from psi.data.lerobot.compat import (
+  File "/pinned/Psi0/src/psi/data/lerobot/compat.py", line 4, in <module>
+    from lerobot.common.datasets.lerobot_dataset import (  # type: ignore
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/lerobot/common/datasets/lerobot_dataset.py", line 22, in <module>
+    import datasets
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/datasets/__init__.py", line 17, in <module>
+    from .arrow_dataset import Dataset
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/datasets/arrow_dataset.py", line 57, in <module>
+    import pyarrow as pa
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/pyarrow/__init__.py", line 59, in <module>
+    from pyarrow.lib import (BuildInfo, CppBuildInfo, RuntimeInfo, set_timezone_db_path,
+  File "pyarrow/lib.pyx", line 42, in init pyarrow.lib
+ImportError: pyarrow requires NumPy 2.0 or newer, found 1.26.4

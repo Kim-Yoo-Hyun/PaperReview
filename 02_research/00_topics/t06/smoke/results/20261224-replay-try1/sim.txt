@@ -1,0 +1,1668 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1798085777.015071      57 descriptor_database.cc:633] File already exists in database: grpc/health/v1/health.proto
+W0000 00:00:1798085777.015229      57 message.cc:301] Protobuf GeneratedMessageFactory: File is already registered: grpc/health/v1/health.proto
+2026-12-24T04:16:06Z [Info] [carb] Logging to file: /workspace/simple/.venv/lib/python3.12/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim Python/6.2/kit_20261224_041606.log
+[0.107s] [ext: omni.assets.plugins-0.0.0] startup
+[0.111s] [ext: omni.blobkey-1.1.2] startup
+[0.111s] [ext: omni.kit.async_engine-0.0.5] startup
+[0.484s] [ext: omni.client.lib-1.1.1] startup
+[0.517s] [ext: omni.client-1.3.0] startup
+[10.794s] [ext: omni.protobuf.lib-1.0.1] startup
+[10.809s] [ext: omni.grpc.lib-1.0.1] startup
+[10.820s] [ext: omni.metrics.core-0.0.3] startup
+[10.821s] [ext: omni.datastore-0.0.0] startup
+[10.824s] [ext: omni.gpu_foundation.shadercache.vulkan-1.0.0] startup
+[10.827s] [ext: omni.hsscclient-1.1.4] startup
+[10.828s] [ext: omni.stats-1.0.1] startup
+[10.830s] [ext: omni.ujitso.default-1.0.0] startup
+[10.835s] [ext: omni.gpu_foundation-0.0.0] startup
+[11.138s] [ext: carb.windowing.plugins-1.0.1] startup
+[11.140s] [ext: omni.kit.renderer.init-1.0.1] startup
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.196.11    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5090          | Yes: 0 |     | 32607   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2b85      | 02264bef.. |
+|     |                                  |        |     |            | 2         |            |
+|=============================================================================================|
+| OS: 24.04.3 LTS (Noble Numbat) ubuntu, Version: 24.04.3, Kernel: 6.8.0-149-generic
+| Processor: Intel(R) Core(TM) Ultra 9 285K
+| Cores: 24 | Logical Cores: 24
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 40960 | Free Memory: 38704
+| Total Page/Swap (MB): 2047 | Free Page/Swap: 2047
+|---------------------------------------------------------------------------------------------|
+[12.044s] [ext: omni.kit.pipapi-0.0.0] startup
+[12.046s] [ext: omni.kit.telemetry-0.5.2] startup
+[12.076s] [ext: omni.kit.loop-isaac-1.6.2] startup
+[12.078s] [ext: omni.kit.test-2.2.3] startup
+[12.202s] [ext: omni.materialx.libs-1.0.9] startup
+[12.215s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[12.217s] [ext: omni.usd.config-1.0.8] startup
+[12.222s] [ext: omni.usd.libs-1.0.3] startup
+[12.415s] [ext: omni.iray.libs-0.0.1] startup
+[12.449s] [ext: omni.mdl-57.0.6] startup
+[12.538s] [ext: omni.mdl.neuraylib-0.2.23] startup
+[12.543s] [ext: omni.kit.usd.mdl-1.1.12] startup
+[12.693s] [ext: omni.appwindow-1.2.2] startup
+[12.696s] [ext: omni.kit.renderer.core-1.3.2] startup
+[12.854s] [ext: omni.kit.renderer.capture-2.0.2] startup
+[12.857s] [ext: omni.kit.renderer.imgui-2.2.1] startup
+[12.939s] [ext: omni.ui-3.3.10] startup
+[12.958s] [ext: omni.kit.mainwindow-1.0.4] startup
+[12.960s] [ext: carb.audio-0.1.0] startup
+[12.965s] [ext: omni.uiaudio-1.0.0] startup
+[12.966s] [ext: omni.kit.uiapp-0.0.0] startup
+[12.966s] [ext: omni.usd.schema.metrics.assembler-110.1.1] startup
+[12.970s] [ext: omni.usd.schema.audio-0.0.1] startup
+[12.975s] [ext: omni.usd_resolver-1.0.0] startup
+[12.981s] [ext: omni.usd.core-1.10.42] startup
+[12.992s] [ext: omni.metropolis.schema-0.0.3] startup
+[12.993s] [ext: isaacsim.anim.robot.schema-0.1.1] startup
+[12.994s] [ext: isaacsim.common-6.2.0] startup
+[12.997s] [ext: omni.usd.schema.anim-0.0.1] startup
+[13.025s] [ext: omni.usd.schema.geospatial-0.0.1] startup
+[13.029s] [ext: omni.usd.schema.omnigraph-1.0.1] startup
+[13.037s] [ext: omni.usd.schema.semantics-0.0.0] startup
+[13.041s] [ext: omni.activity.core-1.0.4] startup
+[1Warning: Possible version incompatibility. Attempting to load carb::ujitso::IFactory with version v0.3 against v0.2.
+3.042s] [ext: omni.cubric-0.1.0] startup
+[13.043s] [ext: omni.graph.exec-0.9.6] startup
+[13.044s] [ext: omni.hydra.scene_delegate-0.3.5] startup
+[13.051s] [ext: usdrt.scenegraph-7.6.3] startup
+[13.089s] [ext: omni.hydra.usdrt_delegate-7.5.2] startup
+[13.101s] [ext: omni.inspect-1.0.2] startup
+[13.104s] [ext: omni.kit.actions.core-1.2.1] startup
+[13.108s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[13.110s] [ext: omni.kit.commands-1.6.2] startup
+[13.119s] [ext: omni.kit.exec.core-0.13.6] startup
+[13.121s] [ext: omni.kit.usd_undo-0.1.8] startup
+[13.122s] [ext: omni.kit.window.popup_dialog-2.0.26] startup
+[13.129s] [ext: omni.kit.widget.connection_manager-1.0.4] startup
+[13.144s] [ext: omni.timeline-1.1.2] startup
+[13.147s] [ext: omni.usd-1.19.11] startup
+[13.231s] [ext: omni.graph.core-3.1.8] startup
+[13.239s] [ext: omni.kit.notification_manager-1.0.17] startup
+[13.243s] [ext: isaacsim.core.deprecation_manager-0.4.5] startup
+[13.245s] [ext: isaacsim.replicator.agent.schema-0.1.2] startup
+[13.246s] [ext: isaacsim.robot.schema-7.0.2] startup
+[13.252s] [ext: isaacsim.robot_motion.schema-0.2.2] startup
+[13.254s] [ext: omni.anim.behavior.schema-110.4.0] startup
+[13.255s] [ext: omni.anim.graph.schema-110.4.0] startup
+[13.256s] [ext: omni.anim.navigation.schema-110.4.0] startup
+[13.256s] [ext: omni.behavior.tree.schema-110.4.0] startup
+[13.257s] [ext: omni.kit.asset_converter-6.1.0] startup
+[13.282s] [ext: omni.usd.schema.flow-110.0.0] startup
+[13.283s] [ext: omni.usd.schema.newton-1.5.0] startup
+[13.283s] [ext: omni.usd.schema.mujoco-1.1.4] startup
+[13.285s] [ext: omni.usd.schema.omni_dome_light-1.0.0] startup
+[13.285s] [ext: omni.usd.schema.omni_lens_distortion-1.0.0] startup
+[13.286s] [ext: omni.usd.schema.omni_projectors-1.0.0] startup
+[13.287s] [ext: omni.usd.schema.omni_sensors-0.0.0] startup
+[13.296s] [ext: omni.usd.schema.omniscripting-1.0.1] startup
+[13.303s] [ext: omni.usd.schema.physical_lighting-0.1.0] startup
+[13.308s] [ext: omni.usd.schema.physx-110.4.4] startup
+[13.354s] [ext: omni.usd.schema.render_settings.rtx-1.0.3] startup
+[13.359s] [ext: omni.usd.schema.usd_particle_field-1.0.0] startup
+[13.359s] [ext: omni.kit.menu.core-1.3.0] startup
+[13.362s] [ext: omni.kit.menu.utils-2.2.8] startup
+[13.386s] [ext: omni.kit.usd.layers-2.7.9] startup
+[13.408s] [ext: omni.kit.primitive.mesh-1.1.1] startup
+[13.417s] [ext: omni.kit.stage_template.core-1.1.23] startup
+[13.418s] [ext: omni.kit.stage_templates-2.0.3] startup
+[13.422s] [ext: omni.usd.metrics.assembler-110.1.2] startup
+[13.427s] [ext: omni.warp.core-1.17.0] startup
+[13.427s] [ext: isaacsim.core.experimental.utils-0.23.3] startup
+[13.428s] [ext: omni.convexdecomposition-110.4.4] startup
+[13.432s] [ext: omni.physics-110.4.4] startup
+[13.436s] [ext: omni.physx.gpu-110.4.4] startup
+[13.437s] [ext: omni.physx.foundation-110.4.4] startup
+[13.441s] [ext: omni.usdphysics-110.4.4] startup
+[13.444s] [ext: omni.physx.cooking-110.4.4] startup
+[13.449s] [ext: omni.physx-110.4.4] startup
+[13.470s] [ext: omni.physics.physx-110.4.4] startup
+[13.473s] [ext: omni.physics.stageupdate-110.4.4] startup
+[13.476s] [ext: omni.physics.tensors-110.4.4] startup
+[13.486s] [ext: omni.physx.tensors-110.4.4] startup
+[13.492s] [ext: omni.usdex.libs-3.0.0] startup
+[13.508s] [ext: isaacsim.core.simulation_manager-1.17.4] startup
+[13.534s] [ext: isaacsim.test.docstring-1.3.2] startup
+[13.539s] [ext: isaacsim.core.experimental.prims-1.12.1] startup
+[13.582s] [ext: isaacsim.core.experimental.primdata-0.3.6] startup
+[13.587s] [ext: omni.kit.clipboard-1.1.1] startup
+[13.589s] [ext: omni.kit.widget.context_menu-1.5.0] startup
+[13.594s] [ext: omni.kit.context_menu-1.10.0] startup
+[13.601s] [ext: omni.kit.helper.file_utils-0.1.10] startup
+[13.604s] [ext: omni.kit.widget.nucleus_info-2.0.2] startup
+[13.605s] [ext: omni.kit.search_core-1.0.8] startup
+[13.606s] [ext: omni.kit.widget.path_field-2.0.14] startup
+[13.609s] [ext: omni.kit.widget.browser_bar-2.0.11] startup
+[13.611s] [ext: omni.kit.widget.filebrowser-2.14.5] startup
+[13.631s] [ext: omni.kit.widget.nucleus_connector-2.4.0] startup
+[13.631s] [ext: omni.kit.widget.options_menu-1.1.7] startup
+[13.640s] [ext: omni.kit.widget.options_button-1.0.3] startup
+[13.641s] [ext: omni.kit.widget.search_delegate-1.0.10] startup
+[13.644s] [ext: omni.ui.scene-2.1.1] startup
+[13.654s] [ext: omni.kit.window.filepicker-3.0.18] startup
+[13.692s] [ext: omni.kit.window.file_importer-1.1.22] startup
+[13.696s] [ext: omni.kit.material.library-3.1.8] startup
+[13.716s] [ext: isaacsim.core.experimental.materials-0.11.1] startup
+[13.727s] [ext: isaacsim.core.experimental.objects-0.9.1] startup
+[13.746s] [ext: isaacsim.robot_motion.experimental.motion_generation-7.2.0] startup
+[13.773s] [ext: isaacsim.robot_motion.controllers-0.4.0] startup
+[13.785s] [ext: isaacsim.robot_motion.cumotion-1.5.0] startup
+[13.809s] [ext: isaacsim.core.version-2.2.1] startup
+[13.811s] [ext: isaacsim.app.about-2.3.2] startup
+[13.819s] [ext: isaacsim.asset.transformer-6.2.1] startup
+[13.826s] [ext: omni.scene.optimizer.core-110.3.1] startup
+[13.940s] [ext: isaacsim.asset.importer.utils-1.9.1] startup
+[13.949s] [ext: isaacsim.asset.exporter.urdf-2.2.10] startup
+[13.971s] [ext: isaacsim.asset.transformer.rules-1.7.25] startup
+[14.015s] [ext: isaacsim.asset.importer.mjcf-3.13.0] startup
+[14.018s] [ext: isaacsim.asset.importer.urdf-3.11.12] startup
+[14.028s] [ext: isaacsim.storage.native-1.12.2] startup
+[14.033s] [ext: omni.usd.metrics.assembler.physics-110.4.4] startup
+[14.038s] [ext: isaacsim.core.utils-4.1.9] startup
+[14.044s] [ext: isaacsim.core.prims-0.11.7] startup
+[14.084s] [ext: isaacsim.core.api-5.3.2] startup
+[14.116s] [ext: isaacsim.core.cloner-1.7.6] startup
+[14.119s] [ext: omni.graph.tools-1.81.0] startup
+[14.196s] [ext: omni.graph-1.142.6] startup
+[14.269s] [ext: isaacsim.core.experimental.actuators-0.2.1] startup
+[14.292s] [ext: omni.hydra.engine.stats-1.0.5] startup
+[14.296s] [ext: omni.hydra.rtx.shadercache.vulkan-1.0.0] startup
+[14.297s] [ext: omni.index.libs-392300.2120.0] startup
+[14.297s] [ext: omni.index-1.0.1] startup
+[14.299s] [ext: omni.ujitso.client-0.0.0] startup
+[14.299s] [ext: omni.usd.schema.playback-1.1.0] startup
+[14.301s] [ext: omni.volume-0.5.2] startup
+[14.311s] [ext: omni.hydra.rtx-1.0.5] startup
+[14.406s] [ext: omni.kit.hydra_texture-1.6.2] startup
+[14.412s] [ext: omni.kit.raycast.query-1.2.0] startup
+[14.420s] [ext: omni.kit.viewport.legacy_gizmos-1.0.24] startup
+[14.424s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[14.425s] [ext: omni.kit.viewport.scene_camera_model-1.0.7] startup
+[14.432s] [ext: omni.kit.widget.viewport-110.0.1] startup
+[14.446s] [ext: omni.kit.window.drop_support-1.0.8] startup
+[14.447s] [ext: omni.kit.viewport.window-110.0.5] startup
+[14.480s] [ext: omni.kit.viewport.utility-2.1.2] startup
+[14.483s] [ext: isaacsim.core.rendering_manager-0.5.3] startup
+[14.488s] [ext: omni.graph.action_core-1.1.9] startup
+[14.491s] [ext: omni.graph.action_nodes_core-2.11.0] startup
+[14.496s] [ext: omni.graph.action_nodes-2.11.0] startup
+[14.544s] [ext: omni.graph.action-2.10.2] startup
+[14.545s] [ext: omni.graph.image.core-0.6.1] startup
+[14.547s] [ext: omni.graph.image.nodes-1.3.2] startup
+[14.549s] [ext: omni.graph.nodes_core-2.11.0] startup
+[14.568s] [ext: omni.graph.nodes-2.12.1] startup
+[14.583s] [ext: omni.kit.hotkeys.core-1.6.1] startup
+[14.584s] [ext: omni.kit.property.adapter.core-1.1.1] startup
+[14.587s] [ext: omni.kit.property.adapter.usd-1.0.6] startup
+[14.589s] [ext: omni.kit.widget.filter-1.1.9] startup
+[14.591s] [ext: omni.kit.widget.highlight_label-1.0.3] startup
+[14.593s] [ext: omni.kit.widget.searchfield-1.1.8] startup
+[14.596s] [ext: omni.kit.window.file_exporter-1.0.38] startup
+[14.599s] [ext: omni.kit.widget.stage-4.7.2] startup
+[14.631s] [ext: omni.kit.window.content_browser_registry-0.0.6] startup
+[14.632s] [ext: omni.kit.window.file-2.0.17] startup
+[14.643s] [ext: omni.kit.window.content_browser-3.1.14] startup
+[14.657s] [ext: omni.kit.window.property-1.15.2] startup
+[14.709s] [ext: omni.kit.property.usd-4.9.18] startup
+[14.761s] [ext: omni.graph.scriptnode-2.10.2] startup
+[14.773s] [ext: omni.kit.widget.searchable_combobox-1.0.7] startup
+[14.776s] [ext: omni.kit.widget.settings-2.0.1] startup
+[14.783s] [ext: omni.kit.window.preferences-1.8.5] startup
+[14.800s] [ext: omni.kit.viewport.menubar.core-110.0.4] startup
+[14.828s] [ext: omni.syntheticdata-0.6.17] startup
+[14.875s] [ext: omni.replicator.nv-1.1.7] startup
+[14.885s] [ext: omni.videoencoding-0.2.1] startup
+[14.888s] [ext: omni.replicator.core-1.13.38] startup
+[15.492s] [ext: isaacsim.core.nodes-5.10.15] startup
+[15.553s] [ext: isaacsim.core.throttling-2.3.7] startup
+[15.556s] [ext: omni.kit.manipulator.viewport-107.0.1] startup
+[15.558s] [ext: omni.graph.visualization.nodes-2.1.4] startup
+[15.589s] [ext: omni.kit.window.extensions-1.7.0] startup
+[15.613s] [ext: isaacsim.gui.components-1.8.9] startup
+[15.630s] [ext: isaacsim.examples.base-1.3.4] startup
+[15.636s] [ext: omni.kit.widget.zoombar-1.0.7] startup
+[15.638s] [ext: omni.kit.browser.core-2.3.18] startup
+[15.650s] [ext: omni.kit.browser.folder.core-2.0.3] startup
+[15.665s] [ext: omni.kit.widget.stage_icons-1.0.8] startup
+[15.666s] [ext: omni.kit.window.stage-2.6.4] startup
+[15.671s] [ext: omni.kit.menu.stage-1.2.7] startup
+[15.673s] [ext: omni.kit.usd.collect-3.0.7] startup
+[15.682s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[15.684s] [ext: omni.kit.tool.collect-2.3.0] startup
+[15.695s] [ext: isaacsim.examples.browser-0.3.4] startup
+[15.700s] [ext: omni.kit.search.files-1.0.4] startup
+[15.702s] [ext: omni.kit.widget.calendar-1.0.9] startup
+[15.704s] [ext: omni.kit.widget.extended_searchfield-1.0.31] startup
+[15.724s] [ext: omni.simready.content.browser-0.3.10] startup
+[15.965s] [ext: isaacsim.gui.content_browser-0.5.1] startup
+[15.969s] [ext: omni.kit.selection-0.1.6] startup
+[15.972s] [ext: isaacsim.gui.menu-2.10.12] startup
+[15.989s] [ext: isaacsim.gui.property-1.6.4] startup
+[16.009s] [ext: omni.kit.viewport.actions-110.1.1] startup
+[16.014s] [ext: omni.kit.viewport.menubar.display-110.0.0] startup
+[16.017s] [ext: isaacsim.gui.sensors.icon-2.2.4] startup
+[16.023s] [ext: omni.behavior.scripting.core-110.4.0] startup
+[16.031s] [ext: isaacsim.replicator.behavior-1.6.2] startup
+[16.046s] [ext: isaacsim.replicator.experimental.domain_randomization-1.2.12] startup
+[16.075s] [ext: isaacsim.replicator.domain_randomization-1.2.4] startup
+[16.113s] [ext: isaacsim.replicator.writers-1.5.7] startup
+[16.176s] [ext: isaacsim.robot.experimental.wheeled_robots-0.2.17] startup
+[16.235s] [ext: isaacsim.robot.surface_gripper-3.7.1] startup
+[16.252s] [ext: isaacsim.robot.manipulators-3.4.5] startup
+[16.268s] [ext: isaacsim.robot.policy.examples-7.2.3] startup
+[16.307s] [ext: isaacsim.robot.wheeled_robots-5.2.5] startup
+[16.315s] [ext: isaacsim.robot.wheeled_robots.nodes-0.1.14] startup
+[16.363s] [ext: omni.kit.numpy.common-0.1.3] startup
+[16.364s] [ext: omni.rtx.spg-0.4.0] startup
+[16.413s] [ext: omni.sensors.nv.camera-1.4.0] startup
+[16.433s] [ext: isaacsim.sensors.camera-1.7.13] startup
+[16.465s] [ext: isaacsim.sensors.experimental.physics-4.0.0] startup
+[16.481s] [ext: omni.sensors.net-1.4.0] startup
+[16.486s] [ext: omni.sensors.nv.common-3.4.0] startup
+[16.558s] [ext: omni.sensors.nv.materials-2.4.0] startup
+[16.565s] [ext: omni.sensors.nv.acoustic-3.4.0] startup
+[16.572s] [ext: omni.sensors.nv.ids-2.4.0] startup
+[16.575s] [ext: omni.sensors.nv.lidar-3.4.0] startup
+[16.583s] [ext: omni.sensors.nv.radar-3.4.0] startup
+[16.590s] [ext: isaacsim.sensors.experimental.rtx-2.0.1] startup
+[16.617s] [ext: isaacsim.sensors.physics.nodes-1.6.2] startup
+[16.625s] [ext: isaacsim.util.debug_draw-3.2.8] startup
+[16.633s] [ext: isaacsim.sensors.physx-2.5.7] startup
+[16.647s] [ext: isaacsim.sensors.rtx-15.17.5] startup
+[16.665s] [ext: isaacsim.simulation_app-2.19.0] startup
+[16.665s] [ext: omni.anim.curve.core-1.6.1] startup
+[16.690s] [ext: omni.graph.ui_nodes-2.11.2] startup
+[16.798s] [ext: omni.kit.manipulator.camera-110.1.1] startup
+[16.812s] [ext: omni.kit.manipulator.selector-1.1.4] startup
+[16.815s] [ext: omni.kit.manipulator.transform-107.0.1] startup
+[16.828s] [ext: omni.kit.widget.toolbar-2.1.0] startup
+[16.841s] [ext: omni.kit.manipulator.tool.snap-1.5.15] startup
+[16.850s] [ext: omni.kit.viewport.manipulator.transform-107.0.4] startup
+[16.853s] [ext: omni.kit.manipulator.prim.core-108.0.2] startup
+[16.869s] [ext: omni.kit.manipulator.prim.usd-107.0.3] startup
+[16.872s] [ext: omni.kit.manipulator.prim-108.0.0] startup
+[16.872s] [ext: omni.kit.manipulator.selection-110.1.0] startup
+[16.875s] [ext: omni.kit.menu.create-2.0.2] startup
+[16.878s] [ext: omni.kit.property.audio-1.0.18] startup
+[16.884s] [ext: omni.kit.property.camera-1.0.14] startup
+[16.887s] [ext: omni.kit.property.geometry-2.1.2] startup
+[16.894s] [ext: omni.kit.property.light-1.0.16] startup
+[16.950s] [ext: omni.kit.property.material-1.15.1] startup
+[16.970s] [ext: omni.kit.property.render-1.2.2] startup
+[16.972s] [ext: omni.kit.property.transform-1.6.13] startup
+[16.986s] [ext: omni.kit.property.bundle-1.5.3] startup
+[16.989s] [ext: omni.kit.usdz_export-1.1.1] startup
+[16.993s] [ext: omni.kit.tool.asset_importer-6.0.4] startup
+[17.008s] [ext: omni.kit.ui.actions-1.0.5] startup
+[17.011s] [ext: omni.kit.viewport.menubar.camera-107.0.16] startup
+[17.023s] [ext: omni.kit.viewport.menubar.lighting-107.3.4] startup
+[17.030s] [ext: omni.kit.viewport.menubar.render-110.1.1] startup
+[17.038s] [ext: omni.kit.viewport.menubar.settings-110.0.2] startup
+[17.049s] [ext: omni.kit.window.console-1.1.12] startup
+[17.057s] [ext: omni.kit.window.status_bar-0.1.11] startup
+[17.061s] [ext: omni.kit.window.toolbar-3.0.3] startup
+[17.064s] [ext: omni.ocio-0.1.1] startup
+[17.065s] [ext: omni.physx.commands-110.4.4] startup
+[17.076s] [ext: omni.replicator.replicator_yaml-2.0.12] startup
+[17.095s] [ext: omni.rtx.window.settings-0.8.5] startup
+[17.103s] [ext: omni.rtx.settings.core-0.7.2] startup
+[17.115s] [ext: omni.usd.metrics.assembler.ui-110.1.3] startup
+[17.126s] [ext: semantics.schema.editor-2.0.2] startup
+[17.132s] [ext: semantics.schema.property-2.0.2] startup
+[17.135s] [ext: omni.kit.menu.common-2.0.2] startup
+[17.137s] [ext: isaacsim.exp.base-6.2.0] startup
+[17.137s] [ext: isaacsim.exp.base.python-6.2.0] startup
+[17.137s] [ext: omni.kit.livestream.core-10.5.0] startup
+[17.141s] [ext: omni.kit.livestream.webrtc-10.7.3] startup
+[17.164s] Simulation App Starting
+[20.176s] Simulation App Startup Complete
+[20.177s] app ready
+Loading dataset from /official/demos/2026-11-12/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 ...
+Loaded 99 episodes, will replay 1
+Loaded environment configs for 99 episodes
+Creating environment: simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 (sim_mode=mujoco_isaac)
+Starting kit application with the following args:  ['/workspace/simple/.venv/lib/python3.12/site-packages/isaacsim/exts/isaacsim.simulation_app/isaacsim/simulation_app/simulation_app.py', '/workspace/simple/.venv/lib/python3.12/site-packages/isaacsim/apps/isaacsim.exp.base.python.kit', '--/app/tokens/exe-path=/workspace/simple/.venv/lib/python3.12/site-packages/isaacsim/kit', '--/persistent/app/viewport/displayOptions=3094', '--/rtx/materialDb/syncLoads=True', '--/rtx/hydra/materialSyncLoads=True', '--/omni/kit/plugin/syncUsdLoads=True', '--/app/renderer/resolution/width=1280', '--/app/renderer/resolution/height=720', '--/app/window/width=1440', '--/app/window/height=900', '--/renderer/multiGpu/enabled=False', '--/app/fastShutdown=True', '--/app/installSignalHandlers=0', '--ext-folder', '/workspace/simple/.venv/lib/python3.12/site-packages/isaacsim/exts', '--ext-folder', '/workspace/simple/.venv/lib/python3.12/site-packages/isaacsim/apps', '--/log/outputStreamLevel=error', '--/app/hydraEngine/waitIdle=1', '--/app/updateOrder/checkForHydraRenderComplete=1000', '--/exts/isaacsim.core.throttling/enable_async=false', '--/app/extensions/excluded/0=isaacsim.robot_motion.lula', '--/app/extensions/excluded/1=isaacsim.robot_motion.lula_test_widget', '--/app/extensions/excluded/2=isaacsim.robot_motion.motion_generation', '--/app/extensions/excluded/3=isaacsim.robot_setup.xrdf_editor', '--/app/extensions/excluded/4=isaacsim.robot.manipulators.examples', '--/app/extensions/excluded/5=isaacsim.cortex.framework', '--/app/extensions/excluded/6=isaacsim.cortex.behaviors', '--/app/extensions/excluded/7=isaacsim.examples.interactive', '--/app/extensions/excluded/8=omni.isaac.lula', '--/app/extensions/excluded/9=omni.isaac.lula_test_widget', '--/app/extensions/excluded/10=omni.isaac.motion_generation', '--/app/extensions/excluded/11=omni.isaac.robot_description_editor', '--/app/extensions/excluded/12=omni.isaac.cortex', '--/app/extensions/excluded/13=omni.isaac.cortex.sample_behaviors', '--/app/extensions/excluded/14=omni.isaac.examples', '--/app/extensions/excluded/15=omni.isaac.franka', '--/app/extensions/excluded/16=omni.isaac.universal_robots', '--enable', 'omni.kit.livestream.webrtc', '--/physics/cudaDevice=0', '--/plugins/carb.tasking.plugin/threadCount=16', '--/plugins/omni.tbb.globalcontrol/maxThreadCount=16', '--portable', '--no-window', '--/app/window/hideUi=False', '--allow-root']
+Passing the following args to the base kit application:  ['simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0', '--data-dir=/official/demos/2026-11-12/G1WholebodyLocomotionPickBetweenTablesTeleop-v0', '--sim-mode=mujoco_isaac', '--headless', '--render-hz=50', '--save-dir=/runs/20261224-replay-try1/out', '--replay-dir=/runs/20261224-replay-try1/videos', '--no-record', '--success-criteria=0.4', '--episode-start=0', '--num-episodes=1']
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 5090" (31 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /root/.cache/warp/1.17.0
+Loading ONNX policy from /workspace/simple/third_party/decoupled_wbc/sim2mujoco/resources/robots/g1/policy/GR00T-WholeBodyControl-Balance.onnx
+Successfully loaded ONNX policy from /workspace/simple/third_party/decoupled_wbc/sim2mujoco/resources/robots/g1/policy/GR00T-WholeBodyControl-Balance.onnx
+Loading ONNX policy from /workspace/simple/third_party/decoupled_wbc/sim2mujoco/resources/robots/g1/policy/GR00T-WholeBodyControl-Walk.onnx
+Successfully loaded ONNX policy from /workspace/simple/third_party/decoupled_wbc/sim2mujoco/resources/robots/g1/policy/GR00T-WholeBodyControl-Walk.onnx
+2026-12-24T04:16:35Z [29,002ms] [Error] [omni.kit.app._impl] [py stderr]: Episodes:   0%|          | 0/1 [00:00<?, ?ep/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-24T04:16:55Z [49,620ms] [Error] [omni.kit.app._impl] [py stderr]: Fetching ... files: 0it [00:00, ?it/s][A
+2026-12-24T04:16:55Z [49,620ms] [Error] [omni.kit.app._impl] [py stderr]: Fetching ... files: 1it [00:20, 20.62s/it][AFetching ... files: 1it [00:20, 20.62s/it]
+Deleted /workspace/simple/data/scenes_hssd_102344022.zip
+Hack: Copied /workspace/simple/data/scenes/hssd/102344022/props to /tmp/bdb1f316aa0188ec/props
+Hack: Copied /workspace/simple/data/scenes/hssd/102344022/textures to /tmp/bdb1f316aa0188ec/textures
+2026-12-24T04:20:02Z [235,984ms] [Error] [omni.kit.app._impl] [py stderr]: 
+2026-12-24T04:20:02Z [236,317ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 0step [00:00, ?step/s][A
+2026-12-24T04:20:02Z [236,615ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 1step [00:00,  3.00step/s][A
+2026-12-24T04:20:03Z [236,794ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 2step [00:00,  3.21step/s][A
+2026-12-24T04:20:03Z [236,975ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 3step [00:00,  3.98step/s][A
+2026-12-24T04:20:03Z [237,157ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 4step [00:00,  4.47step/s][A
+2026-12-24T04:20:03Z [237,343ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 5step [00:01,  4.79step/s][A
+2026-12-24T04:20:03Z [237,593ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 6step [00:01,  4.98step/s][A
+2026-12-24T04:20:04Z [237,895ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 7step [00:01,  4.61step/s][A
+2026-12-24T04:20:04Z [238,143ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 8step [00:01,  4.10step/s][A
+2026-12-24T04:20:04Z [238,330ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 9step [00:02,  4.08step/s][A
+2026-12-24T04:20:04Z [238,573ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 10step [00:02,  4.40step/s][A
+2026-12-24T04:20:05Z [238,816ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 11step [00:02,  4.31step/s][A
+2026-12-24T04:20:05Z [239,052ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 12step [00:02,  4.25step/s][A
+2026-12-24T04:20:05Z [239,235ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 13step [00:03,  4.25step/s][A
+2026-12-24T04:20:05Z [239,615ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 14step [00:03,  4.55step/s][A
+2026-12-24T04:20:06Z [239,856ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 15step [00:03,  3.73step/s][A
+2026-12-24T04:20:06Z [240,101ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 16step [00:03,  3.85step/s][A
+2026-12-24T04:20:06Z [240,347ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 17step [00:04,  3.92step/s][A
+2026-12-24T04:20:06Z [240,721ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 18step [00:04,  3.96step/s][A
+2026-12-24T04:20:07Z [241,029ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 19step [00:04,  3.46step/s][A
+2026-12-24T04:20:07Z [241,267ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 20step [00:05,  3.39step/s][A
+2026-12-24T04:20:07Z [241,443ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 21step [00:05,  3.60step/s][A
+2026-12-24T04:20:07Z [241,627ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 22step [00:05,  4.05step/s][A
+2026-12-24T04:20:08Z [241,869ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 23step [00:05,  4.38step/s][A
+2026-12-24T04:20:08Z [242,051ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 24step [00:05,  4.30step/s][A
+2026-12-24T04:20:08Z [242,234ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 25step [00:06,  4.61step/s][A
+2026-12-24T04:20:08Z [242,410ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 26step [00:06,  4.83step/s][A
+2026-12-24T04:20:08Z [242,597ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 27step [00:06,  5.06step/s][A
+2026-12-24T04:20:09Z [242,775ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 28step [00:06,  5.14step/s][A
+2026-12-24T04:20:09Z [243,081ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 29step [00:06,  5.27step/s][A
+2026-12-24T04:20:09Z [243,251ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 30step [00:07,  4.45step/s][A
+2026-12-24T04:20:09Z [243,426ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 31step [00:07,  4.80step/s][A
+2026-12-24T04:20:09Z [243,600ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 32step [00:07,  5.04step/s][A
+2026-12-24T04:20:10Z [243,775ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 33step [00:07,  5.24step/s][A
+2026-12-24T04:20:10Z [244,014ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 34step [00:07,  5.37step/s][A
+2026-12-24T04:20:10Z [244,190ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 35step [00:08,  4.95step/s][A
+2026-12-24T04:20:10Z [244,370ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 36step [00:08,  5.15step/s][A
+2026-12-24T04:20:10Z [244,608ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 37step [00:08,  5.26step/s][A
+2026-12-24T04:20:11Z [244,916ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 38step [00:08,  4.89step/s][A
+2026-12-24T04:20:11Z [245,099ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 39step [00:08,  4.25step/s][A
+2026-12-24T04:20:11Z [245,275ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 40step [00:09,  4.55step/s][A
+2026-12-24T04:20:11Z [245,454ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 41step [00:09,  4.84step/s][A
+2026-12-24T04:20:11Z [245,633ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 42step [00:09,  5.04step/s][A
+2026-12-24T04:20:12Z [245,815ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 43step [00:09,  5.20step/s][A
+2026-12-24T04:20:12Z [246,192ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 44step [00:09,  5.28step/s][A
+2026-12-24T04:20:12Z [246,439ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 45step [00:10,  4.07step/s][A
+2026-12-24T04:20:12Z [246,616ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 46step [00:10,  4.06step/s][A
+2026-12-24T04:20:13Z [246,794ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 47step [00:10,  4.44step/s][A
+2026-12-24T04:20:13Z [246,980ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 48step [00:10,  4.74step/s][A
+2026-12-24T04:20:13Z [247,281ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 49step [00:10,  4.91step/s][A
+2026-12-24T04:20:13Z [247,646ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 50step [00:11,  4.29step/s][A
+2026-12-24T04:20:14Z [247,886ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 51step [00:11,  3.67step/s][A
+2026-12-24T04:20:14Z [248,209ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 52step [00:11,  3.81step/s][A
+2026-12-24T04:20:14Z [248,385ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 53step [00:12,  3.56step/s][A
+2026-12-24T04:20:14Z [248,570ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 54step [00:12,  4.01step/s][A
+2026-12-24T04:20:15Z [248,871ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 55step [00:12,  4.35step/s][A
+2026-12-24T04:20:15Z [249,117ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 56step [00:12,  3.98step/s][A
+2026-12-24T04:20:15Z [249,362ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 57step [00:13,  4.00step/s][A
+2026-12-24T04:20:15Z [249,660ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 58step [00:13,  4.03step/s][A
+2026-12-24T04:20:16Z [249,837ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 59step [00:13,  3.80step/s][A
+2026-12-24T04:20:16Z [250,142ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 60step [00:13,  4.21step/s][A
+2026-12-24T04:20:16Z [250,324ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 61step [00:14,  3.88step/s][A
+2026-12-24T04:20:16Z [250,761ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 62step [00:14,  4.25step/s][A
+2026-12-24T04:20:17Z [251,003ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 63step [00:14,  3.39step/s][A
+2026-12-24T04:20:17Z [251,250ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 64step [00:15,  3.58step/s][A
+2026-12-24T04:20:17Z [251,555ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 65step [00:15,  3.71step/s][A
+2026-12-24T04:20:17Z [251,729ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 66step [00:15,  3.57step/s][A
+2026-12-24T04:20:18Z [251,908ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 67step [00:15,  4.02step/s][A
+2026-12-24T04:20:18Z [252,149ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 68step [00:15,  4.39step/s][A
+2026-12-24T04:20:18Z [252,464ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 69step [00:16,  4.32step/s][A
+2026-12-24T04:20:18Z [252,765ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 70step [00:16,  3.90step/s][A
+2026-12-24T04:20:19Z [252,944ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 71step [00:16,  3.70step/s][A
+2026-12-24T04:20:19Z [253,190ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 72step [00:16,  4.12step/s][A
+2026-12-24T04:20:19Z [253,625ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 73step [00:17,  4.10step/s][A
+2026-12-24T04:20:20Z [253,808ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 74step [00:17,  3.32step/s][A
+2026-12-24T04:20:20Z [254,048ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 75step [00:17,  3.76step/s][A
+2026-12-24T04:20:20Z [254,299ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 76step [00:18,  3.88step/s][A
+2026-12-24T04:20:20Z [254,541ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 77step [00:18,  3.91step/s][A
+2026-12-24T04:20:21Z [254,793ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 78step [00:18,  3.97step/s][A
+2026-12-24T04:20:21Z [254,977ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 79step [00:18,  3.97step/s][A
+2026-12-24T04:20:21Z [255,228ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 80step [00:18,  4.32step/s][A
+2026-12-24T04:20:21Z [255,417ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 81step [00:19,  4.21step/s][A
+2026-12-24T04:20:21Z [255,731ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 82step [00:19,  4.48step/s][A
+2026-12-24T04:20:22Z [255,973ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 83step [00:19,  4.00step/s][A
+2026-12-24T04:20:22Z [256,155ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 84step [00:19,  4.04step/s][A
+2026-12-24T04:20:22Z [256,344ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 85step [00:20,  4.39step/s][A
+2026-12-24T04:20:22Z [256,591ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 86step [00:20,  4.62step/s][A
+2026-12-24T04:20:23Z [256,829ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 87step [00:20,  4.44step/s][A
+2026-12-24T04:20:23Z [257,012ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 88step [00:20,  4.36step/s][A
+2026-12-24T04:20:23Z [257,196ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 89step [00:21,  4.64step/s][A
+2026-12-24T04:20:23Z [257,446ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 90step [00:21,  4.86step/s][A
+2026-12-24T04:20:23Z [257,749ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 91step [00:21,  4.56step/s][A
+2026-12-24T04:20:24Z [258,002ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 92step [00:21,  4.09step/s][A
+2026-12-24T04:20:24Z [258,180ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 93step [00:22,  4.05step/s][A
+2026-12-24T04:20:24Z [258,358ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 94step [00:22,  4.42step/s][A
+2026-12-24T04:20:24Z [258,538ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 95step [00:22,  4.72step/s][A
+2026-12-24T04:20:24Z [258,721ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 96step [00:22,  4.94step/s][A
+2026-12-24T04:20:25Z [258,963ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 97step [00:22,  5.09step/s][A
+2026-12-24T04:20:25Z [259,143ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 98step [00:22,  4.76step/s][A
+2026-12-24T04:20:25Z [259,384ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 99step [00:23,  4.97step/s][A
+2026-12-24T04:20:25Z [259,635ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 100step [00:23,  4.69step/s][A
+2026-12-24T04:20:26Z [259,819ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 101step [00:23,  4.46step/s][A
+2026-12-24T04:20:26Z [260,000ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 102step [00:23,  4.71step/s][A
+2026-12-24T04:20:26Z [260,246ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 103step [00:24,  4.93step/s][A
+2026-12-24T04:20:26Z [260,427ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 104step [00:24,  4.63step/s][A
+2026-12-24T04:20:26Z [260,671ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 105step [00:24,  4.87step/s][A
+2026-12-24T04:20:27Z [260,855ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 106step [00:24,  4.61step/s][A
+2026-12-24T04:20:27Z [261,041ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 107step [00:24,  4.83step/s][A
+2026-12-24T04:20:27Z [261,284ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 108step [00:25,  4.98step/s][A
+2026-12-24T04:20:27Z [261,526ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 109step [00:25,  4.68step/s][A
+2026-12-24T04:20:27Z [261,705ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 110step [00:25,  4.50step/s][A
+2026-12-24T04:20:28Z [261,894ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 111step [00:25,  4.78step/s][A
+2026-12-24T04:20:28Z [262,077ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 112step [00:25,  4.93step/s][A
+2026-12-24T04:20:28Z [262,380ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 113step [00:26,  5.08step/s][A
+2026-12-24T04:20:28Z [262,690ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 114step [00:26,  4.37step/s][A
+2026-12-24T04:20:29Z [262,948ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 115step [00:26,  3.95step/s][A
+2026-12-24T04:20:29Z [263,185ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 116step [00:26,  3.93step/s][A
+2026-12-24T04:20:29Z [263,418ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 117step [00:27,  4.01step/s][A
+2026-12-24T04:20:29Z [263,721ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 118step [00:27,  4.09step/s][A
+2026-12-24T04:20:30Z [264,031ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 119step [00:27,  3.82step/s][A
+2026-12-24T04:20:30Z [264,218ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 120step [00:28,  3.62step/s][A
+2026-12-24T04:20:30Z [264,394ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 121step [00:28,  4.01step/s][A
+2026-12-24T04:20:30Z [264,395ms] [Error] [omni.kit.app._impl] [py stderr]:   Stabilizing (Ep 0): 122step [00:28,  4.39step/s][A
+remove existing file: /runs/20261224-replay-try1/videos/episode_0/head_stereo_left.mp4
+remove existing file: /runs/20261224-replay-try1/videos/episode_0/head_stereo_right.mp4
+2026-12-24T04:20:30Z [264,457ms] [Error] [omni.kit.app._impl] [py stderr]:                                                   [A
+
+2026-12-24T04:20:30Z [264,708ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [          ] 0/631[A[A
+
+2026-12-24T04:20:31Z [264,891ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [          ] 1/631[A[A
+
+2026-12-24T04:20:31Z [265,144ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [          ] 2/631[A[A
+
+2026-12-24T04:20:31Z [265,339ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [          ] 3/631[A[A
+
+2026-12-24T04:20:31Z [265,523ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [          ] 4/631[A[A
+
+2026-12-24T04:20:31Z [265,712ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [          ] 5/631[A[A
+
+2026-12-24T04:20:32Z [265,887ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [          ] 6/631[A[A
+
+2026-12-24T04:20:32Z [266,138ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [          ] 7/631[A[A
+
+2026-12-24T04:20:32Z [266,393ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▏         ] 8/631[A[A
+
+2026-12-24T04:20:32Z [266,701ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▏         ] 9/631[A[A
+
+2026-12-24T04:20:33Z [266,887ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▏         ] 10/631[A[A
+
+2026-12-24T04:20:33Z [267,156ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▏         ] 11/631[A[A
+
+2026-12-24T04:20:33Z [267,344ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▏         ] 12/631[A[A
+
+2026-12-24T04:20:33Z [267,517ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▏         ] 13/631[A[A
+
+2026-12-24T04:20:33Z [267,702ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▏         ] 14/631[A[A
+
+2026-12-24T04:20:34Z [267,879ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▏         ] 15/631[A[A
+
+2026-12-24T04:20:34Z [268,059ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▎         ] 16/631[A[A
+
+2026-12-24T04:20:34Z [268,240ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▎         ] 17/631[A[A
+
+2026-12-24T04:20:34Z [268,428ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▎         ] 18/631[A[A
+
+2026-12-24T04:20:34Z [268,675ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▎         ] 19/631[A[A
+
+2026-12-24T04:20:35Z [268,856ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▎         ] 20/631[A[A
+
+2026-12-24T04:20:35Z [269,042ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▎         ] 21/631[A[A
+
+2026-12-24T04:20:35Z [269,281ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▎         ] 22/631[A[A
+
+2026-12-24T04:20:35Z [269,524ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▎         ] 23/631[A[A
+
+2026-12-24T04:20:36Z [269,833ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▍         ] 24/631[A[A
+
+2026-12-24T04:20:36Z [270,025ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▍         ] 25/631[A[A
+
+2026-12-24T04:20:36Z [270,199ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▍         ] 26/631[A[A
+
+2026-12-24T04:20:36Z [270,458ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▍         ] 27/631[A[A
+
+2026-12-24T04:20:36Z [270,705ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▍         ] 28/631[A[A
+
+2026-12-24T04:20:37Z [270,891ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▍         ] 29/631[A[A
+
+2026-12-24T04:20:37Z [271,208ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▍         ] 30/631[A[A
+
+2026-12-24T04:20:37Z [271,400ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▍         ] 31/631[A[A
+
+2026-12-24T04:20:37Z [271,584ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▌         ] 32/631[A[A
+
+2026-12-24T04:20:38Z [271,834ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▌         ] 33/631[A[A
+
+2026-12-24T04:20:38Z [272,015ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▌         ] 34/631[A[A
+
+2026-12-24T04:20:38Z [272,197ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▌         ] 35/631[A[A
+
+2026-12-24T04:20:38Z [272,442ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▌         ] 36/631[A[A
+
+2026-12-24T04:20:38Z [272,689ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▌         ] 37/631[A[A
+
+2026-12-24T04:20:39Z [272,935ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▌         ] 38/631[A[A
+
+2026-12-24T04:20:39Z [273,183ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▌         ] 39/631[A[A
+
+2026-12-24T04:20:39Z [273,425ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▋         ] 40/631[A[A
+
+2026-12-24T04:20:39Z [273,675ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▋         ] 41/631[A[A
+
+2026-12-24T04:20:40Z [273,917ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▋         ] 42/631[A[A
+
+2026-12-24T04:20:40Z [274,103ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▋         ] 43/631[A[A
+
+2026-12-24T04:20:40Z [274,351ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▋         ] 44/631[A[A
+
+2026-12-24T04:20:40Z [274,533ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▋         ] 45/631[A[A
+
+2026-12-24T04:20:41Z [274,844ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▋         ] 46/631[A[A
+
+2026-12-24T04:20:41Z [275,030ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▋         ] 47/631[A[A
+
+2026-12-24T04:20:41Z [275,219ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▊         ] 48/631[A[A
+
+2026-12-24T04:20:41Z [275,431ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▊         ] 49/631[A[A
+
+2026-12-24T04:20:42Z [275,814ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▊         ] 50/631[A[A
+
+2026-12-24T04:20:42Z [275,995ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▊         ] 51/631[A[A
+
+2026-12-24T04:20:42Z [276,169ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▊         ] 52/631[A[A
+
+2026-12-24T04:20:42Z [276,427ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▊         ] 53/631[A[A
+
+2026-12-24T04:20:42Z [276,614ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▊         ] 54/631[A[A
+
+2026-12-24T04:20:43Z [276,859ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▊         ] 55/631[A[A
+
+2026-12-24T04:20:43Z [277,101ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▉         ] 56/631[A[A
+
+2026-12-24T04:20:43Z [277,353ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▉         ] 57/631[A[A
+
+2026-12-24T04:20:43Z [277,653ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▉         ] 58/631[A[A
+
+2026-12-24T04:20:44Z [277,892ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▉         ] 59/631[A[A
+
+2026-12-24T04:20:44Z [278,253ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▉         ] 60/631[A[A
+
+2026-12-24T04:20:44Z [278,443ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▉         ] 61/631[A[A
+
+2026-12-24T04:20:44Z [278,687ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▉         ] 62/631[A[A
+
+2026-12-24T04:20:45Z [278,878ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [▉         ] 63/631[A[A
+
+2026-12-24T04:20:45Z [279,068ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█         ] 64/631[A[A
+
+2026-12-24T04:20:45Z [279,246ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█         ] 65/631[A[A
+
+2026-12-24T04:20:45Z [279,492ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█         ] 66/631[A[A
+
+2026-12-24T04:20:45Z [279,749ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█         ] 67/631[A[A
+
+2026-12-24T04:20:46Z [279,934ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█         ] 68/631[A[A
+
+2026-12-24T04:20:46Z [280,113ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█         ] 69/631[A[A
+
+2026-12-24T04:20:46Z [280,360ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█         ] 70/631[A[A
+
+2026-12-24T04:20:46Z [280,535ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▏        ] 71/631[A[A
+
+2026-12-24T04:20:47Z [280,784ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▏        ] 72/631[A[A
+
+2026-12-24T04:20:47Z [280,961ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▏        ] 73/631[A[A
+
+2026-12-24T04:20:47Z [281,202ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▏        ] 74/631[A[A
+
+2026-12-24T04:20:47Z [281,380ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▏        ] 75/631[A[A
+
+2026-12-24T04:20:47Z [281,686ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▏        ] 76/631[A[A
+
+2026-12-24T04:20:48Z [281,926ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▏        ] 77/631[A[A
+
+2026-12-24T04:20:48Z [282,111ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▏        ] 78/631[A[A
+
+2026-12-24T04:20:48Z [282,364ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▎        ] 79/631[A[A
+
+2026-12-24T04:20:48Z [282,552ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▎        ] 80/631[A[A
+
+2026-12-24T04:20:49Z [282,803ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▎        ] 81/631[A[A
+
+2026-12-24T04:20:49Z [283,120ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▎        ] 82/631[A[A
+
+2026-12-24T04:20:49Z [283,312ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▎        ] 83/631[A[A
+
+2026-12-24T04:20:49Z [283,488ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▎        ] 84/631[A[A
+
+2026-12-24T04:20:50Z [283,891ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▎        ] 85/631[A[A
+
+2026-12-24T04:20:50Z [284,133ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▎        ] 86/631[A[A
+
+2026-12-24T04:20:50Z [284,445ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▍        ] 87/631[A[A
+
+2026-12-24T04:20:50Z [284,695ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▍        ] 88/631[A[A
+
+2026-12-24T04:20:51Z [284,878ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▍        ] 89/631[A[A
+
+2026-12-24T04:20:51Z [285,117ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▍        ] 90/631[A[A
+
+2026-12-24T04:20:51Z [285,352ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▍        ] 91/631[A[A
+
+2026-12-24T04:20:51Z [285,602ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▍        ] 92/631[A[A
+
+2026-12-24T04:20:52Z [285,851ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▍        ] 93/631[A[A
+
+2026-12-24T04:20:52Z [286,037ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▍        ] 94/631[A[A
+
+2026-12-24T04:20:52Z [286,213ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▌        ] 95/631[A[A
+
+2026-12-24T04:20:52Z [286,455ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▌        ] 96/631[A[A
+
+2026-12-24T04:20:52Z [286,634ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▌        ] 97/631[A[A
+
+2026-12-24T04:20:53Z [286,822ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▌        ] 98/631[A[A
+
+2026-12-24T04:20:53Z [287,133ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▌        ] 99/631[A[A
+
+2026-12-24T04:20:53Z [287,310ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▌        ] 100/631[A[A
+
+2026-12-24T04:20:53Z [287,618ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▌        ] 101/631[A[A
+
+2026-12-24T04:20:54Z [287,930ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▌        ] 102/631[A[A
+
+2026-12-24T04:20:54Z [288,174ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▋        ] 103/631[A[A
+
+2026-12-24T04:20:54Z [288,414ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▋        ] 104/631[A[A
+
+2026-12-24T04:20:54Z [288,655ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▋        ] 105/631[A[A
+
+2026-12-24T04:20:55Z [288,841ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▋        ] 106/631[A[A
+
+2026-12-24T04:20:55Z [289,095ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▋        ] 107/631[A[A
+
+2026-12-24T04:20:55Z [289,269ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▋        ] 108/631[A[A
+
+2026-12-24T04:20:55Z [289,459ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▋        ] 109/631[A[A
+
+2026-12-24T04:20:55Z [289,701ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▋        ] 110/631[A[A
+
+2026-12-24T04:20:56Z [290,077ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▊        ] 111/631[A[A
+
+2026-12-24T04:20:56Z [290,265ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▊        ] 112/631[A[A
+
+2026-12-24T04:20:56Z [290,447ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▊        ] 113/631[A[A
+
+2026-12-24T04:20:56Z [290,695ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▊        ] 114/631[A[A
+
+2026-12-24T04:20:57Z [290,870ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▊        ] 115/631[A[A
+
+2026-12-24T04:20:57Z [291,058ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▊        ] 116/631[A[A
+
+2026-12-24T04:20:57Z [291,374ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▊        ] 117/631[A[A
+
+2026-12-24T04:20:57Z [291,551ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▊        ] 118/631[A[A
+
+2026-12-24T04:20:58Z [291,789ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▉        ] 119/631[A[A
+
+2026-12-24T04:20:58Z [292,098ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▉        ] 120/631[A[A
+
+2026-12-24T04:20:58Z [292,274ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▉        ] 121/631[A[A
+
+2026-12-24T04:20:58Z [292,460ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▉        ] 122/631[A[A
+
+2026-12-24T04:20:58Z [292,640ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▉        ] 123/631[A[A
+
+2026-12-24T04:20:59Z [292,823ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▉        ] 124/631[A[A
+
+2026-12-24T04:20:59Z [293,009ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▉        ] 125/631[A[A
+
+2026-12-24T04:20:59Z [293,251ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█▉        ] 126/631[A[A
+
+2026-12-24T04:20:59Z [293,430ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██        ] 127/631[A[A
+
+2026-12-24T04:20:59Z [293,671ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██        ] 128/631[A[A
+
+2026-12-24T04:21:00Z [293,849ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██        ] 129/631[A[A
+
+2026-12-24T04:21:00Z [294,038ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██        ] 130/631[A[A
+
+2026-12-24T04:21:00Z [294,340ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██        ] 131/631[A[A
+
+2026-12-24T04:21:00Z [294,644ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██        ] 132/631[A[A
+
+2026-12-24T04:21:01Z [294,824ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██        ] 133/631[A[A
+
+2026-12-24T04:21:01Z [295,004ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██        ] 134/631[A[A
+
+2026-12-24T04:21:01Z [295,256ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▏       ] 135/631[A[A
+
+2026-12-24T04:21:01Z [295,505ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▏       ] 136/631[A[A
+
+2026-12-24T04:21:01Z [295,751ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▏       ] 137/631[A[A
+
+2026-12-24T04:21:02Z [295,925ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▏       ] 138/631[A[A
+
+2026-12-24T04:21:02Z [296,244ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▏       ] 139/631[A[A
+
+2026-12-24T04:21:02Z [296,498ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▏       ] 140/631[A[A
+
+2026-12-24T04:21:02Z [296,741ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▏       ] 141/631[A[A
+
+2026-12-24T04:21:03Z [297,117ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▎       ] 142/631[A[A
+
+2026-12-24T04:21:03Z [297,304ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▎       ] 143/631[A[A
+
+2026-12-24T04:21:03Z [297,675ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▎       ] 144/631[A[A
+
+2026-12-24T04:21:04Z [297,931ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▎       ] 145/631[A[A
+
+2026-12-24T04:21:04Z [298,241ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▎       ] 146/631[A[A
+
+2026-12-24T04:21:04Z [298,547ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▎       ] 147/631[A[A
+
+2026-12-24T04:21:05Z [298,855ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▎       ] 148/631[A[A
+
+2026-12-24T04:21:05Z [299,162ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▎       ] 149/631[A[A
+
+2026-12-24T04:21:05Z [299,363ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▍       ] 150/631[A[A
+
+2026-12-24T04:21:05Z [299,540ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▍       ] 151/631[A[A
+
+2026-12-24T04:21:05Z [299,725ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▍       ] 152/631[A[A
+
+2026-12-24T04:21:06Z [299,906ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▍       ] 153/631[A[A
+
+2026-12-24T04:21:06Z [300,088ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▍       ] 154/631[A[A
+
+2026-12-24T04:21:06Z [300,272ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▍       ] 155/631[A[A
+
+2026-12-24T04:21:06Z [300,520ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▍       ] 156/631[A[A
+
+2026-12-24T04:21:06Z [300,703ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▍       ] 157/631[A[A
+
+2026-12-24T04:21:07Z [300,882ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▌       ] 158/631[A[A
+
+2026-12-24T04:21:07Z [301,066ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▌       ] 159/631[A[A
+
+2026-12-24T04:21:07Z [301,243ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▌       ] 160/631[A[A
+
+2026-12-24T04:21:07Z [301,430ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▌       ] 161/631[A[A
+
+2026-12-24T04:21:07Z [301,670ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▌       ] 162/631[A[A
+
+2026-12-24T04:21:08Z [301,855ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▌       ] 163/631[A[A
+
+2026-12-24T04:21:08Z [302,101ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▌       ] 164/631[A[A
+
+2026-12-24T04:21:08Z [302,407ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▌       ] 165/631[A[A
+
+2026-12-24T04:21:08Z [302,596ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▋       ] 166/631[A[A
+
+2026-12-24T04:21:09Z [302,839ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▋       ] 167/631[A[A
+
+2026-12-24T04:21:09Z [303,080ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▋       ] 168/631[A[A
+
+2026-12-24T04:21:09Z [303,383ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▋       ] 169/631[A[A
+
+2026-12-24T04:21:09Z [303,637ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▋       ] 170/631[A[A
+
+2026-12-24T04:21:10Z [303,890ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▋       ] 171/631[A[A
+
+2026-12-24T04:21:10Z [304,065ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▋       ] 172/631[A[A
+
+2026-12-24T04:21:10Z [304,302ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▋       ] 173/631[A[A
+
+2026-12-24T04:21:10Z [304,543ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▊       ] 174/631[A[A
+
+2026-12-24T04:21:11Z [304,790ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▊       ] 175/631[A[A
+
+2026-12-24T04:21:11Z [305,030ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▊       ] 176/631[A[A
+
+2026-12-24T04:21:11Z [305,216ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▊       ] 177/631[A[A
+
+2026-12-24T04:21:11Z [305,597ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▊       ] 178/631[A[A
+
+2026-12-24T04:21:12Z [305,786ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▊       ] 179/631[A[A
+
+2026-12-24T04:21:12Z [305,960ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▊       ] 180/631[A[A
+
+2026-12-24T04:21:12Z [306,333ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▊       ] 181/631[A[A
+
+2026-12-24T04:21:12Z [306,580ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▉       ] 182/631[A[A
+
+2026-12-24T04:21:13Z [306,838ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▉       ] 183/631[A[A
+
+2026-12-24T04:21:13Z [307,025ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▉       ] 184/631[A[A
+
+2026-12-24T04:21:13Z [307,203ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▉       ] 185/631[A[A
+
+2026-12-24T04:21:13Z [307,518ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▉       ] 186/631[A[A
+
+2026-12-24T04:21:14Z [307,768ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▉       ] 187/631[A[A
+
+2026-12-24T04:21:14Z [308,005ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▉       ] 188/631[A[A
+
+2026-12-24T04:21:14Z [308,239ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██▉       ] 189/631[A[A
+
+2026-12-24T04:21:14Z [308,416ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███       ] 190/631[A[A
+
+2026-12-24T04:21:14Z [308,663ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███       ] 191/631[A[A
+
+2026-12-24T04:21:15Z [308,906ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███       ] 192/631[A[A
+
+2026-12-24T04:21:15Z [309,152ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███       ] 193/631[A[A
+
+2026-12-24T04:21:15Z [309,470ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███       ] 194/631[A[A
+
+2026-12-24T04:21:15Z [309,665ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███       ] 195/631[A[A
+
+2026-12-24T04:21:16Z [309,841ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███       ] 196/631[A[A
+
+2026-12-24T04:21:16Z [310,147ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███       ] 197/631[A[A
+
+2026-12-24T04:21:16Z [310,457ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▏      ] 198/631[A[A
+
+2026-12-24T04:21:16Z [310,710ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▏      ] 199/631[A[A
+
+2026-12-24T04:21:17Z [310,891ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▏      ] 200/631[A[A
+
+2026-12-24T04:21:17Z [311,136ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▏      ] 201/631[A[A
+
+2026-12-24T04:21:17Z [311,329ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▏      ] 202/631[A[A
+
+2026-12-24T04:21:17Z [311,518ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▏      ] 203/631[A[A
+
+2026-12-24T04:21:18Z [311,827ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▏      ] 204/631[A[A
+
+2026-12-24T04:21:18Z [312,152ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▏      ] 205/631[A[A
+
+2026-12-24T04:21:18Z [312,339ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▎      ] 206/631[A[A
+
+2026-12-24T04:21:18Z [312,642ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▎      ] 207/631[A[A
+
+2026-12-24T04:21:19Z [312,948ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▎      ] 208/631[A[A
+
+2026-12-24T04:21:19Z [313,136ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▎      ] 209/631[A[A
+
+2026-12-24T04:21:19Z [313,320ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▎      ] 210/631[A[A
+
+2026-12-24T04:21:19Z [313,565ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▎      ] 211/631[A[A
+
+2026-12-24T04:21:19Z [313,743ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▎      ] 212/631[A[A
+
+2026-12-24T04:21:20Z [313,984ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▍      ] 213/631[A[A
+
+2026-12-24T04:21:20Z [314,284ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▍      ] 214/631[A[A
+
+2026-12-24T04:21:20Z [314,596ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▍      ] 215/631[A[A
+
+2026-12-24T04:21:21Z [314,927ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▍      ] 216/631[A[A
+
+2026-12-24T04:21:21Z [315,184ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▍      ] 217/631[A[A
+
+2026-12-24T04:21:21Z [315,360ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▍      ] 218/631[A[A
+
+2026-12-24T04:21:21Z [315,534ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▍      ] 219/631[A[A
+
+2026-12-24T04:21:21Z [315,735ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▍      ] 220/631[A[A
+
+2026-12-24T04:21:22Z [315,972ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▌      ] 221/631[A[A
+
+2026-12-24T04:21:22Z [316,217ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▌      ] 222/631[A[A
+
+2026-12-24T04:21:22Z [316,593ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▌      ] 223/631[A[A
+
+2026-12-24T04:21:23Z [316,974ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▌      ] 224/631[A[A
+
+2026-12-24T04:21:23Z [317,164ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▌      ] 225/631[A[A
+
+2026-12-24T04:21:23Z [317,468ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▌      ] 226/631[A[A
+
+2026-12-24T04:21:24Z [317,777ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▌      ] 227/631[A[A
+
+2026-12-24T04:21:24Z [317,962ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▌      ] 228/631[A[A
+
+2026-12-24T04:21:24Z [318,137ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▋      ] 229/631[A[A
+
+2026-12-24T04:21:24Z [318,388ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▋      ] 230/631[A[A
+
+2026-12-24T04:21:24Z [318,567ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▋      ] 231/631[A[A
+
+2026-12-24T04:21:24Z [318,759ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▋      ] 232/631[A[A
+
+2026-12-24T04:21:25Z [319,004ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▋      ] 233/631[A[A
+
+2026-12-24T04:21:25Z [319,248ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▋      ] 234/631[A[A
+
+2026-12-24T04:21:25Z [319,547ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▋      ] 235/631[A[A
+
+2026-12-24T04:21:25Z [319,731ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▋      ] 236/631[A[A
+
+2026-12-24T04:21:26Z [319,978ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▊      ] 237/631[A[A
+
+2026-12-24T04:21:26Z [320,153ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▊      ] 238/631[A[A
+
+2026-12-24T04:21:26Z [320,329ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▊      ] 239/631[A[A
+
+2026-12-24T04:21:26Z [320,510ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▊      ] 240/631[A[A
+
+2026-12-24T04:21:26Z [320,765ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▊      ] 241/631[A[A
+
+2026-12-24T04:21:27Z [321,140ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▊      ] 242/631[A[A
+
+2026-12-24T04:21:27Z [321,383ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▊      ] 243/631[A[A
+
+2026-12-24T04:21:27Z [321,627ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▊      ] 244/631[A[A
+
+2026-12-24T04:21:28Z [321,807ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▉      ] 245/631[A[A
+
+2026-12-24T04:21:28Z [321,988ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▉      ] 246/631[A[A
+
+2026-12-24T04:21:28Z [322,170ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▉      ] 247/631[A[A
+
+2026-12-24T04:21:28Z [322,424ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▉      ] 248/631[A[A
+
+2026-12-24T04:21:28Z [322,616ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▉      ] 249/631[A[A
+
+2026-12-24T04:21:29Z [322,856ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▉      ] 250/631[A[A
+
+2026-12-24T04:21:29Z [323,036ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▉      ] 251/631[A[A
+
+2026-12-24T04:21:29Z [323,285ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███▉      ] 252/631[A[A
+
+2026-12-24T04:21:29Z [323,532ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████      ] 253/631[A[A
+
+2026-12-24T04:21:29Z [323,709ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████      ] 254/631[A[A
+
+2026-12-24T04:21:30Z [323,889ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████      ] 255/631[A[A
+
+2026-12-24T04:21:30Z [324,070ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████      ] 256/631[A[A
+
+2026-12-24T04:21:30Z [324,382ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████      ] 257/631[A[A
+
+2026-12-24T04:21:30Z [324,578ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████      ] 258/631[A[A
+
+2026-12-24T04:21:30Z [324,758ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████      ] 259/631[A[A
+
+2026-12-24T04:21:31Z [325,000ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████      ] 260/631[A[A
+
+2026-12-24T04:21:31Z [325,183ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▏     ] 261/631[A[A
+
+2026-12-24T04:21:31Z [325,495ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▏     ] 262/631[A[A
+
+2026-12-24T04:21:31Z [325,690ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▏     ] 263/631[A[A
+
+2026-12-24T04:21:32Z [325,894ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▏     ] 264/631[A[A
+
+2026-12-24T04:21:32Z [326,141ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▏     ] 265/631[A[A
+
+2026-12-24T04:21:32Z [326,311ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▏     ] 266/631[A[A
+
+2026-12-24T04:21:32Z [326,491ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▏     ] 267/631[A[A
+
+2026-12-24T04:21:32Z [326,669ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▏     ] 268/631[A[A
+
+2026-12-24T04:21:33Z [326,909ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▎     ] 269/631[A[A
+
+2026-12-24T04:21:33Z [327,087ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▎     ] 270/631[A[A
+
+2026-12-24T04:21:33Z [327,263ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▎     ] 271/631[A[A
+
+2026-12-24T04:21:33Z [327,504ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▎     ] 272/631[A[A
+
+2026-12-24T04:21:33Z [327,700ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▎     ] 273/631[A[A
+
+2026-12-24T04:21:34Z [327,945ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▎     ] 274/631[A[A
+
+2026-12-24T04:21:34Z [328,189ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▎     ] 275/631[A[A
+
+2026-12-24T04:21:34Z [328,429ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▎     ] 276/631[A[A
+
+2026-12-24T04:21:34Z [328,686ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▍     ] 277/631[A[A
+
+2026-12-24T04:21:35Z [329,073ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▍     ] 278/631[A[A
+
+2026-12-24T04:21:35Z [329,325ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▍     ] 279/631[A[A
+
+2026-12-24T04:21:35Z [329,518ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▍     ] 280/631[A[A
+
+2026-12-24T04:21:35Z [329,704ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▍     ] 281/631[A[A
+
+2026-12-24T04:21:36Z [329,950ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▍     ] 282/631[A[A
+
+2026-12-24T04:21:36Z [330,131ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▍     ] 283/631[A[A
+
+2026-12-24T04:21:36Z [330,380ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▌     ] 284/631[A[A
+
+2026-12-24T04:21:36Z [330,756ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▌     ] 285/631[A[A
+
+2026-12-24T04:21:37Z [331,075ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▌     ] 286/631[A[A
+
+2026-12-24T04:21:37Z [331,257ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▌     ] 287/631[A[A
+
+2026-12-24T04:21:37Z [331,439ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▌     ] 288/631[A[A
+
+2026-12-24T04:21:37Z [331,619ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▌     ] 289/631[A[A
+
+2026-12-24T04:21:38Z [331,804ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▌     ] 290/631[A[A
+
+2026-12-24T04:21:38Z [332,108ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▌     ] 291/631[A[A
+
+2026-12-24T04:21:38Z [332,285ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▋     ] 292/631[A[A
+
+2026-12-24T04:21:38Z [332,476ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▋     ] 293/631[A[A
+
+2026-12-24T04:21:38Z [332,673ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▋     ] 294/631[A[A
+
+2026-12-24T04:21:39Z [332,992ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▋     ] 295/631[A[A
+
+2026-12-24T04:21:39Z [333,249ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▋     ] 296/631[A[A
+
+2026-12-24T04:21:39Z [333,506ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▋     ] 297/631[A[A
+
+2026-12-24T04:21:40Z [333,812ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▋     ] 298/631[A[A
+
+2026-12-24T04:21:40Z [334,061ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▋     ] 299/631[A[A
+
+2026-12-24T04:21:40Z [334,434ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▊     ] 300/631[A[A
+
+2026-12-24T04:21:40Z [334,686ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▊     ] 301/631[A[A
+
+2026-12-24T04:21:41Z [334,880ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▊     ] 302/631[A[A
+
+2026-12-24T04:21:41Z [335,203ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▊     ] 303/631[A[A
+
+2026-12-24T04:21:41Z [335,454ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▊     ] 304/631[A[A
+
+2026-12-24T04:21:42Z [335,823ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▊     ] 305/631[A[A
+
+2026-12-24T04:21:42Z [336,086ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▊     ] 306/631[A[A
+
+2026-12-24T04:21:42Z [336,329ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▊     ] 307/631[A[A
+
+2026-12-24T04:21:42Z [336,635ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▉     ] 308/631[A[A
+
+2026-12-24T04:21:43Z [337,018ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▉     ] 309/631[A[A
+
+2026-12-24T04:21:43Z [337,223ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▉     ] 310/631[A[A
+
+2026-12-24T04:21:43Z [337,398ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▉     ] 311/631[A[A
+
+2026-12-24T04:21:43Z [337,581ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▉     ] 312/631[A[A
+
+2026-12-24T04:21:43Z [337,761ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▉     ] 313/631[A[A
+
+2026-12-24T04:21:44Z [337,945ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▉     ] 314/631[A[A
+
+2026-12-24T04:21:44Z [338,129ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████▉     ] 315/631[A[A
+
+2026-12-24T04:21:44Z [338,308ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████     ] 316/631[A[A
+
+2026-12-24T04:21:44Z [338,496ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████     ] 317/631[A[A
+
+2026-12-24T04:21:44Z [338,674ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████     ] 318/631[A[A
+
+2026-12-24T04:21:45Z [338,922ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████     ] 319/631[A[A
+
+2026-12-24T04:21:45Z [339,101ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████     ] 320/631[A[A
+
+2026-12-24T04:21:45Z [339,279ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████     ] 321/631[A[A
+
+2026-12-24T04:21:45Z [339,530ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████     ] 322/631[A[A
+
+2026-12-24T04:21:46Z [339,773ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████     ] 323/631[A[A
+
+2026-12-24T04:21:46Z [339,950ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▏    ] 324/631[A[A
+
+2026-12-24T04:21:46Z [340,142ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▏    ] 325/631[A[A
+
+2026-12-24T04:21:46Z [340,320ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▏    ] 326/631[A[A
+
+2026-12-24T04:21:46Z [340,502ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▏    ] 327/631[A[A
+
+2026-12-24T04:21:46Z [340,681ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▏    ] 328/631[A[A
+
+2026-12-24T04:21:47Z [340,937ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▏    ] 329/631[A[A
+
+2026-12-24T04:21:47Z [341,177ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▏    ] 330/631[A[A
+
+2026-12-24T04:21:47Z [341,425ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▏    ] 331/631[A[A
+
+2026-12-24T04:21:47Z [341,607ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▎    ] 332/631[A[A
+
+2026-12-24T04:21:48Z [341,785ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▎    ] 333/631[A[A
+
+2026-12-24T04:21:48Z [341,961ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▎    ] 334/631[A[A
+
+2026-12-24T04:21:48Z [342,272ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▎    ] 335/631[A[A
+
+2026-12-24T04:21:48Z [342,449ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▎    ] 336/631[A[A
+
+2026-12-24T04:21:49Z [342,825ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▎    ] 337/631[A[A
+
+2026-12-24T04:21:49Z [343,065ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▎    ] 338/631[A[A
+
+2026-12-24T04:21:49Z [343,242ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▎    ] 339/631[A[A
+
+2026-12-24T04:21:49Z [343,425ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▍    ] 340/631[A[A
+
+2026-12-24T04:21:49Z [343,745ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▍    ] 341/631[A[A
+
+2026-12-24T04:21:50Z [343,991ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▍    ] 342/631[A[A
+
+2026-12-24T04:21:50Z [344,231ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▍    ] 343/631[A[A
+
+2026-12-24T04:21:50Z [344,420ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▍    ] 344/631[A[A
+
+2026-12-24T04:21:50Z [344,598ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▍    ] 345/631[A[A
+
+2026-12-24T04:21:51Z [344,849ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▍    ] 346/631[A[A
+
+2026-12-24T04:21:51Z [345,028ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▍    ] 347/631[A[A
+
+2026-12-24T04:21:51Z [345,279ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▌    ] 348/631[A[A
+
+2026-12-24T04:21:51Z [345,465ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▌    ] 349/631[A[A
+
+2026-12-24T04:21:51Z [345,708ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▌    ] 350/631[A[A
+
+2026-12-24T04:21:52Z [345,975ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▌    ] 351/631[A[A
+
+2026-12-24T04:21:52Z [346,160ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▌    ] 352/631[A[A
+
+2026-12-24T04:21:52Z [346,463ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▌    ] 353/631[A[A
+
+2026-12-24T04:21:52Z [346,656ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▌    ] 354/631[A[A
+
+2026-12-24T04:21:53Z [346,829ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▋    ] 355/631[A[A
+
+2026-12-24T04:21:53Z [347,007ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▋    ] 356/631[A[A
+
+2026-12-24T04:21:53Z [347,314ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▋    ] 357/631[A[A
+
+2026-12-24T04:21:53Z [347,558ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▋    ] 358/631[A[A
+
+2026-12-24T04:21:54Z [347,799ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▋    ] 359/631[A[A
+
+2026-12-24T04:21:54Z [348,035ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▋    ] 360/631[A[A
+
+2026-12-24T04:21:54Z [348,213ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▋    ] 361/631[A[A
+
+2026-12-24T04:21:54Z [348,522ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▋    ] 362/631[A[A
+
+2026-12-24T04:21:55Z [348,773ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▊    ] 363/631[A[A
+
+2026-12-24T04:21:55Z [348,958ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▊    ] 364/631[A[A
+
+2026-12-24T04:21:55Z [349,280ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▊    ] 365/631[A[A
+
+2026-12-24T04:21:55Z [349,464ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▊    ] 366/631[A[A
+
+2026-12-24T04:21:55Z [349,661ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▊    ] 367/631[A[A
+
+2026-12-24T04:21:56Z [349,900ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▊    ] 368/631[A[A
+
+2026-12-24T04:21:56Z [350,080ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▊    ] 369/631[A[A
+
+2026-12-24T04:21:56Z [350,257ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▊    ] 370/631[A[A
+
+2026-12-24T04:21:56Z [350,434ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▉    ] 371/631[A[A
+
+2026-12-24T04:21:56Z [350,746ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▉    ] 372/631[A[A
+
+2026-12-24T04:21:57Z [351,002ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▉    ] 373/631[A[A
+
+2026-12-24T04:21:57Z [351,315ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▉    ] 374/631[A[A
+
+2026-12-24T04:21:57Z [351,502ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▉    ] 375/631[A[A
+
+2026-12-24T04:21:58Z [351,816ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▉    ] 376/631[A[A
+
+2026-12-24T04:21:58Z [352,121ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▉    ] 377/631[A[A
+
+2026-12-24T04:21:58Z [352,370ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████▉    ] 378/631[A[A
+
+2026-12-24T04:21:58Z [352,550ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████    ] 379/631[A[A
+
+2026-12-24T04:21:58Z [352,736ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████    ] 380/631[A[A
+
+2026-12-24T04:21:59Z [352,923ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████    ] 381/631[A[A
+
+2026-12-24T04:21:59Z [353,165ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████    ] 382/631[A[A
+
+2026-12-24T04:21:59Z [353,414ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████    ] 383/631[A[A
+
+2026-12-24T04:21:59Z [353,659ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████    ] 384/631[A[A
+
+2026-12-24T04:22:00Z [353,914ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████    ] 385/631[A[A
+
+2026-12-24T04:22:00Z [354,100ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████    ] 386/631[A[A
+
+2026-12-24T04:22:00Z [354,284ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▏   ] 387/631[A[A
+
+2026-12-24T04:22:00Z [354,527ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▏   ] 388/631[A[A
+
+2026-12-24T04:22:00Z [354,716ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▏   ] 389/631[A[A
+
+2026-12-24T04:22:01Z [354,972ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▏   ] 390/631[A[A
+
+2026-12-24T04:22:01Z [355,157ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▏   ] 391/631[A[A
+
+2026-12-24T04:22:01Z [355,409ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▏   ] 392/631[A[A
+
+2026-12-24T04:22:01Z [355,592ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▏   ] 393/631[A[A
+
+2026-12-24T04:22:02Z [355,783ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▏   ] 394/631[A[A
+
+2026-12-24T04:22:02Z [356,180ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▎   ] 395/631[A[A
+
+2026-12-24T04:22:02Z [356,373ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▎   ] 396/631[A[A
+
+2026-12-24T04:22:02Z [356,618ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▎   ] 397/631[A[A
+
+2026-12-24T04:22:03Z [356,860ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▎   ] 398/631[A[A
+
+2026-12-24T04:22:03Z [357,058ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▎   ] 399/631[A[A
+
+2026-12-24T04:22:03Z [357,298ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▎   ] 400/631[A[A
+
+2026-12-24T04:22:03Z [357,602ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▎   ] 401/631[A[A
+
+2026-12-24T04:22:04Z [357,783ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▎   ] 402/631[A[A
+
+2026-12-24T04:22:04Z [358,041ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▍   ] 403/631[A[A
+
+2026-12-24T04:22:04Z [358,353ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▍   ] 404/631[A[A
+
+2026-12-24T04:22:04Z [358,544ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▍   ] 405/631[A[A
+
+2026-12-24T04:22:05Z [358,794ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▍   ] 406/631[A[A
+
+2026-12-24T04:22:05Z [359,038ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▍   ] 407/631[A[A
+
+2026-12-24T04:22:05Z [359,285ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▍   ] 408/631[A[A
+
+2026-12-24T04:22:05Z [359,587ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▍   ] 409/631[A[A
+
+2026-12-24T04:22:06Z [359,959ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▍   ] 410/631[A[A
+
+2026-12-24T04:22:06Z [360,210ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▌   ] 411/631[A[A
+
+2026-12-24T04:22:06Z [360,518ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▌   ] 412/631[A[A
+
+2026-12-24T04:22:07Z [360,958ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▌   ] 413/631[A[A
+
+2026-12-24T04:22:07Z [361,224ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▌   ] 414/631[A[A
+
+2026-12-24T04:22:07Z [361,543ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▌   ] 415/631[A[A
+
+2026-12-24T04:22:07Z [361,722ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▌   ] 416/631[A[A
+
+2026-12-24T04:22:08Z [361,964ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▌   ] 417/631[A[A
+
+2026-12-24T04:22:08Z [362,150ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▌   ] 418/631[A[A
+
+2026-12-24T04:22:08Z [362,329ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▋   ] 419/631[A[A
+
+2026-12-24T04:22:08Z [362,698ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▋   ] 420/631[A[A
+
+2026-12-24T04:22:09Z [362,946ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▋   ] 421/631[A[A
+
+2026-12-24T04:22:09Z [363,123ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▋   ] 422/631[A[A
+
+2026-12-24T04:22:09Z [363,451ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▋   ] 423/631[A[A
+
+2026-12-24T04:22:09Z [363,632ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▋   ] 424/631[A[A
+
+2026-12-24T04:22:10Z [363,949ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▋   ] 425/631[A[A
+
+2026-12-24T04:22:10Z [364,263ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▊   ] 426/631[A[A
+
+2026-12-24T04:22:10Z [364,509ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▊   ] 427/631[A[A
+
+2026-12-24T04:22:10Z [364,759ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▊   ] 428/631[A[A
+
+2026-12-24T04:22:11Z [364,940ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▊   ] 429/631[A[A
+
+2026-12-24T04:22:11Z [365,121ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▊   ] 430/631[A[A
+
+2026-12-24T04:22:11Z [365,302ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▊   ] 431/631[A[A
+
+2026-12-24T04:22:11Z [365,554ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▊   ] 432/631[A[A
+
+2026-12-24T04:22:12Z [365,792ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▊   ] 433/631[A[A
+
+2026-12-24T04:22:12Z [365,974ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▉   ] 434/631[A[A
+
+2026-12-24T04:22:12Z [366,160ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▉   ] 435/631[A[A
+
+2026-12-24T04:22:12Z [366,488ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▉   ] 436/631[A[A
+
+2026-12-24T04:22:13Z [366,874ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▉   ] 437/631[A[A
+
+2026-12-24T04:22:13Z [367,134ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▉   ] 438/631[A[A
+
+2026-12-24T04:22:13Z [367,380ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▉   ] 439/631[A[A
+
+2026-12-24T04:22:13Z [367,628ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▉   ] 440/631[A[A
+
+2026-12-24T04:22:14Z [367,866ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [██████▉   ] 441/631[A[A
+
+2026-12-24T04:22:14Z [368,179ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████   ] 442/631[A[A
+
+2026-12-24T04:22:14Z [368,356ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████   ] 443/631[A[A
+
+2026-12-24T04:22:14Z [368,663ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████   ] 444/631[A[A
+
+2026-12-24T04:22:15Z [368,849ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████   ] 445/631[A[A
+
+2026-12-24T04:22:15Z [369,023ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████   ] 446/631[A[A
+
+2026-12-24T04:22:15Z [369,201ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████   ] 447/631[A[A
+
+2026-12-24T04:22:15Z [369,440ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████   ] 448/631[A[A
+
+2026-12-24T04:22:15Z [369,689ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████   ] 449/631[A[A
+
+2026-12-24T04:22:16Z [369,873ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▏  ] 450/631[A[A
+
+2026-12-24T04:22:16Z [370,121ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▏  ] 451/631[A[A
+
+2026-12-24T04:22:16Z [370,307ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▏  ] 452/631[A[A
+
+2026-12-24T04:22:16Z [370,564ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▏  ] 453/631[A[A
+
+2026-12-24T04:22:16Z [370,745ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▏  ] 454/631[A[A
+
+2026-12-24T04:22:17Z [370,924ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▏  ] 455/631[A[A
+
+2026-12-24T04:22:17Z [371,104ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▏  ] 456/631[A[A
+
+2026-12-24T04:22:17Z [371,353ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▏  ] 457/631[A[A
+
+2026-12-24T04:22:17Z [371,671ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▎  ] 458/631[A[A
+
+2026-12-24T04:22:18Z [371,914ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▎  ] 459/631[A[A
+
+2026-12-24T04:22:18Z [372,157ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▎  ] 460/631[A[A
+
+2026-12-24T04:22:18Z [372,464ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▎  ] 461/631[A[A
+
+2026-12-24T04:22:18Z [372,652ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▎  ] 462/631[A[A
+
+2026-12-24T04:22:19Z [372,830ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▎  ] 463/631[A[A
+
+2026-12-24T04:22:19Z [373,010ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▎  ] 464/631[A[A
+
+2026-12-24T04:22:19Z [373,312ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▎  ] 465/631[A[A
+
+2026-12-24T04:22:19Z [373,493ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▍  ] 466/631[A[A
+
+2026-12-24T04:22:20Z [373,811ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▍  ] 467/631[A[A
+
+2026-12-24T04:22:20Z [373,998ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▍  ] 468/631[A[A
+
+2026-12-24T04:22:20Z [374,178ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▍  ] 469/631[A[A
+
+2026-12-24T04:22:20Z [374,421ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▍  ] 470/631[A[A
+
+2026-12-24T04:22:20Z [374,665ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▍  ] 471/631[A[A
+
+2026-12-24T04:22:21Z [374,910ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▍  ] 472/631[A[A
+
+2026-12-24T04:22:21Z [375,090ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▍  ] 473/631[A[A
+
+2026-12-24T04:22:21Z [375,334ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▌  ] 474/631[A[A
+
+2026-12-24T04:22:21Z [375,581ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▌  ] 475/631[A[A
+
+2026-12-24T04:22:22Z [375,823ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▌  ] 476/631[A[A
+
+2026-12-24T04:22:22Z [376,013ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▌  ] 477/631[A[A
+
+2026-12-24T04:22:22Z [376,198ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▌  ] 478/631[A[A
+
+2026-12-24T04:22:22Z [376,452ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▌  ] 479/631[A[A
+
+2026-12-24T04:22:22Z [376,633ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▌  ] 480/631[A[A
+
+2026-12-24T04:22:23Z [376,819ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▌  ] 481/631[A[A
+
+2026-12-24T04:22:23Z [377,001ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▋  ] 482/631[A[A
+
+2026-12-24T04:22:23Z [377,180ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▋  ] 483/631[A[A
+
+2026-12-24T04:22:23Z [377,428ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▋  ] 484/631[A[A
+
+2026-12-24T04:22:23Z [377,611ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▋  ] 485/631[A[A
+
+2026-12-24T04:22:24Z [377,788ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▋  ] 486/631[A[A
+
+2026-12-24T04:22:24Z [378,038ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▋  ] 487/631[A[A
+
+2026-12-24T04:22:24Z [378,218ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▋  ] 488/631[A[A
+
+2026-12-24T04:22:24Z [378,396ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▋  ] 489/631[A[A
+
+2026-12-24T04:22:24Z [378,582ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▊  ] 490/631[A[A
+
+2026-12-24T04:22:24Z [378,759ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▊  ] 491/631[A[A
+
+2026-12-24T04:22:25Z [379,011ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▊  ] 492/631[A[A
+
+2026-12-24T04:22:25Z [379,319ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▊  ] 493/631[A[A
+
+2026-12-24T04:22:25Z [379,501ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▊  ] 494/631[A[A
+
+2026-12-24T04:22:25Z [379,742ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▊  ] 495/631[A[A
+
+2026-12-24T04:22:26Z [379,941ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▊  ] 496/631[A[A
+
+2026-12-24T04:22:26Z [380,184ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▉  ] 497/631[A[A
+
+2026-12-24T04:22:26Z [380,367ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▉  ] 498/631[A[A
+
+2026-12-24T04:22:26Z [380,547ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▉  ] 499/631[A[A
+
+2026-12-24T04:22:26Z [380,731ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▉  ] 500/631[A[A
+
+2026-12-24T04:22:27Z [380,914ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▉  ] 501/631[A[A
+
+2026-12-24T04:22:27Z [381,161ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▉  ] 502/631[A[A
+
+2026-12-24T04:22:27Z [381,362ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▉  ] 503/631[A[A
+
+2026-12-24T04:22:27Z [381,546ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [███████▉  ] 504/631[A[A
+
+2026-12-24T04:22:28Z [381,856ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████  ] 505/631[A[A
+
+2026-12-24T04:22:28Z [382,100ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████  ] 506/631[A[A
+
+2026-12-24T04:22:28Z [382,340ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████  ] 507/631[A[A
+
+2026-12-24T04:22:28Z [382,584ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████  ] 508/631[A[A
+
+2026-12-24T04:22:28Z [382,765ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████  ] 509/631[A[A
+
+2026-12-24T04:22:29Z [382,943ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████  ] 510/631[A[A
+
+2026-12-24T04:22:29Z [383,126ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████  ] 511/631[A[A
+
+2026-12-24T04:22:29Z [383,309ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████  ] 512/631[A[A
+
+2026-12-24T04:22:29Z [383,490ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▏ ] 513/631[A[A
+
+2026-12-24T04:22:29Z [383,670ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▏ ] 514/631[A[A
+
+2026-12-24T04:22:30Z [383,849ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▏ ] 515/631[A[A
+
+2026-12-24T04:22:30Z [384,043ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▏ ] 516/631[A[A
+
+2026-12-24T04:22:30Z [384,304ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▏ ] 517/631[A[A
+
+2026-12-24T04:22:30Z [384,485ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▏ ] 518/631[A[A
+
+2026-12-24T04:22:30Z [384,665ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▏ ] 519/631[A[A
+
+2026-12-24T04:22:31Z [384,848ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▏ ] 520/631[A[A
+
+2026-12-24T04:22:31Z [385,037ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▎ ] 521/631[A[A
+
+2026-12-24T04:22:31Z [385,226ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▎ ] 522/631[A[A
+
+2026-12-24T04:22:31Z [385,405ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▎ ] 523/631[A[A
+
+2026-12-24T04:22:31Z [385,646ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▎ ] 524/631[A[A
+
+2026-12-24T04:22:32Z [385,835ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▎ ] 525/631[A[A
+
+2026-12-24T04:22:32Z [386,025ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▎ ] 526/631[A[A
+
+2026-12-24T04:22:32Z [386,224ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▎ ] 527/631[A[A
+
+2026-12-24T04:22:32Z [386,421ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▎ ] 528/631[A[A
+
+2026-12-24T04:22:32Z [386,604ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▍ ] 529/631[A[A
+
+2026-12-24T04:22:33Z [386,791ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▍ ] 530/631[A[A
+
+2026-12-24T04:22:33Z [386,979ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▍ ] 531/631[A[A
+
+2026-12-24T04:22:33Z [387,170ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▍ ] 532/631[A[A
+
+2026-12-24T04:22:33Z [387,369ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▍ ] 533/631[A[A
+
+2026-12-24T04:22:33Z [387,622ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▍ ] 534/631[A[A
+
+2026-12-24T04:22:34Z [387,809ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▍ ] 535/631[A[A
+
+2026-12-24T04:22:34Z [387,993ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▍ ] 536/631[A[A
+
+2026-12-24T04:22:34Z [388,182ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▌ ] 537/631[A[A
+
+2026-12-24T04:22:34Z [388,503ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▌ ] 538/631[A[A
+
+2026-12-24T04:22:34Z [388,754ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▌ ] 539/631[A[A
+
+2026-12-24T04:22:35Z [389,004ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▌ ] 540/631[A[A
+
+2026-12-24T04:22:35Z [389,260ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▌ ] 541/631[A[A
+
+2026-12-24T04:22:35Z [389,458ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▌ ] 542/631[A[A
+
+2026-12-24T04:22:35Z [389,763ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▌ ] 543/631[A[A
+
+2026-12-24T04:22:36Z [389,957ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▌ ] 544/631[A[A
+
+2026-12-24T04:22:36Z [390,141ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▋ ] 545/631[A[A
+
+2026-12-24T04:22:36Z [390,325ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▋ ] 546/631[A[A
+
+2026-12-24T04:22:36Z [390,526ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▋ ] 547/631[A[A
+
+2026-12-24T04:22:37Z [390,850ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▋ ] 548/631[A[A
+
+2026-12-24T04:22:37Z [391,037ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▋ ] 549/631[A[A
+
+2026-12-24T04:22:37Z [391,290ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▋ ] 550/631[A[A
+
+2026-12-24T04:22:37Z [391,549ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▋ ] 551/631[A[A
+
+2026-12-24T04:22:37Z [391,735ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▋ ] 552/631[A[A
+
+2026-12-24T04:22:38Z [391,922ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▊ ] 553/631[A[A
+
+2026-12-24T04:22:38Z [392,104ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▊ ] 554/631[A[A
+
+2026-12-24T04:22:38Z [392,355ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▊ ] 555/631[A[A
+
+2026-12-24T04:22:38Z [392,543ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▊ ] 556/631[A[A
+
+2026-12-24T04:22:38Z [392,727ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▊ ] 557/631[A[A
+
+2026-12-24T04:22:39Z [393,043ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▊ ] 558/631[A[A
+
+2026-12-24T04:22:39Z [393,231ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▊ ] 559/631[A[A
+
+2026-12-24T04:22:39Z [393,474ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▊ ] 560/631[A[A
+
+2026-12-24T04:22:40Z [393,796ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▉ ] 561/631[A[A
+
+2026-12-24T04:22:40Z [393,987ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▉ ] 562/631[A[A
+
+2026-12-24T04:22:40Z [394,179ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▉ ] 563/631[A[A
+
+2026-12-24T04:22:40Z [394,440ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▉ ] 564/631[A[A
+
+2026-12-24T04:22:40Z [394,704ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▉ ] 565/631[A[A
+
+2026-12-24T04:22:41Z [395,015ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▉ ] 566/631[A[A
+
+2026-12-24T04:22:41Z [395,259ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [████████▉ ] 567/631[A[A
+
+2026-12-24T04:22:41Z [395,506ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████ ] 568/631[A[A
+
+2026-12-24T04:22:42Z [395,766ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████ ] 569/631[A[A
+
+2026-12-24T04:22:42Z [396,082ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████ ] 570/631[A[A
+
+2026-12-24T04:22:42Z [396,268ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████ ] 571/631[A[A
+
+2026-12-24T04:22:42Z [396,468ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████ ] 572/631[A[A
+
+2026-12-24T04:22:43Z [396,840ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████ ] 573/631[A[A
+
+2026-12-24T04:22:43Z [397,027ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████ ] 574/631[A[A
+
+2026-12-24T04:22:43Z [397,207ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████ ] 575/631[A[A
+
+2026-12-24T04:22:43Z [397,519ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████▏] 576/631[A[A
+
+2026-12-24T04:22:43Z [397,765ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████▏] 577/631[A[A
+
+2026-12-24T04:22:44Z [398,017ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████▏] 578/631[A[A
+
+2026-12-24T04:22:44Z [398,270ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████▏] 579/631[A[A
+
+2026-12-24T04:22:44Z [398,467ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████▏] 580/631[A[A
+
+2026-12-24T04:22:44Z [398,651ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████▏] 581/631[A[A
+
+2026-12-24T04:22:45Z [398,899ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████▏] 582/631[A[A
+
+2026-12-24T04:22:45Z [399,078ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████▏] 583/631[A[A
+
+2026-12-24T04:22:45Z [399,329ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████▎] 584/631[A[A
+
+2026-12-24T04:22:45Z [399,510ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████▎] 585/631[A[A
+
+2026-12-24T04:22:45Z [399,688ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████▎] 586/631[A[A
+
+2026-12-24T04:22:46Z [399,878ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████▎] 587/631[A[A
+
+2026-12-24T04:22:46Z [400,060ms] [Error] [omni.kit.app._impl] [py stderr]:   Frames (Ep 0) [█████████▎] 588/631[A[A
+
+2026-12-24T04:22:46Z [400,061ms] [Error] [omni.kit.app._impl] [py stderr]:                                     [A[AEpisodes:   0%|          | 0/1 [06:14<?, ?ep/s, SR=100.0% (1/1)]                                                                Episodes:   0%|          | 0/1 [06:14<?, ?ep/s, SR=100.0% (1/1)]Episodes: 100%|██████████| 1/1 [06:14<00:00, 374.47s/ep, SR=100.0% (1/1)]Episodes: 100%|██████████| 1/1 [06:14<00:00, 374.47s/ep, SR=100.0% (1/1)]
+  ep   0  ✓  SR=100.0% (1/1)
+
+==================================================
+Success rate: 100.0% (1/1)
+Per-episode: {0: True}
+==================================================
+Results finalized and saved to /runs/20261224-replay-try1/out/simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/level-0/meta/replay.txt
+Closing IsaacSim simulator...
+[402.110s] Simulation App Shutting Down

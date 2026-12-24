@@ -1,0 +1,24 @@
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+📋 Groups:     robots assets materials
+   Repo:       USC-PSI-Lab/SIMPLE (dataset)
+   Data dir:   /workspace/simple/data
+   Planned:    10 archives
+   Present:    0 already extracted (skipped)
+   To fetch:   10
+
+📥 Downloading 10 archive(s) from USC-PSI-Lab/SIMPLE (4 workers)...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching ... files: 0it [00:00, ?it/s]Fetching ... files: 1it [00:03,  3.31s/it]Fetching ... files: 2it [00:14,  7.71s/it]Fetching ... files: 3it [00:15,  4.70s/it]Fetching ... files: 6it [00:15,  1.63s/it]Fetching ... files: 7it [00:17,  1.80s/it]Fetching ... files: 9it [00:26,  2.79s/it]Fetching ... files: 10it [01:09, 11.97s/it]Fetching ... files: 10it [01:09,  6.98s/it]
+
+📦 Extracting...
+
+✅ Extracted 10 archive(s) into /workspace/simple/data/
+🗑️  Zip files deleted after extraction (use --keep-zips to retain them)
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:  11%|█         | 1/9 [00:00<00:01,  4.13it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 22.85it/s]Fetching 9 files: 100%|██████████| 9/9 [00:00<00:00, 19.85it/s]
+/cache/hf/hub/models--Qwen--Qwen3-VL-2B-Instruct/snapshots/89644892e4d85e24eaac8bacfd4f463576704203
+/cache/openpi/big_vision/paligemma_tokenizer.model 4264023
+dict_keys(['states', 'action', 'timestamp', 'frame_index', 'episode_index', 'index', 'task_index', 'next.done'])
+dict_keys(['mean', 'std', 'min', 'max', 'q01', 'q99'])
+dict_keys(['mean', 'std', 'min', 'max', 'q01', 'q99'])
+/cache/psi_home/data/simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/norm_stats.json
+prepared

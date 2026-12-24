@@ -1,0 +1,462 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.openpi
+#1 transferring dockerfile: 1.69kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/psi:sm120
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 351B done
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/psi:sm120
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 74.87kB 0.0s done
+#5 DONE 0.0s
+
+#6 [4/6] COPY src ./src
+#6 CACHED
+
+#7 [2/6] WORKDIR /workspace/psi0
+#7 CACHED
+
+#8 [3/6] COPY pyproject.toml README.md ./
+#8 CACHED
+
+#9 [5/6] COPY baselines/pi05 ./baselines/pi05
+#9 CACHED
+
+#10 [6/6] RUN uv venv /workspace/.venv-openpi --python 3.11  && sed -i -e 's/^jax\[cuda12\]==0.5.3/jax==0.5.3/' baselines/pi05/requirements-openpi.txt  && uv pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu128  && uv pip install -e . -e src/openpi/openpi-client  && uv pip install -r baselines/pi05/requirements-openpi.txt       --extra-index-url https://download.pytorch.org/whl/cu128 --index-strategy unsafe-best-match  && cp -r src/openpi/models_pytorch/transformers_replace/* /workspace/.venv-openpi/lib/python3.11/site-packages/transformers/  && uv pip freeze > /workspace/openpi-freeze.txt
+#10 0.188 Using CPython 3.11.16
+#10 0.188 Creating virtual environment at: /workspace/.venv-openpi
+#10 0.217 Using Python 3.11.16 environment at: /workspace/.venv-openpi
+#10 2.756 Resolved 28 packages in 2.53s
+#10 2.761 Downloading pillow (6.8MiB)
+#10 2.761 Downloading networkx (2.0MiB)
+#10 2.764 Downloading setuptools (1.2MiB)
+#10 2.768 Downloading torchvision (8.3MiB)
+#10 2.773 Downloading numpy (16.1MiB)
+#10 2.773 Downloading sympy (6.0MiB)
+#10 2.780 Downloading torch (991.2MiB)
+#10 2.781 Downloading triton (148.5MiB)
+#10 2.803  Downloaded setuptools
+#10 3.037  Downloaded torchvision
+#10 3.261 Downloading nvidia-cublas-cu12 (581.4MiB)
+#10 4.406 Downloading nvidia-cudnn-cu12 (693.2MiB)
+#10 4.406 Downloading nvidia-nccl-cu12 (192.0MiB)
+#10 4.666 Downloading nvidia-cufft-cu12 (184.2MiB)
+#10 5.072 Downloading nvidia-cuda-nvrtc-cu12 (83.9MiB)
+#10 5.120  Downloaded triton
+#10 5.660 Downloading nvidia-cuda-cupti-cu12 (9.8MiB)
+#10 5.660 Downloading nvidia-cusolver-cu12 (248.3MiB)
+#10 5.784 Downloading nvidia-cufile-cu12 (1.1MiB)
+#10 5.807 Downloading nvidia-cusparse-cu12 (278.5MiB)
+#10 5.833 Downloading nvidia-cusparselt-cu12 (149.5MiB)
+#10 5.833 Downloading nvidia-nvjitlink-cu12 (37.4MiB)
+#10 5.834 Downloading nvidia-curand-cu12 (60.7MiB)
+#10 5.845  Downloaded networkx
+#10 8.290  Downloaded nvidia-cufile-cu12
+#10 13.04  Downloaded sympy
+#10 13.10  Downloaded pillow
+#10 14.09  Downloaded torch
+#10 14.35  Downloaded numpy
+#10 20.16  Downloaded nvidia-cuda-cupti-cu12
+#10 48.96  Downloaded nvidia-nvjitlink-cu12
+#10 68.02  Downloaded nvidia-cuda-nvrtc-cu12
+#10 73.31  Downloaded nvidia-curand-cu12
+#10 90.53  Downloaded nvidia-nccl-cu12
+#10 99.03  Downloaded nvidia-cufft-cu12
+#10 158.1  Downloaded nvidia-cusparselt-cu12
+#10 158.5  Downloaded nvidia-cusolver-cu12
+#10 183.3  Downloaded nvidia-cusparse-cu12
+#10 211.9  Downloaded nvidia-cublas-cu12
+#10 268.4  Downloaded nvidia-cudnn-cu12
+#10 268.4 Prepared 28 packages in 4m 25s
+#10 268.5 Installed 28 packages in 150ms
+#10 268.5  + filelock==4.6.1
+#10 268.5  + fsspec==2026.9.0
+#10 268.5  + jinja2==3.1.6
+#10 268.5  + markupsafe==3.0.3
+#10 268.5  + mpmath==1.3.0
+#10 268.5  + networkx==3.6.1
+#10 268.5  + numpy==2.4.6
+#10 268.5  + nvidia-cublas-cu12==12.8.3.14
+#10 268.5  + nvidia-cuda-cupti-cu12==12.8.57
+#10 268.5  + nvidia-cuda-nvrtc-cu12==12.8.61
+#10 268.5  + nvidia-cuda-runtime-cu12==12.8.57
+#10 268.5  + nvidia-cudnn-cu12==9.7.1.26
+#10 268.5  + nvidia-cufft-cu12==11.3.3.41
+#10 268.5  + nvidia-cufile-cu12==1.13.0.11
+#10 268.5  + nvidia-curand-cu12==10.3.9.55
+#10 268.5  + nvidia-cusolver-cu12==11.7.2.55
+#10 268.5  + nvidia-cusparse-cu12==12.5.7.53
+#10 268.5  + nvidia-cusparselt-cu12==0.6.3
+#10 268.5  + nvidia-nccl-cu12==2.26.2
+#10 268.5  + nvidia-nvjitlink-cu12==12.8.61
+#10 268.5  + nvidia-nvtx-cu12==12.8.55
+#10 268.5  + pillow==13.0.0
+#10 268.5  + setuptools==78.1.0
+#10 268.5  + sympy==1.14.0
+#10 268.5  + torch==2.7.1+cu128
+#10 268.5  + torchvision==0.22.1+cu128
+#10 268.5  + triton==3.3.1
+#10 268.5  + typing-extensions==4.16.0
+#10 268.7 Using Python 3.11.16 environment at: /workspace/.venv-openpi
+#10 269.8 Resolved 128 packages in 1.15s
+#10 269.8    Building psi @ file:///workspace/psi0
+#10 269.8    Building openpi-client @ file:///workspace/psi0/src/openpi/openpi-client
+#10 269.9 Downloading numpy (17.4MiB)
+#10 269.9 Downloading opencv-python (60.1MiB)
+#10 269.9 Downloading scipy (33.7MiB)
+#10 269.9 Downloading opencv-python-headless (47.7MiB)
+#10 269.9 Downloading hf-xet (4.2MiB)
+#10 269.9 Downloading pygments (1.2MiB)
+#10 269.9 Downloading soundfile (1.3MiB)
+#10 269.9 Downloading aiohttp (1.8MiB)
+#10 269.9 Downloading pandas (10.6MiB)
+#10 269.9 Downloading decord2 (25.4MiB)
+#10 269.9 Downloading pyarrow (59.8MiB)
+#10 269.9 Downloading imageio-ffmpeg (64.8MiB)
+#10 269.9 Downloading plotly (9.2MiB)
+#10 269.9 Downloading scikit-image (13.1MiB)
+#10 269.9 Downloading h5py (4.3MiB)
+#10 269.9 Downloading wandb (20.5MiB)
+#10 269.9 Downloading pydantic-core (1.9MiB)
+#10 269.9 Downloading bokeh (6.1MiB)
+#10 269.9 Downloading rdkit (28.4MiB)
+#10 269.9 Downloading pillow (6.3MiB)
+#10 270.1 Downloading vuer (8.4MiB)
+#10 270.1    Building tree==0.2.4
+#10 270.3       Built psi @ file:///workspace/psi0
+#10 270.3       Built tree==0.2.4
+#10 270.3  Downloaded pygments
+#10 270.4  Downloaded soundfile
+#10 270.4       Built openpi-client @ file:///workspace/psi0/src/openpi/openpi-client
+#10 270.5  Downloaded aiohttp
+#10 270.5  Downloaded pydantic-core
+#10 271.1  Downloaded hf-xet
+#10 271.3  Downloaded h5py
+#10 271.4  Downloaded bokeh
+#10 271.4  Downloaded pillow
+#10 272.0  Downloaded pandas
+#10 272.1  Downloaded plotly
+#10 272.2  Downloaded vuer
+#10 272.3  Downloaded scikit-image
+#10 272.7  Downloaded numpy
+#10 272.9  Downloaded wandb
+#10 273.8  Downloaded scipy
+#10 273.8  Downloaded rdkit
+#10 274.3  Downloaded decord2
+#10 274.6  Downloaded opencv-python-headless
+#10 275.1  Downloaded opencv-python
+#10 275.1  Downloaded pyarrow
+#10 275.1  Downloaded imageio-ffmpeg
+#10 275.1 Prepared 120 packages in 5.28s
+#10 275.2 Uninstalled 3 packages in 36ms
+#10 275.2 Installed 120 packages in 61ms
+#10 275.2  + aiohappyeyeballs==2.7.1
+#10 275.2  + aiohttp==3.14.5
+#10 275.2  + aiohttp-cors==0.8.1
+#10 275.2  + aiosignal==1.4.0
+#10 275.2  + albucore==0.0.17
+#10 275.2  + albumentations==1.4.18
+#10 275.2  + annotated-doc==0.0.7
+#10 275.2  + annotated-types==0.8.0
+#10 275.2  + anyio==4.16.0
+#10 275.2  + argcomplete==3.9.3
+#10 275.2  + argparse==1.4.0
+#10 275.2  + attrs==26.1.0
+#10 275.2  + beautifulsoup4==4.15.0
+#10 275.2  + bokeh==3.9.2
+#10 275.2  + certifi==2026.11.20
+#10 275.2  + cffi==2.1.1
+#10 275.2  + charset-normalizer==3.5.3
+#10 275.2  + click==8.5.1
+#10 275.2  + contourpy==1.3.3
+#10 275.2  + cwevals==0.0.1b3
+#10 275.2  + datasets==3.6.0
+#10 275.2  + decorator==5.3.2
+#10 275.2  + decord2==3.4.0
+#10 275.2  + dill==0.3.8
+#10 275.2  + distro==1.9.0
+#10 275.2  + dm-tree==0.1.8
+#10 275.2  + docstring-parser==0.18.0
+#10 275.2  + dotenv==0.9.9
+#10 275.2  + dotvar==0.1.12
+#10 275.2  + einops==0.8.1
+#10 275.2  + einx==0.4.3
+#10 275.2  + eval-type-backport==0.4.0
+#10 275.2  + expandvars==1.1.2
+#10 275.2  + frozendict==2.5.1
+#10 275.2  + frozenlist==1.8.0
+#10 275.2  - fsspec==2026.9.0
+#10 275.2  + fsspec==2025.3.0
+#10 275.2  + gdown==7.0.1
+#10 275.2  + h11==0.16.0
+#10 275.2  + h5py==3.14.0
+#10 275.2  + hf-xet==1.8.2
+#10 275.2  + httpcore==1.0.9
+#10 275.2  + httpcore2==2.18.2
+#10 275.2  + httpx==0.29.0
+#10 275.2  + httpx2==2.18.2
+#10 275.2  + huggingface-hub==2.8.0
+#10 275.2  + idna==3.22
+#10 275.2  + imageio==2.34.2
+#10 275.2  + imageio-ffmpeg==0.8.2
+#10 275.2  + jsonlines==4.0.0
+#10 275.2  + killport==1.2.0
+#10 275.2  + lazy-loader==0.6
+#10 275.2  + markdown-it-py==4.4.0
+#10 275.2  + mdurl==0.1.2
+#10 275.2  + moviepy==2.2.1
+#10 275.2  + msgpack==1.2.4
+#10 275.2  + multidict==7.3.0
+#10 275.2  + multiprocess==0.70.16
+#10 275.2  + narwhals==2.31.0
+#10 275.2  - numpy==2.4.6
+#10 275.2  + numpy==1.26.4
+#10 275.2  + numpydantic==1.6.7
+#10 275.2  + omegaconf==2.4.0
+#10 275.2  + opencv-python==4.11.0.86
+#10 275.2  + opencv-python-headless==4.11.0.86
+#10 275.2  + openpi-client==0.1.0 (from file:///workspace/psi0/src/openpi/openpi-client)
+#10 275.2  + opentelemetry-api==1.46.2
+#10 275.2  + opentelemetry-exporter-otlp-proto-common==1.46.2
+#10 275.2  + opentelemetry-proto==1.46.2
+#10 275.2  + opentelemetry-sdk==1.46.2
+#10 275.2  + opentelemetry-semantic-conventions==0.67b2
+#10 275.2  + packaging==26.4
+#10 275.2  + pandas==3.0.6
+#10 275.2  + params-proto==3.3.0
+#10 275.2  - pillow==13.0.0
+#10 275.2  + pillow==11.3.0
+#10 275.2  + platformdirs==4.16.0
+#10 275.2  + plotly==6.2.0
+#10 275.2  + proglog==0.1.12
+#10 275.2  + propcache==0.5.4
+#10 275.2  + protobuf==7.37.1
+#10 275.2  + psi==0.0.0 (from file:///workspace/psi0)
+#10 275.2  + psutil==7.2.2
+#10 275.2  + pyarrow==27.0.0
+#10 275.2  + pycparser==3.12
+#10 275.2  + pydantic==2.10.6
+#10 275.2  + pydantic-core==2.27.2
+#10 275.2  + pydantic-yaml==1.7.0
+#10 275.2  + pygments==2.21.1
+#10 275.2  + pysocks==1.7.1
+#10 275.2  + python-dateutil==4.0.0
+#10 275.2  + python-dotenv==1.2.4
+#10 275.2  + pyyaml==6.0.5
+#10 275.2  + rdkit==2026.9.3
+#10 275.2  + requests==2.34.2
+#10 275.2  + rich==15.0.0
+#10 275.2  + ruamel-yaml==0.19.1
+#10 275.2  + scikit-image==0.26.0
+#10 275.2  + scipy==1.17.1
+#10 275.2  + shellingham==1.5.4
+#10 275.2  + shtab==1.14.2
+#10 275.2  + simplejpeg==1.10.1
+#10 275.2  + sniffio==1.3.1
+#10 275.2  + soundfile==0.14.0
+#10 275.2  + soupsieve==4.1.6
+#10 275.2  + svgwrite==1.4.3
+#10 275.2  + termcolor==3.4.0
+#10 275.2  + tifffile==2026.3.3
+#10 275.2  + tornado==6.6.2
+#10 275.2  + tqdm==4.67.1
+#10 275.2  + tree==0.2.4
+#10 275.2  + truststore==0.10.5
+#10 275.2  + typeguard==4.7.0
+#10 275.2  + typer==0.29.5
+#10 275.2  + tyro==0.9.32
+#10 275.2  + tzdata==2026.6
+#10 275.2  + urllib3==2.8.1
+#10 275.2  + vuer==0.2.0
+#10 275.2  + wandb==0.32.0
+#10 275.2  + websockets==17.4
+#10 275.2  + xxhash==4.1.0
+#10 275.2  + xyzservices==2026.9.1
+#10 275.2  + yarl==1.25.1
+#10 275.2 warning: The package `vuer==0.2.0` does not have an extra named `all`
+#10 275.5 Using Python 3.11.16 environment at: /workspace/.venv-openpi
+#10 280.4 Resolved 196 packages in 4.95s
+#10 280.4    Updating https://github.com/huggingface/lerobot.git (f39652707caed42a7cd5ab36066da5663b9565eb)
+#10 280.4 Downloading pyopengl (3.0MiB)
+#10 280.4 Downloading matplotlib (9.4MiB)
+#10 280.4 Downloading pymunk (1.1MiB)
+#10 280.4 Downloading llvmlite (56.9MiB)
+#10 280.4 Downloading diffusers (5.4MiB)
+#10 280.4 Downloading labmaze (4.7MiB)
+#10 280.4 Downloading fonttools (6.5MiB)
+#10 280.4 Downloading kiwisolver (1.4MiB)
+#10 280.4 Downloading cryptography (4.7MiB)
+#10 280.4 Downloading av (34.9MiB)
+#10 280.4 Downloading polars-runtime-32 (49.7MiB)
+#10 280.4 Downloading tokenizers (3.0MiB)
+#10 280.4 Downloading lxml (5.0MiB)
+#10 280.4 Downloading cmake (29.8MiB)
+#10 280.4 Downloading dm-control (53.8MiB)
+#10 280.4 Downloading jax (2.3MiB)
+#10 280.4 Downloading ml-dtypes (4.8MiB)
+#10 280.4 Downloading hf-transfer (3.4MiB)
+#10 280.4 Downloading sentencepiece (1.6MiB)
+#10 280.4 Downloading rerun-sdk (178.1MiB)
+#10 280.4 Downloading tensorstore (20.9MiB)
+#10 280.4 Downloading transformers (10.3MiB)
+#10 280.4 Downloading numcodecs (8.9MiB)
+#10 280.4 Downloading mujoco (6.9MiB)
+#10 280.5 Downloading numba (3.7MiB)
+#10 280.6 Downloading torchcodec (1.4MiB)
+#10 280.7  Downloaded torchcodec
+#10 280.7 Downloading jaxlib (100.2MiB)
+#10 280.9    Building evdev==2.0.0
+#10 281.2  Downloaded pymunk
+#10 281.3  Downloaded kiwisolver
+#10 281.4  Downloaded sentencepiece
+#10 281.8  Downloaded jax
+#10 282.0  Downloaded pyopengl
+#10 282.1  Downloaded tokenizers
+#10 282.3  Downloaded hf-transfer
+#10 282.4  Downloaded numba
+#10 282.4       Built evdev==2.0.0
+#10 282.7  Downloaded labmaze
+#10 282.7  Downloaded ml-dtypes
+#10 282.7  Downloaded cryptography
+#10 282.8  Downloaded lxml
+#10 282.9  Downloaded diffusers
+#10 283.3  Downloaded fonttools
+#10 283.4  Downloaded mujoco
+#10 283.9  Downloaded numcodecs
+#10 284.0  Downloaded matplotlib
+#10 284.1  Downloaded transformers
+#10 287.8  Downloaded tensorstore
+#10 288.9     Updated https://github.com/huggingface/lerobot.git (f39652707caed42a7cd5ab36066da5663b9565eb)
+#10 288.9    Building lerobot @ git+https://github.com/huggingface/lerobot.git@f39652707caed42a7cd5ab36066da5663b9565eb
+#10 289.4  Downloaded cmake
+#10 289.6       Built lerobot @ git+https://github.com/huggingface/lerobot.git@f39652707caed42a7cd5ab36066da5663b9565eb
+#10 290.9  Downloaded av
+#10 292.6  Downloaded polars-runtime-32
+#10 293.0  Downloaded dm-control
+#10 293.1  Downloaded llvmlite
+#10 295.2  Downloaded jaxlib
+#10 297.3  Downloaded rerun-sdk
+#10 297.3 Prepared 101 packages in 16.87s
+#10 297.3 Uninstalled 2 packages in 5ms
+#10 297.4 Installed 101 packages in 83ms
+#10 297.4  + absl-py==2.5.1
+#10 297.4  + augmax==0.4.1
+#10 297.4  + av==18.1.1
+#10 297.4  + beartype==0.19.0
+#10 297.4  + blinker==1.9.0
+#10 297.4  + cloudpickle==3.1.3
+#10 297.4  + cmake==4.5.1
+#10 297.4  + cryptography==51.0.1
+#10 297.4  + cycler==0.12.1
+#10 297.4  + deepdiff==9.3.0
+#10 297.4  + diffusers==0.39.0
+#10 297.4  + dm-control==1.0.41
+#10 297.4  + dm-env==2.0
+#10 297.4  + donfig==0.8.1.post1
+#10 297.4  + draccus==0.11.6
+#10 297.4  + equinox==0.13.8
+#10 297.4  + etils==1.15.0
+#10 297.4  + evdev==2.0.0
+#10 297.4  + farama-notifications==0.0.6
+#10 297.4  + flask==3.1.3
+#10 297.4  + flatbuffers==26.12.11
+#10 297.4  + flax==0.10.2
+#10 297.4  + fonttools==4.69.1
+#10 297.4  + gcsfs==2025.3.0
+#10 297.4  + glfw==2.11.1
+#10 297.4  + google-api-core==2.46.2
+#10 297.4  + google-auth==2.63.7
+#10 297.4  + google-auth-oauthlib==1.6.0
+#10 297.4  + google-cloud-core==2.9.2
+#10 297.4  + google-cloud-storage==3.18.2
+#10 297.4  + google-crc32c==1.9.1
+#10 297.4  + google-resumable-media==2.11.1
+#10 297.4  + googleapis-common-protos==1.76.0
+#10 297.4  + gym-aloha==0.1.5
+#10 297.4  + gymnasium==0.29.1
+#10 297.4  + hf-transfer==0.1.9
+#10 297.4  - huggingface-hub==2.8.0
+#10 297.4  + huggingface-hub==0.36.2
+#10 297.4  + humanize==4.17.0
+#10 297.4  - imageio==2.34.2
+#10 297.4  + imageio==2.39.0
+#10 297.4  + importlib-metadata==10.2.0
+#10 297.4  + iniconfig==2.3.1
+#10 297.4  + inquirerpy==0.3.4
+#10 297.4  + itsdangerous==2.2.0
+#10 297.4  + jax==0.5.3
+#10 297.4  + jaxlib==0.5.3
+#10 297.4  + jaxtyping==0.2.36
+#10 297.4  + kiwisolver==1.5.1
+#10 297.4  + labmaze==1.0.6
+#10 297.4  + lazy-importer==0.1.0
+#10 297.4  + lerobot==0.1.0 (from git+https://github.com/huggingface/lerobot.git@f39652707caed42a7cd5ab36066da5663b9565eb)
+#10 297.4  + llvmlite==0.50.0
+#10 297.4  + lxml==6.2.1
+#10 297.4  + matplotlib==3.11.2
+#10 297.4  + mergedeep==1.3.4
+#10 297.4  + ml-collections==1.0.0
+#10 297.4  + ml-dtypes==0.5.4
+#10 297.4  + mujoco==3.8.1
+#10 297.4  + mypy-extensions==1.2.0
+#10 297.4  + nest-asyncio==1.6.0
+#10 297.4  + numba==0.68.1
+#10 297.4  + numcodecs==0.16.6
+#10 297.4  + oauthlib==4.0.1
+#10 297.4  + opt-einsum==3.4.0
+#10 297.4  + optax==0.2.9
+#10 297.4  + orbax-checkpoint==0.11.13
+#10 297.4  + orderly-set==5.5.0
+#10 297.4  + pfzy==0.3.4
+#10 297.4  + pluggy==1.7.0
+#10 297.4  + polars==2.2.0
+#10 297.4  + polars-runtime-32==2.2.0
+#10 297.4  + prompt-toolkit==3.0.53
+#10 297.4  + proto-plus==1.29.0
+#10 297.4  + pyasn1==0.6.5
+#10 297.4  + pyasn1-modules==0.4.2
+#10 297.4  + pymunk==7.4.0
+#10 297.4  + pynput==1.8.2
+#10 297.4  + pyopengl==4.0.0
+#10 297.4  + pyparsing==3.3.4
+#10 297.4  + pytest==9.2.0
+#10 297.4  + python-xlib==0.33
+#10 297.4  + pyzmq==27.3.0
+#10 297.4  + regex==2026.12.23
+#10 297.4  + requests-oauthlib==2.0.0
+#10 297.4  + rerun-sdk==0.47.0
+#10 297.4  + safetensors==0.8.0
+#10 297.4  + sentencepiece==0.2.3
+#10 297.4  + simplejson==4.3.0
+#10 297.4  + six==1.17.0
+#10 297.4  + tensorstore==0.1.87
+#10 297.4  + tokenizers==0.21.4
+#10 297.4  + toml==0.10.2
+#10 297.4  + torchcodec==0.5+cu128
+#10 297.4  + tqdm-loggable==0.4.1
+#10 297.4  + transformers==4.53.2
+#10 297.4  + treescope==0.1.11
+#10 297.4  + typing-inspect==0.9.0
+#10 297.4  + wadler-lindig==0.1.8
+#10 297.4  + wcwidth==0.9.6
+#10 297.4  + werkzeug==3.1.9
+#10 297.4  + zarr==3.1.5
+#10 297.4  + zipp==4.1.2
+#10 297.6 Using Python 3.11.16 environment at: /workspace/.venv-openpi
+#10 DONE 300.2s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 11.7s done
+#11 writing image sha256:2e985b575993b13d18b6c9f1d62a5b25295b4f3e37d9a4489a4ee32cc656482d
+#11 writing image sha256:2e985b575993b13d18b6c9f1d62a5b25295b4f3e37d9a4489a4ee32cc656482d done
+#11 naming to docker.io/library/t06-openpi:0.1 0.0s done
+#11 DONE 11.8s

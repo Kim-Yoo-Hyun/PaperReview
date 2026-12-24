@@ -1,0 +1,24 @@
+# t06 stage 0: pi0.5 policy server (openpi, PyTorch variant) of the official Psi0 repository, for an RTX 5090.
+# Build context: the official Psi0 source at commit e449f77 (baselines/pi05/README.md, requirements-openpi.txt).
+# Differences from the official instructions, all needed to run here:
+#   - Python 3.11 instead of 3.10: pyproject.toml of this commit requires 3.11
+#   - torch 2.7.1 from the cu128 index: the default wheel has no kernels for the RTX 5090 (sm_120)
+#   - jax 0.5.3 without the CUDA plugin: the PyTorch policy uses jax on the CPU only, and the CUDA build
+#     would reserve most of the GPU memory at start and spoil the memory measurement
+FROM psi:sm120
+WORKDIR /workspace/psi0
+COPY pyproject.toml README.md ./
+COPY src ./src
+COPY baselines/pi05 ./baselines/pi05
+ENV VIRTUAL_ENV=/workspace/.venv-openpi UV_PYTHON_INSTALL_DIR=/opt/uv-python GIT_LFS_SKIP_SMUDGE=1
+RUN uv venv /workspace/.venv-openpi --python 3.11 \
+ && sed -i -e 's/^jax\[cuda12\]==0.5.3/jax==0.5.3/' baselines/pi05/requirements-openpi.txt \
+ && uv pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu128 \
+ && uv pip install -e . -e src/openpi/openpi-client \
+ && uv pip install -r baselines/pi05/requirements-openpi.txt \
+      --extra-index-url https://download.pytorch.org/whl/cu128 --index-strategy unsafe-best-match \
+ && cp -r src/openpi/models_pytorch/transformers_replace/* /workspace/.venv-openpi/lib/python3.11/site-packages/transformers/ \
+ && uv pip freeze > /workspace/openpi-freeze.txt
+# the unpinned resolve picked a pyarrow that needs NumPy 2; use the version of the Psi0 environment (NumPy 1.26)
+RUN uv pip install pyarrow==21.0.0 && uv pip freeze > /workspace/openpi-freeze.txt
+ENV PATH=/workspace/.venv-openpi/bin:/root/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
