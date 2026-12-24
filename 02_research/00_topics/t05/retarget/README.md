@@ -101,3 +101,8 @@ docker run --rm -e PYTHONPATH=/w:/huro -v $PWD:/w:ro -v $DATA/main:/data:ro t05-
 - 사전 기록은 실행 전에 커밋하지 않았다. 결과 전 내용의 근거는 [prereg.sha256](./results/prereg.sha256)의 해시와 시각뿐이다.
 
 **더한 한계:** EgoDex에는 물체 자세가 없다. "물체 기준"은 사람 손끝이 물체에 닿은 자리를 대신 쓴 것이다. 원자료(npz)는 EgoDex 라이선스(CC-by-NC-ND) 때문에 커밋하지 않고 해시([raw.sha256](./results/raw.sha256))만 둔다.
+
+**자료 정리 (2026-12-23, 사용자 결정):**
+- **지운 것:** 내려받은 EgoDex 자세 파일과 HuRo 코드·목록 사본(0.79 GB, 세션 임시 폴더), 이전 빌드 이미지 4개(`t05-retarget:0.1`과 이름 없는 `33a68ab9541f`, `ebcf46b0a2df`, `163ded3b8900`)와 이 이미지들만 쓰던 빌드 캐시 7개(1.85 GB).
+- **남긴 것:** 판정에 쓴 이미지 `t05-retarget:0.2`, 판정의 입력인 `results/raw/`의 npz(커밋하지 않음)와 이 폴더의 코드·로그.
+- **복원:** `judge.py`는 지금 그대로 돌릴 수 있다. `measure.py`와 `explore.py`는 위 [다시 돌리기](#다시-돌리기)의 `zipdir.py`, `fetch.py`로 자세 파일을 다시 받은 뒤 돌린다.
