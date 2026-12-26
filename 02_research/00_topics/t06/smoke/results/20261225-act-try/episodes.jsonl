@@ -1,0 +1,1 @@
+{"episode": 0, "success": true, "steps": 594, "settle_steps": 122, "physics_dt": 0.005, "physics_steps_per_control": 4, "control_dt_min": 0.019999999999999574, "control_dt_max": 0.020000000000003126, "gap_max": 0.0, "rendered_steps": 5, "steps_per_s": 53.56, "qpos_sha256": "1b8addc7e70c4001"}

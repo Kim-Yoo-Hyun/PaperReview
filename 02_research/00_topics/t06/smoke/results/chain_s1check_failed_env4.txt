@@ -1,0 +1,59 @@
+2026-12-25T10:23:24+09:00 check: bash checks.sh pi05
+prompt: ' pick up the cracker box from table1,locomotion to table2,and place  on table2.' 1
+samples 115 dims 35
+[01:23:34 12/25] INFO     | >> Loading model...              policy_config.py:52
+                 INFO     | >> Is PyTorch model: True        policy_config.py:53
+[01:24:01 12/25] INFO     | >> Loaded norm stats from              config.py:261
+                          /cache/psi_home/data/simple/G1WholebodyL              
+                          ocomotionPickBetweenTablesTeleop-v0                   
+Traceback (most recent call last):
+  File "/smoke/pi05_stats_check.py", line 54, in <module>
+    y = np.asarray(p.infer({"observation/image": img, "states": s[:28].copy(), "prompt": prompt}, noise=n)["actions"])[:30, :36]
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pinned/Psi0/src/openpi/policies/policy.py", line 94, in infer
+    "actions": self._sample_actions(sample_rng_or_pytorch_device, observation, **sample_kwargs),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_dynamo/eval_frame.py", line 663, in _fn
+    raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 760, in _compile_fx_inner
+    raise InductorError(e, currentframe()).with_traceback(
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 745, in _compile_fx_inner
+    mb_compiled_graph = fx_codegen_and_compile(
+                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 1295, in fx_codegen_and_compile
+    return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 955, in codegen_and_compile
+    trace_structured(
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_logging/_internal.py", line 1257, in trace_structured
+    payload = payload_fn()
+              ^^^^^^^^^^^^
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 961, in <lambda>
+    payload_fn=lambda: log_graph_runnable(),
+                       ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_inductor/compile_fx.py", line 950, in log_graph_runnable
+    torch._dynamo.repro.after_aot.save_graph_repro(
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_dynamo/repro/after_aot.py", line 364, in save_graph_repro
+    generate_compiler_repro_string(
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_dynamo/repro/after_aot.py", line 312, in generate_compiler_repro_string
+    model_str += _cuda_system_info_comment()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_dynamo/debug_utils.py", line 257, in _cuda_system_info_comment
+    cuda_version_out = subprocess.check_output(["nvcc", "--version"])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 466, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/opt/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+torch._inductor.exc.InductorError: PermissionError: [Errno 13] Permission denied: 'nvcc'
+
+Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+
+2026-12-25T10:24:13+09:00 check NOT passed, chain stopped

@@ -1,0 +1,43 @@
+2026-12-25T10:20:42+09:00 check: bash checks.sh pi05
+prompt: ' pick up the cracker box from table1,locomotion to table2,and place  on table2.' 1
+samples 115 dims 35
+[01:20:52 12/25] INFO     | >> Loading model...              policy_config.py:52
+                 INFO     | >> Is PyTorch model: True        policy_config.py:53
+Traceback (most recent call last):
+  File "/smoke/pi05_stats_check.py", line 50, in <module>
+    p = pc.create_trained_policy(cfg.get_config(T), f"{O}/weights/openpi-05/{T}/40000", norm_stats=st)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pinned/Psi0/src/openpi/policies/policy_config.py", line 56, in create_trained_policy
+    model = train_config.model.load_pytorch(train_config, weight_path)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pinned/Psi0/src/openpi/models/model.py", line 245, in load_pytorch
+    model = pi0_pytorch.PI0Pytorch(config=train_config.model)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pinned/Psi0/src/openpi/models_pytorch/pi0_pytorch.py", line 119, in __init__
+    self.sample_actions = torch.compile(self.sample_actions, mode="max-autotune")
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/__init__.py", line 2562, in compile
+    from torch._inductor.compiler_bisector import CompilerBisector
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_inductor/compiler_bisector.py", line 628, in <module>
+    CompilerBisector.bisection_enabled = get_is_bisection_enabled()
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_inductor/compiler_bisector.py", line 623, in get_is_bisection_enabled
+    CompilerBisector.get_subsystem() is not None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_inductor/compiler_bisector.py", line 207, in get_subsystem
+    file_path = os.path.join(cls.get_dir(), "bisect_status.txt")
+                             ^^^^^^^^^^^^^
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_inductor/compiler_bisector.py", line 125, in get_dir
+    return f"{cache_dir() if not cls.in_process_cache else cls.in_process_cache}/{SUBDIR_NAME}"
+              ^^^^^^^^^^^
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_inductor/runtime/cache_dir_utils.py", line 13, in cache_dir
+    os.environ["TORCHINDUCTOR_CACHE_DIR"] = cache_dir = default_cache_dir()
+                                                        ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/.venv-openpi/lib/python3.11/site-packages/torch/_inductor/runtime/cache_dir_utils.py", line 19, in default_cache_dir
+    sanitized_username = re.sub(r'[\\/:*?"<>|]', "_", getpass.getuser())
+                                                      ^^^^^^^^^^^^^^^^^
+  File "/opt/uv-python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/getpass.py", line 169, in getuser
+    return pwd.getpwuid(os.getuid())[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'getpwuid(): uid not found: 1001'
+2026-12-25T10:21:16+09:00 check NOT passed, chain stopped

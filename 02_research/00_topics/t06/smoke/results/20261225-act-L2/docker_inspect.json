@@ -1,0 +1,804 @@
+[
+    {
+        "Id": "fbc5e0955b7eb6011650b80c7362fa9310e19d8bd40885c2de2572db0ac9f238",
+        "Created": "2026-12-25T04:48:20.277385284Z",
+        "Path": "uv",
+        "Args": [
+            "run",
+            "--no-sync",
+            "python",
+            "/smoke/sim_eval.py",
+            "--clock",
+            "sim",
+            "--subframes",
+            "gap",
+            "--traj",
+            "/runs/_traj/20261225-act-L2",
+            "--",
+            "simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+            "act_decoupled_wbc",
+            "dr-level-2",
+            "--host=127.0.0.1",
+            "--port=22085",
+            "--sim-mode=mujoco_isaac",
+            "--headless",
+            "--data-format=lerobot",
+            "--data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-2",
+            "--eval-dir=/runs/20261225-act-L2/out",
+            "--video-dir=/runs/20261225-act-L2/videos",
+            "--isaac-render=on-query",
+            "--episode-start=0",
+            "--num-episodes=10"
+        ],
+        "State": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-25T04:48:20.381144898Z",
+            "FinishedAt": "2026-12-25T04:57:51.34417556Z"
+        },
+        "Image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+        "ResolvConfPath": "/var/lib/docker/containers/a314224cb51658bd699cf1d3be6fd93848a92b2c9d05188d2de4410a0d6a9446/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/a314224cb51658bd699cf1d3be6fd93848a92b2c9d05188d2de4410a0d6a9446/hostname",
+        "HostsPath": "/var/lib/docker/containers/a314224cb51658bd699cf1d3be6fd93848a92b2c9d05188d2de4410a0d6a9446/hosts",
+        "LogPath": "/var/lib/docker/containers/fbc5e0955b7eb6011650b80c7362fa9310e19d8bd40885c2de2572db0ac9f238/fbc5e0955b7eb6011650b80c7362fa9310e19d8bd40885c2de2572db0ac9f238-json.log",
+        "Name": "/t06-sim-act-L2",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "container:a314224cb51658bd699cf1d3be6fd93848a92b2c9d05188d2de4410a0d6a9446",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": null,
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 17179869184,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 42949672960,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": [],
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": [],
+            "DeviceCgroupRules": null,
+            "DeviceRequests": [
+                {
+                    "Driver": "",
+                    "Count": -1,
+                    "DeviceIDs": null,
+                    "Capabilities": [
+                        [
+                            "gpu"
+                        ]
+                    ],
+                    "Options": {}
+                }
+            ],
+            "MemoryReservation": 0,
+            "MemorySwap": 85899345920,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "Mounts": [
+                {
+                    "Type": "volume",
+                    "Source": "t06-official",
+                    "Target": "/official",
+                    "ReadOnly": true
+                },
+                {
+                    "Type": "volume",
+                    "Source": "t06-src",
+                    "Target": "/workspace/simple/src",
+                    "ReadOnly": true,
+                    "VolumeOptions": {
+                        "Subpath": "SIMPLE/src"
+                    }
+                },
+                {
+                    "Type": "volume",
+                    "Source": "t06-src",
+                    "Target": "/workspace/simple/scripts",
+                    "ReadOnly": true,
+                    "VolumeOptions": {
+                        "Subpath": "SIMPLE/scripts"
+                    }
+                },
+                {
+                    "Type": "volume",
+                    "Source": "t06-simple-data",
+                    "Target": "/workspace/simple/data"
+                },
+                {
+                    "Type": "volume",
+                    "Source": "t06-kit",
+                    "Target": "/workspace/simple/.venv/lib/python3.12/site-packages/omni/cache"
+                },
+                {
+                    "Type": "volume",
+                    "Source": "t06-ov",
+                    "Target": "/root/.cache/ov"
+                },
+                {
+                    "Type": "volume",
+                    "Source": "t06-nv",
+                    "Target": "/root/.nv/ComputeCache"
+                },
+                {
+                    "Type": "volume",
+                    "Source": "t06-warp",
+                    "Target": "/root/.cache/warp"
+                },
+                {
+                    "Type": "volume",
+                    "Source": "t06-runs",
+                    "Target": "/runs"
+                },
+                {
+                    "Type": "bind",
+                    "Source": "/home/hlab/hlab/01_self/02_research/00_topics/t06/smoke",
+                    "Target": "/smoke",
+                    "ReadOnly": true
+                }
+            ],
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware",
+                "/sys/devices/system/cpu/cpu0/thermal_throttle",
+                "/sys/devices/system/cpu/cpu1/thermal_throttle",
+                "/sys/devices/system/cpu/cpu2/thermal_throttle",
+                "/sys/devices/system/cpu/cpu3/thermal_throttle",
+                "/sys/devices/system/cpu/cpu4/thermal_throttle",
+                "/sys/devices/system/cpu/cpu5/thermal_throttle",
+                "/sys/devices/system/cpu/cpu6/thermal_throttle",
+                "/sys/devices/system/cpu/cpu7/thermal_throttle",
+                "/sys/devices/system/cpu/cpu8/thermal_throttle",
+                "/sys/devices/system/cpu/cpu9/thermal_throttle",
+                "/sys/devices/system/cpu/cpu10/thermal_throttle",
+                "/sys/devices/system/cpu/cpu11/thermal_throttle",
+                "/sys/devices/system/cpu/cpu12/thermal_throttle",
+                "/sys/devices/system/cpu/cpu13/thermal_throttle",
+                "/sys/devices/system/cpu/cpu14/thermal_throttle",
+                "/sys/devices/system/cpu/cpu15/thermal_throttle",
+                "/sys/devices/system/cpu/cpu16/thermal_throttle",
+                "/sys/devices/system/cpu/cpu17/thermal_throttle",
+                "/sys/devices/system/cpu/cpu18/thermal_throttle",
+                "/sys/devices/system/cpu/cpu19/thermal_throttle",
+                "/sys/devices/system/cpu/cpu20/thermal_throttle",
+                "/sys/devices/system/cpu/cpu21/thermal_throttle",
+                "/sys/devices/system/cpu/cpu22/thermal_throttle",
+                "/sys/devices/system/cpu/cpu23/thermal_throttle"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "fbc5e0955b7eb6011650b80c7362fa9310e19d8bd40885c2de2572db0ac9f238",
+                "LowerDir": "/var/lib/docker/overlay2/7e82cdaa42b1b8f25f5b8db8e28fa0e67d7c620dd607c6b18f039a2cab229f3b-init/diff:/var/lib/docker/overlay2/47fa6e717d5fe267fc896476e1efa151388350dbb9902b5011b50b493ac11bdb/diff:/var/lib/docker/overlay2/c764eae75aa3a3cce3d439fe42d24bb4e76cb66af1909573b9d7c5782562cbe1/diff:/var/lib/docker/overlay2/3d02c2bef4577cdc3e5e41d84bf322035ae1160210549c1bc4d64c0bd64773ab/diff:/var/lib/docker/overlay2/4507ed8839bb233ad8b73915715e86df2269e1c7c3c439ca19c58d2b2124ae30/diff:/var/lib/docker/overlay2/6176bfc8687bea8ede9f86cde059459b8e230375d97b86a33b5450b15e47f0f8/diff:/var/lib/docker/overlay2/33288131d35b1e7eaa61687daec256aacf6aa095396fc053160b83396bbfbd9f/diff:/var/lib/docker/overlay2/964c86d40024498c7937e4762aeca8f50800ca3aed413a69831a8d5564c9ccce/diff:/var/lib/docker/overlay2/16b13da66724508d3ddc6fb46e38a43ea5d32f002f895255a9baf5eaa794a6ef/diff:/var/lib/docker/overlay2/dae35c9d5b3d8221a5b5466d9cbea3d462030b32ab5387f2d5bfaade53db48dd/diff:/var/lib/docker/overlay2/0b164413cb87d80c1d8194057eae0b66bb2acc9370e31662e475b5a061a555da/diff:/var/lib/docker/overlay2/4f861cc9a548b0ee3d875315bed09f467386e411cb3b9aa243ce88972c715e76/diff:/var/lib/docker/overlay2/f2355199d893642cc20b56087755631079fbb5fd99422469250b0f57086b1c68/diff:/var/lib/docker/overlay2/02ee4d8949fc99d65a46c2211b84aedf3075d02158b9ca6f72842c98e07a5cee/diff:/var/lib/docker/overlay2/f3f8f89a8633bab56f003b3c875359d267004a699077ded7b455c583b8dc9d0d/diff:/var/lib/docker/overlay2/2300a97278ec07ad2897f7a3945187b3e4ee7d1d2f99530fde456e85d325fd3e/diff:/var/lib/docker/overlay2/912c98ca58c534ac75358a720e074cb565a7836bd3e81c37f6cd6c24cb1be279/diff:/var/lib/docker/overlay2/48be3207a9d0668caa8baae5bc828b0afaf27c1e79c5ac32e15b25a9b68f2720/diff:/var/lib/docker/overlay2/1992b88c9e02b42864db0357e4b22ed620278ad67df318f6069a327e0cfdc6a1/diff:/var/lib/docker/overlay2/85b8b9a7d4d26de7ddb7dc3b111834b1bc2d6658d12ba45ed12aec8dc843e09a/diff:/var/lib/docker/overlay2/1b115f598b910e15e0012b02b31960fa88b23733b5c254eb94d0f502347b17e4/diff:/var/lib/docker/overlay2/9ba7df70dc59176c6be16e6d2179e0f98ada6e834d518e34a56f9c8f80656c6e/diff:/var/lib/docker/overlay2/b2b21be3196c34d68707177700ba7a73627a87b8e88777923a16da7788d7b959/diff:/var/lib/docker/overlay2/acb1198e426a0139fe1ec6d89b6a16653a1cde7a7cadd15280bc46b96e72e4e8/diff:/var/lib/docker/overlay2/c850caf845d7e2fb67ae991a112f208abf0a5fadaf7237499b98a722b86ffa38/diff:/var/lib/docker/overlay2/e9f1bfaa91f736154fb1541606e57e6c6a9b7066d63cdb47c69155a4ff707dd8/diff:/var/lib/docker/overlay2/c2281d14c62406b9d711b03c76ed6370a154776e994a974779693f068dc75897/diff:/var/lib/docker/overlay2/f3809228b0e3aee1f13933569981710f72e06d8c2d7e320d10d5ebb4f9a35209/diff:/var/lib/docker/overlay2/b26116d3aecde3070cf04d4fedc6113a7c63a94b20e64cc9d168c8ae1e4c681c/diff:/var/lib/docker/overlay2/e4fc2320fb4d9317e7974ebfdc3b7e2704e39cfc013888c38aa66bc184feda64/diff:/var/lib/docker/overlay2/699a9b5c0e2f75e4c965f3ce80cc582da13e16d7fafb2df9df841029fd9a653d/diff:/var/lib/docker/overlay2/5cbd0fed663d8c9d6648c67a85c23a847e833301c21c0695e89531e8e7425beb/diff:/var/lib/docker/overlay2/1a322c40acaddf132c373be2cbae3b66cfdc7e2d63e61d4598f573230e85b1f2/diff:/var/lib/docker/overlay2/7147f29ad6febbfa64bf08a46eb4a17d4563290e9fe2948dd9b60e9646947e5b/diff:/var/lib/docker/overlay2/0b5d4ef6bb2d0d19e88f4e80603e059aa00fa908b3a5836fde0477aa65a659b6/diff:/var/lib/docker/overlay2/252a2f3e64ce9330df2a972c9a3fd5f31799257196910ad892895cc7263dbbf7/diff:/var/lib/docker/overlay2/5aa66594650b75e36a7dee061cdf57df3ab8ccd6de641ade918cfd62be892001/diff:/var/lib/docker/overlay2/58c407e5110b9fbda29e0f7601528d4e69d361159a376b2904cc277908062129/diff:/var/lib/docker/overlay2/e524deba7438343810a2adecffe41c400984f9a7ddd93a1aff483d597e7db566/diff:/var/lib/docker/overlay2/d9bee1b09cbb7b03008f0486c632b25ee3a35ae03506199535d7f26d4192972f/diff:/var/lib/docker/overlay2/cf0e6298666d460ededaacb605e6423a545a9b0a604a8554ab414987e97c55b7/diff",
+                "MergedDir": "/var/lib/docker/overlay2/7e82cdaa42b1b8f25f5b8db8e28fa0e67d7c620dd607c6b18f039a2cab229f3b/merged",
+                "UpperDir": "/var/lib/docker/overlay2/7e82cdaa42b1b8f25f5b8db8e28fa0e67d7c620dd607c6b18f039a2cab229f3b/diff",
+                "WorkDir": "/var/lib/docker/overlay2/7e82cdaa42b1b8f25f5b8db8e28fa0e67d7c620dd607c6b18f039a2cab229f3b/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "t06-official",
+                "Source": "/var/lib/docker/volumes/t06-official/_data",
+                "Destination": "/official",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": false,
+                "Propagation": ""
+            },
+            {
+                "Type": "volume",
+                "Name": "t06-runs",
+                "Source": "/var/lib/docker/volumes/t06-runs/_data",
+                "Destination": "/runs",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "bind",
+                "Source": "/home/hlab/hlab/01_self/02_research/00_topics/t06/smoke",
+                "Destination": "/smoke",
+                "Mode": "",
+                "RW": false,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "volume",
+                "Name": "771f2ded664d0a6648533a1401fbe49e351e9be472ced3f6a6364b7a29580dbd",
+                "Source": "/var/lib/docker/volumes/771f2ded664d0a6648533a1401fbe49e351e9be472ced3f6a6364b7a29580dbd/_data",
+                "Destination": "/workspace/.uv-cache",
+                "Driver": "local",
+                "Mode": "",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "volume",
+                "Name": "t06-ov",
+                "Source": "/var/lib/docker/volumes/t06-ov/_data",
+                "Destination": "/root/.cache/ov",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "volume",
+                "Name": "t06-warp",
+                "Source": "/var/lib/docker/volumes/t06-warp/_data",
+                "Destination": "/root/.cache/warp",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "volume",
+                "Name": "t06-nv",
+                "Source": "/var/lib/docker/volumes/t06-nv/_data",
+                "Destination": "/root/.nv/ComputeCache",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "volume",
+                "Name": "t06-simple-data",
+                "Source": "/var/lib/docker/volumes/t06-simple-data/_data",
+                "Destination": "/workspace/simple/data",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "volume",
+                "Name": "t06-src",
+                "Source": "/var/lib/docker/volumes/t06-src/_data",
+                "Destination": "/workspace/simple/scripts",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": false,
+                "Propagation": ""
+            },
+            {
+                "Type": "volume",
+                "Name": "t06-src",
+                "Source": "/var/lib/docker/volumes/t06-src/_data",
+                "Destination": "/workspace/simple/src",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": false,
+                "Propagation": ""
+            },
+            {
+                "Type": "volume",
+                "Name": "t06-kit",
+                "Source": "/var/lib/docker/volumes/t06-kit/_data",
+                "Destination": "/workspace/simple/.venv/lib/python3.12/site-packages/omni/cache",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": true,
+                "Propagation": ""
+            }
+        ],
+        "Config": {
+            "Hostname": "a314224cb516",
+            "Domainname": "",
+            "User": "root",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "MUJOCO_GL=egl",
+                "NVIDIA_DRIVER_CAPABILITIES=compute,utility,graphics",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "OMNI_KIT_ACCEPT_EULA=Y",
+                "PATH=/root/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NVIDIA_VISIBLE_DEVICES=all",
+                "VK_DRIVER_FILES=/etc/vulkan/icd.d/nvidia_icd.json",
+                "MIN_DRIVER_VERSION=570.169",
+                "HUB__CACHE__PATH=/var/cache/hub",
+                "HUB__ARGS__DETECT_ONLY=true",
+                "OMNICLIENT_HUB_EXE=/usr/local/bin/hub",
+                "CUDA_HOME=/usr/local/cuda-12.8",
+                "TORCH_CUDA_ARCH_LIST=7.5;8.0;8.6;8.9;9.0;10.0;12.0+PTX",
+                "TZ=UTC",
+                "UV_CACHE_DIR=/workspace/.uv-cache",
+                "UV_HTTP_TIMEOUT=1800",
+                "UV_HTTP_RETRIES=10",
+                "SETUPTOOLS_SCM_PRETEND_VERSION=0.7.7"
+            ],
+            "Cmd": [
+                "run",
+                "--no-sync",
+                "python",
+                "/smoke/sim_eval.py",
+                "--clock",
+                "sim",
+                "--subframes",
+                "gap",
+                "--traj",
+                "/runs/_traj/20261225-act-L2",
+                "--",
+                "simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+                "act_decoupled_wbc",
+                "dr-level-2",
+                "--host=127.0.0.1",
+                "--port=22085",
+                "--sim-mode=mujoco_isaac",
+                "--headless",
+                "--data-format=lerobot",
+                "--data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-2",
+                "--eval-dir=/runs/20261225-act-L2/out",
+                "--video-dir=/runs/20261225-act-L2/videos",
+                "--isaac-render=on-query",
+                "--episode-start=0",
+                "--num-episodes=10"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "NONE"
+                ]
+            },
+            "Image": "simple:20261027",
+            "Volumes": {
+                "/workspace/.uv-cache": {}
+            },
+            "WorkingDir": "/workspace/simple",
+            "Entrypoint": [
+                "uv"
+            ],
+            "Labels": {
+                "maintainer": "Songlin Wei",
+                "org.opencontainers.image.created": "2026-10-28T02:11:07Z",
+                "org.opencontainers.image.ref.name": "ubuntu",
+                "org.opencontainers.image.revision": "5c85f9ddba58650a725cd05f04fa53477992596a",
+                "org.opencontainers.image.source": "https://github.com/songlin/SIMPLE",
+                "org.opencontainers.image.version": "24.04",
+                "simple.isaac_sim_version": "6.2.0",
+                "simple.torch_cuda_arch_list": "7.5;8.0;8.6;8.9;9.0;10.0;12.0+PTX"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "",
+            "SandboxKey": "",
+            "Ports": {},
+            "Networks": {}
+        }
+    },
+    {
+        "Id": "a314224cb51658bd699cf1d3be6fd93848a92b2c9d05188d2de4410a0d6a9446",
+        "Created": "2026-12-25T04:48:09.437811871Z",
+        "Path": "/workspace/.venv-psi/bin/python",
+        "Args": [
+            "/pinned/Psi0/src/act/deploy/act_g1_serve_simple.py",
+            "--host=0.0.0.0",
+            "--port=22085",
+            "--policy=act",
+            "--run-dir=/official/weights/act/act-g1-simple/g1wholebodylocomotionpickbetweentablesteleop-v0.g1.cosine.lr1.0e-04.b128.gpus4.2604150549",
+            "--ckpt-step=40000"
+        ],
+        "State": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 1,
+            "Error": "",
+            "StartedAt": "2026-12-25T04:48:09.543059553Z",
+            "FinishedAt": "2026-12-25T04:57:52.174847522Z"
+        },
+        "Image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+        "ResolvConfPath": "/var/lib/docker/containers/a314224cb51658bd699cf1d3be6fd93848a92b2c9d05188d2de4410a0d6a9446/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/a314224cb51658bd699cf1d3be6fd93848a92b2c9d05188d2de4410a0d6a9446/hostname",
+        "HostsPath": "/var/lib/docker/containers/a314224cb51658bd699cf1d3be6fd93848a92b2c9d05188d2de4410a0d6a9446/hosts",
+        "LogPath": "/var/lib/docker/containers/a314224cb51658bd699cf1d3be6fd93848a92b2c9d05188d2de4410a0d6a9446/a314224cb51658bd699cf1d3be6fd93848a92b2c9d05188d2de4410a0d6a9446-json.log",
+        "Name": "/t06-srv-act-L2",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "bridge",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": [],
+            "DnsSearch": [],
+            "ExtraHosts": null,
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 8589934592,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 25769803776,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": [],
+            "BlkioDeviceReadBps": [],
+            "BlkioDeviceWriteBps": [],
+            "BlkioDeviceReadIOps": [],
+            "BlkioDeviceWriteIOps": [],
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": [],
+            "DeviceCgroupRules": null,
+            "DeviceRequests": [
+                {
+                    "Driver": "",
+                    "Count": -1,
+                    "DeviceIDs": null,
+                    "Capabilities": [
+                        [
+                            "gpu"
+                        ]
+                    ],
+                    "Options": {}
+                }
+            ],
+            "MemoryReservation": 0,
+            "MemorySwap": 51539607552,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "Mounts": [
+                {
+                    "Type": "volume",
+                    "Source": "t06-official",
+                    "Target": "/official",
+                    "ReadOnly": true
+                },
+                {
+                    "Type": "volume",
+                    "Source": "t06-src",
+                    "Target": "/pinned",
+                    "ReadOnly": true
+                },
+                {
+                    "Type": "volume",
+                    "Source": "t06-cache",
+                    "Target": "/cache"
+                }
+            ],
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware",
+                "/sys/devices/system/cpu/cpu0/thermal_throttle",
+                "/sys/devices/system/cpu/cpu1/thermal_throttle",
+                "/sys/devices/system/cpu/cpu2/thermal_throttle",
+                "/sys/devices/system/cpu/cpu3/thermal_throttle",
+                "/sys/devices/system/cpu/cpu4/thermal_throttle",
+                "/sys/devices/system/cpu/cpu5/thermal_throttle",
+                "/sys/devices/system/cpu/cpu6/thermal_throttle",
+                "/sys/devices/system/cpu/cpu7/thermal_throttle",
+                "/sys/devices/system/cpu/cpu8/thermal_throttle",
+                "/sys/devices/system/cpu/cpu9/thermal_throttle",
+                "/sys/devices/system/cpu/cpu10/thermal_throttle",
+                "/sys/devices/system/cpu/cpu11/thermal_throttle",
+                "/sys/devices/system/cpu/cpu12/thermal_throttle",
+                "/sys/devices/system/cpu/cpu13/thermal_throttle",
+                "/sys/devices/system/cpu/cpu14/thermal_throttle",
+                "/sys/devices/system/cpu/cpu15/thermal_throttle",
+                "/sys/devices/system/cpu/cpu16/thermal_throttle",
+                "/sys/devices/system/cpu/cpu17/thermal_throttle",
+                "/sys/devices/system/cpu/cpu18/thermal_throttle",
+                "/sys/devices/system/cpu/cpu19/thermal_throttle",
+                "/sys/devices/system/cpu/cpu20/thermal_throttle",
+                "/sys/devices/system/cpu/cpu21/thermal_throttle",
+                "/sys/devices/system/cpu/cpu22/thermal_throttle",
+                "/sys/devices/system/cpu/cpu23/thermal_throttle"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "a314224cb51658bd699cf1d3be6fd93848a92b2c9d05188d2de4410a0d6a9446",
+                "LowerDir": "/var/lib/docker/overlay2/21a495cdb5f15ecdbac3c4343719d41d8d39dc55bcf18942a4ebeb390eea2d2a-init/diff:/var/lib/docker/overlay2/da5ts4nyk6lchkld0hwe0074e/diff:/var/lib/docker/overlay2/9a7dtzzfyn3o53mu59c4eirvx/diff:/var/lib/docker/overlay2/3fe37ed3fd387948f0f8458322d4f8b712b9482aa63b401a341e303a5848480d/diff:/var/lib/docker/overlay2/67ba628fa8c785015753eaa8d487ffd374beee2f9632a71a76d878db036b6f6c/diff:/var/lib/docker/overlay2/4e79f746563ecaf62f2313b639c57738a199dbed89f4279867b095c5673d7510/diff:/var/lib/docker/overlay2/115446b7465f84c2c524d37f114a518c23169af9e0fd330c211698e84689a47e/diff:/var/lib/docker/overlay2/f7e1820da4c23068d39c1544870e7e8c382b187f3c813e8dd3ca9cdfcb2bc9a0/diff:/var/lib/docker/overlay2/7f4a0ed29d22b5a07a1dc9440e8320dadebb68a91349ff6e383bf65a0fa98149/diff:/var/lib/docker/overlay2/e4966f3da2c2baa4f28c025f9dbfe4d456be79ff3e23b297ba13372733150747/diff:/var/lib/docker/overlay2/f65bbb8729305b82dd6b0840dbd6a0a0249df5044f2f3482be51f628e8cdbae0/diff:/var/lib/docker/overlay2/dd5ce91bd1ab247e84039826c81c243c018035cf921365ba4ebbbebe8f70192b/diff:/var/lib/docker/overlay2/97b74ebf51a186a03fc013567704c0612b2d7667944544a7912d64d5d6ad375e/diff:/var/lib/docker/overlay2/d3b87f9c4d3ce965810ac8047c7f3d6fc602c8de8ab98345fcf592dd628791db/diff:/var/lib/docker/overlay2/2f283d149ebaae48aafd367eb4cd31a11c516a985e62cc706ca6e3e92901005b/diff:/var/lib/docker/overlay2/8aed8884695cfc252cb110f8ede58e3b4d83ac2fda46c60b52f7fc5db431ef36/diff:/var/lib/docker/overlay2/1e4a1032d3aec311c92eece2bc2b4f6203c2646c10cbaf5d6d0030e8b241c861/diff:/var/lib/docker/overlay2/3d056ea8ecf5abf425dd257cc5a2e2ea95a146562b925805a2bcc1a701e29808/diff:/var/lib/docker/overlay2/566449040bd0ad8ced92b525e643cf36e5d77c3f232c8fc9a83f0b603da18480/diff:/var/lib/docker/overlay2/a91a8abc1ae2d6cf33a8dce75217f06387e17b1ca4112c4cc50708c65e8565fb/diff:/var/lib/docker/overlay2/acf15f55fb8cdbea8af321934bfd3cae71deb5c7bc837003522818eda9e18d4d/diff:/var/lib/docker/overlay2/3ae6d97cdb0ea81f12f032df85086ae3401185c10e02202c528277a94fd719df/diff:/var/lib/docker/overlay2/fd306eb394418a107c9ab7126bbaabf6551444b818093728200850eef835ddef/diff:/var/lib/docker/overlay2/120c9cf8b8d4c86057f0c489fadfce9156d308f74105ecd2f153d790c8f8f90c/diff:/var/lib/docker/overlay2/844c94ed45b7bbdb8444575776f1a51fa0a12ef583944a07420d64016af5d2d6/diff",
+                "MergedDir": "/var/lib/docker/overlay2/21a495cdb5f15ecdbac3c4343719d41d8d39dc55bcf18942a4ebeb390eea2d2a/merged",
+                "UpperDir": "/var/lib/docker/overlay2/21a495cdb5f15ecdbac3c4343719d41d8d39dc55bcf18942a4ebeb390eea2d2a/diff",
+                "WorkDir": "/var/lib/docker/overlay2/21a495cdb5f15ecdbac3c4343719d41d8d39dc55bcf18942a4ebeb390eea2d2a/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [
+            {
+                "Type": "volume",
+                "Name": "t06-cache",
+                "Source": "/var/lib/docker/volumes/t06-cache/_data",
+                "Destination": "/cache",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": true,
+                "Propagation": ""
+            },
+            {
+                "Type": "volume",
+                "Name": "t06-official",
+                "Source": "/var/lib/docker/volumes/t06-official/_data",
+                "Destination": "/official",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": false,
+                "Propagation": ""
+            },
+            {
+                "Type": "volume",
+                "Name": "t06-src",
+                "Source": "/var/lib/docker/volumes/t06-src/_data",
+                "Destination": "/pinned",
+                "Driver": "local",
+                "Mode": "z",
+                "RW": false,
+                "Propagation": ""
+            }
+        ],
+        "Config": {
+            "Hostname": "a314224cb516",
+            "Domainname": "",
+            "User": "root",
+            "AttachStdin": false,
+            "AttachStdout": false,
+            "AttachStderr": false,
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "HF_HOME=/cache/hf",
+                "HF_HUB_OFFLINE=1",
+                "PSI_HOME=/cache/psi_home",
+                "PYTHONPATH=/pinned/Psi0/src:/pinned/Psi0/src/openpi/openpi-client/src",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "WANDB_MODE=disabled",
+                "TOKENIZERS_PARALLELISM=false",
+                "NO_ALBUMENTATIONS_UPDATE=1",
+                "OMP_NUM_THREADS=8",
+                "PATH=/workspace/.venv-psi/bin:/root/.local/bin:/root/.local/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NVARCH=x86_64",
+                "NVIDIA_REQUIRE_CUDA=cuda>=12.9 brand=unknown,driver>=535,driver<536 brand=grid,driver>=535,driver<536 brand=tesla,driver>=535,driver<536 brand=nvidia,driver>=535,driver<536 brand=quadro,driver>=535,driver<536 brand=quadrortx,driver>=535,driver<536 brand=nvidiartx,driver>=535,driver<536 brand=vapps,driver>=535,driver<536 brand=vpc,driver>=535,driver<536 brand=vcs,driver>=535,driver<536 brand=vws,driver>=535,driver<536 brand=cloudgaming,driver>=535,driver<536 brand=unknown,driver>=550,driver<551 brand=grid,driver>=550,driver<551 brand=tesla,driver>=550,driver<551 brand=nvidia,driver>=550,driver<551 brand=quadro,driver>=550,driver<551 brand=quadrortx,driver>=550,driver<551 brand=nvidiartx,driver>=550,driver<551 brand=vapps,driver>=550,driver<551 brand=vpc,driver>=550,driver<551 brand=vcs,driver>=550,driver<551 brand=vws,driver>=550,driver<551 brand=cloudgaming,driver>=550,driver<551 brand=unknown,driver>=560,driver<561 brand=grid,driver>=560,driver<561 brand=tesla,driver>=560,driver<561 brand=nvidia,driver>=560,driver<561 brand=quadro,driver>=560,driver<561 brand=quadrortx,driver>=560,driver<561 brand=nvidiartx,driver>=560,driver<561 brand=vapps,driver>=560,driver<561 brand=vpc,driver>=560,driver<561 brand=vcs,driver>=560,driver<561 brand=vws,driver>=560,driver<561 brand=cloudgaming,driver>=560,driver<561 brand=unknown,driver>=565,driver<566 brand=grid,driver>=565,driver<566 brand=tesla,driver>=565,driver<566 brand=nvidia,driver>=565,driver<566 brand=quadro,driver>=565,driver<566 brand=quadrortx,driver>=565,driver<566 brand=nvidiartx,driver>=565,driver<566 brand=vapps,driver>=565,driver<566 brand=vpc,driver>=565,driver<566 brand=vcs,driver>=565,driver<566 brand=vws,driver>=565,driver<566 brand=cloudgaming,driver>=565,driver<566 brand=unknown,driver>=570,driver<571 brand=grid,driver>=570,driver<571 brand=tesla,driver>=570,driver<571 brand=nvidia,driver>=570,driver<571 brand=quadro,driver>=570,driver<571 brand=quadrortx,driver>=570,driver<571 brand=nvidiartx,driver>=570,driver<571 brand=vapps,driver>=570,driver<571 brand=vpc,driver>=570,driver<571 brand=vcs,driver>=570,driver<571 brand=vws,driver>=570,driver<571 brand=cloudgaming,driver>=570,driver<571",
+                "NV_CUDA_CUDART_VERSION=12.9.79-1",
+                "CUDA_VERSION=12.9.1",
+                "LD_LIBRARY_PATH=/usr/local/cuda/lib64",
+                "NVIDIA_VISIBLE_DEVICES=all",
+                "NVIDIA_DRIVER_CAPABILITIES=compute,utility",
+                "NV_CUDA_LIB_VERSION=12.9.1-1",
+                "NV_NVTX_VERSION=12.9.79-1",
+                "NV_LIBNPP_VERSION=12.4.1.87-1",
+                "NV_LIBNPP_PACKAGE=libnpp-12-9=12.4.1.87-1",
+                "NV_LIBCUSPARSE_VERSION=12.5.10.65-1",
+                "NV_LIBCUBLAS_PACKAGE_NAME=libcublas-12-9",
+                "NV_LIBCUBLAS_VERSION=12.9.1.4-1",
+                "NV_LIBCUBLAS_PACKAGE=libcublas-12-9=12.9.1.4-1",
+                "NV_LIBNCCL_PACKAGE_NAME=libnccl2",
+                "NV_LIBNCCL_PACKAGE_VERSION=2.27.3-1",
+                "NCCL_VERSION=2.27.3-1",
+                "NV_LIBNCCL_PACKAGE=libnccl2=2.27.3-1+cuda12.9",
+                "NVIDIA_PRODUCT_NAME=CUDA",
+                "NV_CUDA_CUDART_DEV_VERSION=12.9.79-1",
+                "NV_NVML_DEV_VERSION=12.9.79-1",
+                "NV_LIBCUSPARSE_DEV_VERSION=12.5.10.65-1",
+                "NV_LIBNPP_DEV_VERSION=12.4.1.87-1",
+                "NV_LIBNPP_DEV_PACKAGE=libnpp-dev-12-9=12.4.1.87-1",
+                "NV_LIBCUBLAS_DEV_VERSION=12.9.1.4-1",
+                "NV_LIBCUBLAS_DEV_PACKAGE_NAME=libcublas-dev-12-9",
+                "NV_LIBCUBLAS_DEV_PACKAGE=libcublas-dev-12-9=12.9.1.4-1",
+                "NV_CUDA_NSIGHT_COMPUTE_VERSION=12.9.1-1",
+                "NV_CUDA_NSIGHT_COMPUTE_DEV_PACKAGE=cuda-nsight-compute-12-9=12.9.1-1",
+                "NV_NVPROF_VERSION=12.9.79-1",
+                "NV_NVPROF_DEV_PACKAGE=cuda-nvprof-12-9=12.9.79-1",
+                "NV_LIBNCCL_DEV_PACKAGE_NAME=libnccl-dev",
+                "NV_LIBNCCL_DEV_PACKAGE_VERSION=2.27.3-1",
+                "NV_LIBNCCL_DEV_PACKAGE=libnccl-dev=2.27.3-1+cuda12.9",
+                "LIBRARY_PATH=/usr/local/cuda/lib64/stubs",
+                "NV_CUDNN_VERSION=9.10.2.21-1",
+                "NV_CUDNN_PACKAGE_NAME=libcudnn9-cuda-12",
+                "NV_CUDNN_PACKAGE=libcudnn9-cuda-12=9.10.2.21-1",
+                "NV_CUDNN_PACKAGE_DEV=libcudnn9-dev-cuda-12=9.10.2.21-1",
+                "NV_CUDNN_PACKAGE_DEV_HEADERS=libcudnn9-headers-cuda-12=9.10.2.21-1",
+                "DEBIAN_FRONTEND=noninteractive",
+                "VIRTUAL_ENV=/workspace/.venv-psi",
+                "UV_NO_CACHE=1",
+                "UV_PYTHON_INSTALL_DIR=/opt/uv-python",
+                "GIT_LFS_SKIP_SMUDGE=1",
+                "TRITON_PTXAS_PATH=/usr/local/cuda/bin/ptxas"
+            ],
+            "Cmd": [
+                "/pinned/Psi0/src/act/deploy/act_g1_serve_simple.py",
+                "--host=0.0.0.0",
+                "--port=22085",
+                "--policy=act",
+                "--run-dir=/official/weights/act/act-g1-simple/g1wholebodylocomotionpickbetweentablesteleop-v0.g1.cosine.lr1.0e-04.b128.gpus4.2604150549",
+                "--ckpt-step=40000"
+            ],
+            "Image": "psi:sm120",
+            "Volumes": null,
+            "WorkingDir": "/cache",
+            "Entrypoint": [
+                "/workspace/.venv-psi/bin/python"
+            ],
+            "Labels": {
+                "com.docker.compose.project": "psi",
+                "com.docker.compose.service": "psi",
+                "com.docker.compose.version": "5.4.0",
+                "com.nvidia.cudnn.version": "9.10.2.21-1",
+                "maintainer": "NVIDIA CORPORATION <cudatools@nvidia.com>",
+                "org.opencontainers.image.ref.name": "ubuntu",
+                "org.opencontainers.image.version": "24.04"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "",
+            "SandboxKey": "",
+            "Ports": {},
+            "Networks": {
+                "bridge": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": null,
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "966df6a287c603e130fdc6d890c8d7642321ff2dd30218a7e7346bd01c916302",
+                    "EndpointID": "",
+                    "Gateway": "",
+                    "IPAddress": "",
+                    "MacAddress": "",
+                    "IPPrefixLen": 0,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": null
+                }
+            }
+        }
+    }
+]

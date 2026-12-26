@@ -1,0 +1,57 @@
+2026-12-24T17:59:19+09:00 start: demo try20fast 2026-11-12 20 1 sim on-query
+{
+  "commit": "7c1fc5c4da4341064234184826162617bd939763",
+  "dirty_files_in_smoke": 7,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": null,
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "35cafc8dcfdae2bc",
+  "config": {
+    "kind": "demo",
+    "set": "2026-11-12",
+    "first": 20,
+    "episodes": 1,
+    "server_cmd": "",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --demo --images /runs/_images/20261224-demo-try20fast --traj /runs/_traj/20261224-demo-try20fast -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc 2026-11-12 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/demos/2026-11-12/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 --eval-dir=/runs/20261224-demo-try20fast/out --video-dir=/runs/20261224-demo-try20fast/videos --isaac-render=on-query --episode-start=20 --num-episodes=1"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-24T17:59:19+09:00",
+  "end": "2026-12-24T18:04:09+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.08,
+  "gpu_mib_idle_before": 889,
+  "gpu_mib_peak": 7679,
+  "gpu_mib_peak_before_simulator": 889,
+  "host_ram_gib_peak": 21.46
+}
+2026-12-24T18:04:09+09:00 exit 0: demo try20fast 2026-11-12 20 1 sim on-query
+2026-12-24T18:04:09+09:00 start: demo try20slow 2026-11-12 20 1 sim always
+{
+  "commit": "7c1fc5c4da4341064234184826162617bd939763",
+  "dirty_files_in_smoke": 9,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": null,
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "35cafc8dcfdae2bc",
+  "config": {
+    "kind": "demo",
+    "set": "2026-11-12",
+    "first": 20,
+    "episodes": 1,
+    "server_cmd": "",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --demo --images /runs/_images/20261224-demo-try20slow --traj /runs/_traj/20261224-demo-try20slow -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc 2026-11-12 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/demos/2026-11-12/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 --eval-dir=/runs/20261224-demo-try20slow/out --video-dir=/runs/20261224-demo-try20slow/videos --isaac-render=always --episode-start=20 --num-episodes=1"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-24T18:04:09+09:00",
+  "end": "2026-12-24T18:12:42+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.142,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 7711,
+  "gpu_mib_peak_before_simulator": 884,
+  "host_ram_gib_peak": 21.33
+}
+2026-12-24T18:12:42+09:00 exit 0: demo try20slow 2026-11-12 20 1 sim always
+2026-12-24T18:12:42+09:00 chain done

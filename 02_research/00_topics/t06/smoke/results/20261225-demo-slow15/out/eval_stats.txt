@@ -1,0 +1,7 @@
+================
+run: simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 - psi0_decoupled_wbc
+episode_15: True 
+episode_16: True 
+episode_17: True 
+episode_18: False 
+episode_19: True 

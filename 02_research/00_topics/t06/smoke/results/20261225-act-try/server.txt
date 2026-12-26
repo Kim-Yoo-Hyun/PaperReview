@@ -1,0 +1,335 @@
+[01:34:43 12/25] INFO     | >> [*] Server ::          act_g1_serve_simple.py:204
+                          Initializing Policy                                   
+                 INFO     | >> [*] Using device:       act_g1_serve_simple.py:82
+                          cuda:0                                                
+                 INFO     | >> [*] Serving act         act_g1_serve_simple.py:83
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+  0%|          | 0.00/44.7M [00:00<?, ?B/s] 22%|██▏       | 9.75M/44.7M [00:00<00:00, 101MB/s] 47%|████▋     | 21.0M/44.7M [00:00<00:00, 110MB/s] 71%|███████▏  | 31.9M/44.7M [00:00<00:00, 112MB/s] 96%|█████████▌| 42.9M/44.7M [00:00<00:00, 113MB/s]100%|██████████| 44.7M/44.7M [00:00<00:00, 113MB/s]
+[01:34:45 12/25] INFO     | >> [*] Loading checkpoint  act_g1_serve_simple.py:62
+                          from                                                  
+                          /official/weights/act/act-g1                          
+                          -simple/g1wholebodylocomotio                          
+                          npickbetweentablesteleop-v0.                          
+                          g1.cosine.lr1.0e-04.b128.gpu                          
+                          s4.2604150549/checkpoints/ck                          
+                          pt_40000/model.safetensors                            
+                 INFO     | >> [*] Loaded model       act_g1_serve_simple.py:102
+                          checkpoint successfully.                              
+                 INFO     | >>     |=> Parameters (in act_g1_serve_simple.py:110
+                          millions): 51.659 Total                               
+                 INFO     | >> [*] Loaded Dataset     act_g1_serve_simple.py:115
+                          Statistics from run                                   
+                          directory.                                            
+                 INFO     | >> [*] Action             act_g1_serve_simple.py:119
+                          Normalization Type: bounds                            
+                 INFO     | >> [*] Server :: Spinning act_g1_serve_simple.py:208
+                          Up                                                    
+                 INFO     | >> [*] Server listening   act_g1_serve_simple.py:193
+                          on 0.0.0.0:22085                                      
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:22085 (Press CTRL+C to quit)
+INFO:     127.0.0.1:45924 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36218 - "GET /info HTTP/1.1" 404 Not Found
+[01:39:20 12/25] INFO     | >> [*] Instruction:  pick act_g1_serve_simple.py:132
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on                                  
+                          table2.                                               
+                 INFO     | >> [*] Predicted Action:  act_g1_serve_simple.py:177
+                          [-1.33365393e-04                                      
+                          -7.14093447e-04                                       
+                          -9.88090062e-04                                       
+                          1.11699104e-03                                        
+                            9.30547714e-04                                      
+                          5.67913055e-04                                        
+                          1.45840645e-03                                        
+                          5.61535358e-04                                        
+                            5.90145588e-04                                      
+                          1.13028288e-03                                        
+                          -6.92814589e-04                                       
+                          -3.85782123e-03                                       
+                           -4.30583954e-04                                      
+                          -2.98511982e-03                                       
+                          2.13965774e-03                                        
+                          1.99789837e-01                                        
+                           -8.78006220e-03                                      
+                          4.41879034e-04                                        
+                          -1.51696205e-02                                       
+                          -2.79858708e-03                                       
+                            1.35860443e-02                                      
+                          1.24830008e-03                                        
+                          -1.98714256e-01                                       
+                          1.66031122e-02                                        
+                           -7.89284706e-03                                      
+                          2.04759836e-02                                        
+                          -3.69626284e-03                                       
+                          -1.57050490e-02                                       
+                           -7.62878358e-03                                      
+                          2.81785503e-02                                        
+                          -2.74209678e-03                                       
+                          7.40000010e-01                                        
+                            2.86638737e-04                                      
+                          8.98241997e-05                                        
+                          -1.18952990e-03                                       
+                          1.33013725e-03]                                       
+INFO:     127.0.0.1:48452 - "POST /act HTTP/1.1" 200 OK
+[01:39:23 12/25] INFO     | >> [*] Instruction:  pick act_g1_serve_simple.py:132
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on                                  
+                          table2.                                               
+                 INFO     | >> [*] Predicted Action:  act_g1_serve_simple.py:177
+                          [-2.0006299e-04                                       
+                          -8.5770484e-04                                        
+                          -9.3581079e-04                                        
+                          9.4318390e-04                                         
+                            8.0537796e-04                                       
+                          6.3055754e-04                                         
+                          1.9258261e-03                                         
+                          -5.0084502e-01                                        
+                           -7.0030373e-01                                       
+                          -7.0070779e-01                                        
+                          1.5014055e+00                                         
+                          1.5015528e+00                                         
+                            5.9945315e-01                                       
+                          1.5017756e+00                                         
+                          -1.9521046e-01                                        
+                          1.8982926e-01                                         
+                           -4.2246029e-01                                       
+                          7.2424799e-02                                         
+                          -2.1071814e-01                                        
+                          -5.5546969e-02                                        
+                            2.6897779e-01                                       
+                          -2.5046086e-01                                        
+                          -1.8768656e-01                                        
+                          1.8657172e-01                                         
+                            8.0475509e-02                                       
+                          3.9137959e-02                                         
+                          8.3227217e-02                                         
+                          2.0108759e-02                                         
+                            5.2530617e-03                                       
+                          7.4842557e-02                                         
+                          7.9754829e-02                                         
+                          7.4000001e-01                                         
+                            1.2570620e-04                                       
+                          -1.4317036e-04                                        
+                          4.6100616e-02                                         
+                          -8.6307526e-03]                                       
+INFO:     127.0.0.1:33558 - "POST /act HTTP/1.1" 200 OK
+[01:39:25 12/25] INFO     | >> [*] Instruction:  pick act_g1_serve_simple.py:132
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on                                  
+                          table2.                                               
+                 INFO     | >> [*] Predicted Action:  act_g1_serve_simple.py:177
+                          [-1.10685825e-04                                      
+                          -6.85471285e-04                                       
+                          -7.99959875e-04                                       
+                          7.22169876e-04                                        
+                            5.09262085e-04                                      
+                          5.35488129e-04                                        
+                          1.68120861e-03                                        
+                          -5.00839829e-01                                       
+                           -7.00296938e-01                                      
+                          -7.00670838e-01                                       
+                          1.50130498e+00                                        
+                          1.50152493e+00                                        
+                            5.99583745e-01                                      
+                          1.50166690e+00                                        
+                          -7.34035969e-02                                       
+                          1.90026656e-01                                        
+                           -1.96559787e-01                                      
+                          2.20306516e-02                                        
+                          -1.14261314e-01                                       
+                          6.38779998e-03                                        
+                            2.25802571e-01                                      
+                          -2.39309371e-01                                       
+                          -2.75699586e-01                                       
+                          -1.52528524e-01                                       
+                           -2.28317320e-01                                      
+                          1.57223940e-01                                        
+                          9.35072899e-02                                        
+                          2.03070641e-02                                        
+                            5.18561453e-02                                      
+                          7.18508065e-02                                        
+                          3.27986479e-03                                        
+                          7.40000010e-01                                        
+                           -8.28802586e-05                                      
+                          3.18288803e-05                                        
+                          -8.05633605e-01                                       
+                          -6.90419912e-01]                                      
+INFO:     127.0.0.1:33574 - "POST /act HTTP/1.1" 200 OK
+[01:39:27 12/25] INFO     | >> [*] Instruction:  pick act_g1_serve_simple.py:132
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on                                  
+                          table2.                                               
+                 INFO     | >> [*] Predicted Action:  act_g1_serve_simple.py:177
+                          [-8.9406967e-07                                       
+                          -5.3927302e-04                                        
+                          -6.4829586e-04                                        
+                          4.4167042e-04                                         
+                            2.3066998e-04                                       
+                          4.1228533e-04                                         
+                          1.3473034e-03                                         
+                          -5.0069642e-01                                        
+                           -7.0010412e-01                                       
+                          -7.0044011e-01                                        
+                          1.5008687e+00                                         
+                          1.5010929e+00                                         
+                            5.9952140e-01                                       
+                          1.5012038e+00                                         
+                          -5.5078179e-02                                        
+                          1.8997382e-01                                         
+                           -1.9167873e-01                                       
+                          2.9592901e-02                                         
+                          -1.1194521e-01                                        
+                          -2.4384290e-02                                        
+                            1.9717214e-01                                       
+                          -2.0115104e-01                                        
+                          -2.4996960e-01                                        
+                          -1.2934148e-01                                        
+                           -1.8962353e-01                                       
+                          1.8602443e-01                                         
+                          9.2058718e-02                                         
+                          3.4555197e-03                                         
+                           -5.6711040e-02                                       
+                          3.9917409e-02                                         
+                          -1.1568069e-02                                        
+                          7.4000001e-01                                         
+                           -5.3253770e-04                                       
+                          1.4460087e-04                                         
+                          -9.7306114e-01                                        
+                          -2.6866567e+00]                                       
+INFO:     127.0.0.1:33576 - "POST /act HTTP/1.1" 200 OK
+[01:39:29 12/25] INFO     | >> [*] Instruction:  pick act_g1_serve_simple.py:132
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on                                  
+                          table2.                                               
+                 INFO     | >> [*] Predicted Action:  act_g1_serve_simple.py:177
+                          [-1.0585785e-04                                       
+                          -6.6081283e-04                                        
+                          -7.4450969e-04                                        
+                          6.6125393e-04                                         
+                            4.4059753e-04                                       
+                          4.9310923e-04                                         
+                          1.5807152e-03                                         
+                          -5.0083804e-01                                        
+                           -7.0024484e-01                                       
+                          -7.0063996e-01                                        
+                          1.5013225e+00                                         
+                          1.5014467e+00                                         
+                            5.9958732e-01                                       
+                          1.5016501e+00                                         
+                          -7.2946280e-02                                        
+                          1.8994297e-01                                         
+                           -2.2362873e-01                                       
+                          1.6759127e-02                                         
+                          -1.1920187e-01                                        
+                          -6.4100951e-02                                        
+                            1.6221246e-01                                       
+                          -2.1024013e-01                                        
+                          -2.7073225e-01                                        
+                          -1.7464221e-01                                        
+                           -1.8819112e-01                                       
+                          1.5767276e-01                                         
+                          6.8342566e-02                                         
+                          4.9753785e-02                                         
+                            9.8198846e-02                                       
+                          6.4799167e-02                                         
+                          -3.1155922e-02                                        
+                          7.4000001e-01                                         
+                            5.0103521e-01                                       
+                          2.4816036e-02                                         
+                          -1.2273502e-01                                        
+                          3.0365505e+00]                                        
+INFO:     127.0.0.1:33590 - "POST /act HTTP/1.1" 200 OK
+[01:39:31 12/25] INFO     | >> [*] Instruction:  pick act_g1_serve_simple.py:132
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on                                  
+                          table2.                                               
+                 INFO     | >> [*] Predicted Action:  act_g1_serve_simple.py:177
+                          [-3.0881166e-04                                       
+                          -9.4486476e-04                                        
+                          -1.0327756e-03                                        
+                          1.1832714e-03                                         
+                            1.0260344e-03                                       
+                          7.2681904e-04                                         
+                          2.1791458e-03                                         
+                          -5.0098097e-01                                        
+                           -7.0037907e-01                                       
+                          -7.0086277e-01                                        
+                          1.5017148e+00                                         
+                          1.5018401e+00                                         
+                            5.9957409e-01                                       
+                          1.5020521e+00                                         
+                          -1.0610247e-01                                        
+                          1.8990961e-01                                         
+                           -2.6094005e-01                                       
+                          4.1091532e-02                                         
+                          -8.6094201e-02                                        
+                          -6.8470359e-02                                        
+                            1.4136526e-01                                       
+                          -3.1176302e-01                                        
+                          -4.7501013e-01                                        
+                          -4.5681322e-01                                        
+                           -2.5000256e-01                                       
+                          4.1453254e-01                                         
+                          3.4039319e-02                                         
+                          5.1671207e-02                                         
+                            5.6910157e-02                                       
+                          7.4975282e-02                                         
+                          2.9308811e-02                                         
+                          7.4000001e-01                                         
+                            5.0808907e-01                                       
+                          -1.2137771e-02                                        
+                          -3.8708687e-02                                        
+                          3.0420403e+00]                                        
+INFO:     127.0.0.1:33604 - "POST /act HTTP/1.1" 200 OK
+[01:39:33 12/25] INFO     | >> [*] Instruction:  pick act_g1_serve_simple.py:132
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on                                  
+                          table2.                                               
+                 INFO     | >> [*] Predicted Action:  act_g1_serve_simple.py:177
+                          [-9.3352795e-04                                       
+                          -1.8406629e-03                                        
+                          -2.0744801e-03                                        
+                          3.4143925e-03                                         
+                            3.3187866e-03                                       
+                          1.5164614e-03                                         
+                          3.9062500e-03                                         
+                          7.4893236e-04                                         
+                            9.1773272e-04                                       
+                          1.7713904e-03                                         
+                          -1.5907288e-03                                        
+                          -5.1270425e-03                                        
+                           -1.6257167e-03                                       
+                          -4.2243898e-03                                        
+                          -2.3853928e-02                                        
+                          1.9128212e-01                                         
+                           -1.7360890e-01                                       
+                          -2.3300558e-02                                        
+                          -8.0987006e-02                                        
+                          -1.1252013e-01                                        
+                            1.8787870e-01                                       
+                          -1.7416945e-01                                        
+                          -4.2264801e-01                                        
+                          -5.5555755e-01                                        
+                           -3.0902416e-01                                       
+                          2.3155928e-01                                         
+                          2.4389482e-01                                         
+                          6.3866919e-01                                         
+                           -2.5940374e-02                                       
+                          4.0592507e-02                                         
+                          1.8251956e-02                                         
+                          7.4000001e-01                                         
+                           -8.7690353e-04                                       
+                          -3.8236380e-04                                        
+                          1.0923862e-02                                         
+                          2.5497651e+00]                                        
+INFO:     127.0.0.1:38672 - "POST /act HTTP/1.1" 200 OK

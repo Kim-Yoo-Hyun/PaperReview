@@ -5,6 +5,9 @@
 #   run.sh psi0|pi05|act <name> <dr-level-0|1|2|hard> <first episode> <number of episodes>
 #   run.sh replay        <name> <demo archive, e.g. 2026-11-12> <first episode> <number of episodes>
 #   run.sh scenes        <name> <demo archive> 0 <number>      new L2 scenes with the authors' generator
+#   run.sh psi0|pi05|act <name> <level> <first> <n> sim|wall [on-query|always]     stage 1, through sim_eval.py
+#   run.sh demo          <name> <demo archive> <first> <n> sim [on-query|always]   stage 1, demonstration as the policy
+#   8th argument: render subframes after a gap (a number, or gap); 9th: <demo>:<n,n,..> replay one demo with several values
 #
 # Volumes: t06-official (weights, demos, eval scenes; read-only), t06-src (SIMPLE cb29f05, Psi0 e449f77;
 # read-only), t06-simple-data (simulator assets), t06-cache (processor files, pi0.5 constants),
@@ -12,7 +15,7 @@
 set -uo pipefail
 SM=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 D=(env -u DOCKER_CONTEXT -u DOCKER_HOST docker --host unix:///var/run/docker.sock)
-KIND=${1:?kind}; NAME=${2:?name}; SET=${3:?level or archive}; FIRST=${4:?first}; N=${5:?number}
+KIND=${1:?kind}; NAME=${2:?name}; SET=${3:?level or archive}; FIRST=${4:?first}; N=${5:?number}; CLOCK=${6:-}; RENDER=${7:-on-query}; SUB=${8:-}; SAME=${9:-}
 T=G1WholebodyLocomotionPickBetweenTablesTeleop-v0; low=${T,,}
 SIM_IMG=simple:20261027; RUN="$(date +%Y%m%d)-$KIND-$NAME"; OUT="$SM/results/$RUN"
 SRV="t06-srv-$KIND-$NAME"; SIM="t06-sim-$KIND-$NAME"
@@ -46,7 +49,7 @@ case $KIND in
       --run-dir=/official/weights/act/act-g1-simple/$low.g1.cosine.lr1.0e-04.b128.gpus4.2604150549 --ckpt-step=40000) ;;
   pi05) SRV_IMG=t06-openpi:0.1; PORT=9000; PY=/workspace/.venv-openpi/bin/python
     SRV_CMD=($PY $P0/src/openpi/deploy/serve_policy.py --port=$PORT policy:checkpoint --policy.config=$T --policy.dir=/official/weights/openpi-05/$T/40000) ;;
-  replay|scenes) ;;
+  replay|scenes|demo) ;;
   *) echo "unknown kind" >&2; exit 2 ;;
 esac
 
@@ -73,9 +76,15 @@ case $KIND in
       --save-dir=/runs/$RUN/out --replay-dir=/runs/$RUN/videos --no-record --success-criteria=0.4 --episode-start=$FIRST --num-episodes=$N) ;;
   scenes) CMD=(python -m simple.cli.dr_decoupled_wbc simple/$T --data-dir=/official/demos/$SET/$T --dr-level=2 --num-episodes=$N --headless --save-dir=/runs/$RUN/out) ;;
   *) R=always; [ $KIND = psi0 ] && R=on-query   # the authors' launcher uses on-query for Psi0; the other two agents do not support it
-    CMD=(eval-decoupled-wbc simple/$T ${KIND}_decoupled_wbc $SET --host=127.0.0.1 --port=$PORT --sim-mode=mujoco_isaac --headless
-      --data-format=lerobot --data-dir=/official/SIMPLE-eval/$T/$SET --eval-dir=/runs/$RUN/out --video-dir=/runs/$RUN/videos
-      --isaac-render=$R --episode-start=$FIRST --num-episodes=$N) ;;
+    [ -n "$CLOCK" ] && R=$RENDER
+    DATA=/official/SIMPLE-eval/$T/$SET; AG=$KIND; EX=()
+    [ $KIND = demo ] && { DATA=/official/demos/$SET/$T; AG=psi0; EX=(--demo --images /runs/_images/$RUN); }
+    [ -n "$SUB" ] && EX+=(--subframes $SUB); [ -n "$SAME" ] && EX+=(--same-demo ${SAME/:/ })
+    ARGS=(simple/$T ${AG}_decoupled_wbc $SET --host=127.0.0.1 --port=$PORT --sim-mode=mujoco_isaac --headless
+      --data-format=lerobot --data-dir=$DATA --eval-dir=/runs/$RUN/out --video-dir=/runs/$RUN/videos
+      --isaac-render=$R --episode-start=$FIRST --num-episodes=$N)
+    if [ -n "$CLOCK" ]; then CMD=(python /smoke/sim_eval.py --clock $CLOCK "${EX[@]}" --traj /runs/_traj/$RUN -- "${ARGS[@]}")
+    else CMD=(eval-decoupled-wbc "${ARGS[@]}"); fi ;;
 esac
 if [ $EXIT = 0 ]; then
   mark sim_start
@@ -84,7 +93,7 @@ if [ $EXIT = 0 ]; then
     $(vol t06-official /official readonly) $(vol t06-src /workspace/simple/src readonly,volume-subpath=SIMPLE/src) \
     $(vol t06-src /workspace/simple/scripts readonly,volume-subpath=SIMPLE/scripts) $(vol t06-simple-data /workspace/simple/data) \
     $(vol t06-kit $VENV/lib/python3.12/site-packages/omni/cache) $(vol t06-ov /root/.cache/ov) $(vol t06-nv /root/.nv/ComputeCache) \
-    $(vol t06-warp /root/.cache/warp) $(vol t06-runs /runs) -e PYTHONDONTWRITEBYTECODE=1 -e OMNI_KIT_ACCEPT_EULA=Y -e MUJOCO_GL=egl \
+    $(vol t06-warp /root/.cache/warp) $(vol t06-runs /runs) --mount "type=bind,src=$SM,dst=/smoke,readonly" -e PYTHONDONTWRITEBYTECODE=1 -e OMNI_KIT_ACCEPT_EULA=Y -e MUJOCO_GL=egl \
     -e NVIDIA_DRIVER_CAPABILITIES=compute,utility,graphics --entrypoint uv $SIM_IMG run --no-sync "${CMD[@]}" > "$OUT/sim.txt" 2>&1
   EXIT=$?; mark "sim_exit $EXIT"
 fi
@@ -92,12 +101,12 @@ END=$(date +%s); touch "$OUT/.stop"; wait $SAMPLER; rm -f "$OUT/.stop"
 
 [ $SERVED = 1 ] && { "${D[@]}" logs "$SRV" > "$OUT/server.txt" 2>&1; "${D[@]}" stop -t 10 "$SRV" >/dev/null 2>&1; }
 "${D[@]}" inspect "$SIM" $([ $SERVED = 1 ] && echo "$SRV") > "$OUT/docker_inspect.json" 2>/dev/null
-"${D[@]}" run --rm --network none $(vol t06-runs /runs readonly) --entrypoint /bin/sh psi:sm120 -c "[ -d /runs/$RUN ] && tar -C /runs/$RUN -cf - . || tar -cf - -T /dev/null" | tar -xf - -C "$OUT" --no-same-owner
+"${D[@]}" run --rm --network none $(vol t06-runs /runs readonly) --entrypoint /bin/sh psi:sm120 -c "cp /runs/_traj/$RUN/episodes.jsonl /tmp/ 2>/dev/null; [ -d /runs/$RUN ] && tar -C /runs/$RUN -cf - . \$([ -f /tmp/episodes.jsonl ] && echo '-C /tmp episodes.jsonl') || tar -cf - -T /dev/null" | tar -xf - -C "$OUT" --no-same-owner
 python3 -I - "$OUT" "$ISO" "$((END-START))" "$EXIT" "$(git -C "$SM" rev-parse HEAD)" "$(git -C "$SM" status --porcelain -- . | wc -l)" \
   "$("${D[@]}" image inspect --format '{{.Id}}' $SIM_IMG)" "$([ $SRV_IMG = none ] || "${D[@]}" image inspect --format '{{.Id}}' $SRV_IMG)" \
-  "$KIND" "$SET" "$FIRST" "$N" "${SRV_CMD[*]:-}" "${CMD[*]}" <<'EOF'
+  "$KIND" "$SET" "$FIRST" "$N" "${SRV_CMD[*]:-}" "${CMD[*]}" "$(sha256sum "$SM/../README.md" | cut -c1-16)" <<'EOF'
 import csv, datetime as dt, json, sys
-o, iso, sec, code, commit, dirty, sim_id, srv_id, kind, st, first, n, srv_cmd, sim_cmd = sys.argv[1:]
+o, iso, sec, code, commit, dirty, sim_id, srv_id, kind, st, first, n, srv_cmd, sim_cmd, card = sys.argv[1:]
 rows = list(csv.DictReader(open(f"{o}/mem.csv")))
 g = [int(r["gpu_mib"]) for r in rows]
 phases = [l.split(maxsplit=1) for l in open(f"{o}/phases.txt")]
@@ -105,7 +114,7 @@ s = next((float(t) for t, p in phases if p.startswith("sim_start")), None)
 before = [int(r["gpu_mib"]) for r in rows if s and float(r["time"]) < s]
 json.dump({"commit": commit, "dirty_files_in_smoke": int(dirty), "simulator_image": sim_id, "server_image": srv_id or None,
            "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c", "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
-           "config": {"kind": kind, "set": st, "first": int(first), "episodes": int(n), "server_cmd": srv_cmd, "sim_cmd": sim_cmd},
+           "card_sha256": card, "config": {"kind": kind, "set": st, "first": int(first), "episodes": int(n), "server_cmd": srv_cmd, "sim_cmd": sim_cmd},
            "seed": "none set by the evaluation script; scenes are fixed files", "start": iso,
            "end": dt.datetime.now().astimezone().isoformat(timespec="seconds"), "exit_code": int(code), "gpu_hours": round(int(sec) / 3600, 3),
            "gpu_mib_idle_before": g[0] if g else None, "gpu_mib_peak": max(g, default=None),

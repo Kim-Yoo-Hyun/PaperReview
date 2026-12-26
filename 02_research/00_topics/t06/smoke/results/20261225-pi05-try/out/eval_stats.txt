@@ -1,0 +1,3 @@
+================
+run: simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 - pi05_decoupled_wbc
+episode_0: False 
