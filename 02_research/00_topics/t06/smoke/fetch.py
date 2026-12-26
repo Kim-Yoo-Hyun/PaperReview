@@ -1,6 +1,7 @@
 """Download the official SIMPLE weights, demos and eval scenes of one task at pinned commits.
 
 Runs in the psi:sm120 image (it has huggingface_hub), no GPU:  fetch.py <out_dir>
+fetch.py <out_dir> <task> ...   only the current demos (2026-11-12 archive) of other tasks, added to the same folder and manifest
 Every file comes from the authors' Hugging Face organisation USC-PSI-Lab, nothing from other
 folders on this machine. Writes <out_dir>/manifest.json with repo, commit, size and SHA256.
 """
@@ -45,6 +46,19 @@ def unzip(src, dst):
             assert not n.startswith("/") and ".." not in pathlib.PurePosixPath(n).parts, n
         z.extractall(dst)
 
+
+if len(sys.argv) > 2:
+    man = json.loads((OUT / "manifest.json").read_text())
+    for t in sys.argv[2:]:
+        tag = "2026-11-12"; rev = DEMOS[tag]; dst = OUT / "demos" / tag / t
+        z = hf_hub_download(DATA, f"simple/{t}.zip", repo_type="dataset", revision=FULL[rev], local_dir=OUT / "zips" / "demos" / tag)
+        with zipfile.ZipFile(z) as f:
+            roots = {pathlib.PurePosixPath(n).parts[0] for n in f.namelist()}
+        assert roots == {t} and not dst.exists(), (roots, dst)
+        unzip(z, OUT / "zips" / "tmp"); shutil.move(OUT / "zips" / "tmp" / t, dst)
+        man.append(dict(repo=DATA, commit=FULL[rev], path=f"demos/{tag}/{t}", file=f"simple/{t}.zip", size=pathlib.Path(z).stat().st_size, sha256=sha(z)))
+        (OUT / "manifest.json").write_text(json.dumps(man, indent=1))
+    print("added", sys.argv[2:]); sys.exit()
 
 man = []
 snapshot_download(MODEL[0], repo_type="model", revision=MODEL[2], allow_patterns=WEIGHTS,

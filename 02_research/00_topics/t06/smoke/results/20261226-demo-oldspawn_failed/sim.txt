@@ -1,0 +1,84 @@
+Writing eval logs to /runs/20261226-demo-oldspawn/out/eval_latest.log
+[?25h╭──────────────────────────────── SIMPLE Eval ─────────────────────────────────╮
+│ SIMPLE Eval                                                                  │
+│ simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0          0/1 episodes │
+│ policy psi0_decoupled_wbc                                                    │
+│ success 0/0 (n/a)                                         workers 1/1 active │
+│ setup 206.7s  ep -  step/s -                                                 │
+│ eval-dir /runs/20261226-demo-oldspawn/out                                    │
+│ WORKER       STATE            EP           DONE        STEP                  │
+│ 0            ⠋ run            ep0          0/1         0/1200                │
+╰──────────────────────────────────────────────────────────────────────────────╯[?25h[?25hTraceback (most recent call last):
+  File "/smoke/sim_eval.py", line 205, in <module>
+    ev.typer_main()
+  File "/workspace/simple/src/simple/cli/eval_decoupled_wbc.py", line 873, in typer_main
+    typer.run(main)
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/typer/main.py", line 1922, in run
+    app()
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/typer/main.py", line 1152, in __call__
+    raise e
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/typer/main.py", line 1135, in __call__
+    return get_command(self)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/click/core.py", line 1514, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/typer/core.py", line 709, in main
+    return _main(
+           ^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/typer/core.py", line 188, in _main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/click/core.py", line 1298, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/click/core.py", line 853, in invoke
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/typer/main.py", line 1514, in wrapper
+    return callback(**use_params)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/src/simple/cli/eval_decoupled_wbc.py", line 845, in main
+    run_eval(
+  File "/workspace/simple/src/simple/cli/eval_decoupled_wbc.py", line 640, in run_eval
+    stats = _run_eval_worker(
+            ^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/src/simple/cli/eval_decoupled_wbc.py", line 405, in _run_eval_worker
+    observation, info = env.reset(options={"state_dict": env_conf})
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/src/simple/envs/wrappers/video_recorder.py", line 48, in reset
+    observations, info = super().reset(**kwargs)
+                         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/core.py", line 333, in reset
+    return self.env.reset(seed=seed, options=options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/wrappers/common.py", line 146, in reset
+    return super().reset(seed=seed, options=options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/core.py", line 333, in reset
+    return self.env.reset(seed=seed, options=options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/wrappers/common.py", line 400, in reset
+    return super().reset(seed=seed, options=options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/core.py", line 333, in reset
+    return self.env.reset(seed=seed, options=options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/wrappers/common.py", line 293, in reset
+    return env_reset_passive_checker(self.env, seed=seed, options=options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/utils/passive_env_checker.py", line 185, in env_reset_passive_checker
+    result = env.reset(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/smoke/sim_eval.py", line 143, in reset
+    out = reset0(self, *a, **k)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/src/simple/envs/sonic_loco_manip.py", line 129, in reset
+    self.task.reset(seed, options)
+  File "/workspace/simple/src/simple/tasks/g1_wholebody_locomotion_pick_between_tables_teleop.py", line 273, in reset
+    super().reset(seed, options)
+  File "/workspace/simple/src/simple/core/task.py", line 145, in reset
+    assert self.uid == options["state_dict"]["uid"], f"load the wrong state dict for the {self.uid} task ?!"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: load the wrong state dict for the g1_wholebody_locomotion_pick_between_tables_teleop task ?!
+[206.836s] Simulation App Shutting Down

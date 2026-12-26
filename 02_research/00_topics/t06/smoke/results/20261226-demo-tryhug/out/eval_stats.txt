@@ -1,0 +1,4 @@
+================
+run: simple/G1WholebodyPickAndPlaceAndHugContainerTeleop-v0 - psi0_decoupled_wbc
+episode_0: True 
+episode_1: False 

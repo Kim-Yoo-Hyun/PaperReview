@@ -1,0 +1,96 @@
+Writing eval logs to /runs/20261226-demo-tryfaucet/out/eval_latest.log
+[?25h╭──────────────────────────────── SIMPLE Eval ─────────────────────────────────╮
+│ SIMPLE Eval                                                                  │
+│ simple/G1WholebodyOpenFaucetTeleop-v0  policy                   0/1 episodes │
+│ psi0_decoupled_wbc                                                           │
+│ success 0/0 (n/a)                                         workers 1/1 active │
+│ setup 198.8s  ep -  step/s -                                                 │
+│ eval-dir /runs/20261226-demo-tryfaucet/out                                   │
+│ WORKER       STATE            EP           DONE        STEP                  │
+│ 0            ⠋ run            ep0          0/1         0/1000                │
+╰──────────────────────────────────────────────────────────────────────────────╯[?25h[?25hTraceback (most recent call last):
+  File "/smoke/sim_eval.py", line 205, in <module>
+    
+    ^
+  File "/workspace/simple/src/simple/cli/eval_decoupled_wbc.py", line 873, in typer_main
+    typer.run(main)
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/typer/main.py", line 1922, in run
+    app()
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/typer/main.py", line 1152, in __call__
+    raise e
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/typer/main.py", line 1135, in __call__
+    return get_command(self)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/click/core.py", line 1514, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/typer/core.py", line 709, in main
+    return _main(
+           ^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/typer/core.py", line 188, in _main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/click/core.py", line 1298, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/click/core.py", line 853, in invoke
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/typer/main.py", line 1514, in wrapper
+    return callback(**use_params)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/src/simple/cli/eval_decoupled_wbc.py", line 845, in main
+    run_eval(
+  File "/workspace/simple/src/simple/cli/eval_decoupled_wbc.py", line 640, in run_eval
+    stats = _run_eval_worker(
+            ^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/src/simple/cli/eval_decoupled_wbc.py", line 405, in _run_eval_worker
+    observation, info = env.reset(options={"state_dict": env_conf})
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/src/simple/envs/wrappers/video_recorder.py", line 48, in reset
+    observations, info = super().reset(**kwargs)
+                         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/core.py", line 333, in reset
+    return self.env.reset(seed=seed, options=options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/wrappers/common.py", line 146, in reset
+    return super().reset(seed=seed, options=options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/core.py", line 333, in reset
+    return self.env.reset(seed=seed, options=options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/wrappers/common.py", line 400, in reset
+    return super().reset(seed=seed, options=options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/core.py", line 333, in reset
+    return self.env.reset(seed=seed, options=options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/wrappers/common.py", line 293, in reset
+    return env_reset_passive_checker(self.env, seed=seed, options=options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/.venv/lib/python3.12/site-packages/gymnasium/utils/passive_env_checker.py", line 185, in env_reset_passive_checker
+    result = env.reset(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/smoke/sim_eval.py", line 143, in reset
+    
+  File "/workspace/simple/src/simple/envs/sonic_loco_manip.py", line 129, in reset
+    self.task.reset(seed, options)
+  File "/workspace/simple/src/simple/tasks/g1_wholebody_open_faucet_teleop.py", line 245, in reset
+    super().reset(seed, options)
+  File "/workspace/simple/src/simple/core/task.py", line 147, in reset
+    self.dr.load_state_dict(options["state_dict"],dr_level=dr_level)
+  File "/workspace/simple/src/simple/dr/manager.py", line 112, in load_state_dict
+    rnd.load_state_dict(rnd_state)
+  File "/workspace/simple/src/simple/dr/scene.py", line 46, in load_state_dict
+    self._inner_state = self.scene_manager[scene_uid]
+                        ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/workspace/simple/src/simple/scenes/scene_manager.py", line 60, in __getitem__
+    return self.load(scene_uid)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/src/simple/scenes/hssd.py", line 77, in load
+    scene_dir = resolve_data_path(f"scenes/hssd/{scene_name}",auto_download=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/simple/src/simple/utils.py", line 201, in resolve_data_path
+    raise FileNotFoundError(
+FileNotFoundError: Download did not materialize /workspace/simple/data/scenes_hssd_107733960_175999701.zip for scenes/hssd/107733960_175999701
+[199.116s] Simulation App Shutting Down

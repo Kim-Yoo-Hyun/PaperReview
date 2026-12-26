@@ -93,3 +93,29 @@ setsid -f bash stage1.sh          # 정규화 확인, 재생, 판정, 점수 재
 docker run --rm --network none --mount type=bind,src=$PWD,dst=/smoke,readonly --mount type=volume,src=t06-runs,dst=/runs,readonly \
   --mount type=bind,src=<출력 폴더>,dst=/o --entrypoint /workspace/.venv-psi/bin/python psi:sm120 -I /smoke/summarize_scores.py /smoke/results /runs /o/scores.json
 ```
+
+<a id="시작-위치"></a>
+
+## 시작 위치와 후보 과제 (2026-12-26)
+
+계획과 판정은 [카드](../README.md#시작-위치)에 있다. 위치는 정책이 움직이기 시작할 때 로봇 골반의 x·y다.
+
+| 놓는 방식과 위치 (시연 0~2번) | 4월판 설정과의 차이 | 지금 판 설정과의 차이 | 4월판 시연 영상 첫 화면과의 어긋남(중앙값) |
+|---|---:|---:|---:|
+| 지금 방식, 지금 판 위치(`20261225-demo-fast00`) | −6.13 cm | −0.06 cm | 0.4~0.7픽셀(시연 0~19번 모두 0.4~0.9) |
+| 옛 방식, 4월판 위치(`20261226-demo-oldspawn`) | −6.14 cm | −0.07 cm | 0.6~0.8픽셀 |
+| 지금 방식, 4월판 위치(`20261226-demo-tryapr`, 0~1번) | −0.06 cm | +6.01 cm | 11.6픽셀, 0.5픽셀 |
+
+- 옛 방식은 `22c06f2` 전의 다리·허리 초기값(모두 0)과 발 높이 맞춤 없음을 지금 코드에서 되살린 것이다(`sim_eval.py --old-spawn`). 옛 코드 전체를 돌린 것은 아니다.
+- 마지막 줄의 시연 1번은 탁자가 물결무늬 유리라 특징점이 배경에 몰린다. 상위 10% 어긋남은 4.1픽셀이다(지금 위치에서는 1.1픽셀).
+- `oldspawn`의 시연 3개는 모두 실패로 끝났다. 4월판 시연에는 끝에 붙은 50~100행이 없어 성공 판정 전에 행동이 끝난다. 재생 성공률로 읽지 않는다.
+- **종료 코드 주의:** 시뮬레이터는 중간에 죽어도 0으로 끝난다(`20261226-demo-oldspawn_failed`, `20261226-demo-tryfaucet`). 그래서 `run.sh`가 끝난 에피소드 수를 세고, 모자라면 92로 끝낸다. 1단계 실행은 에피소드 수를 모두 확인했다.
+- 후보 과제의 방 데이터(HSSD)는 처음 쓸 때 저자 코드가 내려받는다. 미리 받아 두었다.
+
+```sh
+docker run ... psi:sm120 -I /smoke/fetch.py /official G1WholebodyOpenFaucetTeleop-v0 G1WholebodyPickAndPlaceAndHugContainerTeleop-v0 G1WholebodyOpenTrashCanTeleop-v0
+docker run ... psi:sm120 -I /smoke/nearest_starts.py /official /o/starts_april.json
+setsid -f bash stage1b.sh         # 시작 위치 18회, 후보 과제 재생 3회
+python3 -I summarize_start.py results results/stage1b/start.json
+docker run ... psi:sm120 -I /smoke/first_images.py /runs /official /o <실행 이름들>
+```

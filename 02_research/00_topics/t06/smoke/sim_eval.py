@@ -12,9 +12,12 @@ The SIMPLE source (cb29f05) stays untouched and read-only; this file changes it 
               so that the renderer's history settles on the new state. "gap": as many times as control steps were
               skipped, at least 32.
 --same-demo D N,N,..   render check: every episode replays demo D, the k-th one with the k-th value of N.
+--start FILE:KEY       robot start pose per episode from FILE[KEY][episode] (nearest_starts.py) instead of the scene's own.
+--old-spawn   start with straight legs and waist and without placing the feet, as before SIMPLE commit 22c06f2 (2026-11-09).
 --demo        the "policy" is the demonstration itself: the Psi0 agent asks a client that returns the next 24 recorded
               actions, so the replay goes through exactly the code that a policy goes through.
-Every control step is recorded (time, full MuJoCo qpos) to compare runs and to look at episodes later.
+Every control step is recorded (time, full MuJoCo qpos) to compare runs and to look at episodes later, and the first image
+the policy gets (first_epNNN.npy) to check that the scene is complete.
 """
 import argparse, hashlib, importlib, json, pathlib, sys, time
 import numpy as np
@@ -26,6 +29,8 @@ ap.add_argument("--images")
 ap.add_argument("--traj", required=True)
 ap.add_argument("--subframes")
 ap.add_argument("--same-demo", nargs=2)
+ap.add_argument("--start")
+ap.add_argument("--old-spawn", action="store_true")
 i = sys.argv.index("--")
 A = ap.parse_args(sys.argv[1:i])
 sys.argv = ["eval-decoupled-wbc", *sys.argv[i + 1:]]
@@ -86,6 +91,15 @@ class DemoClient:
 
 
 get0 = lr.get_episode_lerobot
+START = None
+if A.start:
+    f, key = A.start.rsplit(":", 1)
+    START = json.loads(pathlib.Path(f).read_text())[key]
+if A.old_spawn:
+    import simple.robots.g1_sonic as g1
+    for c in (g1.G1Sonic.controller_cfg.left_leg_cfg, g1.G1Sonic.controller_cfg.right_leg_cfg, g1.G1Sonic.controller_cfg.waist_cfg):
+        c.init_qpos = [0.0] * len(c.init_qpos)
+    g1.G1Sonic._place_feet_on_ground = lambda self: None
 
 
 def subframes(n):                     # simple.engines.isaacsim can only be imported after Isaac has started
@@ -103,6 +117,11 @@ def get_episode(ds, idx, *a, **k):
         v = A.same_demo[1].split(",")
         subframes(v[idx % len(v)]); idx = int(A.same_demo[0])
     conf, ep = get0(ds, idx, *a, **k)
+    if A.old_spawn:                   # the April demos carry the task's former name; the scene is the same
+        conf["uid"] = conf["uid"].replace("_sonic", "_teleop")
+    if START:
+        p = START[str(int(idx))]
+        conf["dr_state_dict"]["spatial"]["g1_sonic"].update(position=list(p["position"]), quaternion=list(p["quaternion"]))
     if A.demo:
         S["rows"] = np.stack([np.asarray(r["action"], dtype=np.float32) for r in ep])
         assert S["rows"].shape[1] == 36, S["rows"].shape
@@ -142,6 +161,8 @@ def step(self, action):
 
 
 def get_action(self, *a, **k):        # the base method is called once per policy step
+    if not S["policy"]:
+        np.save(TRAJ / f"first_ep{S['ep']:03d}.npy", np.asarray(a[0]["head_stereo_left"], dtype=np.uint8))
     S["policy"] = True
     return act0(self, *a, **k)
 
@@ -162,6 +183,10 @@ def flush():
                control_dt_min=float((t[:, 1] - t[:, 0]).min()), control_dt_max=float((t[:, 1] - t[:, 0]).max()),
                gap_max=float(np.abs(t[1:, 0] - t[:-1, 1]).max()), rendered_steps=int(np.array(c["rendered"])[p][:n].sum()),
                steps_per_s=round((n - 1) / max(pw[-1] - pw[0], 1e-9), 2), qpos_sha256=hashlib.sha256(q[:k].tobytes()).hexdigest()[:16])
+    w = q[int(np.argmax(p))][:7]; s = q[0][:7]
+    yaw = lambda v: float(np.degrees(np.arctan2(2 * (v[3] * v[6] + v[4] * v[5]), 1 - 2 * (v[5] ** 2 + v[6] ** 2))))
+    row["robot_xy_yaw_at_policy_start"] = [round(float(w[0]), 4), round(float(w[1]), 4), round(yaw(w), 3)]
+    row["robot_xy_yaw_after_first_step"] = [round(float(s[0]), 4), round(float(s[1]), 4), round(yaw(s), 3)]
     if A.demo:
         row["demo_rows"] = len(S["rows"])
     with open(TRAJ / "episodes.jsonl", "a") as f:
