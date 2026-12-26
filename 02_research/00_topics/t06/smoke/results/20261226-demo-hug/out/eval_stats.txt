@@ -1,0 +1,22 @@
+================
+run: simple/G1WholebodyPickAndPlaceAndHugContainerTeleop-v0 - psi0_decoupled_wbc
+episode_0: True 
+episode_1: False 
+episode_2: False 
+episode_3: False 
+episode_4: False 
+episode_5: False 
+episode_6: True 
+episode_7: True 
+episode_8: True 
+episode_9: True 
+episode_10: True 
+episode_11: True 
+episode_12: True 
+episode_13: False 
+episode_14: True 
+episode_15: True 
+episode_16: True 
+episode_17: False 
+episode_18: True 
+episode_19: True 

@@ -1,0 +1,28 @@
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 22,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": null,
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "demo",
+    "task": "G1WholebodyPickAndPlaceAndHugContainerTeleop-v0",
+    "set": "2026-11-12",
+    "server_seed": null,
+    "first": 0,
+    "episodes": 20,
+    "server_cmd": "",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --demo --images /runs/_images/20261226-demo-hug --subframes gap --traj /runs/_traj/20261226-demo-hug -- simple/G1WholebodyPickAndPlaceAndHugContainerTeleop-v0 psi0_decoupled_wbc 2026-11-12 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/demos/2026-11-12/G1WholebodyPickAndPlaceAndHugContainerTeleop-v0 --eval-dir=/runs/20261226-demo-hug/out --video-dir=/runs/20261226-demo-hug/videos --isaac-render=on-query --episode-start=0 --num-episodes=20"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T20:16:14+09:00",
+  "end": "2026-12-26T20:29:37+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.223,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 8524,
+  "gpu_mib_peak_before_simulator": 884,
+  "host_ram_gib_peak": 27.39
+}

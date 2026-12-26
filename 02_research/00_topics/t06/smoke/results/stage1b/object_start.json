@@ -1,0 +1,134 @@
+{
+ "20261226-psi0-L0apr1/1/cracker_box": {
+  "move_cm": 14.5,
+  "tilt_deg": 89.1,
+  "first_step": 2,
+  "knocked_over": true
+ },
+ "20261226-psi0-L0apr1/9/cracker_box": {
+  "move_cm": 13.2,
+  "tilt_deg": 65.1,
+  "first_step": 3,
+  "knocked_over": true
+ },
+ "20261226-psi0-L0apr2/1/cracker_box": {
+  "move_cm": 14.5,
+  "tilt_deg": 89.1,
+  "first_step": 2,
+  "knocked_over": true
+ },
+ "20261226-psi0-L0apr2/9/cracker_box": {
+  "move_cm": 13.2,
+  "tilt_deg": 65.1,
+  "first_step": 3,
+  "knocked_over": true
+ },
+ "20261226-psi0-L0apr3/1/cracker_box": {
+  "move_cm": 14.5,
+  "tilt_deg": 89.1,
+  "first_step": 2,
+  "knocked_over": true
+ },
+ "20261226-psi0-L0apr3/9/cracker_box": {
+  "move_cm": 13.2,
+  "tilt_deg": 65.1,
+  "first_step": 3,
+  "knocked_over": true
+ },
+ "20261226-psi0-L1apr1/1/cracker_box": {
+  "move_cm": 13.9,
+  "tilt_deg": 81.0,
+  "first_step": 2,
+  "knocked_over": true
+ },
+ "20261226-psi0-L1apr1/7/cracker_box": {
+  "move_cm": 14.7,
+  "tilt_deg": 90.1,
+  "first_step": 4,
+  "knocked_over": true
+ },
+ "20261226-psi0-L1apr1/9/cracker_box": {
+  "move_cm": 14.4,
+  "tilt_deg": 89.8,
+  "first_step": 3,
+  "knocked_over": true
+ },
+ "20261226-psi0-L1apr2/1/cracker_box": {
+  "move_cm": 13.9,
+  "tilt_deg": 81.0,
+  "first_step": 2,
+  "knocked_over": true
+ },
+ "20261226-psi0-L1apr2/7/cracker_box": {
+  "move_cm": 14.7,
+  "tilt_deg": 90.1,
+  "first_step": 4,
+  "knocked_over": true
+ },
+ "20261226-psi0-L1apr2/9/cracker_box": {
+  "move_cm": 14.4,
+  "tilt_deg": 89.8,
+  "first_step": 3,
+  "knocked_over": true
+ },
+ "20261226-psi0-L1apr3/1/cracker_box": {
+  "move_cm": 13.9,
+  "tilt_deg": 81.0,
+  "first_step": 2,
+  "knocked_over": true
+ },
+ "20261226-psi0-L1apr3/7/cracker_box": {
+  "move_cm": 14.7,
+  "tilt_deg": 90.1,
+  "first_step": 4,
+  "knocked_over": true
+ },
+ "20261226-psi0-L1apr3/9/cracker_box": {
+  "move_cm": 14.4,
+  "tilt_deg": 89.8,
+  "first_step": 3,
+  "knocked_over": true
+ },
+ "20261226-psi0-L2apr1/4/cracker_box": {
+  "move_cm": 12.7,
+  "tilt_deg": 71.9,
+  "first_step": 2,
+  "knocked_over": true
+ },
+ "20261226-psi0-L2apr1/4/blue_screwdriver": {
+  "move_cm": 8.2,
+  "tilt_deg": 38.8,
+  "first_step": 17,
+  "knocked_over": false
+ },
+ "20261226-psi0-L2apr2/4/cracker_box": {
+  "move_cm": 12.7,
+  "tilt_deg": 71.9,
+  "first_step": 2,
+  "knocked_over": true
+ },
+ "20261226-psi0-L2apr2/4/blue_screwdriver": {
+  "move_cm": 8.2,
+  "tilt_deg": 38.8,
+  "first_step": 17,
+  "knocked_over": false
+ },
+ "20261226-psi0-L2apr3/4/cracker_box": {
+  "move_cm": 12.7,
+  "tilt_deg": 71.9,
+  "first_step": 2,
+  "knocked_over": true
+ },
+ "20261226-psi0-L2apr3/4/blue_screwdriver": {
+  "move_cm": 8.2,
+  "tilt_deg": 38.8,
+  "first_step": 17,
+  "knocked_over": false
+ },
+ "20261226-demo-faucet/11/knife": {
+  "move_cm": 1.9,
+  "tilt_deg": 3.8,
+  "first_step": 1,
+  "knocked_over": false
+ }
+}

@@ -112,10 +112,34 @@ docker run --rm --network none --mount type=bind,src=$PWD,dst=/smoke,readonly --
 - **종료 코드 주의:** 시뮬레이터는 중간에 죽어도 0으로 끝난다(`20261226-demo-oldspawn_failed`, `20261226-demo-tryfaucet`). 그래서 `run.sh`가 끝난 에피소드 수를 세고, 모자라면 92로 끝낸다. 1단계 실행은 에피소드 수를 모두 확인했다.
 - 후보 과제의 방 데이터(HSSD)는 처음 쓸 때 저자 코드가 내려받는다. 미리 받아 두었다.
 
+<a id="시작-위치-결과"></a>
+
+**결과.** 판정은 [카드](../README.md#시작-위치)에 있다. 장면별 값은 `results/stage1b/start.json`이다.
+
+| 반복(서버 시드) | 지금 시작 위치 | 약 6 cm 앞 |
+|---|---:|---:|
+| 1 (42) | 23/30 | 9/30 |
+| 2 (43) | 21/30 | 14/30 |
+| 3 (44) | 17/30 | 13/30 |
+
+- 판정에 쓰지 않는 묶음 부트스트랩 95% 구간은 −45.2~−10.7%p다. 3회의 결과가 갈린 장면은 지금 위치 17개, 앞쪽 16개다.
+- 정책이 시작할 때의 로봇 위치는 180회 모두 계획한 위치와 0.5 cm 안이다. 성공 여부는 240회 모두 저자 코드의 기록과 같다.
+- **상자가 미리 넘어진 장면**(`object_start.py`, `results/stage1b/object_start.json`): 상자는 기록 2~4번째 step(0.1초 안)부터 움직인다. 정책은 122번째 step에 시작한다. 시연 1번은 같은 위치에 옛 방식으로 놓으면(`20261226-demo-oldspawn`) 넘어지지 않고, 지금 방식으로 놓으면(`20261226-demo-tryapr`) 넘어진다. 나머지 장면은 옛 방식으로 확인하지 않았다.
+- **첫 화면**(`results/stage1b/first_images.json`): 수치 표시에 걸린 화면은 없다. Ψ0는 3회 중앙값과의 차이가 1.0 이하, 재생은 시연 영상과의 차이가 수도꼭지 10.3~24.9, 상자 안기 6.5~13.1, 쓰레기통 4.0~9.4다. 240장을 모두 눈으로 봤고, 수도꼭지와 쓰레기통은 화면 위쪽 끝의 물체를 시연 영상과 나란히 놓고 봤다.
+- GPU 사용은 Ψ0 3.7시간, 재생 0.7시간이다.
+
+**두 번째 모델 조사**(2026-12-26, 파일 목록과 정규화 값만 확인, 실행 안 함) [외부]
+
+- 공식 저장소(USC-PSI-Lab/psi-model)에는 세 과제의 Ψ0만 있다. ACT, π0.5, DP, GR00T 등 다른 모델은 없다.
+- [ErvinZzz/simple-baselines-finetuned](https://huggingface.co/ErvinZzz/simple-baselines-finetuned)(`00dd4b77`, 라이선스 other)에는 OpenTrashCan만 있다. `pi05/OTC`(7.47 GB)의 정규화 값 444개가 공식 OpenTrashCan 시연과 모두 같다. `gr00t16/OTC`는 `config.json`이 없다. Psi0 저장소의 openpi 설정에는 이 과제가 없어 π0.5를 돌리려면 항목을 더해야 한다.
+- 같은 저자의 평가 영상([ErvinZzz/bsp-model](https://huggingface.co/ErvinZzz/bsp-model), `adaa62d9`)을 파일 이름으로 세면 OpenTrashCan에서 π0.5는 9/30, Ψ0는 24/30이다. 평가 조건은 확인하지 않았다.
+- OpenFaucet과 PickAndPlaceAndHugContainer는 Hugging Face와 웹 검색에서 Ψ0 계열 말고 찾지 못했다.
+
 ```sh
 docker run ... psi:sm120 -I /smoke/fetch.py /official G1WholebodyOpenFaucetTeleop-v0 G1WholebodyPickAndPlaceAndHugContainerTeleop-v0 G1WholebodyOpenTrashCanTeleop-v0
 docker run ... psi:sm120 -I /smoke/nearest_starts.py /official /o/starts_april.json
 setsid -f bash stage1b.sh         # 시작 위치 18회, 후보 과제 재생 3회
+docker run ... psi:sm120 -I /smoke/object_start.py /runs /o/object_start.json <실행 이름들>   # 먼저 돌린다
 python3 -I summarize_start.py results results/stage1b/start.json
 docker run ... psi:sm120 -I /smoke/first_images.py /runs /official /o <실행 이름들>
 ```

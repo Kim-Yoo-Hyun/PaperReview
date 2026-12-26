@@ -1,0 +1,663 @@
+2026-12-26T16:15:57+09:00 start: psi0 trystart dr-level-0@april 0 1 sim on-query gap - 43
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 2,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-0@april",
+    "server_seed": 43,
+    "first": 0,
+    "episodes": 1,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 43 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --start /smoke/starts_april.json:dr-level-0 --traj /runs/_traj/20261226-psi0-trystart -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-0 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-0 --eval-dir=/runs/20261226-psi0-trystart/out --video-dir=/runs/20261226-psi0-trystart/videos --isaac-render=on-query --episode-start=0 --num-episodes=1"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T16:15:57+09:00",
+  "end": "2026-12-26T16:22:03+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.101,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 15355,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 26.23
+}
+2026-12-26T16:22:03+09:00 exit 0: psi0 trystart dr-level-0@april 0 1 sim on-query gap - 43
+2026-12-26T16:22:03+09:00 check: D=$(ls -d results/*-psi0-trystart | tail -1); grep -q "^seed 43" $D/server.txt && grep -q "\"exit_code\": 0" $D/run_meta.json && wc -l < $D/episodes.jsonl | grep -qx 1
+2026-12-26T16:22:03+09:00 check passed
+2026-12-26T16:22:03+09:00 start: psi0 L0now1 dr-level-0 0 10 sim on-query gap - 42
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 3,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-0",
+    "server_seed": 42,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 42 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --traj /runs/_traj/20261226-psi0-L0now1 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-0 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-0 --eval-dir=/runs/20261226-psi0-L0now1/out --video-dir=/runs/20261226-psi0-L0now1/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T16:22:03+09:00",
+  "end": "2026-12-26T16:34:11+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.201,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16167,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 30.38
+}
+2026-12-26T16:34:11+09:00 exit 0: psi0 L0now1 dr-level-0 0 10 sim on-query gap - 42
+2026-12-26T16:34:11+09:00 start: psi0 L0apr1 dr-level-0@april 0 10 sim on-query gap - 42
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 4,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-0@april",
+    "server_seed": 42,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 42 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --start /smoke/starts_april.json:dr-level-0 --traj /runs/_traj/20261226-psi0-L0apr1 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-0 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-0 --eval-dir=/runs/20261226-psi0-L0apr1/out --video-dir=/runs/20261226-psi0-L0apr1/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T16:34:11+09:00",
+  "end": "2026-12-26T16:46:47+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.209,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16103,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 30.81
+}
+2026-12-26T16:46:48+09:00 exit 0: psi0 L0apr1 dr-level-0@april 0 10 sim on-query gap - 42
+2026-12-26T16:46:48+09:00 start: psi0 L1apr1 dr-level-1@april 0 10 sim on-query gap - 42
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 5,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-1@april",
+    "server_seed": 42,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 42 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --start /smoke/starts_april.json:dr-level-1 --traj /runs/_traj/20261226-psi0-L1apr1 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-1 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-1 --eval-dir=/runs/20261226-psi0-L1apr1/out --video-dir=/runs/20261226-psi0-L1apr1/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T16:46:48+09:00",
+  "end": "2026-12-26T17:00:05+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.221,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16169,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 29.08
+}
+2026-12-26T17:00:05+09:00 exit 0: psi0 L1apr1 dr-level-1@april 0 10 sim on-query gap - 42
+2026-12-26T17:00:05+09:00 start: psi0 L1now1 dr-level-1 0 10 sim on-query gap - 42
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 6,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-1",
+    "server_seed": 42,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 42 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --traj /runs/_traj/20261226-psi0-L1now1 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-1 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-1 --eval-dir=/runs/20261226-psi0-L1now1/out --video-dir=/runs/20261226-psi0-L1now1/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T17:00:05+09:00",
+  "end": "2026-12-26T17:11:16+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.186,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16550,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 28.5
+}
+2026-12-26T17:11:17+09:00 exit 0: psi0 L1now1 dr-level-1 0 10 sim on-query gap - 42
+2026-12-26T17:11:17+09:00 start: psi0 L2now1 dr-level-2 0 10 sim on-query gap - 42
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 7,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-2",
+    "server_seed": 42,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 42 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --traj /runs/_traj/20261226-psi0-L2now1 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-2 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-2 --eval-dir=/runs/20261226-psi0-L2now1/out --video-dir=/runs/20261226-psi0-L2now1/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T17:11:17+09:00",
+  "end": "2026-12-26T17:23:21+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.2,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 15845,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 30.01
+}
+2026-12-26T17:23:21+09:00 exit 0: psi0 L2now1 dr-level-2 0 10 sim on-query gap - 42
+2026-12-26T17:23:21+09:00 start: psi0 L2apr1 dr-level-2@april 0 10 sim on-query gap - 42
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 8,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-2@april",
+    "server_seed": 42,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 42 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --start /smoke/starts_april.json:dr-level-2 --traj /runs/_traj/20261226-psi0-L2apr1 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-2 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-2 --eval-dir=/runs/20261226-psi0-L2apr1/out --video-dir=/runs/20261226-psi0-L2apr1/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T17:23:21+09:00",
+  "end": "2026-12-26T17:35:55+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.209,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 15845,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 29.25
+}
+2026-12-26T17:35:55+09:00 exit 0: psi0 L2apr1 dr-level-2@april 0 10 sim on-query gap - 42
+2026-12-26T17:35:55+09:00 start: psi0 L0apr2 dr-level-0@april 0 10 sim on-query gap - 43
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 9,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-0@april",
+    "server_seed": 43,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 43 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --start /smoke/starts_april.json:dr-level-0 --traj /runs/_traj/20261226-psi0-L0apr2 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-0 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-0 --eval-dir=/runs/20261226-psi0-L0apr2/out --video-dir=/runs/20261226-psi0-L0apr2/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T17:35:55+09:00",
+  "end": "2026-12-26T17:48:49+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.214,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16167,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 31.35
+}
+2026-12-26T17:48:50+09:00 exit 0: psi0 L0apr2 dr-level-0@april 0 10 sim on-query gap - 43
+2026-12-26T17:48:50+09:00 start: psi0 L0now2 dr-level-0 0 10 sim on-query gap - 43
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 10,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-0",
+    "server_seed": 43,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 43 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --traj /runs/_traj/20261226-psi0-L0now2 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-0 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-0 --eval-dir=/runs/20261226-psi0-L0now2/out --video-dir=/runs/20261226-psi0-L0now2/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T17:48:50+09:00",
+  "end": "2026-12-26T18:01:07+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.204,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16301,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 31.32
+}
+2026-12-26T18:01:07+09:00 exit 0: psi0 L0now2 dr-level-0 0 10 sim on-query gap - 43
+2026-12-26T18:01:07+09:00 start: psi0 L1now2 dr-level-1 0 10 sim on-query gap - 43
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 11,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-1",
+    "server_seed": 43,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 43 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --traj /runs/_traj/20261226-psi0-L1now2 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-1 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-1 --eval-dir=/runs/20261226-psi0-L1now2/out --video-dir=/runs/20261226-psi0-L1now2/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T18:01:07+09:00",
+  "end": "2026-12-26T18:13:09+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.2,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16669,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 28.64
+}
+2026-12-26T18:13:09+09:00 exit 0: psi0 L1now2 dr-level-1 0 10 sim on-query gap - 43
+2026-12-26T18:13:09+09:00 start: psi0 L1apr2 dr-level-1@april 0 10 sim on-query gap - 43
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 12,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-1@april",
+    "server_seed": 43,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 43 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --start /smoke/starts_april.json:dr-level-1 --traj /runs/_traj/20261226-psi0-L1apr2 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-1 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-1 --eval-dir=/runs/20261226-psi0-L1apr2/out --video-dir=/runs/20261226-psi0-L1apr2/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T18:13:09+09:00",
+  "end": "2026-12-26T18:25:42+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.208,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16619,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 29.54
+}
+2026-12-26T18:25:42+09:00 exit 0: psi0 L1apr2 dr-level-1@april 0 10 sim on-query gap - 43
+2026-12-26T18:25:42+09:00 start: psi0 L2apr2 dr-level-2@april 0 10 sim on-query gap - 43
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 13,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-2@april",
+    "server_seed": 43,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 43 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --start /smoke/starts_april.json:dr-level-2 --traj /runs/_traj/20261226-psi0-L2apr2 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-2 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-2 --eval-dir=/runs/20261226-psi0-L2apr2/out --video-dir=/runs/20261226-psi0-L2apr2/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T18:25:42+09:00",
+  "end": "2026-12-26T18:37:45+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.2,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 15909,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 30.39
+}
+2026-12-26T18:37:45+09:00 exit 0: psi0 L2apr2 dr-level-2@april 0 10 sim on-query gap - 43
+2026-12-26T18:37:45+09:00 start: psi0 L2now2 dr-level-2 0 10 sim on-query gap - 43
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 14,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-2",
+    "server_seed": 43,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 43 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --traj /runs/_traj/20261226-psi0-L2now2 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-2 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-2 --eval-dir=/runs/20261226-psi0-L2now2/out --video-dir=/runs/20261226-psi0-L2now2/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T18:37:45+09:00",
+  "end": "2026-12-26T18:49:11+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.19,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16005,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 30.44
+}
+2026-12-26T18:49:11+09:00 exit 0: psi0 L2now2 dr-level-2 0 10 sim on-query gap - 43
+2026-12-26T18:49:11+09:00 start: psi0 L0now3 dr-level-0 0 10 sim on-query gap - 44
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 15,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-0",
+    "server_seed": 44,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 44 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --traj /runs/_traj/20261226-psi0-L0now3 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-0 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-0 --eval-dir=/runs/20261226-psi0-L0now3/out --video-dir=/runs/20261226-psi0-L0now3/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T18:49:11+09:00",
+  "end": "2026-12-26T19:01:13+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.2,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16167,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 30.47
+}
+2026-12-26T19:01:13+09:00 exit 0: psi0 L0now3 dr-level-0 0 10 sim on-query gap - 44
+2026-12-26T19:01:13+09:00 start: psi0 L0apr3 dr-level-0@april 0 10 sim on-query gap - 44
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 16,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-0@april",
+    "server_seed": 44,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 44 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --start /smoke/starts_april.json:dr-level-0 --traj /runs/_traj/20261226-psi0-L0apr3 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-0 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-0 --eval-dir=/runs/20261226-psi0-L0apr3/out --video-dir=/runs/20261226-psi0-L0apr3/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T19:01:13+09:00",
+  "end": "2026-12-26T19:13:21+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.201,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16169,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 30.49
+}
+2026-12-26T19:13:21+09:00 exit 0: psi0 L0apr3 dr-level-0@april 0 10 sim on-query gap - 44
+2026-12-26T19:13:21+09:00 start: psi0 L1apr3 dr-level-1@april 0 10 sim on-query gap - 44
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 17,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-1@april",
+    "server_seed": 44,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 44 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --start /smoke/starts_april.json:dr-level-1 --traj /runs/_traj/20261226-psi0-L1apr3 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-1 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-1 --eval-dir=/runs/20261226-psi0-L1apr3/out --video-dir=/runs/20261226-psi0-L1apr3/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T19:13:21+09:00",
+  "end": "2026-12-26T19:25:43+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.206,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16361,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 28.32
+}
+2026-12-26T19:25:43+09:00 exit 0: psi0 L1apr3 dr-level-1@april 0 10 sim on-query gap - 44
+2026-12-26T19:25:43+09:00 start: psi0 L1now3 dr-level-1 0 10 sim on-query gap - 44
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 18,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-1",
+    "server_seed": 44,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 44 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --traj /runs/_traj/20261226-psi0-L1now3 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-1 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-1 --eval-dir=/runs/20261226-psi0-L1now3/out --video-dir=/runs/20261226-psi0-L1now3/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T19:25:43+09:00",
+  "end": "2026-12-26T19:37:46+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.2,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16169,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 28.51
+}
+2026-12-26T19:37:46+09:00 exit 0: psi0 L1now3 dr-level-1 0 10 sim on-query gap - 44
+2026-12-26T19:37:46+09:00 start: psi0 L2now3 dr-level-2 0 10 sim on-query gap - 44
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 19,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-2",
+    "server_seed": 44,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 44 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --traj /runs/_traj/20261226-psi0-L2now3 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-2 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-2 --eval-dir=/runs/20261226-psi0-L2now3/out --video-dir=/runs/20261226-psi0-L2now3/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T19:37:46+09:00",
+  "end": "2026-12-26T19:50:08+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.205,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 16165,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 30.55
+}
+2026-12-26T19:50:09+09:00 exit 0: psi0 L2now3 dr-level-2 0 10 sim on-query gap - 44
+2026-12-26T19:50:09+09:00 start: psi0 L2apr3 dr-level-2@april 0 10 sim on-query gap - 44
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 20,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-2@april",
+    "server_seed": 44,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 44 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --start /smoke/starts_april.json:dr-level-2 --traj /runs/_traj/20261226-psi0-L2apr3 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-2 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-2 --eval-dir=/runs/20261226-psi0-L2apr3/out --video-dir=/runs/20261226-psi0-L2apr3/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T19:50:09+09:00",
+  "end": "2026-12-26T20:03:00+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.213,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 15909,
+  "gpu_mib_peak_before_simulator": 7463,
+  "host_ram_gib_peak": 30.07
+}
+2026-12-26T20:03:00+09:00 exit 0: psi0 L2apr3 dr-level-2@april 0 10 sim on-query gap - 44
+2026-12-26T20:03:00+09:00 start: demo:G1WholebodyOpenFaucetTeleop-v0 faucet 2026-11-12 0 20 sim on-query gap
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 21,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": null,
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "demo",
+    "task": "G1WholebodyOpenFaucetTeleop-v0",
+    "set": "2026-11-12",
+    "server_seed": null,
+    "first": 0,
+    "episodes": 20,
+    "server_cmd": "",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --demo --images /runs/_images/20261226-demo-faucet --subframes gap --traj /runs/_traj/20261226-demo-faucet -- simple/G1WholebodyOpenFaucetTeleop-v0 psi0_decoupled_wbc 2026-11-12 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/demos/2026-11-12/G1WholebodyOpenFaucetTeleop-v0 --eval-dir=/runs/20261226-demo-faucet/out --video-dir=/runs/20261226-demo-faucet/videos --isaac-render=on-query --episode-start=0 --num-episodes=20"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T20:03:00+09:00",
+  "end": "2026-12-26T20:16:13+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.22,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 8799,
+  "gpu_mib_peak_before_simulator": 884,
+  "host_ram_gib_peak": 30.86
+}
+2026-12-26T20:16:14+09:00 exit 0: demo:G1WholebodyOpenFaucetTeleop-v0 faucet 2026-11-12 0 20 sim on-query gap
+2026-12-26T20:16:14+09:00 start: demo:G1WholebodyPickAndPlaceAndHugContainerTeleop-v0 hug 2026-11-12 0 20 sim on-query gap
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 22,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": null,
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "demo",
+    "task": "G1WholebodyPickAndPlaceAndHugContainerTeleop-v0",
+    "set": "2026-11-12",
+    "server_seed": null,
+    "first": 0,
+    "episodes": 20,
+    "server_cmd": "",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --demo --images /runs/_images/20261226-demo-hug --subframes gap --traj /runs/_traj/20261226-demo-hug -- simple/G1WholebodyPickAndPlaceAndHugContainerTeleop-v0 psi0_decoupled_wbc 2026-11-12 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/demos/2026-11-12/G1WholebodyPickAndPlaceAndHugContainerTeleop-v0 --eval-dir=/runs/20261226-demo-hug/out --video-dir=/runs/20261226-demo-hug/videos --isaac-render=on-query --episode-start=0 --num-episodes=20"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T20:16:14+09:00",
+  "end": "2026-12-26T20:29:37+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.223,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 8524,
+  "gpu_mib_peak_before_simulator": 884,
+  "host_ram_gib_peak": 27.39
+}
+2026-12-26T20:29:37+09:00 exit 0: demo:G1WholebodyPickAndPlaceAndHugContainerTeleop-v0 hug 2026-11-12 0 20 sim on-query gap
+2026-12-26T20:29:37+09:00 start: demo:G1WholebodyOpenTrashCanTeleop-v0 trash 2026-11-12 0 20 sim on-query gap
+{
+  "commit": "5a069ace5bc71f04e5937f0bc63ab7eee37654f0",
+  "dirty_files_in_smoke": 23,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": null,
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "9b894750da5397de",
+  "config": {
+    "kind": "demo",
+    "task": "G1WholebodyOpenTrashCanTeleop-v0",
+    "set": "2026-11-12",
+    "server_seed": null,
+    "first": 0,
+    "episodes": 20,
+    "server_cmd": "",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --demo --images /runs/_images/20261226-demo-trash --subframes gap --traj /runs/_traj/20261226-demo-trash -- simple/G1WholebodyOpenTrashCanTeleop-v0 psi0_decoupled_wbc 2026-11-12 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/demos/2026-11-12/G1WholebodyOpenTrashCanTeleop-v0 --eval-dir=/runs/20261226-demo-trash/out --video-dir=/runs/20261226-demo-trash/videos --isaac-render=on-query --episode-start=0 --num-episodes=20"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-26T20:29:37+09:00",
+  "end": "2026-12-26T20:42:38+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.217,
+  "gpu_mib_idle_before": 884,
+  "gpu_mib_peak": 8718,
+  "gpu_mib_peak_before_simulator": 884,
+  "host_ram_gib_peak": 31.14
+}
+2026-12-26T20:42:38+09:00 exit 0: demo:G1WholebodyOpenTrashCanTeleop-v0 trash 2026-11-12 0 20 sim on-query gap
+2026-12-26T20:42:38+09:00 chain done
