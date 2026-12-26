@@ -1,9 +1,10 @@
 """Download the official SIMPLE weights, demos and eval scenes of one task at pinned commits.
 
 Runs in the psi:sm120 image (it has huggingface_hub), no GPU:  fetch.py <out_dir>
+fetch.py <out_dir> --stage2     OpenTrashCan: official Psi0 weights and eval scenes, and the third-party pi0.5 of ErvinZzz (kept in its own folder)
 fetch.py <out_dir> <task> ...   only the current demos (2026-11-12 archive) of other tasks, added to the same folder and manifest
-Every file comes from the authors' Hugging Face organisation USC-PSI-Lab, nothing from other
-folders on this machine. Writes <out_dir>/manifest.json with repo, commit, size and SHA256.
+Except for that pi0.5, every file comes from the authors' Hugging Face organisation USC-PSI-Lab; nothing comes from
+other folders on this machine. Writes <out_dir>/manifest.json with repo, commit, size and SHA256.
 """
 import hashlib, json, pathlib, shutil, sys, zipfile
 from huggingface_hub import hf_hub_download, snapshot_download
@@ -46,6 +47,24 @@ def unzip(src, dst):
             assert not n.startswith("/") and ".." not in pathlib.PurePosixPath(n).parts, n
         z.extractall(dst)
 
+
+if sys.argv[2:] == ["--stage2"]:
+    man = json.loads((OUT / "manifest.json").read_text()); C = "G1WholebodyOpenTrashCanTeleop-v0"; have = {m["path"] for m in man}
+    P = f"psi0/simple-checkpoints/{C.lower()}.simple.flow1000.cosine.lr1.0e-04.b128.gpus8.2605291607"
+    ev = "beed3bedbbed5d2894ca11a97606fe37451ee223"
+    third = ("ErvinZzz/simple-baselines-finetuned", "model", "00dd4b77a59b0766fd97db0cf55e1a77940fc75d")
+    snapshot_download(MODEL[0], repo_type="model", revision=MODEL[2], allow_patterns=[f"{P}/argv.txt", f"{P}/run_config.json", f"{P}/checkpoints/*"], local_dir=OUT / "weights", max_workers=4)
+    snapshot_download(third[0], repo_type="model", revision=third[2], allow_patterns=["pi05/OTC/*", "README.md"], local_dir=OUT / "thirdparty" / "ErvinZzz", max_workers=4)
+    snapshot_download(EVAL, repo_type="dataset", revision=ev, allow_patterns=[f"{C}/*"], local_dir=OUT / "SIMPLE-eval")
+    for (repo, _, rev), d in ((MODEL, OUT / "weights" / P), (third, OUT / "thirdparty" / "ErvinZzz")):
+        for p in sorted(d.rglob("*")):
+            if p.is_file() and ".cache" not in p.parts and str(p.relative_to(OUT)) not in have:
+                man.append(dict(repo=repo, commit=rev, path=str(p.relative_to(OUT)), size=p.stat().st_size, sha256=sha(p)))
+    man.append(dict(repo=EVAL, commit=ev, path=f"SIMPLE-eval/{C}"))
+    (OUT / "manifest.json").write_text(json.dumps(man, indent=1))
+    a = (OUT / "thirdparty/ErvinZzz/pi05/OTC/model/model.safetensors.sha256").read_text().split()[0]
+    b = next(m["sha256"] for m in man if m["path"].endswith("pi05/OTC/model/model.safetensors"))
+    print("third-party weight sha256 as published:", a == b, b); sys.exit()
 
 if len(sys.argv) > 2:
     man = json.loads((OUT / "manifest.json").read_text())

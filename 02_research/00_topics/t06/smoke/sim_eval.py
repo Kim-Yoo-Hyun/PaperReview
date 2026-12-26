@@ -16,7 +16,9 @@ The SIMPLE source (cb29f05) stays untouched and read-only; this file changes it 
 --old-spawn   start with straight legs and waist and without placing the feet, as before SIMPLE commit 22c06f2 (2026-11-09).
 --demo        the "policy" is the demonstration itself: the Psi0 agent asks a client that returns the next 24 recorded
               actions, so the replay goes through exactly the code that a policy goes through.
-Every control step is recorded (time, full MuJoCo qpos) to compare runs and to look at episodes later, and the first image
+--noise-seed N        the policy's random numbers restart at every episode from seed N + scene (serve_seed.py, serve_pi05.py read it).
+--scenes a,b,..       run these scenes instead of consecutive ones; episode k is the k-th of the list.
+Every control step is recorded (time, full MuJoCo qpos, and the command of the policy: upper body, walking, height) to compare runs and to look at episodes later, and the first image
 the policy gets (first_epNNN.npy) to check that the scene is complete.
 """
 import argparse, hashlib, importlib, json, pathlib, sys, time
@@ -31,6 +33,8 @@ ap.add_argument("--subframes")
 ap.add_argument("--same-demo", nargs=2)
 ap.add_argument("--start")
 ap.add_argument("--old-spawn", action="store_true")
+ap.add_argument("--noise-seed", type=int)
+ap.add_argument("--scenes")
 i = sys.argv.index("--")
 A = ap.parse_args(sys.argv[1:i])
 sys.argv = ["eval-decoupled-wbc", *sys.argv[i + 1:]]
@@ -42,7 +46,7 @@ import simple.datasets.lerobot as lr
 from simple.envs.sonic_loco_manip import SonicLocoManipEnv as Env
 
 AGENTS = [importlib.import_module(f"simple.baselines.{m}_decoupled_wbc") for m in ("psi0", "pi05", "act")]
-S = dict(env=None, ep=None, rows=None, policy=False, cur=None, sub=None, skipped=0)
+S = dict(env=None, ep=None, scene=None, cmd=None, rows=None, policy=False, cur=None, sub=None, skipped=0)
 
 
 def sim_time():
@@ -90,7 +94,22 @@ class DemoClient:
         return (S["rows"][n:n + 24],)
 
 
+if A.noise_seed is not None:          # sent with the first query of an episode; the server seeds its generator with it
+    q0, ws = AGENTS[0].HttpActionClient.query_action, AGENTS[1]._websocket_client_policy.WebsocketClientPolicy
+    i0 = ws.infer
+
+    def query_action(self, *a, history=None, **k):
+        if history and "reset" in history:
+            history = {**history, "noise_seed": A.noise_seed + S["scene"]}
+        return q0(self, *a, history=history, **k)
+
+    def infer(self, obs):
+        return i0(self, {**obs, "noise_seed": A.noise_seed + S["scene"]} if obs.get("reset") else obs)
+
+    AGENTS[0].HttpActionClient.query_action, ws.infer = query_action, infer
+
 get0 = lr.get_episode_lerobot
+SCENES = [int(x) for x in A.scenes.split(",")] if A.scenes else None
 START = None
 if A.start:
     f, key = A.start.rsplit(":", 1)
@@ -110,7 +129,7 @@ def subframes(n):                     # simple.engines.isaacsim can only be impo
 
 def get_episode(ds, idx, *a, **k):
     flush()
-    S["ep"] = int(idx)
+    S["ep"] = int(idx); S["scene"] = idx = SCENES[idx] if SCENES else int(idx)
     if A.subframes:
         subframes(A.subframes)
     if A.same_demo:
@@ -143,8 +162,8 @@ def init(self, *a, **k):
 
 def reset(self, *a, **k):
     out = reset0(self, *a, **k)
-    S["policy"] = False; S["skipped"] = 0
-    S["cur"] = dict(asked=0, t=[], wall=[], q=[], policy=[], rendered=[], done=[], hz=(self.mujoco.physics_dt, self.control_decimal))
+    S["policy"] = False; S["skipped"] = 0; S["cmd"] = None
+    S["cur"] = dict(asked=0, cmd=[], t=[], wall=[], q=[], policy=[], rendered=[], done=[], hz=(self.mujoco.physics_dt, self.control_decimal))
     return out
 
 
@@ -156,7 +175,7 @@ def step(self, action):
     S["skipped"] = 0 if self.render_isaac else S["skipped"] + 1
     c = S["cur"]
     c["t"].append((t0, float(self.mjData.time))); c["wall"].append(time.perf_counter()); c["q"].append(self.mjData.qpos.copy())
-    c["policy"].append(S["policy"]); c["rendered"].append(bool(self.render_isaac)); c["done"].append(bool(out[2]))
+    c["cmd"].append(np.full(36, np.nan, np.float32) if S["cmd"] is None else S["cmd"]); c["policy"].append(S["policy"]); c["rendered"].append(bool(self.render_isaac)); c["done"].append(bool(out[2]))
     return out
 
 
@@ -164,7 +183,11 @@ def get_action(self, *a, **k):        # the base method is called once per polic
     if not S["policy"]:
         np.save(TRAJ / f"first_ep{S['ep']:03d}.npy", np.asarray(a[0]["head_stereo_left"], dtype=np.uint8))
     S["policy"] = True
-    return act0(self, *a, **k)
+    out = act0(self, *a, **k)
+    if out.type == "vla_cmd":
+        u = out["target_upper_body_pose"]; S["names"] = list(u)
+        S["cmd"] = np.concatenate([[u[j] for j in u], np.ravel(out["navigate_cmd"]), np.ravel(out["base_height_command"])]).astype(np.float32)
+    return out
 
 
 def flush():
@@ -177,9 +200,10 @@ def flush():
     n = int(first[0]) + 1 - int((~p).sum()) if len(first) else int(p.sum())
     pw = wall[p][:n]
     joints = {self_n: int(a) for self_n, a in ((S["env"].mjModel.joint(j).name, S["env"].mjModel.jnt_qposadr[j]) for j in range(S["env"].mjModel.njnt))}
-    np.savez_compressed(TRAJ / f"ep{S['ep']:03d}.npz", t=t, wall=wall, qpos=q, policy=p, rendered=np.array(c["rendered"]), done=done, joints=json.dumps(joints))
+    np.savez_compressed(TRAJ / f"ep{S['ep']:03d}.npz", t=t, wall=wall, qpos=q, policy=p, rendered=np.array(c["rendered"]), done=done, joints=json.dumps(joints), scene=S["scene"],
+                        cmd=np.stack(c["cmd"]), cmd_names=json.dumps([*S.get("names", []), "vx", "vy", "vyaw", "target_yaw", "base_height"]))
     k = int((~p).sum()) + n
-    row = dict(episode=S["ep"], success=bool(len(first)), steps=n, settle_steps=int((~p).sum()), physics_dt=c["hz"][0], physics_steps_per_control=c["hz"][1],
+    row = dict(episode=S["ep"], scene=S["scene"], noise_seed=None if A.noise_seed is None else A.noise_seed + S["scene"], success=bool(len(first)), steps=n, settle_steps=int((~p).sum()), physics_dt=c["hz"][0], physics_steps_per_control=c["hz"][1],
                control_dt_min=float((t[:, 1] - t[:, 0]).min()), control_dt_max=float((t[:, 1] - t[:, 0]).max()),
                gap_max=float(np.abs(t[1:, 0] - t[:-1, 1]).max()), rendered_steps=int(np.array(c["rendered"])[p][:n].sum()),
                steps_per_s=round((n - 1) / max(pw[-1] - pw[0], 1e-9), 2), qpos_sha256=hashlib.sha256(q[:k].tobytes()).hexdigest()[:16])
