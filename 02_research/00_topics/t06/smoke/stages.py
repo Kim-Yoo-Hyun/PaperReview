@@ -1,6 +1,7 @@
 """Which stage did an episode reach? Definitions fixed before the stage 2 runs (../README.md); standard numpy only.
 
-stages.py <features dir> <out.json> <run> ...
+stages.py <features dir> <out.json> [--near F] <run> ...
+--near F multiplies the horizontal distance of each task (trash can 60 cm, two tables 20 cm); the verdict uses F = 1.
 A stage is finished at the first step at which its condition has held for the given number of consecutive 0.02 s steps,
 counted from the step at which the stage before it was finished. A failed episode belongs to the first unfinished stage.
 The last stage is the authors' own success flag, so "all stages finished" and "success" are the same thing.
@@ -19,19 +20,19 @@ def first(ok, need, start):
     return None
 
 
-def conditions(z):
+def conditions(z, f=1.0):
     if "lid" in z:
         hand = z["c_lid_left"] | z["c_lid_right"]
-        near = np.linalg.norm(z["pelvis"][:, :2] - z["can"][:, :2], axis=1) <= 0.60
+        near = np.linalg.norm(z["pelvis"][:, :2] - z["can"][:, :2], axis=1) <= 0.60 * f
         return "trash_can", [(near, 5), (hand, 5), (hand & (z["lid"] >= 0.1), 5)]
     hand = z["c_obj_left"] | z["c_obj_right"]
     free = ~z["c_obj_table"] & ~z["c_obj_world"]
-    near = np.linalg.norm(z["obj"][:, :2] - z["con"][:, :2], axis=1) <= 0.20
+    near = np.linalg.norm(z["obj"][:, :2] - z["con"][:, :2], axis=1) <= 0.20 * f
     return "between_tables", [(hand, 5), (hand & free & (z["obj"][:, 2] >= z["obj"][0, 2] + 0.05), 25), (hand & free & near, 5)]
 
 
-def judge(z):
-    task, cond = conditions(z); done = int(z["done_step"]); end = done + 1 if done >= 0 else len(z["yaw"])
+def judge(z, f=1.0):
+    task, cond = conditions(z, f); done = int(z["done_step"]); end = done + 1 if done >= 0 else len(z["yaw"])
     t, at = 0, {}
     for name, (ok, need) in zip(STAGES[task], cond):
         s = None if t is None else first(ok[:end], need, t)
@@ -45,10 +46,11 @@ def judge(z):
 
 
 if __name__ == "__main__":
-    F, out = pathlib.Path(sys.argv[1]), {}
-    for r in sys.argv[3:]:
+    F, out, runs, near = pathlib.Path(sys.argv[1]), {}, sys.argv[3:], 1.0
+    if runs[0] == "--near": near, runs = float(runs[1]), runs[2:]
+    for r in runs:
         for f in sorted((F / r).glob("ep*.npz")):
-            out[f"{r}/{int(f.stem[2:])}"] = judge(np.load(f))
+            out[f"{r}/{int(f.stem[2:])}"] = judge(np.load(f), near)
     pathlib.Path(sys.argv[2]).write_text(json.dumps(out, indent=1))
     print("episodes", len(out), "successes", sum(v["success"] for v in out.values()),
           "successes with a stage missing", [k for k, v in out.items() if v["success_without_stage"]])

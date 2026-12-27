@@ -1,6 +1,7 @@
 """Blind check of the stage judge: contact sheets of 20 episode videos without outcome or stage.
 
 video_check.py make <results dir> <out dir> <run>:<scene> ...   sheets v01.jpg.. in shuffled order, key.json (not to be opened before labels.json is written)
+video_check.py pick <results dir> <first key.json>              prints the 20 episodes of the second check (5 per task and model)
 video_check.py one  <results dir> <out.jpg> <run>:<scene>       one sheet
 In psi:sm120, no GPU. Frames come from the recorded head camera video (50 per second), evenly spaced over the episode;
 the number is the policy step. Frames between two policy queries were drawn by MuJoCo, the others by Isaac Sim.
@@ -24,7 +25,13 @@ def sheet(res, run, ep, cols=6, rows=6, w=426):
 
 
 res, out, items = sys.argv[2], pathlib.Path(sys.argv[3]), [a.rsplit(":", 1) for a in sys.argv[4:]]
-if sys.argv[1] == "one":
+if sys.argv[1] == "pick":
+    seen, g, names = set(json.loads(out.read_text()).values()), random.Random(2), ("psi0-L{l}now{k}", "pi05-table-L{l}-{k}", "psi0-trash-L{l}-{k}", "pi05-trash-L{l}-{k}")
+    for n in names:                      # 90 episodes each, in the order repeat, level, scene
+        runs = [glob.glob(f"{res}/2026????-{n.format(l=l, k=k)}") for k in (1, 2, 3) for l in (0, 1, 2)]; assert all(len(r) == 1 for r in runs), (n, runs)
+        eps = [f"{pathlib.Path(r[0]).name}/{e}" for r in runs for e in range(10)]
+        print(*(e.replace("/", ":") for e in g.sample([e for e in eps if e not in seen], 5)))
+elif sys.argv[1] == "one":
     cv2.imwrite(str(out), sheet(res, items[0][0], int(items[0][1])))
 else:
     random.Random(1).shuffle(items)
