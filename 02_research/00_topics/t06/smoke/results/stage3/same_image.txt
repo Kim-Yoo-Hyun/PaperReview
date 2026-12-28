@@ -1,0 +1,18 @@
+base scene 0 {'images': ['1/0', '1/3', '2/0', '2/3'], 'identical': False, 'mean': 0.867, 'largest': 51, 'pixels': 0.809, 'from_base': None}
+base scene 3 {'images': ['1/1', '2/1'], 'identical': False, 'mean': 1.44, 'largest': 44, 'pixels': 0.842, 'from_base': None}
+base scene 9 {'images': ['1/2', '2/2'], 'identical': False, 'mean': 0.773, 'largest': 78, 'pixels': 0.733, 'from_base': None}
+nocache scene 0 {'images': ['1/0', '1/3', '2/0', '2/3', '3/1', '3/3'], 'identical': False, 'mean': 0.746, 'largest': 40, 'pixels': 0.738, 'from_base': 1.44}
+nocache scene 3 {'images': ['1/1', '2/1', '3/2'], 'identical': False, 'mean': 0.878, 'largest': 55, 'pixels': 0.814, 'from_base': 5.41}
+nocache scene 9 {'images': ['1/2', '2/2', '3/0'], 'identical': False, 'mean': 0.948, 'largest': 95, 'pixels': 0.786, 'from_base': 2.1}
+nocacheaa scene 3 {'images': ['1/0', '2/0'], 'identical': False, 'mean': 0.644, 'largest': 23, 'pixels': 0.761, 'from_base': 5.46}
+nocacheaa scene 9 {'images': ['1/1', '2/1'], 'identical': False, 'mean': 0.624, 'largest': 73, 'pixels': 0.717, 'from_base': 2.12}
+nocachefxaa scene 0 {'images': ['1/0', '1/3', '2/0', '2/3'], 'identical': False, 'mean': 0.733, 'largest': 39, 'pixels': 0.722, 'from_base': 1.46}
+nocachefxaa scene 3 {'images': ['1/1', '2/1'], 'identical': False, 'mean': 0.793, 'largest': 28, 'pixels': 0.8, 'from_base': 5.42}
+nocachefxaa scene 9 {'images': ['1/2', '2/2'], 'identical': False, 'mean': 0.354, 'largest': 30, 'pixels': 0.577, 'from_base': 2.06}
+nocachewait scene 0 {'images': ['1/0', '1/3', '2/0', '2/3', '3/1', '3/3'], 'identical': False, 'mean': 0.728, 'largest': 43, 'pixels': 0.723, 'from_base': 1.45}
+nocachewait scene 3 {'images': ['1/1', '2/1', '3/2'], 'identical': False, 'mean': 0.896, 'largest': 50, 'pixels': 0.82, 'from_base': 5.41}
+nocachewait scene 9 {'images': ['1/2', '2/2', '3/0'], 'identical': False, 'mean': 0.911, 'largest': 97, 'pixels': 0.787, 'from_base': 2.1}
+caches off, scene 0 pairs 120 identical 7 largest mean 0.75 [('nocache-1/3', 'nocachewait-1/3'), ('nocache-2/3', 'nocachefxaa-1/3'), ('nocache-2/3', 'nocachefxaa-2/3'), ('nocache-2/3', 'nocachewait-3/3'), ('nocachefxaa-1/3', 'nocachefxaa-2/3'), ('nocachefxaa-1/3', 'nocachewait-3/3'), ('nocachefxaa-2/3', 'nocachewait-3/3')]
+caches off, scene 3 pairs 45 identical 1 largest mean 1.14 [('nocache-2/1', 'nocachewait-3/2')]
+caches off, scene 9 pairs 45 identical 1 largest mean 0.96 [('nocacheaa-1/1', 'nocachewait-2/2')]
+IDENTICAL: {'base': False, 'nocache': False, 'nocacheaa': False, 'nocachefxaa': False, 'nocachewait': False}

@@ -1,0 +1,30 @@
+{
+  "commit": "faaba60cea60c0ea3a2ba3f991cc75b7652259de",
+  "dirty_files_in_smoke": 23,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "7d7dd5df650701f9",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyLocomotionPickBetweenTablesTeleop-v0",
+    "set": "dr-level-2@new",
+    "server_seed": 42,
+    "noise_seed_per_episode": "42200 + scene",
+    "scenes": "50,51,52,53,54,55,56,57,58,59",
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 42 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodylocomotionpickbetweentablesteleop-v0.simple.flow1000.cosine.lr1.0e-04.b64.gpus4.2604081126 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --noise-seed 42200 --scenes 50,51,52,53,54,55,56,57,58,59 --configs /smoke/results/stage3/scenes.json --traj /runs/_traj/20261228-psi0-new-5-1 -- simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0 psi0_decoupled_wbc dr-level-2 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-2 --eval-dir=/runs/20261228-psi0-new-5-1/out --video-dir=/runs/20261228-psi0-new-5-1/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-28T11:16:52+09:00",
+  "end": "2026-12-28T11:29:23+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.208,
+  "gpu_mib_idle_before": 894,
+  "gpu_mib_peak": 16609,
+  "gpu_mib_peak_before_simulator": 7473,
+  "host_ram_gib_peak": 28.36
+}

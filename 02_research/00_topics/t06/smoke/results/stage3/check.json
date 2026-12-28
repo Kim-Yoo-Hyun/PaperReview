@@ -1,0 +1,3602 @@
+{
+"0": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7053,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"blue_screwdriver": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"marker": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"lemon": {
+"move_cm": 0.16,
+"tilt_deg": 3.3,
+"drop_cm": 0.03
+},
+"kispa_cleanser": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"1": {
+"settle_steps": 122,
+"robot_xy": [
+-0.692,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"head_shoulders_supreme": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.02
+},
+"small_green_bottle": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"dabao_sod": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"scissors": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"2": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7039,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_lion": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"dove": {
+"move_cm": 0.19,
+"tilt_deg": 1.1,
+"drop_cm": 0.51
+},
+"blue_toy_part_a": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"lemon": {
+"move_cm": 0.16,
+"tilt_deg": 3.3,
+"drop_cm": 0.03
+}
+},
+"knocked_over": []
+},
+"3": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7003,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.01,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"scissors": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_giraffe": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"white_mouse": {
+"move_cm": 0.01,
+"tilt_deg": 0.4,
+"drop_cm": 0.03
+},
+"tape": {
+"move_cm": 0.27,
+"tilt_deg": 2.7,
+"drop_cm": 0.03
+}
+},
+"knocked_over": []
+},
+"4": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6986,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.01,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"tape": {
+"move_cm": 0.27,
+"tilt_deg": 2.7,
+"drop_cm": 0.03
+},
+"knife": {
+"move_cm": 1.94,
+"tilt_deg": 6.2,
+"drop_cm": 0.39
+},
+"darlie_toothpaste": {
+"move_cm": 0.16,
+"tilt_deg": 1.1,
+"drop_cm": 0.2
+},
+"peeler_cover": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"5": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6934,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.02,
+"tilt_deg": 6.9,
+"drop_cm": -0.39
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_model": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.01
+},
+"toy_small_elephant": {
+"move_cm": 0.0,
+"tilt_deg": 0.2,
+"drop_cm": 0.02
+},
+"rubiks_cube": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"coconut_juice_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"6": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6995,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": -0.99
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"dabao_wash_soup": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"toy_lion": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"potted_meat_can": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"airplane": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"7": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6919,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.5,
+"tilt_deg": 6.2,
+"drop_cm": -0.36
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_zebra": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"toy_rhinocero": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"peeler": {
+"move_cm": 0.02,
+"tilt_deg": 0.4,
+"drop_cm": 0.01
+},
+"power_drill": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"8": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6978,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"small_green_bottle": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"rubiks_cube": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"blue_toy_part": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"red_screwdriver": {
+"move_cm": 0.01,
+"tilt_deg": 0.2,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"9": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6967,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": -0.99
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"mouth_rinse": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"yellow_propeller": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_hippo": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"blue_toy_part_a": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"10": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7073,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_lion": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"mug": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"scissors": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"racquetball": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"11": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7025,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.01,
+"tilt_deg": 4.9,
+"drop_cm": -0.7
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"plum": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_dragon": {
+"move_cm": 0.02,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"blue_screwdriver": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"toy_zebra": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"12": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7075,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": -0.99
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"darlie_toothpaste": {
+"move_cm": 0.13,
+"tilt_deg": 0.7,
+"drop_cm": 0.12
+},
+"mug": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"chips_can": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"dove": {
+"move_cm": 0.19,
+"tilt_deg": 0.3,
+"drop_cm": 0.52
+}
+},
+"knocked_over": []
+},
+"13": {
+"settle_steps": 122,
+"robot_xy": [
+-0.706,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"soap": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"power_drill": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"tape": {
+"move_cm": 0.27,
+"tilt_deg": 2.7,
+"drop_cm": 0.03
+},
+"mustard_bottle": {
+"move_cm": 0.03,
+"tilt_deg": 0.2,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"14": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6913,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.5,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toothpaste_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.2,
+"drop_cm": 0.02
+},
+"blue_toy_part": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"soap_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"sugar_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"15": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6972,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_model": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.01
+},
+"toy_monkey": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"red_screwdriver": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"peeler": {
+"move_cm": 0.02,
+"tilt_deg": 0.4,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"16": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6953,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.5,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"soap": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"head_shoulders_supreme": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.02
+},
+"mouth_rinse": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"blue_toy_part_a": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"17": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6972,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"knife": {
+"move_cm": 1.92,
+"tilt_deg": 1.8,
+"drop_cm": 0.3
+},
+"mustard_bottle": {
+"move_cm": 0.05,
+"tilt_deg": 0.3,
+"drop_cm": 0.02
+},
+"sugar_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"soap_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"18": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7092,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.62,
+"tilt_deg": 6.5,
+"drop_cm": -0.45
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"dabao_facewash": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.37
+},
+"blue_cup": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.0
+},
+"red_screwdriver": {
+"move_cm": 0.02,
+"tilt_deg": 0.6,
+"drop_cm": 0.02
+},
+"toothpaste_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"19": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7017,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.02,
+"tilt_deg": 6.5,
+"drop_cm": -0.58
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"racquetball": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"orange": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"hosjam_toothpaste": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"coconut_juice_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"20": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7084,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"power_drill": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"marker": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"blue_toy_part_a": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"coconut_juice_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"21": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6944,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"blue_toy_part": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"soap": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"mug": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"blue_screwdriver": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"22": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6981,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"yellow_propeller": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"blue_toy_part_a": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_gorilla": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_monkey": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"23": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6946,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"coconut_juice_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"toy_gun": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"red_screwdriver": {
+"move_cm": 0.01,
+"tilt_deg": 0.2,
+"drop_cm": 0.02
+},
+"dabao_sod": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"24": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7081,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"padlock": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"marker": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"lemon": {
+"move_cm": 0.16,
+"tilt_deg": 3.3,
+"drop_cm": 0.03
+},
+"potted_meat_can": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"25": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7056,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.01,
+"tilt_deg": 0.4,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toothpaste_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_giraffe": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"yellow_toy_part": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"sugar_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"26": {
+"settle_steps": 122,
+"robot_xy": [
+-0.705,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"blue_toy_part": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"red_screwdriver": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.02
+},
+"toy_zebra": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"strawberry": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"27": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7031,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.32,
+"tilt_deg": 6.4,
+"drop_cm": -0.37
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_gorilla": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"knife": {
+"move_cm": 1.54,
+"tilt_deg": 3.6,
+"drop_cm": 0.33
+},
+"strawberry": {
+"move_cm": 0.98,
+"tilt_deg": 25.0,
+"drop_cm": 0.03
+},
+"pantene_facewash": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"28": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7001,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"pitcher_cap": {
+"move_cm": 0.09,
+"tilt_deg": 1.6,
+"drop_cm": 0.02
+},
+"soap_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"banana": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"toy_zebra": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"29": {
+"settle_steps": 122,
+"robot_xy": [
+-0.694,
+-0.0014
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"rubiks_cube": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"pitcher_cap": {
+"move_cm": 0.09,
+"tilt_deg": 1.6,
+"drop_cm": 0.02
+},
+"kispa_cleanser": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"chips_can": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"30": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7054,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"kispa_cleanser": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"pear": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"lemon": {
+"move_cm": 0.16,
+"tilt_deg": 3.3,
+"drop_cm": 0.03
+},
+"rubiks_cube": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"31": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6953,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.01,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_giraffe": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"peach": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"knife": {
+"move_cm": 1.89,
+"tilt_deg": 2.0,
+"drop_cm": 0.34
+},
+"blue_toy_part_b": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"32": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6947,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.49,
+"tilt_deg": 6.2,
+"drop_cm": -0.36
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"racquetball": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"lemon": {
+"move_cm": 0.16,
+"tilt_deg": 3.3,
+"drop_cm": 0.03
+},
+"rubiks_cube": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"mug": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"33": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6998,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"mug": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"padlock": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"peeler_cover": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_deer": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"34": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7043,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"yellow_toy_part": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"banana": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"blue_toy_part_b": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"kispa_cleanser": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"35": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6968,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"mug": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"banana": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"toy_giraffe": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"orange": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"36": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7045,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"thera_med": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"padlock": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"dove": {
+"move_cm": 0.19,
+"tilt_deg": 0.2,
+"drop_cm": 0.48
+},
+"toy_deer": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"37": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7017,
+-0.0014
+],
+"objects": {
+"brasket": {
+"move_cm": 0.62,
+"tilt_deg": 6.5,
+"drop_cm": -0.45
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_monkey": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_deer": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"small_green_bottle": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"dabao_facewash": {
+"move_cm": 0.02,
+"tilt_deg": 0.2,
+"drop_cm": 0.4
+}
+},
+"knocked_over": []
+},
+"38": {
+"settle_steps": 122,
+"robot_xy": [
+-0.693,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": -0.99
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"soap": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"yellow_toy_part": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toothpaste_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"toy_monkey": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"39": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7036,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"dabao_wash_soup": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_gun": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"tape": {
+"move_cm": 0.27,
+"tilt_deg": 2.7,
+"drop_cm": 0.03
+},
+"padlock": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"40": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7015,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"mustard_bottle": {
+"move_cm": 0.04,
+"tilt_deg": 0.3,
+"drop_cm": 0.02
+},
+"toy_rhinocero": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"plum": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"airplane": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"41": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7063,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.01,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_model": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.01
+},
+"toothpaste_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"kispa_cleanser": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"ice_cube_mould": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"42": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7004,
+-0.0014
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"airplane": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"toy_dragon": {
+"move_cm": 0.02,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"toy_giraffe": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"racquetball": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"43": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6932,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"pantene_facewash": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"peeler_cover": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"tape": {
+"move_cm": 0.27,
+"tilt_deg": 2.7,
+"drop_cm": 0.03
+},
+"white_mouse": {
+"move_cm": 0.02,
+"tilt_deg": 0.5,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"44": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7015,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"coconut_juice_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"men_oil_control": {
+"move_cm": 0.02,
+"tilt_deg": 0.3,
+"drop_cm": 0.04
+},
+"toy_gorilla": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"small_green_bottle": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"45": {
+"settle_steps": 122,
+"robot_xy": [
+-0.708,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.5,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"lemon": {
+"move_cm": 0.16,
+"tilt_deg": 3.3,
+"drop_cm": 0.03
+},
+"toy_dragon": {
+"move_cm": 0.02,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"small_green_bottle": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"potted_meat_can": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"46": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7036,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 4.8,
+"drop_cm": -0.71
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"head_shoulders_supreme": {
+"move_cm": 0.02,
+"tilt_deg": 0.3,
+"drop_cm": 0.02
+},
+"airplane": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"toy_lion": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"sugar_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"47": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7056,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"knife": {
+"move_cm": 1.95,
+"tilt_deg": 1.5,
+"drop_cm": 0.32
+},
+"men_oil_control": {
+"move_cm": 0.02,
+"tilt_deg": 0.3,
+"drop_cm": 0.04
+},
+"toy_deer": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_gun": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"48": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7105,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": -0.99
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"airplane": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"yellow_toy_part": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_lion": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"potted_meat_can": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"49": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7067,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"white_mouse": {
+"move_cm": 0.01,
+"tilt_deg": 0.2,
+"drop_cm": 0.04
+},
+"chips_can": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"lemon": {
+"move_cm": 0.16,
+"tilt_deg": 3.3,
+"drop_cm": 0.03
+},
+"dabao_facewash": {
+"move_cm": 0.04,
+"tilt_deg": 1.0,
+"drop_cm": 0.36
+}
+},
+"knocked_over": []
+},
+"50": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6928,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"peeler": {
+"move_cm": 0.02,
+"tilt_deg": 0.4,
+"drop_cm": 0.01
+},
+"head_shoulders_supreme": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.02
+},
+"toy_gorilla": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"racquetball": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"51": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7048,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.01,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"peeler": {
+"move_cm": 0.02,
+"tilt_deg": 0.4,
+"drop_cm": 0.01
+},
+"soap": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"dove": {
+"move_cm": 0.19,
+"tilt_deg": 0.2,
+"drop_cm": 0.47
+},
+"cleansing_foam": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"52": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6991,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"yellow_propeller": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"orange": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"dove": {
+"move_cm": 0.18,
+"tilt_deg": 0.3,
+"drop_cm": 0.47
+},
+"toy_model": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"53": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7022,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_monkey": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"cleansing_foam": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"small_green_bottle": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"ice_cube_mould": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"54": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7002,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"dabao_sod": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.01
+},
+"blue_toy_part": {
+"move_cm": 0.03,
+"tilt_deg": 0.6,
+"drop_cm": -0.0
+},
+"toy_deer": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"cleansing_foam": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"55": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6978,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.48,
+"tilt_deg": 6.2,
+"drop_cm": -0.36
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"padlock": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"metal_screw": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"yellow_cup": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.0
+},
+"yellow_propeller": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"56": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6991,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.01,
+"tilt_deg": 0.4,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"yellow_toy_part": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_monkey": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"scissors": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_rhinocero": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"57": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7044,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": -0.99
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_model": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.01
+},
+"toy_gorilla": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"scissors": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"tape": {
+"move_cm": 0.27,
+"tilt_deg": 2.7,
+"drop_cm": 0.03
+}
+},
+"knocked_over": []
+},
+"58": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7027,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.37,
+"tilt_deg": 6.4,
+"drop_cm": -0.37
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"blue_toy_part": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"blue_cup": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.0
+},
+"toy_giraffe": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"blue_toy_part_a": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"59": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7063,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.6,
+"tilt_deg": 6.5,
+"drop_cm": -0.45
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"marker": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"pear": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"sugar_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_gorilla": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"60": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7093,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.54,
+"tilt_deg": 6.2,
+"drop_cm": -0.36
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"tomato_soup_can": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.0
+},
+"dabao_facewash": {
+"move_cm": 0.01,
+"tilt_deg": 0.2,
+"drop_cm": 0.43
+},
+"blue_toy_part_a": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_dragon": {
+"move_cm": 0.02,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"61": {
+"settle_steps": 122,
+"robot_xy": [
+-0.705,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.62,
+"tilt_deg": 6.5,
+"drop_cm": -0.45
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"racquetball": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"knife": {
+"move_cm": 2.0,
+"tilt_deg": 11.9,
+"drop_cm": 0.37
+},
+"toy_lion": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"dabao_facewash": {
+"move_cm": 0.01,
+"tilt_deg": 0.2,
+"drop_cm": 0.41
+}
+},
+"knocked_over": []
+},
+"62": {
+"settle_steps": 122,
+"robot_xy": [
+-0.692,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_gun": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"metal_screw": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"blue_cup": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.0
+},
+"toy_monkey": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"63": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7084,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_large_elephant": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"rubiks_cube": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"toy_rhinocero": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"orange": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"64": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7017,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.11,
+"tilt_deg": 6.8,
+"drop_cm": -0.38
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"pitcher_cap": {
+"move_cm": 0.09,
+"tilt_deg": 1.6,
+"drop_cm": 0.02
+},
+"lemon": {
+"move_cm": 0.16,
+"tilt_deg": 3.3,
+"drop_cm": 0.03
+},
+"metal_screw": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"red_screwdriver": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"65": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6989,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.59,
+"tilt_deg": 6.6,
+"drop_cm": -0.46
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"hosjam_toothpaste": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"toy_small_elephant": {
+"move_cm": 0.0,
+"tilt_deg": 0.2,
+"drop_cm": 0.02
+},
+"toy_large_elephant": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"racquetball": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"66": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6956,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.01,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"orange": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_gorilla": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"dabao_wash_soup": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"dabao_facewash": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.37
+}
+},
+"knocked_over": []
+},
+"67": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6948,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -0.97
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_hippo": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"pitcher_cap": {
+"move_cm": 0.09,
+"tilt_deg": 1.6,
+"drop_cm": 0.02
+},
+"mouth_rinse": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"yellow_snack_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"68": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6962,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"head_shoulder_care": {
+"move_cm": 0.12,
+"tilt_deg": 0.8,
+"drop_cm": 0.65
+},
+"pear": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"toy_large_elephant": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"kispa_cleanser": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"69": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7044,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.35,
+"tilt_deg": 6.4,
+"drop_cm": -0.37
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"mug": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_hippo": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"toy_rhinocero": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"peeler_cover": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"70": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6942,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.01,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_giraffe": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"peeler_cover": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"dove": {
+"move_cm": 0.18,
+"tilt_deg": 0.5,
+"drop_cm": 0.47
+},
+"dabao_wash_soup": {
+"move_cm": 0.01,
+"tilt_deg": 0.2,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"71": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7009,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"peeler": {
+"move_cm": 0.02,
+"tilt_deg": 0.4,
+"drop_cm": 0.01
+},
+"red_screwdriver": {
+"move_cm": 0.03,
+"tilt_deg": 0.7,
+"drop_cm": 0.02
+},
+"toy_gun": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"knife": {
+"move_cm": 1.9,
+"tilt_deg": 7.6,
+"drop_cm": 0.34
+}
+},
+"knocked_over": []
+},
+"72": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7064,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"sugar_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"peach": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"racquetball": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"banana": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"73": {
+"settle_steps": 122,
+"robot_xy": [
+-0.693,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.02,
+"tilt_deg": 6.7,
+"drop_cm": -0.56
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"blue_toy_part": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"orange": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_small_elephant": {
+"move_cm": 0.0,
+"tilt_deg": 0.2,
+"drop_cm": 0.02
+},
+"metal_screw": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"74": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6953,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"mug": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"racquetball": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"small_green_bottle": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"toy_giraffe": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"75": {
+"settle_steps": 122,
+"robot_xy": [
+-0.696,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.01,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_lion": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"mouth_rinse": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"peach": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"yellow_snack_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"76": {
+"settle_steps": 122,
+"robot_xy": [
+-0.693,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"yellow_cup": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.0
+},
+"dove": {
+"move_cm": 0.19,
+"tilt_deg": 0.3,
+"drop_cm": 0.46
+},
+"toy_gun": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"knife": {
+"move_cm": 1.84,
+"tilt_deg": 5.2,
+"drop_cm": 0.33
+}
+},
+"knocked_over": []
+},
+"77": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6974,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": -0.99
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_gorilla": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"racquetball": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"toy_giraffe": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"red_screwdriver": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"78": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7037,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 1.0,
+"drop_cm": -0.94
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"red_screwdriver": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.02
+},
+"tomato_soup_can": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.0
+},
+"soap": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"hosjam_toothpaste": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"79": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6913,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"power_drill": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"racquetball": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"toy_gun": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"yellow_snack_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"80": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6929,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.01,
+"tilt_deg": 0.4,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"yellow_snack_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"tomato_soup_can": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.0
+},
+"metal_screw": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"dove": {
+"move_cm": 0.19,
+"tilt_deg": 0.5,
+"drop_cm": 0.46
+}
+},
+"knocked_over": []
+},
+"81": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7021,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.01,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_monkey": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_gorilla": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"mouse": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"mug": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+}
+},
+"knocked_over": []
+},
+"82": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7019,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.28,
+"tilt_deg": 6.5,
+"drop_cm": -0.37
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"mug": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"mouse": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"cleansing_foam": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"tape": {
+"move_cm": 0.27,
+"tilt_deg": 2.7,
+"drop_cm": 0.03
+}
+},
+"knocked_over": []
+},
+"83": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7028,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": -0.99
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_rhinocero": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_hippo": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"blue_screwdriver": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"dabao_facewash": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.41
+}
+},
+"knocked_over": []
+},
+"84": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6939,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.5,
+"drop_cm": -1.01
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"tape": {
+"move_cm": 0.27,
+"tilt_deg": 2.7,
+"drop_cm": 0.03
+},
+"toy_gorilla": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"pear": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"racquetball": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"85": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7053,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"orange": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_monkey": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"toy_hippo": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"toy_small_elephant": {
+"move_cm": 0.0,
+"tilt_deg": 0.2,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"86": {
+"settle_steps": 122,
+"robot_xy": [
+-0.6934,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": -0.99
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"head_shoulder_care": {
+"move_cm": 0.12,
+"tilt_deg": 3.0,
+"drop_cm": 1.16
+},
+"toy_dragon": {
+"move_cm": 0.02,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"airplane": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"tape": {
+"move_cm": 0.27,
+"tilt_deg": 2.7,
+"drop_cm": 0.03
+}
+},
+"knocked_over": []
+},
+"87": {
+"settle_steps": 122,
+"robot_xy": [
+-0.692,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.3,
+"drop_cm": -0.98
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"dabao_facewash": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.37
+},
+"hosjam_toothpaste": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"blue_toy_part": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"sugar_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"88": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7039,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toothpaste_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+},
+"toy_large_elephant": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"power_drill": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"strawberry": {
+"move_cm": 0.01,
+"tilt_deg": 0.3,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+},
+"89": {
+"settle_steps": 122,
+"robot_xy": [
+-0.7003,
+-0.0013
+],
+"objects": {
+"brasket": {
+"move_cm": 0.0,
+"tilt_deg": 0.6,
+"drop_cm": -1.02
+},
+"cracker_box": {
+"move_cm": 0.01,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"plum": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.01
+},
+"coconut_juice_box": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.01
+},
+"toy_rhinocero": {
+"move_cm": 0.0,
+"tilt_deg": 0.1,
+"drop_cm": 0.02
+},
+"toy_giraffe": {
+"move_cm": 0.0,
+"tilt_deg": 0.0,
+"drop_cm": 0.02
+}
+},
+"knocked_over": []
+}
+}

@@ -1,0 +1,13 @@
+episodes 1, scenes 1   *** NOT the planned 60 x 3: no verdict ***
+ 16.7 cm  success 0  failures 1  reach 0  grasp 1  carry 0  place 0  most: grasp  success without a stage: 0
+ 20.0 cm  success 0  failures 1  reach 0  grasp 1  carry 0  place 0  most: grasp  success without a stage: 0
+ 23.3 cm  success 0  failures 1  reach 0  grasp 1  carry 0  place 0  most: grasp  success without a stage: 0
+ 26.7 cm  success 0  failures 1  reach 0  grasp 1  carry 0  place 0  most: grasp  success without a stage: 0
+place: 0 of 1 failures, 95% interval over scenes 0% to 0%
+VERDICT: no verdict
+  reach: 0 failures in 0 scenes
+  grasp: 1 failures in 1 scenes
+  carry: 0 failures in 0 scenes
+  place: 0 failures in 0 scenes
+  scenes by successes of 3: {2: 1}  success by run: {'psi0-new-try': 0}  robot down: 0
+  end of the place failures (does not decide): {}  stopped by the time limit: 0

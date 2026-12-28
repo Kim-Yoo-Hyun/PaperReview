@@ -1,0 +1,13 @@
+episodes 180, scenes 60
+ 16.7 cm  success 87  failures 93  reach 0  grasp 31  carry 29  place 33  most: place  success without a stage: 0
+ 20.0 cm  success 87  failures 93  reach 0  grasp 31  carry 21  place 41  most: place  success without a stage: 0
+ 23.3 cm  success 87  failures 93  reach 0  grasp 31  carry 17  place 45  most: place  success without a stage: 0
+ 26.7 cm  success 87  failures 93  reach 0  grasp 31  carry 14  place 48  most: place  success without a stage: 0
+place: 41 of 93 failures, 95% interval over scenes 31% to 58%
+VERDICT: not determined
+  reach: 0 failures in 0 scenes
+  grasp: 31 failures in 14 scenes
+  carry: 21 failures in 17 scenes
+  place: 41 failures in 29 scenes
+  scenes by successes of 3: {0: 19, 1: 9, 2: 18, 3: 14}  success by run: {'psi0-new-0-1': 5, 'psi0-new-0-2': 5, 'psi0-new-0-3': 4, 'psi0-new-1-1': 6, 'psi0-new-1-2': 6, 'psi0-new-1-3': 6, 'psi0-new-2-1': 3, 'psi0-new-2-2': 3, 'psi0-new-2-3': 4, 'psi0-new-3-1': 5, 'psi0-new-3-2': 6, 'psi0-new-3-3': 6, 'psi0-new-4-1': 6, 'psi0-new-4-2': 5, 'psi0-new-4-3': 4, 'psi0-new-5-1': 5, 'psi0-new-5-2': 4, 'psi0-new-5-3': 4}  robot down: 0
+  end of the place failures (does not decide): {'outside, floor': 29, 'holding': 6, 'outside, table': 6}  stopped by the time limit: 41

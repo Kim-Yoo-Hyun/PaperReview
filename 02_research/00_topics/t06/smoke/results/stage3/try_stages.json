@@ -1,0 +1,34 @@
+{
+"verdict": "no verdict",
+"failures": {
+"reach": 0,
+"grasp": 1,
+"carry": 0,
+"place": 0
+},
+"interval": [
+0.0,
+0.0
+],
+"episodes": {
+"20261228-psi0-new-try/60": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 89,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 92
+},
+"end": null
+}
+}
+}

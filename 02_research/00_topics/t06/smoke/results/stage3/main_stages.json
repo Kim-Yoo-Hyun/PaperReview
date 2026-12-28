@@ -1,0 +1,3845 @@
+{
+"verdict": "not determined",
+"failures": {
+"reach": 0,
+"grasp": 31,
+"carry": 21,
+"place": 41
+},
+"interval": [
+0.3146067415730337,
+0.5773195876288659
+],
+"episodes": {
+"20261228-psi0-new-0-1/0": {
+"task": "between_tables",
+"success": true,
+"steps": 587,
+"finished_at": {
+"reach": 84,
+"grasp": 160,
+"carry": 511,
+"place": 586
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 106
+},
+"end": null
+},
+"20261228-psi0-new-0-1/1": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 87,
+"grasp": 161,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 112
+},
+"end": null
+},
+"20261228-psi0-new-0-1/2": {
+"task": "between_tables",
+"success": true,
+"steps": 629,
+"finished_at": {
+"reach": 98,
+"grasp": 180,
+"carry": 525,
+"place": 628
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 122
+},
+"end": null
+},
+"20261228-psi0-new-0-1/3": {
+"task": "between_tables",
+"success": true,
+"steps": 684,
+"finished_at": {
+"reach": 88,
+"grasp": 151,
+"carry": 477,
+"place": 683
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 103
+},
+"end": null
+},
+"20261228-psi0-new-0-1/4": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 96,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 107
+},
+"end": null
+},
+"20261228-psi0-new-0-1/5": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 88,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 89
+},
+"end": null
+},
+"20261228-psi0-new-0-1/6": {
+"task": "between_tables",
+"success": true,
+"steps": 610,
+"finished_at": {
+"reach": 84,
+"grasp": 136,
+"carry": 504,
+"place": 609
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 89
+},
+"end": null
+},
+"20261228-psi0-new-0-1/7": {
+"task": "between_tables",
+"success": true,
+"steps": 709,
+"finished_at": {
+"reach": 87,
+"grasp": 177,
+"carry": 602,
+"place": 708
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 125
+},
+"end": null
+},
+"20261228-psi0-new-0-1/8": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 95,
+"grasp": 168,
+"carry": 523,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 116
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 844,
+"box_to_basket_cm": 61.8,
+"closest_cm": 4.7,
+"basket_on_floor": true,
+"longest_success_condition_steps": 8,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-0-1/9": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 73,
+"grasp": 151,
+"carry": 536,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 105
+},
+"end": {
+"end": "holding",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 1199,
+"box_to_basket_cm": 25.4,
+"closest_cm": 9.3,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-0-2/0": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 90,
+"grasp": 166,
+"carry": 522,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 111
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 581,
+"box_to_basket_cm": 15.3,
+"closest_cm": 14.8,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-0-2/1": {
+"task": "between_tables",
+"success": true,
+"steps": 631,
+"finished_at": {
+"reach": 85,
+"grasp": 148,
+"carry": 517,
+"place": 630
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 102
+},
+"end": null
+},
+"20261228-psi0-new-0-2/2": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 109,
+"grasp": 180,
+"carry": 539,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 125
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 644,
+"box_to_basket_cm": 11.6,
+"closest_cm": 9.6,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": false
+}
+},
+"20261228-psi0-new-0-2/3": {
+"task": "between_tables",
+"success": true,
+"steps": 787,
+"finished_at": {
+"reach": 72,
+"grasp": 136,
+"carry": 497,
+"place": 786
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 91
+},
+"end": null
+},
+"20261228-psi0-new-0-2/4": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 88,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 91
+},
+"end": null
+},
+"20261228-psi0-new-0-2/5": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 87,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 91
+},
+"end": null
+},
+"20261228-psi0-new-0-2/6": {
+"task": "between_tables",
+"success": true,
+"steps": 648,
+"finished_at": {
+"reach": 105,
+"grasp": 157,
+"carry": 543,
+"place": 647
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 108
+},
+"end": null
+},
+"20261228-psi0-new-0-2/7": {
+"task": "between_tables",
+"success": true,
+"steps": 711,
+"finished_at": {
+"reach": 86,
+"grasp": 170,
+"carry": 627,
+"place": 710
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 124
+},
+"end": null
+},
+"20261228-psi0-new-0-2/8": {
+"task": "between_tables",
+"success": true,
+"steps": 613,
+"finished_at": {
+"reach": 100,
+"grasp": 172,
+"carry": 526,
+"place": 612
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 120
+},
+"end": null
+},
+"20261228-psi0-new-0-2/9": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 86,
+"grasp": 155,
+"carry": 564,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 110
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 821,
+"box_to_basket_cm": 14.1,
+"closest_cm": 12.6,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": false
+}
+},
+"20261228-psi0-new-0-3/0": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 82,
+"grasp": 149,
+"carry": 509,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 99
+},
+"end": {
+"end": "outside, table",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 844,
+"box_to_basket_cm": 31.6,
+"closest_cm": 10.6,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": false
+}
+},
+"20261228-psi0-new-0-3/1": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 89,
+"grasp": 186,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 133
+},
+"end": null
+},
+"20261228-psi0-new-0-3/2": {
+"task": "between_tables",
+"success": true,
+"steps": 609,
+"finished_at": {
+"reach": 99,
+"grasp": 178,
+"carry": 530,
+"place": 608
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 126
+},
+"end": null
+},
+"20261228-psi0-new-0-3/3": {
+"task": "between_tables",
+"success": true,
+"steps": 618,
+"finished_at": {
+"reach": 71,
+"grasp": 155,
+"carry": 500,
+"place": 617
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 106
+},
+"end": null
+},
+"20261228-psi0-new-0-3/4": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 100,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 105
+},
+"end": null
+},
+"20261228-psi0-new-0-3/5": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 95,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 92
+},
+"end": null
+},
+"20261228-psi0-new-0-3/6": {
+"task": "between_tables",
+"success": true,
+"steps": 717,
+"finished_at": {
+"reach": 88,
+"grasp": 143,
+"carry": 520,
+"place": 716
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 92
+},
+"end": null
+},
+"20261228-psi0-new-0-3/7": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 78,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 102
+},
+"end": null
+},
+"20261228-psi0-new-0-3/8": {
+"task": "between_tables",
+"success": true,
+"steps": 620,
+"finished_at": {
+"reach": 112,
+"grasp": 177,
+"carry": 522,
+"place": 619
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 128
+},
+"end": null
+},
+"20261228-psi0-new-0-3/9": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 74,
+"grasp": 153,
+"carry": 499,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 110
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 582,
+"box_to_basket_cm": 8.2,
+"closest_cm": 5.0,
+"basket_on_floor": false,
+"longest_success_condition_steps": 7,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-1-1/10": {
+"task": "between_tables",
+"success": true,
+"steps": 713,
+"finished_at": {
+"reach": 83,
+"grasp": 136,
+"carry": 517,
+"place": 712
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 90
+},
+"end": null
+},
+"20261228-psi0-new-1-1/11": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 72,
+"grasp": 151,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 110
+},
+"end": null
+},
+"20261228-psi0-new-1-1/12": {
+"task": "between_tables",
+"success": true,
+"steps": 652,
+"finished_at": {
+"reach": 101,
+"grasp": 166,
+"carry": 532,
+"place": 651
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 115
+},
+"end": null
+},
+"20261228-psi0-new-1-1/13": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 82,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 86
+},
+"end": null
+},
+"20261228-psi0-new-1-1/14": {
+"task": "between_tables",
+"success": true,
+"steps": 678,
+"finished_at": {
+"reach": 91,
+"grasp": 143,
+"carry": 512,
+"place": 677
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 97
+},
+"end": null
+},
+"20261228-psi0-new-1-1/15": {
+"task": "between_tables",
+"success": true,
+"steps": 706,
+"finished_at": {
+"reach": 101,
+"grasp": 151,
+"carry": 583,
+"place": 705
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 108
+},
+"end": null
+},
+"20261228-psi0-new-1-1/16": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 106,
+"grasp": 155,
+"carry": 541,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 109
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 626,
+"box_to_basket_cm": 35.2,
+"closest_cm": 17.7,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-1-1/17": {
+"task": "between_tables",
+"success": true,
+"steps": 857,
+"finished_at": {
+"reach": 70,
+"grasp": 142,
+"carry": 544,
+"place": 856
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 98
+},
+"end": null
+},
+"20261228-psi0-new-1-1/18": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 51,
+"grasp": 126,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 84
+},
+"end": null
+},
+"20261228-psi0-new-1-1/19": {
+"task": "between_tables",
+"success": true,
+"steps": 731,
+"finished_at": {
+"reach": 70,
+"grasp": 155,
+"carry": 521,
+"place": 730
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 105
+},
+"end": null
+},
+"20261228-psi0-new-1-2/10": {
+"task": "between_tables",
+"success": true,
+"steps": 686,
+"finished_at": {
+"reach": 83,
+"grasp": 137,
+"carry": 553,
+"place": 685
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 89
+},
+"end": null
+},
+"20261228-psi0-new-1-2/11": {
+"task": "between_tables",
+"success": true,
+"steps": 698,
+"finished_at": {
+"reach": 92,
+"grasp": 176,
+"carry": 556,
+"place": 697
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 127
+},
+"end": null
+},
+"20261228-psi0-new-1-2/12": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 92,
+"grasp": 169,
+"carry": 502,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 114
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 705,
+"box_to_basket_cm": 24.1,
+"closest_cm": 3.9,
+"basket_on_floor": false,
+"longest_success_condition_steps": 4,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-1-2/13": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 84,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 85
+},
+"end": null
+},
+"20261228-psi0-new-1-2/14": {
+"task": "between_tables",
+"success": true,
+"steps": 1176,
+"finished_at": {
+"reach": 92,
+"grasp": 149,
+"carry": 521,
+"place": 1175
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 100
+},
+"end": null
+},
+"20261228-psi0-new-1-2/15": {
+"task": "between_tables",
+"success": true,
+"steps": 710,
+"finished_at": {
+"reach": 95,
+"grasp": 151,
+"carry": 528,
+"place": 709
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 104
+},
+"end": null
+},
+"20261228-psi0-new-1-2/16": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 105,
+"grasp": 162,
+"carry": 529,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 115
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 865,
+"box_to_basket_cm": 26.1,
+"closest_cm": 10.8,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-1-2/17": {
+"task": "between_tables",
+"success": true,
+"steps": 717,
+"finished_at": {
+"reach": 70,
+"grasp": 149,
+"carry": 526,
+"place": 716
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 102
+},
+"end": null
+},
+"20261228-psi0-new-1-2/18": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 53,
+"grasp": 129,
+"carry": 528,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 89
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 963,
+"box_to_basket_cm": 20.5,
+"closest_cm": 16.7,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": false
+}
+},
+"20261228-psi0-new-1-2/19": {
+"task": "between_tables",
+"success": true,
+"steps": 598,
+"finished_at": {
+"reach": 81,
+"grasp": 160,
+"carry": 525,
+"place": 597
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 111
+},
+"end": null
+},
+"20261228-psi0-new-1-3/10": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 87,
+"grasp": 139,
+"carry": 587,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 90
+},
+"end": {
+"end": "holding",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 1199,
+"box_to_basket_cm": 71.9,
+"closest_cm": 18.1,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": false
+}
+},
+"20261228-psi0-new-1-3/11": {
+"task": "between_tables",
+"success": true,
+"steps": 808,
+"finished_at": {
+"reach": 93,
+"grasp": 174,
+"carry": 538,
+"place": 807
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 131
+},
+"end": null
+},
+"20261228-psi0-new-1-3/12": {
+"task": "between_tables",
+"success": true,
+"steps": 623,
+"finished_at": {
+"reach": 90,
+"grasp": 156,
+"carry": 527,
+"place": 622
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 112
+},
+"end": null
+},
+"20261228-psi0-new-1-3/13": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 83,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 83
+},
+"end": null
+},
+"20261228-psi0-new-1-3/14": {
+"task": "between_tables",
+"success": true,
+"steps": 614,
+"finished_at": {
+"reach": 92,
+"grasp": 152,
+"carry": 520,
+"place": 613
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 101
+},
+"end": null
+},
+"20261228-psi0-new-1-3/15": {
+"task": "between_tables",
+"success": true,
+"steps": 645,
+"finished_at": {
+"reach": 93,
+"grasp": 147,
+"carry": 516,
+"place": 644
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 101
+},
+"end": null
+},
+"20261228-psi0-new-1-3/16": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 108,
+"grasp": 160,
+"carry": 529,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 112
+},
+"end": {
+"end": "holding",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 1199,
+"box_to_basket_cm": 16.5,
+"closest_cm": 13.6,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-1-3/17": {
+"task": "between_tables",
+"success": true,
+"steps": 693,
+"finished_at": {
+"reach": 67,
+"grasp": 145,
+"carry": 548,
+"place": 692
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 100
+},
+"end": null
+},
+"20261228-psi0-new-1-3/18": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 47,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 82
+},
+"end": null
+},
+"20261228-psi0-new-1-3/19": {
+"task": "between_tables",
+"success": true,
+"steps": 616,
+"finished_at": {
+"reach": 82,
+"grasp": 156,
+"carry": 530,
+"place": 615
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 106
+},
+"end": null
+},
+"20261228-psi0-new-2-1/20": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 57,
+"grasp": 178,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 130
+},
+"end": null
+},
+"20261228-psi0-new-2-1/21": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 89,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 91
+},
+"end": null
+},
+"20261228-psi0-new-2-1/22": {
+"task": "between_tables",
+"success": true,
+"steps": 593,
+"finished_at": {
+"reach": 83,
+"grasp": 141,
+"carry": 504,
+"place": 592
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 91
+},
+"end": null
+},
+"20261228-psi0-new-2-1/23": {
+"task": "between_tables",
+"success": true,
+"steps": 598,
+"finished_at": {
+"reach": 93,
+"grasp": 170,
+"carry": 529,
+"place": 597
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 116
+},
+"end": null
+},
+"20261228-psi0-new-2-1/24": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 87,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 92
+},
+"end": null
+},
+"20261228-psi0-new-2-1/25": {
+"task": "between_tables",
+"success": true,
+"steps": 598,
+"finished_at": {
+"reach": 82,
+"grasp": 165,
+"carry": 502,
+"place": 597
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 111
+},
+"end": null
+},
+"20261228-psi0-new-2-1/26": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 86,
+"grasp": 136,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 90
+},
+"end": null
+},
+"20261228-psi0-new-2-1/27": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 83,
+"grasp": 134,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 88
+},
+"end": null
+},
+"20261228-psi0-new-2-1/28": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 96,
+"grasp": 153,
+"carry": 539,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 104
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 705,
+"box_to_basket_cm": 44.0,
+"closest_cm": 13.9,
+"basket_on_floor": true,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-2-1/29": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 100,
+"grasp": 156,
+"carry": 548,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 106
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 767,
+"box_to_basket_cm": 8.3,
+"closest_cm": 8.2,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-2-2/20": {
+"task": "between_tables",
+"success": true,
+"steps": 613,
+"finished_at": {
+"reach": 52,
+"grasp": 165,
+"carry": 544,
+"place": 612
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 113
+},
+"end": null
+},
+"20261228-psi0-new-2-2/21": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 86,
+"grasp": 135,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 90
+},
+"end": null
+},
+"20261228-psi0-new-2-2/22": {
+"task": "between_tables",
+"success": true,
+"steps": 629,
+"finished_at": {
+"reach": 78,
+"grasp": 137,
+"carry": 493,
+"place": 628
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 86
+},
+"end": null
+},
+"20261228-psi0-new-2-2/23": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 112,
+"grasp": 166,
+"carry": 556,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 114
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 851,
+"box_to_basket_cm": 12.5,
+"closest_cm": 9.0,
+"basket_on_floor": false,
+"longest_success_condition_steps": 5,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-2-2/24": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 101,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 105
+},
+"end": null
+},
+"20261228-psi0-new-2-2/25": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 90,
+"grasp": 178,
+"carry": 520,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 120
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 589,
+"box_to_basket_cm": 40.4,
+"closest_cm": 3.9,
+"basket_on_floor": true,
+"longest_success_condition_steps": 1,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-2-2/26": {
+"task": "between_tables",
+"success": true,
+"steps": 693,
+"finished_at": {
+"reach": 84,
+"grasp": 139,
+"carry": 497,
+"place": 692
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 88
+},
+"end": null
+},
+"20261228-psi0-new-2-2/27": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 76,
+"grasp": 136,
+"carry": 517,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 90
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 1057,
+"box_to_basket_cm": 45.0,
+"closest_cm": 16.3,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-2-2/28": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 93,
+"grasp": 149,
+"carry": 538,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 100
+},
+"end": {
+"end": "holding",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 1199,
+"box_to_basket_cm": 15.8,
+"closest_cm": 10.1,
+"basket_on_floor": false,
+"longest_success_condition_steps": 3,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-2-2/29": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 87,
+"grasp": 141,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 93
+},
+"end": null
+},
+"20261228-psi0-new-2-3/20": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 67,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 131
+},
+"end": null
+},
+"20261228-psi0-new-2-3/21": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 95,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 98
+},
+"end": null
+},
+"20261228-psi0-new-2-3/22": {
+"task": "between_tables",
+"success": true,
+"steps": 609,
+"finished_at": {
+"reach": 83,
+"grasp": 144,
+"carry": 506,
+"place": 608
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 91
+},
+"end": null
+},
+"20261228-psi0-new-2-3/23": {
+"task": "between_tables",
+"success": true,
+"steps": 664,
+"finished_at": {
+"reach": 88,
+"grasp": 140,
+"carry": 510,
+"place": 663
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 90
+},
+"end": null
+},
+"20261228-psi0-new-2-3/24": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 117,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 108
+},
+"end": null
+},
+"20261228-psi0-new-2-3/25": {
+"task": "between_tables",
+"success": true,
+"steps": 669,
+"finished_at": {
+"reach": 100,
+"grasp": 180,
+"carry": 537,
+"place": 668
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 131
+},
+"end": null
+},
+"20261228-psi0-new-2-3/26": {
+"task": "between_tables",
+"success": true,
+"steps": 880,
+"finished_at": {
+"reach": 81,
+"grasp": 133,
+"carry": 496,
+"place": 879
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 85
+},
+"end": null
+},
+"20261228-psi0-new-2-3/27": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 76,
+"grasp": 125,
+"carry": 494,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 80
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 653,
+"box_to_basket_cm": 45.5,
+"closest_cm": 16.7,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-2-3/28": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 91,
+"grasp": 147,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 99
+},
+"end": null
+},
+"20261228-psi0-new-2-3/29": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 100,
+"grasp": 154,
+"carry": 523,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 104
+},
+"end": {
+"end": "outside, table",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 796,
+"box_to_basket_cm": 37.6,
+"closest_cm": 7.8,
+"basket_on_floor": true,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-3-1/30": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 124,
+"grasp": 179,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 128
+},
+"end": null
+},
+"20261228-psi0-new-3-1/31": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 78,
+"grasp": 141,
+"carry": 496,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 102
+},
+"end": {
+"end": "outside, table",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 726,
+"box_to_basket_cm": 73.9,
+"closest_cm": 17.5,
+"basket_on_floor": true,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-3-1/32": {
+"task": "between_tables",
+"success": true,
+"steps": 578,
+"finished_at": {
+"reach": 74,
+"grasp": 127,
+"carry": 487,
+"place": 577
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 78
+},
+"end": null
+},
+"20261228-psi0-new-3-1/33": {
+"task": "between_tables",
+"success": true,
+"steps": 1174,
+"finished_at": {
+"reach": 99,
+"grasp": 152,
+"carry": 560,
+"place": 1173
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 108
+},
+"end": null
+},
+"20261228-psi0-new-3-1/34": {
+"task": "between_tables",
+"success": true,
+"steps": 627,
+"finished_at": {
+"reach": 103,
+"grasp": 156,
+"carry": 525,
+"place": 626
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 106
+},
+"end": null
+},
+"20261228-psi0-new-3-1/35": {
+"task": "between_tables",
+"success": true,
+"steps": 641,
+"finished_at": {
+"reach": 100,
+"grasp": 154,
+"carry": 505,
+"place": 640
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 107
+},
+"end": null
+},
+"20261228-psi0-new-3-1/36": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 102,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 107
+},
+"end": null
+},
+"20261228-psi0-new-3-1/37": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 75,
+"grasp": 146,
+"carry": 631,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 99
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 932,
+"box_to_basket_cm": 26.1,
+"closest_cm": 19.5,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": false
+}
+},
+"20261228-psi0-new-3-1/38": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 92,
+"grasp": 150,
+"carry": 531,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 102
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 952,
+"box_to_basket_cm": 24.5,
+"closest_cm": 13.5,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-3-1/39": {
+"task": "between_tables",
+"success": true,
+"steps": 672,
+"finished_at": {
+"reach": 83,
+"grasp": 151,
+"carry": 529,
+"place": 671
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 110
+},
+"end": null
+},
+"20261228-psi0-new-3-2/30": {
+"task": "between_tables",
+"success": true,
+"steps": 641,
+"finished_at": {
+"reach": 110,
+"grasp": 166,
+"carry": 531,
+"place": 640
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 116
+},
+"end": null
+},
+"20261228-psi0-new-3-2/31": {
+"task": "between_tables",
+"success": true,
+"steps": 588,
+"finished_at": {
+"reach": 75,
+"grasp": 141,
+"carry": 503,
+"place": 587
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 100
+},
+"end": null
+},
+"20261228-psi0-new-3-2/32": {
+"task": "between_tables",
+"success": true,
+"steps": 615,
+"finished_at": {
+"reach": 81,
+"grasp": 132,
+"carry": 496,
+"place": 614
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 86
+},
+"end": null
+},
+"20261228-psi0-new-3-2/33": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 86,
+"grasp": 137,
+"carry": 521,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 91
+},
+"end": {
+"end": "outside, table",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 970,
+"box_to_basket_cm": 46.4,
+"closest_cm": 0.5,
+"basket_on_floor": true,
+"longest_success_condition_steps": 5,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-3-2/34": {
+"task": "between_tables",
+"success": true,
+"steps": 651,
+"finished_at": {
+"reach": 120,
+"grasp": 177,
+"carry": 547,
+"place": 650
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 125
+},
+"end": null
+},
+"20261228-psi0-new-3-2/35": {
+"task": "between_tables",
+"success": true,
+"steps": 689,
+"finished_at": {
+"reach": 106,
+"grasp": 154,
+"carry": 484,
+"place": 688
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 108
+},
+"end": null
+},
+"20261228-psi0-new-3-2/36": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 91,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 87
+},
+"end": null
+},
+"20261228-psi0-new-3-2/37": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 78,
+"grasp": 149,
+"carry": 524,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 106
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 751,
+"box_to_basket_cm": 18.1,
+"closest_cm": 16.1,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-3-2/38": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 90,
+"grasp": 150,
+"carry": 537,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 99
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 752,
+"box_to_basket_cm": 22.6,
+"closest_cm": 12.4,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-3-2/39": {
+"task": "between_tables",
+"success": true,
+"steps": 669,
+"finished_at": {
+"reach": 93,
+"grasp": 153,
+"carry": 525,
+"place": 668
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 110
+},
+"end": null
+},
+"20261228-psi0-new-3-3/30": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 121,
+"grasp": 176,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 125
+},
+"end": null
+},
+"20261228-psi0-new-3-3/31": {
+"task": "between_tables",
+"success": true,
+"steps": 657,
+"finished_at": {
+"reach": 70,
+"grasp": 153,
+"carry": 551,
+"place": 656
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 105
+},
+"end": null
+},
+"20261228-psi0-new-3-3/32": {
+"task": "between_tables",
+"success": true,
+"steps": 589,
+"finished_at": {
+"reach": 81,
+"grasp": 130,
+"carry": 494,
+"place": 588
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 85
+},
+"end": null
+},
+"20261228-psi0-new-3-3/33": {
+"task": "between_tables",
+"success": true,
+"steps": 733,
+"finished_at": {
+"reach": 101,
+"grasp": 150,
+"carry": 523,
+"place": 732
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 105
+},
+"end": null
+},
+"20261228-psi0-new-3-3/34": {
+"task": "between_tables",
+"success": true,
+"steps": 749,
+"finished_at": {
+"reach": 109,
+"grasp": 168,
+"carry": 550,
+"place": 748
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 113
+},
+"end": null
+},
+"20261228-psi0-new-3-3/35": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 103,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 106
+},
+"end": null
+},
+"20261228-psi0-new-3-3/36": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 103,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 104
+},
+"end": null
+},
+"20261228-psi0-new-3-3/37": {
+"task": "between_tables",
+"success": true,
+"steps": 779,
+"finished_at": {
+"reach": 79,
+"grasp": 152,
+"carry": 520,
+"place": 778
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 106
+},
+"end": null
+},
+"20261228-psi0-new-3-3/38": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 104,
+"grasp": 155,
+"carry": 541,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 108
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 773,
+"box_to_basket_cm": 34.9,
+"closest_cm": 11.4,
+"basket_on_floor": false,
+"longest_success_condition_steps": 1,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-3-3/39": {
+"task": "between_tables",
+"success": true,
+"steps": 625,
+"finished_at": {
+"reach": 88,
+"grasp": 154,
+"carry": 497,
+"place": 624
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 110
+},
+"end": null
+},
+"20261228-psi0-new-4-1/40": {
+"task": "between_tables",
+"success": true,
+"steps": 620,
+"finished_at": {
+"reach": 79,
+"grasp": 145,
+"carry": 535,
+"place": 619
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 95
+},
+"end": null
+},
+"20261228-psi0-new-4-1/41": {
+"task": "between_tables",
+"success": true,
+"steps": 608,
+"finished_at": {
+"reach": 65,
+"grasp": 134,
+"carry": 487,
+"place": 607
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 88
+},
+"end": null
+},
+"20261228-psi0-new-4-1/42": {
+"task": "between_tables",
+"success": true,
+"steps": 690,
+"finished_at": {
+"reach": 101,
+"grasp": 157,
+"carry": 521,
+"place": 689
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 106
+},
+"end": null
+},
+"20261228-psi0-new-4-1/43": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 173,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 85
+},
+"end": null
+},
+"20261228-psi0-new-4-1/44": {
+"task": "between_tables",
+"success": true,
+"steps": 567,
+"finished_at": {
+"reach": 88,
+"grasp": 146,
+"carry": 466,
+"place": 566
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 90
+},
+"end": null
+},
+"20261228-psi0-new-4-1/45": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 88,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 91
+},
+"end": null
+},
+"20261228-psi0-new-4-1/46": {
+"task": "between_tables",
+"success": true,
+"steps": 713,
+"finished_at": {
+"reach": 101,
+"grasp": 155,
+"carry": 527,
+"place": 712
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 108
+},
+"end": null
+},
+"20261228-psi0-new-4-1/47": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 96,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 91
+},
+"end": null
+},
+"20261228-psi0-new-4-1/48": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 95,
+"grasp": 161,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 120
+},
+"end": null
+},
+"20261228-psi0-new-4-1/49": {
+"task": "between_tables",
+"success": true,
+"steps": 665,
+"finished_at": {
+"reach": 83,
+"grasp": 144,
+"carry": 503,
+"place": 664
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 89
+},
+"end": null
+},
+"20261228-psi0-new-4-2/40": {
+"task": "between_tables",
+"success": true,
+"steps": 1024,
+"finished_at": {
+"reach": 83,
+"grasp": 142,
+"carry": 525,
+"place": 1023
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 92
+},
+"end": null
+},
+"20261228-psi0-new-4-2/41": {
+"task": "between_tables",
+"success": true,
+"steps": 641,
+"finished_at": {
+"reach": 73,
+"grasp": 130,
+"carry": 502,
+"place": 640
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 86
+},
+"end": null
+},
+"20261228-psi0-new-4-2/42": {
+"task": "between_tables",
+"success": true,
+"steps": 842,
+"finished_at": {
+"reach": 94,
+"grasp": 145,
+"carry": 566,
+"place": 841
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 99
+},
+"end": null
+},
+"20261228-psi0-new-4-2/43": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 86,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 89
+},
+"end": null
+},
+"20261228-psi0-new-4-2/44": {
+"task": "between_tables",
+"success": true,
+"steps": 573,
+"finished_at": {
+"reach": 88,
+"grasp": 135,
+"carry": 474,
+"place": 572
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 89
+},
+"end": null
+},
+"20261228-psi0-new-4-2/45": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 103,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 107
+},
+"end": null
+},
+"20261228-psi0-new-4-2/46": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 102,
+"grasp": 152,
+"carry": 543,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 108
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 815,
+"box_to_basket_cm": 15.6,
+"closest_cm": 15.2,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-4-2/47": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 93,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 89
+},
+"end": null
+},
+"20261228-psi0-new-4-2/48": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 96,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 99
+},
+"end": null
+},
+"20261228-psi0-new-4-2/49": {
+"task": "between_tables",
+"success": true,
+"steps": 609,
+"finished_at": {
+"reach": 76,
+"grasp": 151,
+"carry": 522,
+"place": 608
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 99
+},
+"end": null
+},
+"20261228-psi0-new-4-3/40": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 84,
+"grasp": 144,
+"carry": 519,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 93
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 792,
+"box_to_basket_cm": 7.3,
+"closest_cm": 7.2,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-4-3/41": {
+"task": "between_tables",
+"success": true,
+"steps": 602,
+"finished_at": {
+"reach": 68,
+"grasp": 129,
+"carry": 498,
+"place": 601
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 81
+},
+"end": null
+},
+"20261228-psi0-new-4-3/42": {
+"task": "between_tables",
+"success": true,
+"steps": 688,
+"finished_at": {
+"reach": 108,
+"grasp": 158,
+"carry": 529,
+"place": 687
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 110
+},
+"end": null
+},
+"20261228-psi0-new-4-3/43": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 86,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 90
+},
+"end": null
+},
+"20261228-psi0-new-4-3/44": {
+"task": "between_tables",
+"success": true,
+"steps": 643,
+"finished_at": {
+"reach": 80,
+"grasp": 140,
+"carry": 497,
+"place": 642
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 90
+},
+"end": null
+},
+"20261228-psi0-new-4-3/45": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 108,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 106
+},
+"end": null
+},
+"20261228-psi0-new-4-3/46": {
+"task": "between_tables",
+"success": true,
+"steps": 696,
+"finished_at": {
+"reach": 95,
+"grasp": 151,
+"carry": 527,
+"place": 695
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 101
+},
+"end": null
+},
+"20261228-psi0-new-4-3/47": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 86,
+"grasp": null,
+"carry": null,
+"place": null
+},
+"first_unfinished": "grasp",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 89
+},
+"end": null
+},
+"20261228-psi0-new-4-3/48": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 86,
+"grasp": 152,
+"carry": 517,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 109
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 880,
+"box_to_basket_cm": 20.3,
+"closest_cm": 11.9,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-4-3/49": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 78,
+"grasp": 149,
+"carry": 891,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 97
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 1107,
+"box_to_basket_cm": 87.2,
+"closest_cm": 13.1,
+"basket_on_floor": true,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-5-1/50": {
+"task": "between_tables",
+"success": true,
+"steps": 756,
+"finished_at": {
+"reach": 113,
+"grasp": 167,
+"carry": 568,
+"place": 755
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 116
+},
+"end": null
+},
+"20261228-psi0-new-5-1/51": {
+"task": "between_tables",
+"success": true,
+"steps": 680,
+"finished_at": {
+"reach": 111,
+"grasp": 172,
+"carry": 578,
+"place": 679
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 121
+},
+"end": null
+},
+"20261228-psi0-new-5-1/52": {
+"task": "between_tables",
+"success": true,
+"steps": 947,
+"finished_at": {
+"reach": 106,
+"grasp": 159,
+"carry": 539,
+"place": 946
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 112
+},
+"end": null
+},
+"20261228-psi0-new-5-1/53": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 103,
+"grasp": 154,
+"carry": 532,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 109
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 787,
+"box_to_basket_cm": 37.2,
+"closest_cm": 6.9,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-5-1/54": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 87,
+"grasp": 143,
+"carry": 507,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 91
+},
+"end": {
+"end": "outside, table",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 630,
+"box_to_basket_cm": 37.1,
+"closest_cm": 4.8,
+"basket_on_floor": false,
+"longest_success_condition_steps": 1,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-5-1/55": {
+"task": "between_tables",
+"success": true,
+"steps": 725,
+"finished_at": {
+"reach": 72,
+"grasp": 135,
+"carry": 527,
+"place": 724
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 91
+},
+"end": null
+},
+"20261228-psi0-new-5-1/56": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 105,
+"grasp": 164,
+"carry": 531,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 114
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 786,
+"box_to_basket_cm": 24.8,
+"closest_cm": 8.5,
+"basket_on_floor": true,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-5-1/57": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 82,
+"grasp": 140,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 87
+},
+"end": null
+},
+"20261228-psi0-new-5-1/58": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 84,
+"grasp": 138,
+"carry": 526,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 92
+},
+"end": {
+"end": "holding",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 1199,
+"box_to_basket_cm": 23.0,
+"closest_cm": 10.6,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-5-1/59": {
+"task": "between_tables",
+"success": true,
+"steps": 783,
+"finished_at": {
+"reach": 84,
+"grasp": 140,
+"carry": 499,
+"place": 782
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 90
+},
+"end": null
+},
+"20261228-psi0-new-5-2/50": {
+"task": "between_tables",
+"success": true,
+"steps": 639,
+"finished_at": {
+"reach": 120,
+"grasp": 180,
+"carry": 557,
+"place": 638
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 127
+},
+"end": null
+},
+"20261228-psi0-new-5-2/51": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 111,
+"grasp": 172,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 117
+},
+"end": null
+},
+"20261228-psi0-new-5-2/52": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 109,
+"grasp": 164,
+"carry": 533,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 113
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 750,
+"box_to_basket_cm": 43.3,
+"closest_cm": 4.0,
+"basket_on_floor": true,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-5-2/53": {
+"task": "between_tables",
+"success": true,
+"steps": 629,
+"finished_at": {
+"reach": 88,
+"grasp": 148,
+"carry": 545,
+"place": 628
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 90
+},
+"end": null
+},
+"20261228-psi0-new-5-2/54": {
+"task": "between_tables",
+"success": true,
+"steps": 622,
+"finished_at": {
+"reach": 101,
+"grasp": 148,
+"carry": 521,
+"place": 621
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 103
+},
+"end": null
+},
+"20261228-psi0-new-5-2/55": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 102,
+"grasp": 149,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 104
+},
+"end": null
+},
+"20261228-psi0-new-5-2/56": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 93,
+"grasp": 163,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 108
+},
+"end": null
+},
+"20261228-psi0-new-5-2/57": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 88,
+"grasp": 147,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 91
+},
+"end": null
+},
+"20261228-psi0-new-5-2/58": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 80,
+"grasp": 133,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 92
+},
+"end": null
+},
+"20261228-psi0-new-5-2/59": {
+"task": "between_tables",
+"success": true,
+"steps": 800,
+"finished_at": {
+"reach": 82,
+"grasp": 139,
+"carry": 506,
+"place": 799
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 88
+},
+"end": null
+},
+"20261228-psi0-new-5-3/50": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 95,
+"grasp": 168,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 120
+},
+"end": null
+},
+"20261228-psi0-new-5-3/51": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 115,
+"grasp": 175,
+"carry": 565,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 122
+},
+"end": {
+"end": "holding",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 1199,
+"box_to_basket_cm": 13.9,
+"closest_cm": 9.0,
+"basket_on_floor": false,
+"longest_success_condition_steps": 7,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-5-3/52": {
+"task": "between_tables",
+"success": true,
+"steps": 656,
+"finished_at": {
+"reach": 103,
+"grasp": 158,
+"carry": 540,
+"place": 655
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 110
+},
+"end": null
+},
+"20261228-psi0-new-5-3/53": {
+"task": "between_tables",
+"success": true,
+"steps": 824,
+"finished_at": {
+"reach": 82,
+"grasp": 155,
+"carry": 547,
+"place": 823
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 110
+},
+"end": null
+},
+"20261228-psi0-new-5-3/54": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 87,
+"grasp": 137,
+"carry": 512,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 91
+},
+"end": {
+"end": "outside, table",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 668,
+"box_to_basket_cm": 53.5,
+"closest_cm": 3.8,
+"basket_on_floor": true,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-5-3/55": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 76,
+"grasp": 134,
+"carry": 520,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 90
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 1047,
+"box_to_basket_cm": 18.6,
+"closest_cm": 14.5,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-5-3/56": {
+"task": "between_tables",
+"success": true,
+"steps": 631,
+"finished_at": {
+"reach": 106,
+"grasp": 164,
+"carry": 536,
+"place": 630
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 114
+},
+"end": null
+},
+"20261228-psi0-new-5-3/57": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 87,
+"grasp": 146,
+"carry": 531,
+"place": null
+},
+"first_unfinished": "place",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 92
+},
+"end": {
+"end": "outside, floor",
+"steps": 1200,
+"reached_limit": true,
+"last_hand_contact": 749,
+"box_to_basket_cm": 16.7,
+"closest_cm": 13.9,
+"basket_on_floor": false,
+"longest_success_condition_steps": 0,
+"touched_basket": true
+}
+},
+"20261228-psi0-new-5-3/58": {
+"task": "between_tables",
+"success": false,
+"steps": 1200,
+"finished_at": {
+"reach": 86,
+"grasp": 137,
+"carry": null,
+"place": null
+},
+"first_unfinished": "carry",
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 92
+},
+"end": null
+},
+"20261228-psi0-new-5-3/59": {
+"task": "between_tables",
+"success": true,
+"steps": 636,
+"finished_at": {
+"reach": 84,
+"grasp": 141,
+"carry": 516,
+"place": 635
+},
+"first_unfinished": null,
+"success_without_stage": null,
+"robot_down_at": null,
+"hand_closed_at": {
+"left": null,
+"right": 89
+},
+"end": null
+}
+}
+}
