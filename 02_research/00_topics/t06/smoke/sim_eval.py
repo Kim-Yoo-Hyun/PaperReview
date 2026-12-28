@@ -107,6 +107,16 @@ if A.noise_seed is not None:          # sent with the first query of an episode;
         return i0(self, {**obs, "noise_seed": A.noise_seed + S["scene"]} if obs.get("reset") else obs)
 
     AGENTS[0].HttpActionClient.query_action, ws.infer = query_action, infer
+    import simple.baselines.client as cl
+    post0 = cl.requests.post
+
+    def post(url, **k):               # Psi0: keep the first request of an episode exactly as sent, with the answer (same_request.py)
+        r = post0(url, **k)
+        if "reset" in k["json"]["history"]:
+            (TRAJ / f"request_ep{S['ep']:03d}.json").write_text(json.dumps(dict(request=k["json"], answer=r.json())))
+        return r
+
+    cl.requests = argparse.Namespace(post=post)
 
 get0 = lr.get_episode_lerobot
 SCENES = [int(x) for x in A.scenes.split(",")] if A.scenes else None

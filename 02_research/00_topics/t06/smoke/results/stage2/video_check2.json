@@ -1,0 +1,109 @@
+{
+ "labels_written": "2026-12-27T15:21:14+09:00",
+ "note": "first and only notes, written before key.json was opened and before features.py / stages.py ran on the new runs; unsure: v12 (moved a little forward, about half as far as the videos that approach), v11, v19 (touch of the lid)",
+ "same": 19,
+ "failures_same": 5,
+ "failures": 6,
+ "videos": {
+  "v01": {
+   "episode": "20261227-psi0-trash-L0-1/4",
+   "by_eye": "success",
+   "judge": "success"
+  },
+  "v02": {
+   "episode": "20261227-pi05-table-L2-3/5",
+   "by_eye": "grasp",
+   "judge": "grasp"
+  },
+  "v03": {
+   "episode": "20261227-pi05-trash-L2-2/0",
+   "by_eye": "open",
+   "judge": "open"
+  },
+  "v04": {
+   "episode": "20261227-pi05-trash-L1-2/7",
+   "by_eye": "success",
+   "judge": "success"
+  },
+  "v05": {
+   "episode": "20261227-pi05-table-L2-1/7",
+   "by_eye": "place",
+   "judge": "place"
+  },
+  "v06": {
+   "episode": "20261226-psi0-L0now1/7",
+   "by_eye": "success",
+   "judge": "success"
+  },
+  "v07": {
+   "episode": "20261227-pi05-trash-L2-3/1",
+   "by_eye": "success",
+   "judge": "success"
+  },
+  "v08": {
+   "episode": "20261226-psi0-L1now1/1",
+   "by_eye": "success",
+   "judge": "success"
+  },
+  "v09": {
+   "episode": "20261227-pi05-trash-L2-2/5",
+   "by_eye": "success",
+   "judge": "success"
+  },
+  "v10": {
+   "episode": "20261227-pi05-table-L0-2/9",
+   "by_eye": "success",
+   "judge": "success"
+  },
+  "v11": {
+   "episode": "20261227-psi0-trash-L1-3/7",
+   "by_eye": "approach",
+   "judge": "approach"
+  },
+  "v12": {
+   "episode": "20261227-psi0-trash-L2-3/7",
+   "by_eye": "approach",
+   "judge": "touch"
+  },
+  "v13": {
+   "episode": "20261227-psi0-trash-L2-1/0",
+   "by_eye": "success",
+   "judge": "success"
+  },
+  "v14": {
+   "episode": "20261227-psi0-trash-L1-3/4",
+   "by_eye": "success",
+   "judge": "success"
+  },
+  "v15": {
+   "episode": "20261227-pi05-table-L0-2/2",
+   "by_eye": "success",
+   "judge": "success"
+  },
+  "v16": {
+   "episode": "20261226-psi0-L1now2/7",
+   "by_eye": "success",
+   "judge": "success"
+  },
+  "v17": {
+   "episode": "20261227-pi05-table-L1-3/7",
+   "by_eye": "success",
+   "judge": "success"
+  },
+  "v18": {
+   "episode": "20261226-psi0-L1now1/0",
+   "by_eye": "success",
+   "judge": "success"
+  },
+  "v19": {
+   "episode": "20261227-pi05-trash-L0-3/5",
+   "by_eye": "lift",
+   "judge": "lift"
+  },
+  "v20": {
+   "episode": "20261226-psi0-L2now1/1",
+   "by_eye": "success",
+   "judge": "success"
+  }
+ }
+}

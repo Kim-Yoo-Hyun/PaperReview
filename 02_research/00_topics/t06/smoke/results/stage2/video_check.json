@@ -1,0 +1,148 @@
+{
+ "labels_written": "2026-12-26T23:51:44+09:00",
+ "note": "Labels by eye were saved before the judge was run on these episodes. v12 was first noted as lift and changed to approach after a larger view of four unclear sheets, still blind; with the first note 17 of 20 would agree. v04 and v07: the pelvis never came closer than 0.695 and 0.773 m, so the eye was wrong there, not the judge.",
+ "agree": 18,
+ "rows": [
+  {
+   "sheet": "v01",
+   "episode": "20261226-pi05-trash-try/1",
+   "eye": "success",
+   "judge": "success",
+   "same": true
+  },
+  {
+   "sheet": "v02",
+   "episode": "20261225-pi05-L0/3",
+   "eye": "place",
+   "judge": "place",
+   "same": true
+  },
+  {
+   "sheet": "v03",
+   "episode": "20261226-psi0-trash-try/2",
+   "eye": "open",
+   "judge": "open",
+   "same": true
+  },
+  {
+   "sheet": "v04",
+   "episode": "20261226-psi0-trash-try/4",
+   "eye": "lift",
+   "judge": "approach",
+   "same": false
+  },
+  {
+   "sheet": "v05",
+   "episode": "20261225-pi05-L2/2",
+   "eye": "place",
+   "judge": "place",
+   "same": true
+  },
+  {
+   "sheet": "v06",
+   "episode": "20261226-psi0-L2now1/5",
+   "eye": "grasp",
+   "judge": "grasp",
+   "same": true
+  },
+  {
+   "sheet": "v07",
+   "episode": "20261226-psi0-trash-try/1",
+   "eye": "lift",
+   "judge": "approach",
+   "same": false
+  },
+  {
+   "sheet": "v08",
+   "episode": "20261226-psi0-L1now3/0",
+   "eye": "grasp",
+   "judge": "grasp",
+   "same": true
+  },
+  {
+   "sheet": "v09",
+   "episode": "20261226-psi0-trash-try/0",
+   "eye": "open",
+   "judge": "open",
+   "same": true
+  },
+  {
+   "sheet": "v10",
+   "episode": "20261225-pi05-L1/7",
+   "eye": "place",
+   "judge": "place",
+   "same": true
+  },
+  {
+   "sheet": "v11",
+   "episode": "20261226-pi05-trash-try/0",
+   "eye": "open",
+   "judge": "open",
+   "same": true
+  },
+  {
+   "sheet": "v12",
+   "episode": "20261226-pi05-trash-try/3",
+   "eye": "approach",
+   "eye_first_note": "lift",
+   "judge": "approach",
+   "same": true
+  },
+  {
+   "sheet": "v13",
+   "episode": "20261226-pi05-trash-try/4",
+   "eye": "success",
+   "judge": "success",
+   "same": true
+  },
+  {
+   "sheet": "v14",
+   "episode": "20261226-pi05-trash-try/2",
+   "eye": "approach",
+   "judge": "approach",
+   "same": true
+  },
+  {
+   "sheet": "v15",
+   "episode": "20261225-pi05-L0/2",
+   "eye": "place",
+   "judge": "place",
+   "same": true
+  },
+  {
+   "sheet": "v16",
+   "episode": "20261226-psi0-L2now3/5",
+   "eye": "grasp",
+   "judge": "grasp",
+   "same": true
+  },
+  {
+   "sheet": "v17",
+   "episode": "20261225-pi05-L1/6",
+   "eye": "place",
+   "judge": "place",
+   "same": true
+  },
+  {
+   "sheet": "v18",
+   "episode": "20261226-psi0-L2now3/8",
+   "eye": "place",
+   "judge": "place",
+   "same": true
+  },
+  {
+   "sheet": "v19",
+   "episode": "20261226-psi0-trash-try/3",
+   "eye": "open",
+   "judge": "open",
+   "same": true
+  },
+  {
+   "sheet": "v20",
+   "episode": "20261226-psi0-L2now3/2",
+   "eye": "place",
+   "judge": "place",
+   "same": true
+  }
+ ]
+}

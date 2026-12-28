@@ -1,0 +1,282 @@
+INFO:root:Loading model...
+INFO:root:Is PyTorch model: True
+INFO:root:Norm stats not found in /cache/assets/G1WholebodyOpenTrashCanTeleop-v0, skipping.
+INFO:root:Loaded norm stats from /official/thirdparty/ErvinZzz/pi05/OTC/model/assets
+INFO:root:Creating server (host: 84f7111d512b, ip: 172.17.0.2)
+INFO:websockets.server:server listening on 0.0.0.0:9000
+INFO:websockets.server:HTTP response sent (200 OK)
+INFO:websockets.server:connection closed
+INFO:websockets.server:connection rejected (426 Upgrade Required)
+INFO:websockets.server:connection closed
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 46310) opened
+Received instruction: move forward to the trash can and open it
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 42200
+AUTOTUNE addmm(256x2048, 256x1152, 1152x2048)
+  bias_addmm 0.0225 ms 100.0% 
+  addmm 0.0225 ms 100.0% 
+SingleProcess AUTOTUNE benchmarking takes 0.0312 seconds and 0.0002 seconds precompiling for 2 choices
+AUTOTUNE addmm(30x36, 30x1024, 1024x36)
+  bias_addmm 0.0082 ms 100.0% 
+  addmm 0.0109 ms 75.0% 
+SingleProcess AUTOTUNE benchmarking takes 0.0296 seconds and 0.0002 seconds precompiling for 2 choices
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 1.01652382e-04 -3.35093766e-03 -1.47854600e-02  7.39999974e-01]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.00898589 -0.00331103  0.05305717  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.02253936 -0.00293291  0.12154859  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.03941913 0.00953778 0.15517943 0.73999999]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.03226376 0.03790756 0.18611516 0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00255027  0.05451631  0.13231642  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.03799939  0.07324745  0.1912161   0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.04203661  0.05384031  0.2473767   0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [1.13549083e-05 4.93805776e-03 2.54570138e-01 7.39999967e-01]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.01045311 0.02450358 0.27795613 0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.0106141   0.01987975  0.29588218  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00675509 -0.00186497  0.33548992  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.0089928  -0.02423835  0.33977039  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 4.08184715e-04 -2.51325535e-02  3.52369595e-01  7.39999976e-01]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-5.04058193e-04 -1.34422787e-02  3.34768172e-01  7.39999979e-01]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.0032211  -0.00677623  0.32818183  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00252212 -0.00386591  0.31814994  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00776876 -0.01764537  0.29949829  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.00653524 -0.01482874  0.31553586  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.0039335  -0.01218649  0.31447225  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00605769 -0.00853888  0.32735288  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.00230918 -0.01051716  0.36381471  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.00313599 -0.0179618   0.35312851  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 3.61463300e-04 -1.58377163e-02  3.50184410e-01  7.39999978e-01]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00380805 -0.0185588   0.35072222  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00443871 -0.02224569  0.35761745  0.73999997]
+Received instruction: move forward to the trash can and open it
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 42201
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00205558 -0.00213735 -0.01201079  0.73999996]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.00302743 -0.0154324   0.03408463  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.01298039 -0.01207254  0.11285415  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 3.71478729e-02 -6.61419913e-04  1.53099687e-01  7.39999964e-01]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.0378855  0.02236587 0.18725771 0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.00649901 0.0458373  0.15799204 0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.04477222  0.06324338  0.15682034  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.06215125  0.0549149   0.21511578  0.73999997]
+Received instruction: move forward to the trash can and open it
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 42202
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00507568 -0.00179706  0.00131415  0.73999996]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00531012 -0.00419252  0.03192785  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.00544998 -0.00259026  0.10930434  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.03011223 -0.01447549  0.16393232  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.05062579 -0.00798926  0.21664688  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.04294235 0.02896989 0.23956108 0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.01100152 0.03991292 0.16847815 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.01693223  0.03425274  0.1773931   0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.02318656  0.00293461  0.22424922  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.02062697  0.00867766  0.29159132  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.03012841  0.01176574  0.28820316  0.73999997]
+Received instruction: move forward to the trash can and open it
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 42203
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-5.74625919e-03  4.42667353e-04 -1.61926547e-02  7.39999975e-01]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00102001  0.00829995  0.01644799  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.01677144  0.00085397  0.05432399  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.00812315 0.01332371 0.17560116 0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.02505457 0.00327772 0.18042676 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.03829036 0.01312411 0.2153279  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.02202137 0.02530479 0.19922486 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00112256  0.02127582  0.18878499  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.01622192 -0.02228719  0.24914742  0.73999996]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.03469194 -0.00872733  0.22068866  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.04389624 -0.00479404  0.2123829   0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.0352306  0.01437918 0.21039677 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.00379763 0.02175629 0.19738774 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.01669368 -0.02757371  0.23974823  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.02630589 -0.00894482  0.23244568  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.03451381 -0.01141301  0.20731313  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.05002813 0.00513577 0.22345819 0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.0617163  0.02766092 0.24827074 0.73999999]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.01383895 0.02388764 0.20639038 0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00437467  0.00720158  0.1920557   0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-2.31430788e-04 -2.32200688e-02  2.84796560e-01  7.39999962e-01]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.02023857 0.00338905 0.30660837 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.03030597 -0.00287532  0.28131499  0.73999999]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.01816306 0.0102266  0.29809661 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.00510477 0.00797223 0.29648904 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.01271432 -0.00767728  0.33009949  0.73999997]
+Received instruction: move forward to the trash can and open it
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 42204
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00425741 -0.00324202 -0.01154861  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.00991316 -0.01071975  0.06047487  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.0185749  -0.01015807  0.11807762  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.03801608 0.00370875 0.14959626 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.03977085 0.02725614 0.19725861 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.01138684 0.05408869 0.14887922 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.02914148  0.07152337  0.1570756   0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.05307525  0.06716753  0.20749618  0.73999996]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.04136462  0.0473059   0.27556351  0.73999997]
+Received instruction: move forward to the trash can and open it
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 42205
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00195703 -0.00621589 -0.00918354  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.00852018 -0.00754456  0.05230494  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.01868519 -0.00286213  0.11864372  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.03903115 0.00968226 0.16872563 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.04166247 0.03653787 0.19168687 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.02157472 0.06570032 0.19095271 0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.01660947  0.07902718  0.13799501  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.05028198  0.07695714  0.22228517  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.04452503  0.0723035   0.27636304  0.73999997]
+Received instruction: move forward to the trash can and open it
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 42206
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00234903 -0.0034739  -0.00443572  0.73999996]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.00536397 -0.00632877  0.06711742  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.01979373 -0.0064401   0.13842375  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.03276564 -0.00208507  0.16509936  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.04208185 0.01226443 0.18818394 0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.01249211 0.0391656  0.14614606 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.03538142  0.05228143  0.13117012  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.02280892  0.01732126  0.25003611  0.73999997]
+Received instruction: move forward to the trash can and open it
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 42207
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00347355 -0.00631315 -0.01598711  0.73999996]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.01048156 -0.00745335  0.04850556  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.02259555 -0.00952195  0.11620902  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.0412706  0.00459878 0.16313419 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.03116426 0.03088088 0.17013455 0.73999999]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [0.00229901 0.05356756 0.13432324 0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.03643454  0.06783585  0.17459838  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.05520222  0.05276915  0.21820395  0.73999998]
+Received instruction: move forward to the trash can and open it
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 42208
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [-0.00610832 -0.00370198  0.00214051  0.73999997]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.00408034 -0.00292156  0.02947129  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.00845407 -0.01382877  0.04666666  0.73999998]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 1.47663226e-02 -4.03400021e-04  1.13285687e-01  7.39999972e-01]
+Received instruction: move forward to the trash can and open it
+Torso rpyh: [ 0.03407736 -0.0046009   0.12466802  0.73999997]
+Received instruction: move forward to the trash can and open it
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 42209
+INFO:websockets.server:connection closed
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 46310) closed

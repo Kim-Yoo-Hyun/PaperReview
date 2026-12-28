@@ -1,0 +1,1254 @@
+[06:23:11 12/27] INFO     | >> [*] Server ::            serve_psi0_simple.py:504
+                          Initializing Psi0                                     
+                 INFO     | >> [*] Using device: cuda:0  serve_psi0_simple.py:50
+                 INFO     | >> [*] Serving psi0          serve_psi0_simple.py:51
+[legacy ckpt] run_config.json predates `model.final_layer_norm`; serving with final_layer_norm=False (the value it was trained with)
+seed 42
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+[06:23:52 12/27] INFO     | >> [*] Resized model token embeddings   psi0.py:1773
+                          to 153792                                             
+[06:23:53 12/27] INFO     | >> [*] loaded vlm_backbone checkpoint   psi0.py:1776
+                          successfully.                                         
+[06:23:54 12/27] INFO     | >> [*] Total ActionTransformerModel     psi0.py:1714
+                          parameters: 497,719,256                               
+                 INFO     | >> [*] Total VLM Backbone parameters:   psi0.py:1718
+                          2,131,333,120                                         
+[06:23:55 12/27] INFO     | >> [*] loaded action head checkpoint    psi0.py:1794
+                          successfully.                                         
+[06:23:56 12/27] INFO     | >>     |=> Parameters (in   serve_psi0_simple.py:104
+                          millions): 2629.052 Total                             
+                 INFO     | >> [*] rtc_mode=train       serve_psi0_simple.py:191
+                          without                                               
+                          --rtc-inference-delay:                                
+                          defaulting to d=6. The frozen                         
+                          prefix is this sampler's only                         
+                          conditioning channel, so d=0                          
+                          would ignore the previous                             
+                          chunk entirely and smooth                             
+                          nothing.                                              
+                 INFO     | >> [*] RTC enabled:         serve_psi0_simple.py:251
+                          mode=train,                                           
+                          max_delay=8,                                          
+                          action_dim=36,                                        
+                          action_chunk_size=30,                                 
+                          action_exec_horizon=24                                
+                          (returned rows),                                      
+                          exec_shift=24 (prev-chunk                             
+                          shift),                                               
+                          inference_delay(d)=6,                                 
+                          min_exec_horizon(s)=24                                
+                 INFO     | >> [*] Server :: Spinning   serve_psi0_simple.py:521
+                          Up                                                    
+                 INFO     | >> [*] Server listens on    serve_psi0_simple.py:494
+                          0.0.0.0:22085                                         
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:22085 (Press CTRL+C to quit)
+INFO:     127.0.0.1:39204 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46418 - "GET /info HTTP/1.1" 200 OK
+noise seed 42100
+[06:28:37 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict:        serve_psi0_simple.py:368
+                          {'reset': True}                                       
+                 WARNING  | >> [*] payload image keys   serve_psi0_simple.py:311
+                          ['rgb_head_stereo_left'] do                           
+                          not match the checkpoint's                            
+                          []; falling back to payload                           
+                          order                                                 
+                 INFO     | >> [*] ===Reset or first    serve_psi0_simple.py:397
+                          step, without condition===                            
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:47930 - "POST /act HTTP/1.1" 200 OK
+[06:28:39 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 1.84s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:47934 - "POST /act HTTP/1.1" 200 OK
+[06:28:40 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.40s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:47940 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.46s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:47944 - "POST /act HTTP/1.1" 200 OK
+[06:28:41 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.47s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:47954 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.47s ago                                  
+[06:28:42 12/27] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:47964 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:47968 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.45s ago                                  
+[06:28:43 12/27] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45020 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.42s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45026 - "POST /act HTTP/1.1" 200 OK
+[06:28:44 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.59s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45042 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.57s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45052 - "POST /act HTTP/1.1" 200 OK
+[06:28:45 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.46s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45062 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45072 - "POST /act HTTP/1.1" 200 OK
+[06:28:46 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.47s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45086 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45096 - "POST /act HTTP/1.1" 200 OK
+[06:28:47 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.52s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45104 - "POST /act HTTP/1.1" 200 OK
+[06:28:48 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.47s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45118 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.57s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45120 - "POST /act HTTP/1.1" 200 OK
+[06:28:49 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.57s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45128 - "POST /act HTTP/1.1" 200 OK
+[06:28:50 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.57s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45136 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.57s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45150 - "POST /act HTTP/1.1" 200 OK
+[06:28:51 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.42s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45166 - "POST /act HTTP/1.1" 200 OK
+[06:28:52 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.64s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:45172 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.52s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42412 - "POST /act HTTP/1.1" 200 OK
+[06:28:53 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.47s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42414 - "POST /act HTTP/1.1" 200 OK
+[06:28:54 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.75s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42430 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.57s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42434 - "POST /act HTTP/1.1" 200 OK
+[06:28:55 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.59s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42450 - "POST /act HTTP/1.1" 200 OK
+[06:28:56 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.70s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42452 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.69s ago                                  
+[06:28:57 12/27] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42464 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.57s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42478 - "POST /act HTTP/1.1" 200 OK
+[06:28:58 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.52s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42488 - "POST /act HTTP/1.1" 200 OK
+[06:28:59 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.68s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42496 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.47s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42500 - "POST /act HTTP/1.1" 200 OK
+[06:29:00 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.53s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42512 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.46s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42524 - "POST /act HTTP/1.1" 200 OK
+[06:29:01 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42534 - "POST /act HTTP/1.1" 200 OK
+[06:29:02 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.63s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42550 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.45s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:42564 - "POST /act HTTP/1.1" 200 OK
+[06:29:03 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44402 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.52s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44418 - "POST /act HTTP/1.1" 200 OK
+[06:29:04 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44422 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.53s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44424 - "POST /act HTTP/1.1" 200 OK
+[06:29:05 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.51s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44434 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.47s ago                                  
+[06:29:06 12/27] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44448 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.61s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44462 - "POST /act HTTP/1.1" 200 OK
+[06:29:07 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44466 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44468 - "POST /act HTTP/1.1" 200 OK
+[06:29:08 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44472 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.45s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44486 - "POST /act HTTP/1.1" 200 OK
+noise seed 42105
+[06:29:24 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict:        serve_psi0_simple.py:368
+                          {'reset': True}                                       
+                 INFO     | >> [*] ===Reset or first    serve_psi0_simple.py:397
+                          step, without condition===                            
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46578 - "POST /act HTTP/1.1" 200 OK
+[06:29:26 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 1.89s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46586 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.74s ago                                  
+[06:29:27 12/27] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46592 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.49s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46606 - "POST /act HTTP/1.1" 200 OK
+[06:29:28 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.51s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46612 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.51s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46622 - "POST /act HTTP/1.1" 200 OK
+[06:29:29 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.57s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46630 - "POST /act HTTP/1.1" 200 OK
+[06:29:30 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.75s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46642 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.56s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46652 - "POST /act HTTP/1.1" 200 OK
+[06:29:31 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.63s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46664 - "POST /act HTTP/1.1" 200 OK
+[06:29:32 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.51s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46680 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.67s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58622 - "POST /act HTTP/1.1" 200 OK
+[06:29:33 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.56s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58634 - "POST /act HTTP/1.1" 200 OK
+[06:29:34 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.63s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58648 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.56s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58654 - "POST /act HTTP/1.1" 200 OK
+[06:29:35 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.76s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58658 - "POST /act HTTP/1.1" 200 OK
+[06:29:36 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.52s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58662 - "POST /act HTTP/1.1" 200 OK
+[06:29:37 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.68s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58670 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.55s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58674 - "POST /act HTTP/1.1" 200 OK
+[06:29:38 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.51s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58686 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.50s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58700 - "POST /act HTTP/1.1" 200 OK
+[06:29:39 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.56s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58710 - "POST /act HTTP/1.1" 200 OK
+[06:29:40 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.51s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58722 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.68s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58724 - "POST /act HTTP/1.1" 200 OK
+[06:29:41 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.43s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58740 - "POST /act HTTP/1.1" 200 OK
+[06:29:42 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.56s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58748 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.50s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:58760 - "POST /act HTTP/1.1" 200 OK
+[06:29:43 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.74s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38886 - "POST /act HTTP/1.1" 200 OK
+[06:29:44 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.55s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38894 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.43s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38904 - "POST /act HTTP/1.1" 200 OK
+[06:29:45 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.61s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38920 - "POST /act HTTP/1.1" 200 OK
+[06:29:46 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.74s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38926 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.56s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38934 - "POST /act HTTP/1.1" 200 OK
+[06:29:47 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.62s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38938 - "POST /act HTTP/1.1" 200 OK
+[06:29:48 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.62s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38940 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.50s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38954 - "POST /act HTTP/1.1" 200 OK
+[06:29:49 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.49s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38968 - "POST /act HTTP/1.1" 200 OK
+[06:29:50 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.66s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38976 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.55s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38984 - "POST /act HTTP/1.1" 200 OK
+[06:29:51 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.44s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38990 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.57s ago                                  
+[06:29:52 12/27] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:39006 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.44s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:39022 - "POST /act HTTP/1.1" 200 OK
+[06:29:53 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.50s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:53874 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.63s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:53890 - "POST /act HTTP/1.1" 200 OK
+[06:29:54 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.62s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:53904 - "POST /act HTTP/1.1" 200 OK
+[06:29:55 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.62s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:53920 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.43s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:53926 - "POST /act HTTP/1.1" 200 OK
+[06:29:56 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.56s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:53930 - "POST /act HTTP/1.1" 200 OK
+[06:29:57 12/27] INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.67s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:53932 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction:  pick   serve_psi0_simple.py:367
+                          up the cracker box from                               
+                          table1,locomotion to                                  
+                          table2,and place  on table2.                          
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.68s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:53938 - "POST /act HTTP/1.1" 200 OK

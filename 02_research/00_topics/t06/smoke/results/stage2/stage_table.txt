@@ -1,0 +1,68 @@
+
+== two tables, Psi0: 90 episodes
+ 16.7 cm  success 61  failures 29  reach 0  grasp 8  carry 4  place 17  most: place  success without a stage: 0
+ 20.0 cm  success 61  failures 29  reach 0  grasp 8  carry 2  place 19  most: place  success without a stage: 0
+        L0: success 23 of 30; failures {'place': 5, 'carry': 2}
+        L1: success 20 of 30; failures {'place': 9, 'grasp': 1}
+        L2: success 18 of 30; failures {'place': 5, 'grasp': 7}
+        reach: 0 failures in 0 scenes
+        grasp: 8 failures in 4 scenes
+        carry: 2 failures in 1 scenes
+        place: 19 failures in 17 scenes
+        scenes by successes of 3: {0: 3, 1: 3, 2: 14, 3: 10}  robot down: 1 (failures: 1 )
+        first hand closed, success: 61 of 61 episodes, median 2.0 s, quartiles 1.8 to 2.2 s
+        first hand closed, failure: 29 of 29 episodes, median 1.9 s, quartiles 1.8 to 2.1 s
+ 23.3 cm  success 61  failures 29  reach 0  grasp 8  carry 2  place 19  most: place  success without a stage: 0
+ 26.7 cm  success 61  failures 29  reach 0  grasp 8  carry 2  place 19  most: place  success without a stage: 0
+verdict: place: 66% of the failures, goes to stage 3
+
+== two tables, pi0.5: 90 episodes
+ 16.7 cm  success 29  failures 61  reach 0  grasp 2  carry 32  place 27  most: carry  success without a stage: 0
+ 20.0 cm  success 29  failures 61  reach 0  grasp 2  carry 24  place 35  most: place  success without a stage: 0
+        L0: success 9 of 30; failures {'carry': 9, 'place': 12}
+        L1: success 11 of 30; failures {'place': 10, 'carry': 9}
+        L2: success 9 of 30; failures {'place': 13, 'carry': 6, 'grasp': 2}
+        reach: 0 failures in 0 scenes
+        grasp: 2 failures in 1 scenes
+        carry: 24 failures in 18 scenes
+        place: 35 failures in 21 scenes
+        scenes by successes of 3: {0: 11, 1: 11, 2: 6, 3: 2}  robot down: 0 (failures: 0 )
+        first hand closed, success: 29 of 29 episodes, median 2.2 s, quartiles 2.0 to 2.3 s
+        first hand closed, failure: 61 of 61 episodes, median 2.3 s, quartiles 2.1 to 2.4 s
+ 23.3 cm  success 29  failures 61  reach 0  grasp 2  carry 15  place 44  most: place  success without a stage: 0
+ 26.7 cm  success 29  failures 61  reach 0  grasp 2  carry 10  place 49  most: place  success without a stage: 0
+verdict: stage not determined, changes at ['16.7 cm']
+
+== trash can, Psi0: 90 episodes
+ 50.0 cm  success 53  failures 37  approach 37  touch 0  lift 0  open 0  most: approach  success without a stage: 50  (table only)
+ 60.0 cm  success 53  failures 37  approach 12  touch 4  lift 9  open 12  most: approach+open  success without a stage: 5
+        L0: success 20 of 30; failures {'lift': 4, 'open': 5, 'approach': 1}
+        L1: success 18 of 30; failures {'lift': 4, 'approach': 4, 'open': 4}
+        L2: success 15 of 30; failures {'approach': 7, 'open': 3, 'touch': 4, 'lift': 1}
+        approach: 12 failures in 7 scenes
+        touch: 4 failures in 2 scenes
+        lift: 9 failures in 6 scenes
+        open: 12 failures in 8 scenes
+        scenes by successes of 3: {0: 7, 1: 5, 2: 6, 3: 12}  robot down: 0 (failures: 0 )
+        first hand closed, success: 50 of 53 episodes, median 2.9 s, quartiles 2.7 to 3.5 s
+        first hand closed, failure: 34 of 37 episodes, median 3.5 s, quartiles 3.1 to 9.9 s
+ 70.0 cm  success 53  failures 37  approach 3  touch 4  lift 14  open 16  most: open  success without a stage: 0
+ 80.0 cm  success 53  failures 37  approach 0  touch 7  lift 14  open 16  most: open  success without a stage: 0
+verdict: stage not determined, changes at ['60.0 cm', '70.0 cm', '80.0 cm']
+
+== trash can, pi0.5 (third party): 90 episodes
+ 50.0 cm  success 46  failures 44  approach 35  touch 2  lift 5  open 2  most: approach  success without a stage: 45  (table only)
+ 60.0 cm  success 46  failures 44  approach 11  touch 1  lift 17  open 15  most: lift  success without a stage: 1
+        L0: success 17 of 30; failures {'open': 4, 'lift': 6, 'approach': 3}
+        L1: success 14 of 30; failures {'open': 6, 'lift': 7, 'approach': 2, 'touch': 1}
+        L2: success 15 of 30; failures {'open': 5, 'approach': 6, 'lift': 4}
+        approach: 11 failures in 5 scenes
+        touch: 1 failures in 1 scenes
+        lift: 17 failures in 14 scenes
+        open: 15 failures in 10 scenes
+        scenes by successes of 3: {0: 7, 1: 7, 2: 9, 3: 7}  robot down: 0 (failures: 0 )
+        first hand closed, success: 44 of 46 episodes, median 3.0 s, quartiles 3.0 to 3.1 s
+        first hand closed, failure: 43 of 44 episodes, median 3.4 s, quartiles 3.1 to 3.7 s
+ 70.0 cm  success 46  failures 44  approach 0  touch 3  lift 23  open 18  most: lift  success without a stage: 0
+ 80.0 cm  success 46  failures 44  approach 0  touch 3  lift 23  open 18  most: lift  success without a stage: 0
+verdict: lift: 39% of the failures, no stage has half of the failures

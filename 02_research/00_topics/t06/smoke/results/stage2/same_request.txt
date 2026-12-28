@@ -1,0 +1,26 @@
+request field image: same False 
+request field instruction: same True  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+request field history: same True {'reset': True, 'noise_seed': 42105}
+request field state: same True 
+request field condition: same True {}
+request field gt_action: same True []
+request field dataset_name: same True simple
+request field timestamp: same False ('2026-12-27_06-29-24.118428', '2026-12-27_06-36-27.296400')
+image (360, 640, 3) uint8: identical False, pixels that differ 80.1%, mean abs 0.814, max 41
+state (1, 32) float32: identical True, max 0
+answers (24, 36) float32 in the two runs, a against b: identical False, first command max 0.0059, all 24 max 0.017
+
+request a to newly started servers, against server 1:
+  server 1: first call 998a88de2156 identical True, first command max 0, all 24 max 0; second call the same as the first True
+  server 2: first call 998a88de2156 identical True, first command max 0, all 24 max 0; second call the same as the first True
+  server 3: first call 998a88de2156 identical True, first command max 0, all 24 max 0; second call the same as the first True
+  server 4: first call 998a88de2156 identical True, first command max 0, all 24 max 0; second call the same as the first True
+  server 5: first call 998a88de2156 identical True, first command max 0, all 24 max 0; second call the same as the first True
+  server 6: first call 998a88de2156 identical True, first command max 0, all 24 max 0; second call the same as the first True
+answer inside run a against server 1: identical True, first command max 0, all 24 max 0
+one running server (6), five calls: ['998a88de2156', '998a88de2156', '998a88de2156', '998a88de2156', '998a88de2156']
+server 6, against request a:
+  request b            identical False, first command max 0.0059, all 24 max 0.017 
+  image a, state b     identical True, first command max 0, all 24 max 0 
+  image b, state a     identical False, first command max 0.0059, all 24 max 0.017 
+  answer inside run b against server 6, request b: identical True, first command max 0, all 24 max 0

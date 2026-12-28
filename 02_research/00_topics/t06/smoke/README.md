@@ -155,8 +155,10 @@ docker run ... psi:sm120 -I /smoke/first_images.py /runs /official /o <실행 �
 | `stage2b.sh`, `stage2.sh` | 짧은 확인과 본 실행의 목록. `chain.sh`로 하나씩 돌린다. |
 | `export_models.py` | 장면마다 MuJoCo 모델을 저장한다(`/runs/_models`, GPU 없음). |
 | `features.py` | 저장된 모델과 자세 기록으로 골반·손바닥·물체·뚜껑의 위치, 손의 굽힘, 접촉을 다시 계산하고 저자의 성공 판정과 비교한다(`/runs/_feat`). |
-| `stages.py` | 단계 판정. 조건의 수치는 이 파일의 `conditions()`에 있다. |
-| `video_check.py` | 성공 여부와 판정을 가린 영상 한 장 요약을 만든다. |
+| `stages.py` | 단계 판정. 조건의 수치는 이 파일의 `conditions()`에 있다. `--near`는 거리 기준에 곱하는 배율이다. |
+| `stage_table.py` | 360회의 단계 표와 거리를 바꾼 표, 판정(`results/stage2/stage_table.txt`, `stages.json`) |
+| `video_check.py` | 성공 여부와 판정을 가린 영상 한 장 요약을 만든다. `pick`은 두 번째 비교의 20개를 고른다. |
+| `stage2c.sh`, `same_request.sh`, `same_request.py` | 같은 난수의 첫 명령 비교. 첫 요청을 저장하는 실행 2회, 새로 켠 서버에 다시 넣기, 비교(`results/stage2/same_request.txt`) |
 | `serve_seed.py`, `serve_pi05.py` | 저자의 서버를 그대로 켜되, 에피소드 첫 요청에 실린 시드로 난수를 새로 시작한다. |
 
 **돌리기 전에 확인한 것** (2026-12-26)
@@ -166,3 +168,16 @@ docker run ... psi:sm120 -I /smoke/first_images.py /runs /official /o <실행 �
 - π0.5는 잡음을 컴파일된 코드 안에서 뽑는다. 시드를 고정할 수 있게 같은 분포의 잡음을 밖에서 뽑아 저자의 인자(`Policy.infer(noise=...)`)로 넘긴다.
 - π0.5의 첫 호출: `Normalize._normalize_quantile`의 `q99[ill_mask] = 1.0`이 정규화 값을 덮어쓴다. 시연에서 변하지 않는 상태 값(32개 중 31번, 직전 골반 높이 명령)이 첫 호출에서는 0, 그 뒤에는 약 −1로 들어간다. 학습에서는 데이터 프로세스마다 첫 샘플만 앞의 값이다. 그래서 첫 답을 버린다. 두 과제가 같다.
 - 쓰레기통의 π0.5(제3자)는 저자 설정에 항목이 없어 두 탁자 항목을 이름과 정규화 값 위치만 바꿔 쓴다.
+
+**본 실행 뒤** (2026-12-27, 결과는 [카드](../README.md#2단계-결과))
+
+- 순서: `stage2.sh`(270회, 10:12~15:19) → 눈으로 적은 값 저장(`video_check2_labels.json`, 15:21) → `features.py` → `stage_table.py` → `video_check2.json`. 다시 계산한 성공 여부는 새 270회 모두 저자의 기록과 같다. 성공한 시점은 한 실행에서 247 step까지 다르며, 저자의 기록을 쓴다.
+- 요약 그림에는 step 번호가 보여서, 영상이 일찍 끝나면 성공이라는 것을 짐작할 수 있다. 그래서 실패만의 일치 수를 따로 적었다.
+- `sim_eval.py`는 본 실행이 끝난 뒤, 첫 요청과 답을 저장하는 부분만 더했다(`request_epNNN.json`). 새로 돌린 2회에만 쓰였다.
+
+```
+docker run ... psi:sm120 -I /smoke/stage_table.py /runs/_feat /o/stages.json
+setsid -f bash stage2c.sh
+A=20261227-psi0-first-L1a B=20261227-psi0-first-L1b bash same_request.sh
+docker run ... psi:sm120 -I /smoke/same_request.py show /runs/_traj/$A/request_ep001.json /runs/_traj/$B/request_ep001.json /runs/_same
+```

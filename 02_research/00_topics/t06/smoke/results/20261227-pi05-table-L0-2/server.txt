@@ -1,0 +1,712 @@
+INFO:root:Loading model...
+INFO:root:Is PyTorch model: True
+INFO:root:Loaded norm stats from /cache/psi_home/data/simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0
+INFO:root:Loaded norm stats from /cache/psi_home/data/simple/G1WholebodyLocomotionPickBetweenTablesTeleop-v0
+INFO:root:Creating server (host: 77d55d1e4379, ip: 172.17.0.2)
+INFO:websockets.server:server listening on 0.0.0.0:9000
+INFO:websockets.server:HTTP response sent (200 OK)
+INFO:websockets.server:connection closed
+INFO:websockets.server:connection rejected (426 Upgrade Required)
+INFO:websockets.server:connection closed
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 44198) opened
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 43000
+AUTOTUNE addmm(256x2048, 256x1152, 1152x2048)
+  bias_addmm 0.0236 ms 100.0% 
+  addmm 0.0241 ms 97.6% 
+SingleProcess AUTOTUNE benchmarking takes 0.0315 seconds and 0.0002 seconds precompiling for 2 choices
+AUTOTUNE addmm(30x36, 30x1024, 1024x36)
+  bias_addmm 0.0082 ms 100.0% 
+  addmm 0.0108 ms 76.2% 
+SingleProcess AUTOTUNE benchmarking takes 0.0297 seconds and 0.0003 seconds precompiling for 2 choices
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00819406  0.02862304 -0.00420644  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00850035  0.02105946  0.01965422  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00775108  0.04466211  0.07184617  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03119069 0.08482027 0.07478881 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.06708118 0.05709343 0.03502329 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.04105255  0.04755802 -0.00418317  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.04174517  0.04697801 -0.00235931  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.03225849  0.04401339 -0.01013305  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.03055555  0.04295966 -0.0117312   0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.03394958  0.04338378 -0.01729099  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.03731563  0.0457616  -0.02197199  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.04596077  0.0513673  -0.02532519  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.04434951  0.04969427 -0.01031892  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03868062 0.03722819 0.00480328 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.09355478  0.02937339 -0.02545114  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.07396868  0.0372734  -0.03290149  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.03784798  0.04169041 -0.03838473  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.00440683  0.0258123  -0.02092277  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03347056  0.02048217 -0.00610022  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.05553356  0.01930913  0.00553323  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.07724091  0.0244751   0.0195037   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.09290944  0.03756827  0.03758786  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03310094  0.0422347   0.0415132   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03762004  0.0402521   0.03335684  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02775804  0.0429822   0.0668611   0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01643137  0.04418873  0.08743622  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00758346  0.05347949  0.09591516  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00623614  0.059531    0.09551238  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00226868  0.06007299  0.09989017  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-1.34217353e-04  7.79696837e-02  1.26387147e-01  7.40000011e-01]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02800647  0.06722935  0.12772083  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.04104418  0.0593897   0.07036551  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02479853  0.0611194   0.07420739  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00658709  0.06550311  0.08869141  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02178458  0.06675951  0.0958004   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00976891  0.07477642  0.08797002  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01632265  0.04951236  0.06391769  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03920507  0.04773079  0.03670136  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03515804  0.03672806  0.05078223  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 43001
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01109705  0.0287089  -0.00611915  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00992523  0.02317753  0.00931654  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00505794  0.04260226  0.06331389  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02600502 0.06913862 0.07449314 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00842046  0.01617018  0.01695364  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.08717041  0.060501   -0.0207529   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.08858487  0.06104035 -0.02268574  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.10227963  0.06110162 -0.02064154  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.10149059  0.05871867 -0.02179172  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.10133668  0.05703794 -0.02797342  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.07426024  0.0504144  -0.01702216  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01921646 0.02984002 0.00929511 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 5.20553613e-02  2.16467055e-02 -9.21645052e-05  7.40000012e-01]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.07458756  0.0143842  -0.00622854  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.08513735  0.01299631 -0.01229105  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.03370043  0.0315166  -0.02158041  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01395343  0.02171582 -0.01374722  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02024453 -0.01718149 -0.00893377  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.00533932  0.01156797 -0.01570393  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.06362552  0.03896974 -0.00842337  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.04852662  0.03594757 -0.00734495  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02248411 0.03367715 0.00469617 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02372476  0.03675344  0.03191576  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01677503  0.05748718  0.06961434  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02639258  0.08045637  0.12798082  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03387435 0.08050409 0.17491239 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03986514 0.0603262  0.12736658 0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.04588921 0.06783532 0.03697282 0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00434496  0.04910525  0.05503247  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02077957  0.04715238  0.05932807  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01386727  0.06289852  0.08388413  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.011671    0.06923035  0.10792504  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00165956  0.08920939  0.15712768  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03179471  0.10511958  0.20656717  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03399393  0.04074864  0.07548269  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.04689704  0.05633794  0.04055788  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.07831498  0.04807051  0.07611311  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03764462  0.06768391  0.1047349   0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01725131  0.06077441  0.0991923   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 43002
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00908229  0.02770284 -0.00482601  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00894909  0.02715545  0.01931225  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00564479  0.03924756  0.06366198  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01329891 0.07144261 0.07468114 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00194554 0.04706083 0.04709572 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-7.69880208e-02  2.52337571e-02  2.66284849e-06  7.40000006e-01]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.10038144  0.04066291  0.00939805  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.11238927  0.04799008  0.01553624  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.11080287  0.04857336  0.01776769  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.11612683  0.04726873  0.01945449  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.11434337  0.04093393  0.01185438  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.08631563  0.02392631  0.00177958  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.06956339  0.09443683  0.05109863  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.08134996  0.04074151  0.05566598  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.08619075  0.05566443  0.06616616  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.04570976  0.0468736   0.0664361   0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02271071  0.03635255  0.0783995   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02989355 -0.01226505  0.09131713  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00116616 0.0012834  0.06715357 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00135797  0.02069824  0.0755138   0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.04804316  0.03078793  0.07759533  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.10259031  0.05364283  0.05935088  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.0768368   0.04866835  0.04998306  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.06511102  0.04994987  0.05128911  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.04027617 0.05346681 0.05134665 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00351142 0.0440238  0.06737781 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 43003
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01147449  0.02889967 -0.00096772  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00865349  0.01912863  0.01213374  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.008785    0.0399056   0.06906544  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00478449 0.08212343 0.09285746 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.05583387 0.06268198 0.08268137 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03814936 0.05030599 0.00263381 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.0723177   0.06553652 -0.00488659  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.07862659 0.06329683 0.00432268 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.06353316 0.06352222 0.01043603 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.04374938 0.06218232 0.0177062  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03305009 0.05771762 0.01948176 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02908058 0.05917756 0.02630124 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01805878 0.05869277 0.0250854  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01070983 0.06025854 0.02740559 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00779465 0.06101024 0.02876375 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-5.64380825e-05  6.09689382e-02  3.00741645e-02  7.40000007e-01]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01188939  0.054756    0.02751451  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02368851  0.05122111  0.02627598  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01074561  0.08605958  0.04400527  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00101976  0.07647561  0.05275103  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02541049 0.05907211 0.05167454 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.05092778 0.04614433 0.02032234 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.08160523  0.04142025 -0.00554771  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.07904513 0.01615663 0.00287088 0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.07397556 0.06098674 0.00927126 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00853985 0.05351244 0.015501   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.0012097  0.04488259 0.01384445 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01863464  0.04524238  0.04160737  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02137594  0.04487084  0.05344129  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01545264  0.053351    0.06302804  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00451263  0.06778741  0.09568153  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00251831 0.08120326 0.13787026 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00803499  0.09580096  0.18136161  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.06947859  0.06763108  0.13781931  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.04687366  0.05197296  0.04338487  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00991731  0.05068998  0.03203386  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01171404  0.04298075  0.0312517   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01916487  0.04355251  0.05085017  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.0150138   0.05630549  0.07008941  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 43004
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-1.09829398e-02  2.89534101e-02 -6.63194029e-05  7.40000011e-01]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00489799  0.02697138  0.03606115  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00092582 0.06422302 0.05485594 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.0277713   0.04854348  0.0580071   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03317709  0.02363911 -0.01570122  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.07140039  0.02281405 -0.0172936   0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.0970071   0.03773753 -0.00278798  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.0993941   0.04530597  0.00241037  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.11288974  0.05394976  0.00948939  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.11284962  0.05394341  0.00993901  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.10539897  0.05914742  0.01592293  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.07286147  0.05913464  0.02212821  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.10549853  0.03828472  0.05739785  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.07181714  0.05235135  0.06611025  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03303363  0.0351785   0.06139116  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00075888  0.01865977  0.04687683  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.06597824 0.00827234 0.0092011  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.07831967 -0.00566088  0.00495822  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03634288 0.03017473 0.01089632 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01850753 0.03100076 0.00367968 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.04746908  0.03351588 -0.0081942   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01126895  0.02821068 -0.01091041  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03337878  0.03210226  0.00529319  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03034152  0.03122719  0.02401266  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01910344  0.03844841  0.05330118  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02165903  0.06755224  0.0746637   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 43005
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-9.97983553e-03  2.72759182e-02 -6.20250600e-04  7.40000011e-01]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00982207  0.0197066   0.01998485  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.0081089   0.03902537  0.06948428  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00518161 0.08376498 0.09155897 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.08213663 0.08587614 0.09842659 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.09211319 0.07481312 0.0659599  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.04202715 0.05421155 0.03486986 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.05637843 0.07490658 0.00317611 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.02642028  0.07525942 -0.00806854  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01590536 0.07037594 0.00359985 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01563827 0.06984929 0.01378405 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01249244 0.06892275 0.02232363 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01446522 0.09125057 0.02903199 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02461691 0.04261062 0.05026918 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03470657 0.04385669 0.03984068 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.07267439 0.03069008 0.02729766 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.06720978 0.04451628 0.03218221 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.05495183 0.01909684 0.05672327 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02653991 0.02940232 0.03706253 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01498939 0.02794241 0.03679872 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.015293   0.03356238 0.04663974 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03186195 0.04872802 0.05326312 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01136369  0.05931405  0.08280821  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.05437455  0.06266034  0.09781429  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.0317448   0.05730532  0.09855959  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01636255  0.06957337  0.0989133   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00076065 0.08261946 0.15135073 0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00077537 0.06481228 0.16734215 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03096476 0.05669864 0.02034201 0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02760473 0.05365773 0.01995591 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00360797  0.04386727  0.04338352  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02592237  0.0491287   0.0444562   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01279566  0.03482752  0.05515333  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01316387  0.06561783  0.10119527  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03216485 0.07567994 0.15932669 0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.05935973 0.05678569 0.17789911 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.07662684 0.05667116 0.00431671 0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.06641325 0.06877687 0.02514896 0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03515871 0.07129851 0.0506152  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 43006
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-7.44895613e-03  2.95362782e-02  3.94690285e-04  7.40000013e-01]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00789039  0.02554864  0.02226296  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00504534  0.0514504   0.07071278  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02402938 0.08355413 0.07757302 0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02510502 0.04521912 0.04957261 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00840293  0.04187049 -0.00496382  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01794982 0.04801988 0.00215491 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.01514862  0.04830753 -0.0073234   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.00643939  0.04675091 -0.00884168  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 6.93618962e-04  4.70351269e-02 -6.10224781e-03  7.40000004e-01]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00880481  0.04166824  0.0066464   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00335494 0.06170039 0.02243392 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02465806 0.02981098 0.02461661 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03848604 0.02720215 0.01617878 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.09087657  0.01643343 -0.00277641  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.08321224  0.01137373 -0.01082911  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.06842593 0.00654191 0.02443261 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.06442157 0.02937822 0.02070983 0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.06351512 0.04403585 0.01514228 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.04316004 0.03864557 0.02996657 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00940155 0.03192742 0.01806684 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00311934 0.03426606 0.03011841 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00362069  0.04364596  0.06361717  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00570026  0.05563984  0.08322002  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00320779  0.04698542  0.06936168  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00882921  0.03586293  0.05889875  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.0094583   0.02866372  0.05391671  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00417377  0.03629734  0.05166849  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00534362  0.03838358  0.05038726  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01543433  0.03028543  0.04293414  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03376033  0.03880305  0.00103753  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.04563237  0.03626531  0.03040654  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03271965  0.03959287  0.03614968  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02531237  0.03363097  0.03184664  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01346397  0.04359637  0.04505968  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00227898 0.0630708  0.06448398 0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03558593 0.0836227  0.08708337 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [6.00709913e-04 5.31369511e-02 7.53535193e-02 7.40000004e-01]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.02744033  0.05875499  0.05627305  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 43007
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01179631  0.02847548 -0.001572    0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00921956  0.02410844  0.0307359   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00679875  0.05048281  0.04377313  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.0091952   0.05295977  0.04837524  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01410889  0.00560293 -0.0253364   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01600151  0.04337836 -0.02832002  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03149623  0.02565439 -0.05511604  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.10000342  0.04523363 -0.03542968  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.09778419  0.03681401 -0.03524707  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.09783877  0.04721103 -0.02489261  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.06820512  0.10145273 -0.01330719  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.10532983  0.05374767  0.03366211  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.09882195  0.050382    0.04131884  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.08536965  0.04957694  0.06322142  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.07839477  0.04638884  0.07322597  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.06094602  0.03166731  0.0556049   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.06342685  0.00389311  0.01387347  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.07768988  0.02410019  0.00186226  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.08185314  0.02739638 -0.00682956  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.07813561  0.0361335  -0.01201378  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00910625  0.03623499 -0.00226739  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.04007355  0.03737373  0.0376325   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.03107376  0.05122432  0.05960439  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01578314  0.05199695  0.07790041  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01150401  0.05877578  0.09002075  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02493775 0.06953445 0.09603853 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-2.59882711e-04  3.85080613e-02  6.35517717e-02  7.40000006e-01]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.04637688  0.05767199  0.03678873  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01402211  0.03544099  0.03380743  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01387121  0.03836321  0.04507055  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01223748  0.04495162  0.0652048   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00433916  0.04291288  0.07502914  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00505618 0.05885504 0.07525176 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01654714  0.04416362  0.06876837  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01574888  0.01689331  0.02530126  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.0135835   0.03798083  0.02587154  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00407031  0.02912889  0.01622813  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01812074  0.03063903  0.03765674  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00665749  0.03802622  0.05784169  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 43008
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00890485  0.02921409 -0.00401443  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00995232  0.02500639  0.01972981  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00573364  0.05083138  0.07134937  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01725024 0.07845048 0.07484571 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01757784 0.04236406 0.03793801 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.02193267  0.0429006  -0.00556744  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03787558 0.04916136 0.00635899 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.03167577  0.04504587 -0.00112892  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.03076695  0.04352754 -0.0072622   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.03049087  0.04382409 -0.01486352  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.03646923  0.04725901 -0.02058542  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.04590264  0.0439339  -0.01026134  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02625271 0.04936289 0.00615013 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02107958 0.02424098 0.0102767  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.07602841  0.01881916 -0.01498747  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.07572714  0.02083806 -0.02996994  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [ 0.04456079  0.02774491 -0.02674427  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01316002  0.02320375 -0.00893574  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.04083867 -0.01510016  0.00372582  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.05402866  0.00349524 -0.01443481  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.06571341  0.0152177  -0.01927043  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.07881422  0.02319467 -0.00255996  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01648028  0.03274415  0.00984909  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.05049917  0.03929974  0.0328656   0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.01961479  0.04336607  0.06364693  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-0.00939005  0.05169096  0.08653207  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [-4.40221661e-05  6.49036544e-02  1.17905602e-01  7.40000005e-01]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.04906942 0.08057765 0.15067993 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.04258442 0.04644381 0.08609218 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02312432 0.06346007 0.03137677 0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02694372 0.05598721 0.0311887  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02174374 0.07530962 0.01872224 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03673849 0.07087383 0.00821276 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03562978 0.06517565 0.01064743 0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.02034012 0.05540152 0.0179855  0.74000002]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03061723 0.05763815 0.0350805  0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.03407615 0.07704036 0.04761146 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.01731622 0.03777804 0.04731018 0.74000001]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Torso rpyh: [0.00205066 0.03796027 0.0314722  0.74      ]
+Received instruction:  pick up the cracker box from table1,locomotion to table2,and place  on table2.
+Reset torso_rpyh to default.
+Torso rpyh: [0.   0.   0.   0.74]
+noise seed 43009
+INFO:websockets.server:connection closed
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 44198) closed

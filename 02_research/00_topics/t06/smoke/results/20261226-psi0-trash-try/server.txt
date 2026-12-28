@@ -1,0 +1,1924 @@
+[14:30:59 12/26] INFO     | >> [*] Server ::            serve_psi0_simple.py:504
+                          Initializing Psi0                                     
+                 INFO     | >> [*] Using device: cuda:0  serve_psi0_simple.py:50
+                 INFO     | >> [*] Serving psi0          serve_psi0_simple.py:51
+[legacy ckpt] run_config.json predates `model.final_layer_norm`; serving with final_layer_norm=False (the value it was trained with)
+seed 42
+The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+[14:31:39 12/26] INFO     | >> [*] Resized model token embeddings   psi0.py:1773
+                          to 153792                                             
+[14:31:40 12/26] INFO     | >> [*] loaded vlm_backbone checkpoint   psi0.py:1776
+                          successfully.                                         
+[14:31:41 12/26] INFO     | >> [*] Total ActionTransformerModel     psi0.py:1714
+                          parameters: 497,719,256                               
+                 INFO     | >> [*] Total VLM Backbone parameters:   psi0.py:1718
+                          2,131,333,120                                         
+[14:31:42 12/26] INFO     | >> [*] loaded action head checkpoint    psi0.py:1794
+                          successfully.                                         
+[14:31:43 12/26] INFO     | >>     |=> Parameters (in   serve_psi0_simple.py:104
+                          millions): 2629.052 Total                             
+                 INFO     | >> [*] rtc_mode=train       serve_psi0_simple.py:191
+                          without                                               
+                          --rtc-inference-delay:                                
+                          defaulting to d=6. The frozen                         
+                          prefix is this sampler's only                         
+                          conditioning channel, so d=0                          
+                          would ignore the previous                             
+                          chunk entirely and smooth                             
+                          nothing.                                              
+                 INFO     | >> [*] RTC enabled:         serve_psi0_simple.py:251
+                          mode=train,                                           
+                          max_delay=8,                                          
+                          action_dim=36,                                        
+                          action_chunk_size=30,                                 
+                          action_exec_horizon=24                                
+                          (returned rows),                                      
+                          exec_shift=24 (prev-chunk                             
+                          shift),                                               
+                          inference_delay(d)=6,                                 
+                          min_exec_horizon(s)=24                                
+                 INFO     | >> [*] Server :: Spinning   serve_psi0_simple.py:521
+                          Up                                                    
+                 INFO     | >> [*] Server listens on    serve_psi0_simple.py:494
+                          0.0.0.0:22085                                         
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:22085 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46388 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42544 - "GET /info HTTP/1.1" 200 OK
+noise seed 41200
+[14:36:16 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict:        serve_psi0_simple.py:368
+                          {'reset': True}                                       
+                 WARNING  | >> [*] payload image keys   serve_psi0_simple.py:311
+                          ['rgb_head_stereo_left'] do                           
+                          not match the checkpoint's                            
+                          []; falling back to payload                           
+                          order                                                 
+                 INFO     | >> [*] ===Reset or first    serve_psi0_simple.py:397
+                          step, without condition===                            
+[14:36:17 12/26] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44666 - "POST /act HTTP/1.1" 200 OK
+[14:36:19 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 1.92s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44670 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+[14:36:20 12/26] INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.56s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44674 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.56s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44682 - "POST /act HTTP/1.1" 200 OK
+[14:36:21 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.56s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44686 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+[14:36:22 12/26] INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.61s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:44694 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.57s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43806 - "POST /act HTTP/1.1" 200 OK
+[14:36:23 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43820 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.45s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43826 - "POST /act HTTP/1.1" 200 OK
+[14:36:24 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.45s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43842 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.45s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43848 - "POST /act HTTP/1.1" 200 OK
+[14:36:25 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.45s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43852 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.46s ago                                  
+[14:36:26 12/26] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43860 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43870 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.40s ago                                  
+[14:36:27 12/26] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43880 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.52s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43882 - "POST /act HTTP/1.1" 200 OK
+[14:36:28 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.46s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43894 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43902 - "POST /act HTTP/1.1" 200 OK
+[14:36:29 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.45s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43908 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.40s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43910 - "POST /act HTTP/1.1" 200 OK
+[14:36:30 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.47s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43922 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.40s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43928 - "POST /act HTTP/1.1" 200 OK
+[14:36:31 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.40s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43934 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.40s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43940 - "POST /act HTTP/1.1" 200 OK
+[14:36:32 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.40s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43942 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.40s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:43956 - "POST /act HTTP/1.1" 200 OK
+[14:36:33 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.40s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59764 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59776 - "POST /act HTTP/1.1" 200 OK
+[14:36:34 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.45s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59786 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.40s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59794 - "POST /act HTTP/1.1" 200 OK
+[14:36:35 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.40s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59800 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.63s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59810 - "POST /act HTTP/1.1" 200 OK
+[14:36:36 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.45s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59820 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.51s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59822 - "POST /act HTTP/1.1" 200 OK
+noise seed 41201
+[14:36:43 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict:        serve_psi0_simple.py:368
+                          {'reset': True}                                       
+                 INFO     | >> [*] ===Reset or first    serve_psi0_simple.py:397
+                          step, without condition===                            
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48338 - "POST /act HTTP/1.1" 200 OK
+[14:36:45 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 1.84s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48346 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.48s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48348 - "POST /act HTTP/1.1" 200 OK
+[14:36:46 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.54s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48358 - "POST /act HTTP/1.1" 200 OK
+[14:36:47 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.59s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48364 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.54s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48372 - "POST /act HTTP/1.1" 200 OK
+[14:36:48 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.59s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48386 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.41s ago                                  
+[14:36:49 12/26] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48398 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.47s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48406 - "POST /act HTTP/1.1" 200 OK
+[14:36:50 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.53s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48418 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.64s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48428 - "POST /act HTTP/1.1" 200 OK
+[14:36:51 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.61s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48434 - "POST /act HTTP/1.1" 200 OK
+[14:36:52 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.42s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48448 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.47s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48462 - "POST /act HTTP/1.1" 200 OK
+[14:36:53 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.42s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49178 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.65s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49190 - "POST /act HTTP/1.1" 200 OK
+[14:36:54 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.49s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49198 - "POST /act HTTP/1.1" 200 OK
+[14:36:55 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.60s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49210 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.59s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49220 - "POST /act HTTP/1.1" 200 OK
+[14:36:56 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.42s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49226 - "POST /act HTTP/1.1" 200 OK
+[14:36:57 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.65s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49240 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.54s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49254 - "POST /act HTTP/1.1" 200 OK
+[14:36:58 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.48s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49268 - "POST /act HTTP/1.1" 200 OK
+[14:36:59 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.72s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49276 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.72s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49282 - "POST /act HTTP/1.1" 200 OK
+[14:37:00 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.58s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49294 - "POST /act HTTP/1.1" 200 OK
+[14:37:01 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.64s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49302 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.54s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49312 - "POST /act HTTP/1.1" 200 OK
+[14:37:02 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.85s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:51942 - "POST /act HTTP/1.1" 200 OK
+[14:37:03 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.43s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:51954 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.54s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:51966 - "POST /act HTTP/1.1" 200 OK
+[14:37:04 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.61s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:51968 - "POST /act HTTP/1.1" 200 OK
+[14:37:05 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.53s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:51978 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.49s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:51986 - "POST /act HTTP/1.1" 200 OK
+noise seed 41202
+[14:37:17 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict:        serve_psi0_simple.py:368
+                          {'reset': True}                                       
+                 INFO     | >> [*] ===Reset or first    serve_psi0_simple.py:397
+                          step, without condition===                            
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48208 - "POST /act HTTP/1.1" 200 OK
+[14:37:19 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 1.60s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48212 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.47s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48228 - "POST /act HTTP/1.1" 200 OK
+[14:37:20 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.48s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48240 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.49s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48250 - "POST /act HTTP/1.1" 200 OK
+[14:37:21 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.49s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48254 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.48s ago                                  
+[14:37:22 12/26] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48258 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.60s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48736 - "POST /act HTTP/1.1" 200 OK
+[14:37:23 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.65s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48746 - "POST /act HTTP/1.1" 200 OK
+[14:37:24 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.55s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48754 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.49s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48770 - "POST /act HTTP/1.1" 200 OK
+[14:37:25 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.54s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48776 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.56s ago                                  
+[14:37:26 12/26] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48782 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.49s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48792 - "POST /act HTTP/1.1" 200 OK
+[14:37:27 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.60s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48808 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.54s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48816 - "POST /act HTTP/1.1" 200 OK
+[14:37:28 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.59s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48828 - "POST /act HTTP/1.1" 200 OK
+[14:37:29 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.60s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48838 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.68s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48852 - "POST /act HTTP/1.1" 200 OK
+[14:37:30 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.54s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48856 - "POST /act HTTP/1.1" 200 OK
+[14:37:31 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.74s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48866 - "POST /act HTTP/1.1" 200 OK
+[14:37:32 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.68s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:48868 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.53s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38130 - "POST /act HTTP/1.1" 200 OK
+[14:37:33 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.91s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38132 - "POST /act HTTP/1.1" 200 OK
+[14:37:34 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.60s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38138 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.48s ago                                  
+[14:37:35 12/26] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38146 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.49s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38150 - "POST /act HTTP/1.1" 200 OK
+[14:37:36 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.61s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38152 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.48s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38164 - "POST /act HTTP/1.1" 200 OK
+[14:37:37 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.49s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38170 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.42s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38186 - "POST /act HTTP/1.1" 200 OK
+[14:37:38 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.54s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38190 - "POST /act HTTP/1.1" 200 OK
+[14:37:39 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.60s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38192 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.60s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:38206 - "POST /act HTTP/1.1" 200 OK
+noise seed 41203
+[14:38:14 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict:        serve_psi0_simple.py:368
+                          {'reset': True}                                       
+                 INFO     | >> [*] ===Reset or first    serve_psi0_simple.py:397
+                          step, without condition===                            
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46156 - "POST /act HTTP/1.1" 200 OK
+[14:38:16 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 1.80s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46172 - "POST /act HTTP/1.1" 200 OK
+[14:38:17 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.56s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46186 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.50s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46202 - "POST /act HTTP/1.1" 200 OK
+[14:38:18 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.57s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46206 - "POST /act HTTP/1.1" 200 OK
+[14:38:19 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.68s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46210 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.69s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46212 - "POST /act HTTP/1.1" 200 OK
+[14:38:20 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.45s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46224 - "POST /act HTTP/1.1" 200 OK
+[14:38:21 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.75s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46228 - "POST /act HTTP/1.1" 200 OK
+[14:38:22 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.68s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46242 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.51s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:46252 - "POST /act HTTP/1.1" 200 OK
+[14:38:23 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.64s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49532 - "POST /act HTTP/1.1" 200 OK
+[14:38:24 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.75s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49544 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.61s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49556 - "POST /act HTTP/1.1" 200 OK
+[14:38:25 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.57s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49568 - "POST /act HTTP/1.1" 200 OK
+[14:38:26 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.49s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49584 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.44s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49586 - "POST /act HTTP/1.1" 200 OK
+[14:38:27 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.45s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49592 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.44s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49606 - "POST /act HTTP/1.1" 200 OK
+[14:38:28 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.50s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49612 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.61s ago                                  
+[14:38:29 12/26] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49618 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.43s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49624 - "POST /act HTTP/1.1" 200 OK
+[14:38:30 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.51s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49626 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.50s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49638 - "POST /act HTTP/1.1" 200 OK
+[14:38:31 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.63s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49642 - "POST /act HTTP/1.1" 200 OK
+[14:38:32 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.68s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:49646 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.57s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59722 - "POST /act HTTP/1.1" 200 OK
+[14:38:33 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.61s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59724 - "POST /act HTTP/1.1" 200 OK
+[14:38:34 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.61s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59736 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.55s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59740 - "POST /act HTTP/1.1" 200 OK
+[14:38:35 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.74s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59748 - "POST /act HTTP/1.1" 200 OK
+[14:38:36 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.62s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59758 - "POST /act HTTP/1.1" 200 OK
+[14:38:37 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.56s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59774 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.62s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:59790 - "POST /act HTTP/1.1" 200 OK
+noise seed 41204
+[14:38:51 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict:        serve_psi0_simple.py:368
+                          {'reset': True}                                       
+                 INFO     | >> [*] ===Reset or first    serve_psi0_simple.py:397
+                          step, without condition===                            
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:56184 - "POST /act HTTP/1.1" 200 OK
+[14:38:53 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 1.71s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57876 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.47s ago                                  
+[14:38:54 12/26] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57892 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.60s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57900 - "POST /act HTTP/1.1" 200 OK
+[14:38:55 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.59s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57902 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.61s ago                                  
+[14:38:56 12/26] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57904 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.64s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57918 - "POST /act HTTP/1.1" 200 OK
+[14:38:57 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.59s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57922 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.47s ago                                  
+[14:38:58 12/26] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57930 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.59s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57936 - "POST /act HTTP/1.1" 200 OK
+[14:38:59 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.54s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57940 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.49s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57952 - "POST /act HTTP/1.1" 200 OK
+[14:39:00 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.48s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57968 - "POST /act HTTP/1.1" 200 OK
+[14:39:01 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.65s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57982 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.59s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57992 - "POST /act HTTP/1.1" 200 OK
+[14:39:02 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.59s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:57996 - "POST /act HTTP/1.1" 200 OK
+[14:39:03 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.64s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36744 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.59s ago                                  
+[14:39:04 12/26] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36758 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.54s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36764 - "POST /act HTTP/1.1" 200 OK
+[14:39:05 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.66s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36770 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.42s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36774 - "POST /act HTTP/1.1" 200 OK
+[14:39:06 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.55s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36788 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.42s ago                                  
+[14:39:07 12/26] INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36802 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.55s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36818 - "POST /act HTTP/1.1" 200 OK
+[14:39:08 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.53s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36824 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.55s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36828 - "POST /act HTTP/1.1" 200 OK
+[14:39:09 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.60s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36830 - "POST /act HTTP/1.1" 200 OK
+[14:39:10 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.54s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36832 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.43s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36846 - "POST /act HTTP/1.1" 200 OK
+[14:39:11 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.42s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36848 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.55s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:36862 - "POST /act HTTP/1.1" 200 OK
+[14:39:12 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.70s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:40574 - "POST /act HTTP/1.1" 200 OK
+[14:39:13 12/26] INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.60s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:40586 - "POST /act HTTP/1.1" 200 OK
+                 INFO     | >> [*] Instruction: move    serve_psi0_simple.py:367
+                          forward to the trash can and                          
+                          open it                                               
+                 INFO     | >> [*] history_dict: {}     serve_psi0_simple.py:368
+                 INFO     | >> [*] RTC enabled (train), serve_psi0_simple.py:400
+                          using RTC inference                                   
+                 INFO     | >> [*] Last chunk execution serve_psi0_simple.py:401
+                          loop time: 0.48s ago                                  
+                 INFO     | >> [*] Return Action ((24,  serve_psi0_simple.py:425
+                          36))                                                  
+INFO:     127.0.0.1:40594 - "POST /act HTTP/1.1" 200 OK

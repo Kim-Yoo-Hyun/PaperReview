@@ -1,0 +1,7 @@
+saved /runs/_same/server1.npz ['0_A', '1_A']
+saved /runs/_same/server2.npz ['0_A', '1_A']
+saved /runs/_same/server3.npz ['0_A', '1_A']
+saved /runs/_same/server4.npz ['0_A', '1_A']
+saved /runs/_same/server5.npz ['0_A', '1_A']
+saved /runs/_same/server6.npz ['0_A', '1_A', '2_A', '3_A', '4_A', '5_B', '6_Ab', '7_Ba']
+exit 0

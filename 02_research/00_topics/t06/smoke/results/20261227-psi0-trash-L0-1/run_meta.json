@@ -1,0 +1,30 @@
+{
+  "commit": "e18fc7943a2edc307ea46f225b0d81302aaa19cd",
+  "dirty_files_in_smoke": 13,
+  "simulator_image": "sha256:1b573e9e40d29a6c9c46ff667675fcaca5d1d10a67318f4e9e56fedf5fb2812e",
+  "server_image": "sha256:930b6fd2dec1550e9e4bfb79e814cf241999ff727933add2149bd60e90941aa5",
+  "simple_source": "cb29f0574cc9e494e0ed577ff4a56cabf79f4d6c",
+  "psi0_source": "e449f77b7b3105e111aeca96447f1c018747a0f4",
+  "card_sha256": "5260e2dcc96a9c47",
+  "config": {
+    "kind": "psi0",
+    "task": "G1WholebodyOpenTrashCanTeleop-v0",
+    "set": "dr-level-0",
+    "server_seed": 42,
+    "noise_seed_per_episode": "42000 + scene",
+    "scenes": null,
+    "first": 0,
+    "episodes": 10,
+    "server_cmd": "/workspace/.venv-psi/bin/python /smoke/serve_seed.py 42 /pinned/Psi0/src/psi/deploy/serve_psi0_simple.py --host 0.0.0.0 --port 22085 --policy=psi0 --run-dir=/official/weights/psi0/simple-checkpoints/g1wholebodyopentrashcanteleop-v0.simple.flow1000.cosine.lr1.0e-04.b128.gpus8.2605291607 --ckpt-step=40000 --action-exec-horizon=24 --rtc",
+    "sim_cmd": "python /smoke/sim_eval.py --clock sim --subframes gap --noise-seed 42000 --traj /runs/_traj/20261227-psi0-trash-L0-1 -- simple/G1WholebodyOpenTrashCanTeleop-v0 psi0_decoupled_wbc dr-level-0 --host=127.0.0.1 --port=22085 --sim-mode=mujoco_isaac --headless --data-format=lerobot --data-dir=/official/SIMPLE-eval/G1WholebodyOpenTrashCanTeleop-v0/dr-level-0 --eval-dir=/runs/20261227-psi0-trash-L0-1/out --video-dir=/runs/20261227-psi0-trash-L0-1/videos --isaac-render=on-query --episode-start=0 --num-episodes=10"
+  },
+  "seed": "none set by the evaluation script; scenes are fixed files",
+  "start": "2026-12-27T10:26:04+09:00",
+  "end": "2026-12-27T10:35:57+09:00",
+  "exit_code": 0,
+  "gpu_hours": 0.164,
+  "gpu_mib_idle_before": 894,
+  "gpu_mib_peak": 15504,
+  "gpu_mib_peak_before_simulator": 7473,
+  "host_ram_gib_peak": 30.21
+}

@@ -1,0 +1,26 @@
+{
+ "written": "2026-12-27T15:21:14+09:00",
+ "note": "first and only notes, written before key.json was opened and before features.py / stages.py ran on the new runs; unsure: v12 (moved a little forward, about half as far as the videos that approach), v11, v19 (touch of the lid)",
+ "labels": {
+  "v01": "success",
+  "v02": "grasp",
+  "v03": "open",
+  "v04": "success",
+  "v05": "place",
+  "v06": "success",
+  "v07": "success",
+  "v08": "success",
+  "v09": "success",
+  "v10": "success",
+  "v11": "approach",
+  "v12": "approach",
+  "v13": "success",
+  "v14": "success",
+  "v15": "success",
+  "v16": "success",
+  "v17": "success",
+  "v18": "success",
+  "v19": "lift",
+  "v20": "success"
+ }
+}

@@ -1,0 +1,12 @@
+================
+run: simple/G1WholebodyOpenTrashCanTeleop-v0 - pi05_decoupled_wbc
+episode_0: False 
+episode_1: False 
+episode_2: False 
+episode_3: False 
+episode_4: True 
+episode_5: False 
+episode_6: False 
+episode_7: True 
+episode_8: True 
+episode_9: True 
