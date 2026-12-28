@@ -181,3 +181,27 @@ setsid -f bash stage2c.sh
 A=20261227-psi0-first-L1a B=20261227-psi0-first-L1b bash same_request.sh
 docker run ... psi:sm120 -I /smoke/same_request.py show /runs/_traj/$A/request_ep001.json /runs/_traj/$B/request_ep001.json /runs/_same
 ```
+
+<a id="3단계"></a>
+
+## 3단계 (2026-12-28)
+
+계획과 판정은 [카드](../README.md#3단계)에 있다.
+
+| 파일 | 하는 일 |
+|---|---|
+| `place_end.py` | 2단계의 놓기 실패 19회가 어떻게 끝났는지, 시간 제한이 시연보다 짧은지(`results/stage3/place_end.txt`, `.json`) |
+| `make_new_scenes.py` | 저자의 L2 배치 함수로 새 장면 90개를 만든다(`results/stage3/scenes.json`). 같은 시드면 같은 장면이 나온다. |
+| `check_new_scenes.py` | 정책이 시작하기 직전의 물체 상태와 첫 화면. 넘어지거나 안 보이는 장면을 빼고 60개를 고른다. |
+| `stage3.sh` | 본 실행 18개(180회)와 집계. 세션과 떨어져 돈다. |
+| `stage3_after.sh`, `stage3_table.py` | 자세 기록 → 단계 → 표와 판정 → 알림 |
+
+- `sim_eval.py`에 두 가지를 더했다. `--configs`는 평가 장면 대신 새 장면 목록을 쓰고, `--settle-only`는 정책 없이 첫 화면까지만 돌린다.
+- 새 장면을 돌리기 전에 기존 L2 장면 10개를 새 목록의 형식으로 바꿔 시험했다. 정책이 시작할 때까지의 물리 상태 122 step이 2단계 실행(`20261226-psi0-L2now1`)과 비트까지 같고, 첫 화면의 차이는 평균 0.3~1.2/255로 실행마다 나는 차이의 범위다. `stage3_table.py`는 2단계의 L2 30회에서 같은 값(잡기 7, 놓기 5)을 낸다.
+
+```sh
+docker run ... --entrypoint uv simple:20261027 run --no-sync python /smoke/make_new_scenes.py /official /o/scenes.json 90
+docker run ... --entrypoint uv simple:20261027 run --no-sync python /smoke/export_models.py /runs/_models/G1WholebodyLocomotionPickBetweenTablesTeleop-v0/dr-level-2-new G1WholebodyLocomotionPickBetweenTablesTeleop-v0 /smoke/results/stage3/scenes.json 90
+bash run.sh settle new dr-level-2@new 0 90 sim on-query gap
+setsid -f bash stage3.sh
+```

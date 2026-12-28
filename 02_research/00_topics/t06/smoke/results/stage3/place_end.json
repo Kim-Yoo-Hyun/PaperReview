@@ -1,0 +1,425 @@
+{
+ "per_scene": {
+  "L0-0": {
+   "1": "success",
+   "2": "success",
+   "3": "success"
+  },
+  "L0-1": {
+   "1": "success",
+   "2": "success",
+   "3": "success"
+  },
+  "L0-2": {
+   "1": "place",
+   "2": "success",
+   "3": "success"
+  },
+  "L0-3": {
+   "1": "carry",
+   "2": "carry",
+   "3": "place"
+  },
+  "L0-4": {
+   "1": "success",
+   "2": "success",
+   "3": "success"
+  },
+  "L0-5": {
+   "1": "success",
+   "2": "place",
+   "3": "success"
+  },
+  "L0-6": {
+   "1": "success",
+   "2": "success",
+   "3": "success"
+  },
+  "L0-7": {
+   "1": "success",
+   "2": "success",
+   "3": "success"
+  },
+  "L0-8": {
+   "1": "success",
+   "2": "success",
+   "3": "place"
+  },
+  "L0-9": {
+   "1": "success",
+   "2": "place",
+   "3": "success"
+  },
+  "L1-0": {
+   "1": "success",
+   "2": "place",
+   "3": "grasp"
+  },
+  "L1-1": {
+   "1": "success",
+   "2": "place",
+   "3": "place"
+  },
+  "L1-2": {
+   "1": "success",
+   "2": "success",
+   "3": "success"
+  },
+  "L1-3": {
+   "1": "place",
+   "2": "success",
+   "3": "place"
+  },
+  "L1-4": {
+   "1": "success",
+   "2": "success",
+   "3": "place"
+  },
+  "L1-5": {
+   "1": "success",
+   "2": "place",
+   "3": "success"
+  },
+  "L1-6": {
+   "1": "success",
+   "2": "success",
+   "3": "success"
+  },
+  "L1-7": {
+   "1": "success",
+   "2": "success",
+   "3": "success"
+  },
+  "L1-8": {
+   "1": "success",
+   "2": "place",
+   "3": "success"
+  },
+  "L1-9": {
+   "1": "success",
+   "2": "success",
+   "3": "place"
+  },
+  "L2-0": {
+   "1": "success",
+   "2": "success",
+   "3": "grasp"
+  },
+  "L2-1": {
+   "1": "success",
+   "2": "success",
+   "3": "success"
+  },
+  "L2-2": {
+   "1": "success",
+   "2": "success",
+   "3": "place"
+  },
+  "L2-3": {
+   "1": "place",
+   "2": "success",
+   "3": "success"
+  },
+  "L2-4": {
+   "1": "success",
+   "2": "success",
+   "3": "success"
+  },
+  "L2-5": {
+   "1": "grasp",
+   "2": "grasp",
+   "3": "grasp"
+  },
+  "L2-6": {
+   "1": "success",
+   "2": "success",
+   "3": "place"
+  },
+  "L2-7": {
+   "1": "place",
+   "2": "success",
+   "3": "success"
+  },
+  "L2-8": {
+   "1": "success",
+   "2": "success",
+   "3": "place"
+  },
+  "L2-9": {
+   "1": "grasp",
+   "2": "grasp",
+   "3": "grasp"
+  }
+ },
+ "failures": {
+  "20261226-psi0-L0now1/2": {
+   "end": "outside, floor",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 511,
+   "last_hand_contact": 1021,
+   "box_to_basket_cm": 23.1,
+   "closest_cm": 7.5,
+   "basket_on_floor": true,
+   "longest_success_condition_steps": 3,
+   "touched_basket": true
+  },
+  "20261226-psi0-L0now2/5": {
+   "end": "outside, table",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 530,
+   "last_hand_contact": 672,
+   "box_to_basket_cm": 36.6,
+   "closest_cm": 9.5,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 11,
+   "touched_basket": true
+  },
+  "20261226-psi0-L0now2/9": {
+   "end": "outside, table",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 466,
+   "last_hand_contact": 551,
+   "box_to_basket_cm": 30.4,
+   "closest_cm": 13.1,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 0,
+   "touched_basket": true
+  },
+  "20261226-psi0-L0now3/3": {
+   "end": "outside, floor",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 509,
+   "last_hand_contact": 1137,
+   "box_to_basket_cm": 23.9,
+   "closest_cm": 10.4,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 0,
+   "touched_basket": true
+  },
+  "20261226-psi0-L0now3/8": {
+   "end": "holding",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 561,
+   "last_hand_contact": 1199,
+   "box_to_basket_cm": 21.1,
+   "closest_cm": 7.2,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 0,
+   "touched_basket": true
+  },
+  "20261226-psi0-L1now1/3": {
+   "end": "outside, floor",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 539,
+   "last_hand_contact": 1149,
+   "box_to_basket_cm": 8.1,
+   "closest_cm": 5.7,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 1,
+   "touched_basket": true
+  },
+  "20261226-psi0-L1now2/0": {
+   "end": "outside, floor",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 532,
+   "last_hand_contact": 680,
+   "box_to_basket_cm": 73.5,
+   "closest_cm": 14.8,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 0,
+   "touched_basket": true
+  },
+  "20261226-psi0-L1now2/1": {
+   "end": "outside, table",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 541,
+   "last_hand_contact": 639,
+   "box_to_basket_cm": 33.2,
+   "closest_cm": 10.9,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 0,
+   "touched_basket": true
+  },
+  "20261226-psi0-L1now2/5": {
+   "end": "outside, table",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 504,
+   "last_hand_contact": 597,
+   "box_to_basket_cm": 33.8,
+   "closest_cm": 3.2,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 0,
+   "touched_basket": true
+  },
+  "20261226-psi0-L1now2/8": {
+   "end": "outside, floor",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 543,
+   "last_hand_contact": 799,
+   "box_to_basket_cm": 20.7,
+   "closest_cm": 5.0,
+   "basket_on_floor": true,
+   "longest_success_condition_steps": 1,
+   "touched_basket": true
+  },
+  "20261226-psi0-L1now3/1": {
+   "end": "outside, table",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 646,
+   "last_hand_contact": 653,
+   "box_to_basket_cm": 29.7,
+   "closest_cm": 18.9,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 0,
+   "touched_basket": false
+  },
+  "20261226-psi0-L1now3/3": {
+   "end": "outside, floor",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 549,
+   "last_hand_contact": 822,
+   "box_to_basket_cm": 17.2,
+   "closest_cm": 13.1,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 0,
+   "touched_basket": true
+  },
+  "20261226-psi0-L1now3/4": {
+   "end": "outside, floor",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 600,
+   "last_hand_contact": 737,
+   "box_to_basket_cm": 12.6,
+   "closest_cm": 11.7,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 0,
+   "touched_basket": true
+  },
+  "20261226-psi0-L1now3/9": {
+   "end": "outside, floor",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 498,
+   "last_hand_contact": 524,
+   "box_to_basket_cm": 66.8,
+   "closest_cm": 8.9,
+   "basket_on_floor": true,
+   "longest_success_condition_steps": 5,
+   "touched_basket": true
+  },
+  "20261226-psi0-L2now1/3": {
+   "end": "outside, floor",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 528,
+   "last_hand_contact": 740,
+   "box_to_basket_cm": 15.7,
+   "closest_cm": 9.4,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 12,
+   "touched_basket": true
+  },
+  "20261226-psi0-L2now1/7": {
+   "end": "outside, table",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 508,
+   "last_hand_contact": 680,
+   "box_to_basket_cm": 37.7,
+   "closest_cm": 3.8,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 4,
+   "touched_basket": true
+  },
+  "20261226-psi0-L2now3/2": {
+   "end": "outside, floor",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 502,
+   "last_hand_contact": 803,
+   "box_to_basket_cm": 38.8,
+   "closest_cm": 17.7,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 0,
+   "touched_basket": true
+  },
+  "20261226-psi0-L2now3/6": {
+   "end": "outside, floor",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 535,
+   "last_hand_contact": 1156,
+   "box_to_basket_cm": 9.7,
+   "closest_cm": 9.0,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 0,
+   "touched_basket": true
+  },
+  "20261226-psi0-L2now3/8": {
+   "end": "outside, floor",
+   "steps": 1200,
+   "reached_limit": true,
+   "carry_finished": 523,
+   "last_hand_contact": 939,
+   "box_to_basket_cm": 2.5,
+   "closest_cm": 1.4,
+   "basket_on_floor": false,
+   "longest_success_condition_steps": 0,
+   "touched_basket": true
+  }
+ },
+ "ends": {
+  "holding": 1,
+  "outside, floor": 12,
+  "outside, table": 6
+ },
+ "time": {
+  "limit": 1200,
+  "reached_limit": 19,
+  "replayed_demos_success_step": [
+   550,
+   614.0,
+   912,
+   18
+  ],
+  "demo_rows": [
+   482,
+   598.0,
+   1248,
+   99
+  ],
+  "demos_longer_than_limit": 1,
+  "psi0_success_step": [
+   558,
+   659.0,
+   1095
+  ],
+  "psi0_carry_to_success": [
+   65,
+   128.0,
+   578
+  ],
+  "steps_left_after_carry": [
+   554,
+   734
+  ]
+ },
+ "environment": [],
+ "place_left": 19,
+ "failures_left": 29,
+ "share": 0.655,
+ "go_on": true
+}

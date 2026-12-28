@@ -7,11 +7,12 @@
 #   run.sh scenes        <name> <demo archive> 0 <number>      new L2 scenes with the authors' generator
 #   run.sh psi0|pi05|act <name> <level> <first> <n> sim|wall [on-query|always]     stage 1, through sim_eval.py
 #   run.sh demo          <name> <demo archive> <first> <n> sim [on-query|always]   stage 1, demonstration as the policy
+#   run.sh settle        <name> dr-level-2@new <first> <n> sim on-query gap        stage 3, no policy, stops at its first image
 #   8th argument: render subframes after a gap (a number, or gap); 9th: <demo>:<n,n,..> replay one demo with several values, or -
 #   10th: seed of the Psi0 server (the authors' script always starts with 42), or n<seed>: the policy's noise restarts at every
 #         episode from 1000 x seed + 100 x level + scene (Psi0 and pi0.5, stage 2)
 #   <first episode> may be a list of scenes a,b,.. (then <number> is its length)
-#   <kind>:<task> another task: demo, and G1WholebodyOpenTrashCanTeleop-v0 for psi0 (official) and pi05 (third-party weights); <level>@april robot start from the April demos (starts_april.json); <archive>@oldspawn
+#   <kind>:<task> another task: demo, and G1WholebodyOpenTrashCanTeleop-v0 for psi0 (official) and pi05 (third-party weights); <level>@april robot start from the April demos (starts_april.json); <archive>@oldspawn; dr-level-2@new scenes of results/stage3/scenes.json
 #
 # Volumes: t06-official (weights, demos, eval scenes; read-only), t06-src (SIMPLE cb29f05, Psi0 e449f77;
 # read-only), t06-simple-data (simulator assets), t06-cache (processor files, pi0.5 constants),
@@ -59,7 +60,7 @@ case $KIND in
   pi05) SRV_IMG=t06-openpi:0.1; PORT=9000; PY=/workspace/.venv-openpi/bin/python
     SRV_CMD=($PY $P0/src/openpi/deploy/serve_policy.py --port=$PORT policy:checkpoint --policy.config=$T --policy.dir=$W5)
     [ -n "$NOISE" ] && SRV_CMD=($PY /smoke/serve_pi05.py "${SRV_CMD[@]:1}") ;;
-  replay|scenes|demo) ;;
+  replay|scenes|demo|settle) ;;
   *) echo "unknown kind" >&2; exit 2 ;;
 esac
 
@@ -91,10 +92,11 @@ case $KIND in
   *) R=always; [ $KIND = psi0 ] && R=on-query   # the authors' launcher uses on-query for Psi0; the other two agents do not support it
     [ -n "$CLOCK" ] && R=$RENDER
     DATA=/official/SIMPLE-eval/$T/$LEVEL; AG=$KIND; EX=()
+    [ $KIND = settle ] && { AG=psi0; EX=(--settle-only); }
     [ $KIND = demo ] && { DATA=/official/demos/$LEVEL/$T; AG=psi0; EX=(--demo --images /runs/_images/$RUN); }
     [ -n "$SUB" ] && EX+=(--subframes $SUB); [ -n "$SAME" ] && EX+=(--same-demo ${SAME/:/ })
     [ -n "$NOISE" ] && EX+=(--noise-seed $NOISE); [ -n "$SCENES" ] && EX+=(--scenes $SCENES)
-    case $VAR in '') ;; april) EX+=(--start /smoke/starts_april.json:$LEVEL) ;; oldspawn) EX+=(--old-spawn) ;; *) echo "unknown variant $VAR" >&2; exit 2 ;; esac
+    case $VAR in '') ;; april) EX+=(--start /smoke/starts_april.json:$LEVEL) ;; oldspawn) EX+=(--old-spawn) ;; new) EX+=(--configs /smoke/results/stage3/scenes.json) ;; *) echo "unknown variant $VAR" >&2; exit 2 ;; esac
     ARGS=(simple/$T ${AG}_decoupled_wbc $LEVEL --host=127.0.0.1 --port=$PORT --sim-mode=mujoco_isaac --headless
       --data-format=lerobot --data-dir=$DATA --eval-dir=/runs/$RUN/out --video-dir=/runs/$RUN/videos
       --isaac-render=$R --episode-start=$FIRST --num-episodes=$N)

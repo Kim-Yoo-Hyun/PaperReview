@@ -18,6 +18,8 @@ The SIMPLE source (cb29f05) stays untouched and read-only; this file changes it 
               actions, so the replay goes through exactly the code that a policy goes through.
 --noise-seed N        the policy's random numbers restart at every episode from seed N + scene (serve_seed.py, serve_pi05.py read it).
 --scenes a,b,..       run these scenes instead of consecutive ones; episode k is the k-th of the list.
+--configs FILE        scenes of make_new_scenes.py instead of those of the evaluation set (stage 3); scene k is the k-th of the file.
+--settle-only         no policy: the episode ends when the policy would get its first image (check_new_scenes.py).
 Every control step is recorded (time, full MuJoCo qpos, and the command of the policy: upper body, walking, height) to compare runs and to look at episodes later, and the first image
 the policy gets (first_epNNN.npy) to check that the scene is complete.
 """
@@ -35,6 +37,8 @@ ap.add_argument("--start")
 ap.add_argument("--old-spawn", action="store_true")
 ap.add_argument("--noise-seed", type=int)
 ap.add_argument("--scenes")
+ap.add_argument("--configs")
+ap.add_argument("--settle-only", action="store_true")
 i = sys.argv.index("--")
 A = ap.parse_args(sys.argv[1:i])
 sys.argv = ["eval-decoupled-wbc", *sys.argv[i + 1:]]
@@ -88,6 +92,8 @@ class DemoClient:
         if A.images:
             d = pathlib.Path(A.images); d.mkdir(parents=True, exist_ok=True)
             np.save(d / f"ep{S['ep']:03d}_{n:05d}.npy", np.asarray(observations["rgb_head_stereo_left"], dtype=np.uint8))
+        if A.settle_only:             # the agent asks before the recorded method runs
+            np.save(TRAJ / f"first_ep{S['ep']:03d}.npy", np.asarray(observations["rgb_head_stereo_left"], dtype=np.uint8))
         if n >= len(S["rows"]):
             raise StopIteration
         c["asked"] = n + 24
@@ -119,6 +125,15 @@ if A.noise_seed is not None:          # sent with the first query of an episode;
     cl.requests = argparse.Namespace(post=post)
 
 get0 = lr.get_episode_lerobot
+CONF = json.loads(pathlib.Path(A.configs).read_text()) if A.configs else None
+if CONF:                              # the loop only runs as many episodes as the evaluation set has
+    init_ds = lr.LeRobotParquetDataset.__init__
+
+    def init_dataset(self, *a, **k):
+        init_ds(self, *a, **k)
+        self.num_episodes = len(CONF)
+
+    lr.LeRobotParquetDataset.__init__ = init_dataset
 SCENES = [int(x) for x in A.scenes.split(",")] if A.scenes else None
 START = None
 if A.start:
@@ -145,7 +160,9 @@ def get_episode(ds, idx, *a, **k):
     if A.same_demo:
         v = A.same_demo[1].split(",")
         subframes(v[idx % len(v)]); idx = int(A.same_demo[0])
-    conf, ep = get0(ds, idx, *a, **k)
+    conf, ep = get0(ds, 0 if CONF else idx, *a, **k)
+    if CONF:
+        conf = json.loads(json.dumps(CONF[idx]["config"]))
     if A.old_spawn:                   # the April demos carry the task's former name; the scene is the same
         conf["uid"] = conf["uid"].replace("_sonic", "_teleop")
     if START:
@@ -154,11 +171,13 @@ def get_episode(ds, idx, *a, **k):
     if A.demo:
         S["rows"] = np.stack([np.asarray(r["action"], dtype=np.float32) for r in ep])
         assert S["rows"].shape[1] == 36, S["rows"].shape
+    if A.settle_only:
+        S["rows"] = np.zeros((0, 36), np.float32)
     return conf, ep
 
 
 lr.get_episode_lerobot = get_episode
-if A.demo:
+if A.demo or A.settle_only:
     AGENTS[0].HttpActionClient = DemoClient
 
 # ---- recording
@@ -206,6 +225,11 @@ def flush():
         return
     t, p, done = np.array(c["t"]), np.array(c["policy"]), np.array(c["done"])
     q, wall = np.stack(c["q"]), np.array(c["wall"])
+    if A.settle_only:
+        np.savez_compressed(TRAJ / f"ep{S['ep']:03d}.npz", t=t, qpos=q, policy=p, scene=S["scene"], joints=json.dumps({S["env"].mjModel.joint(j).name: int(S["env"].mjModel.jnt_qposadr[j]) for j in range(S["env"].mjModel.njnt)}))
+        with open(TRAJ / "episodes.jsonl", "a") as f:
+            f.write(json.dumps(dict(episode=S["ep"], scene=S["scene"], settle_steps=len(p), qpos_sha256=hashlib.sha256(q.tobytes()).hexdigest()[:16])) + "\n")
+        return
     first = np.flatnonzero(done & p)
     n = int(first[0]) + 1 - int((~p).sum()) if len(first) else int(p.sum())
     pw = wall[p][:n]
